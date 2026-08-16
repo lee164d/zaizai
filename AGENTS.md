@@ -1,4 +1,4 @@
-# AGENTS.md｜MAOTUTEN 永久最小契约
+# AGENTS.md｜zaizai 永久最小契约
 
 本文只保存跨阶段不变的角色、内容与治理原则。当前市场判断、进度和测试只写入 `STATUS.md`。
 
