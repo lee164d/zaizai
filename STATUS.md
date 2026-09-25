@@ -10,8 +10,10 @@
 
 | 顺序 | 具体微环境 | 已见表达与边界 |
 |---|---|---|
-| **1．表达风格被他人贴标签时，能否保有自己的定义** | [是小林吗](https://www.xiaohongshu.com/explore/6aa1367c000000000d026693?xsec_token=ABPOTBmRb70LueImH16s9wBGd1DsAdwh_g6H-pZFZm9ho=&xsec_source=pc_search&source=web_explore_feed)自述现实里中性穿着、较低声线受到圈层化称呼；部分评论谈“帅气是否属于女性”和自由表达，另有外貌赞美及词义讨论。 | 情绪利害直接且情境具体，但仅一位作者；作者置顶引导、争议热度、受众构成与独立复现未核。不能扩写为所有女性都不愿被分类。 |
-| **2．家庭成员共同承担时，谁有休息空间，照顾劳动怎么算** | [小鹿鸣一家帖](https://www.xiaohongshu.com/explore/6aae55b6000000002601bb8c?xsec_token=AB-uTuJw9KnqiNwxQI110gUulYDzxi36-SnjrtBWywWvI=&xsec_source=pc_search&source=web_explore_feed)下，有人质疑“没人掉链子”意味着不能休息，也有人赞赏共同承担；[另一帖](https://www.xiaohongshu.com/explore/6ab24b720000000031005f6e?xsec_token=ABG2w4APFlpHr9nzai5J6QgnODdUAeXnUlSdNfZ7QQ9Ps=&xsec_source=pc_search&source=web_explore_feed)出现收入与做饭、带娃等非金钱贡献的争论。 | 这是**分工、公平和休息边界**，不是已验证的“日常小付出被看见”。主要来自同一家庭账号；生活阶段与目标受众关联未核，另有商品讨论分流。 |
+| **1．表达风格被他人贴标签时，能否保有自己的定义** | [是小林吗](https://www.xiaohongshu.com/explore/6aa1367c000000000d026693?xsec_token=ABPOTBmRb70LueImH16s9wBGd1DsAdwh_g6H-pZFZm9ho=&xsec_source=pc_search&source=web_explore_feed)自述现实里中性穿着、较低声线受到圈层化称呼；部分评论谈“帅气是否属于女性”和自由表达，另有外貌赞美及词义讨论。 | 情绪利害直接且情境具体。5月另一作者的真实误认经历出现相近的自我定义冲突，但近两天两篇同词帖的可见评论主要追 Cos、舞姿和外貌；因此有跨作者的长期结构线索，尚无近两周同一具体处境及目标受众的独立复现。 |
+| **2．家庭成员共同承担时，谁有休息空间，照顾劳动怎么算** | [小鹿鸣一家帖](https://www.xiaohongshu.com/explore/6aae55b6000000002601bb8c?xsec_token=AB-uTuJw9KnqiNwxQI110gUulYDzxi36-SnjrtBWywWvI=&xsec_source=pc_search&source=web_explore_feed)下，有人质疑“没人掉链子”意味着不能休息，也有人赞赏共同承担；[另一帖](https://www.xiaohongshu.com/explore/6ab24b720000000031005f6e?xsec_token=ABG2w4APFlpHr9nzai5J6QgnODdUAeXnUlSdNfZ7QQ9Ps=&xsec_source=pc_search&source=web_explore_feed)出现收入与做饭、带娃等非金钱贡献的争论。 | 这是**分工、公平和休息边界**，不是已验证的“日常小付出被看见”。核心分工争论仍来自同一家庭账号。另一篇近期家庭帖也谈全家无暇休息，但压力来自孩子作业、加班与照护，不能直接合并成“收入与家务分工公平”的独立复现；目标受众关联未核。 |
+
+本轮对照的原帖、可见评论及取舍见[研究依据](docs/research/MARKET_RESEARCH_BASIS.md#9月25日独立账号回查同词不等于同一微环境)。两项继续列为**待核候选**，顺序不表示机会大小。
 
 ## 移出本轮名单
 
@@ -27,4 +29,4 @@
 
 ## 唯一下一动作
 
-只核第1项：回到宽候选范围，寻找**独立作者**呈现“表达方式遭他人定义或评价”的近期具体互动，同时选择普通帖作对照。分别记评论者是否主动描述类似遭遇、是否只赞外貌或接作者话术、是否反对该解释，以及能否证明其与目标受众相关。若不能独立复现，第1项降级，再核第2项；不先写在在故事或制作小样。
+从已有的宽账号池重新选**受众匹配有依据**的独立作者，再看其近期高互动帖和普通帖的可见评论。优先寻找能同时对应上述四要素的具体处境；若只重复术语、外貌赞美或抽象情绪词，不升级候选，也不据此写在在剧情。
