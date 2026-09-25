@@ -4,6 +4,8 @@
 
 当前仅收敛目标用户的具体情绪微环境；前次创作试验作为历史记录，不参与当前候选排序。现行取舍见[STATUS.md](../../STATUS.md)。
 
+9月25日链接复核：本页引用的“是小林吗”风格帖及“小鹿鸣一家在北漂”两帖，已通过小红书站内搜索重新打开，正文与评论可见；相关入口已更新为当次取得的完整链接。小红书访问参数可能变化，若链接再次报 300031，应按作者、标题和笔记 ID 在站内重新找原帖；仅凭报错不能判定笔记消失。
+
 本页只保留能改变选样或结论的证据。历史轮次的长篇试读稿是核查底稿，不是并列的项目策略。页面数值、排序和评论会变化；以下记录的是读取时的可见材料。
 
 ## 已覆盖的数据
@@ -21,8 +23,8 @@
 | 原页与观察 | 能支持的修正 | 边界 |
 |---|---|---|
 | [舟zhou的一人食](https://www.xiaohongshu.com/explore/6aa41111000000002701474f)的靠前评论谈声音、人物回应；[就是张不胖的备餐](https://www.xiaohongshu.com/explore/6aad21dc000000002901ba2e)主要被问器具、份量与能否照做 | 同样的“做饭”标签不能替代评论对象与使用条件 | 两组受众未证实相同，不能归因播放或增粉 |
-| [是小林吗的风格表达](https://www.xiaohongshu.com/user/profile/630ef938000000001200367e/6aa1367c000000000d026693)出现标签与自主表达讨论；同账号[妆容教程](https://www.xiaohongshu.com/user/profile/630ef938000000001200367e/6aa51a0500000000260160f2)主要谈实用性 | 同一账号不同帖也要分别编码 | 未完整核验音画、评论者画像或高赞原因 |
-| [西西里柠檬的日常感谢](https://www.xiaohongshu.com/user/profile/5a99992b4eacab01d7621508/6aa129ad0000000011032f1a)有局部线索；[小鹿鸣一家在北漂的家庭分工](https://www.xiaohongshu.com/user/profile/5f212ba800000000010026c7/6aae55b6000000002601bb8c)出现公平、过劳与商品话题 | “日常小付出被看见”尚不能升级为跨账号共同需求；相邻关系帖可引发不同评价 | 不等于该需求不存在；评论只读可见部分，受众不可比 |
+| [是小林吗的风格表达](https://www.xiaohongshu.com/explore/6aa1367c000000000d026693?xsec_token=ABPOTBmRb70LueImH16s9wBGd1DsAdwh_g6H-pZFZm9ho=&xsec_source=pc_search&source=web_explore_feed)出现标签与自主表达讨论；同账号[妆容教程](https://www.xiaohongshu.com/user/profile/630ef938000000001200367e/6aa51a0500000000260160f2)主要谈实用性 | 同一账号不同帖也要分别编码 | 未完整核验音画、评论者画像或高赞原因 |
+| [西西里柠檬的日常感谢](https://www.xiaohongshu.com/user/profile/5a99992b4eacab01d7621508/6aa129ad0000000011032f1a)有局部线索；[小鹿鸣一家在北漂的家庭分工](https://www.xiaohongshu.com/explore/6aae55b6000000002601bb8c?xsec_token=AB-uTuJw9KnqiNwxQI110gUulYDzxi36-SnjrtBWywWvI=&xsec_source=pc_search&source=web_explore_feed)出现公平、过劳与商品话题 | “日常小付出被看见”尚不能升级为跨账号共同需求；相邻关系帖可引发不同评价 | 不等于该需求不存在；评论只读可见部分，受众不可比 |
 | [Sourgreen.的角色绘画转发](https://www.xiaohongshu.com/explore/6ab0c30a0000000033027b2e)有角色记忆、工作后创作时间的评论 | 创作参与与虚构陪伴可作为不同观察点 | 转载不是原创生产样本，也不是“实际帮助”复现 |
 
 ## 9月24日右侧浏览器续查：榜单候选的跨帖对照
@@ -59,7 +61,7 @@
 
 ## 9月25日历史试验排序的来由（已撤销）
 
-以下保留前次试验顺序的证据来由；该顺序混合了市场情境、热帖看点与创作适配，已撤销，**不能作为当前合适微环境名单**。拍照现场由[清浅iil眼神帖](https://www.xiaohongshu.com/explore/6aaba1a80000000026032176)与[同作者发丝帖](https://www.xiaohongshu.com/explore/6aa7de27000000002b01fde0)支持“尝试—看结果—按条件调整”，但两帖同作者，不能算独立复现。[餐厅叫号帖](https://www.xiaohongshu.com/explore/6aa952730000000029010fa5)的默认排序前20条非作者一级评论中，有追系列、比较表演与跨版本的表达；普通取餐被演成入选仪式的观看机制较清楚，猫角色转译却未核。[西西里柠檬的感谢帖](https://www.xiaohongshu.com/user/profile/5a99992b4eacab01d7621508/6aa129ad0000000011032f1a)与[小鹿鸣一家对分工的讨论](https://www.xiaohongshu.com/user/profile/5f212ba800000000010026c7/6aae55b6000000002601bb8c)方向不同，不能拼成“被看见”的统一需求。三项均未验证目标受众规模或两周增长；第3项暂不进入创作。
+以下保留前次试验顺序的证据来由；该顺序混合了市场情境、热帖看点与创作适配，已撤销，**不能作为当前合适微环境名单**。拍照现场由[清浅iil眼神帖](https://www.xiaohongshu.com/explore/6aaba1a80000000026032176)与[同作者发丝帖](https://www.xiaohongshu.com/explore/6aa7de27000000002b01fde0)支持“尝试—看结果—按条件调整”，但两帖同作者，不能算独立复现。[餐厅叫号帖](https://www.xiaohongshu.com/explore/6aa952730000000029010fa5)的默认排序前20条非作者一级评论中，有追系列、比较表演与跨版本的表达；普通取餐被演成入选仪式的观看机制较清楚，猫角色转译却未核。[西西里柠檬的感谢帖](https://www.xiaohongshu.com/user/profile/5a99992b4eacab01d7621508/6aa129ad0000000011032f1a)与[小鹿鸣一家对分工的讨论](https://www.xiaohongshu.com/explore/6aae55b6000000002601bb8c?xsec_token=AB-uTuJw9KnqiNwxQI110gUulYDzxi36-SnjrtBWywWvI=&xsec_source=pc_search&source=web_explore_feed)方向不同，不能拼成“被看见”的统一需求。三项均未验证目标受众规模或两周增长；第3项暂不进入创作。
 
 ## 9月25日拍照场景回访与创作试验
 
