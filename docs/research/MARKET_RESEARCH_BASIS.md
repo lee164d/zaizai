@@ -83,6 +83,19 @@
 
 基于旧帖的拍照过程，另画了“在在按住将滑落的快门遥控器”低保真首帧。无文字观看时，遥控器及危险关系均不清楚，猫动作与最终自然表情的因果也弱；**此版内部概念测试未过**，没有真人受众或发布数据。上述评论没有出现遥控器问题；下一轮须独立观察观众实际尝试与失败条件，不以该道具反向筛材料。
 
+## 9月25日跨入口预定三账号试读：供给分层不等于受众样本框
+
+先从千瓜9月14—20日榜单的健身减肥、旅行住宿、影音娱乐三类，按榜单顺位预定1—10万粉、非供应商标记明星／企业／官方且未深读的账号。用右侧小红书站内搜索核对主页，再读近期高互动与普通帖默认展开的可见评论；未通读视频及全部折叠回复。所选帖发布时间、曝光时长不同，互动数只定位帖子，不做效果比较。
+
+| 核查对象与原页 | 读到的评论对象 | 入样判断 |
+|---|---|---|
+| [土豆奶奶-🥔](https://www.xiaohongshu.com/user/profile/68f63e6300000000370061a1?xsec_token=AB2-cIOpZ6tNWvbzJ3ENyUPHIUTtcvoBSAUJMCs48nP-s%3D&xsec_source=pc_search)；[9月16日红酸汤牛肉锅](https://www.xiaohongshu.com/explore/6aaa6c380000000026032f80?xsec_token=ABk6LMFrmT4mCxIEUrkdgw1Kpy-2UOhNiVYB8L8s1d-sQ=&xsec_source=pc_search)约4948赞／12评，[一日饮食记录](https://www.xiaohongshu.com/explore/6aae4fbe000000002600ac1c?xsec_token=ABxNToYdXGAbXygKYH-Jxo3zL6CKlDqOSt55g6cubdSvc=&xsec_source=pc_search)约301赞／16评 | 前帖可见问锅尺寸、辣度、餐次、备菜和在校如何减脂；后帖争论餐中饮水、升糖及份量是否吃得饱，也有人要求继续发Vlog。作者置顶同款商品。 | 身份和双帖可核，反应以**做法、身体效果与商品条件**为主；评论者年轻女性／城市构成未核，不提炼情绪微环境。 |
+| [张导导Plus](https://www.xiaohongshu.com/user/profile/5b77937c4eacab1ff1c72180?xsec_token=ABT0HPK64uHe9SnNVse__tqMiLpMymwkPPOkFy5egmG5I%3D&xsec_source=pc_search) | 千瓜列“旅行住宿”，主页却主要是器材、AI配乐与剪辑教程；旅行是部分影像素材场景。 | 未按旅行受众节点深读，转为“制作技术参考／受众未知”。此处直接证明供应商分类不可当实际供给类型。 |
+| 顺位递补的[郭老师在杭州](https://www.xiaohongshu.com/user/profile/5f2e59160000000001009910?xsec_token=ABm72h8LRI5KRhFIMmtDqkuckeIB5IB32XzO8G3zlMTPA%3D&xsec_source=pc_search)；[9月17日西湖之眼](https://www.xiaohongshu.com/explore/6aab67b3000000002601abb6?xsec_token=AB0W_0aYA-2O8-n1ZZHO1PW-UbpAFXBBQQgPsEASaF2eA=&xsec_source=pc_search)约2.8万赞／665评，[中秋追月航线](https://www.xiaohongshu.com/explore/6aae26cf000000002a00518f?xsec_token=ABxNToYdXGAbXygKYH-Jxo393gECaHxq64eFdwEPPRlcQ=&xsec_source=pc_search)约537赞／31评 | 前帖默认可见评论问路线和时长、担心秘境曝光后拥挤或独行偏僻；一位评论者自述50岁杭州人。后帖问如何报名、寻路线，也有个人旧时西湖记忆；作者置顶活动入口。自动生成的“点点”路线摘要不计作人类需求表达。 | 属真实地方文化／旅行内容，但人群年龄和旅行角色混杂，**目标年轻女性受众重叠仍未知**；高、普通帖不应合并成一个抽象“治愈”命题。 |
+| [凌晨泪](https://www.xiaohongshu.com/user/profile/6a7d43130000000013033802?xsec_token=ABWa-w2XIeWxJquoZXrSbgMkwUM_j4EL1E8c5-2HueInk%3D&xsec_source=pc_search)；[9月13日置顶高互动帖](https://www.xiaohongshu.com/explore/6aa63425000000001001f209?xsec_token=AB6QNQ2jSiLlZgPQ1o695Nm3L4v_AR7_UltKU0TE_2BWU=&xsec_source=pc_search)约6.8万赞／169评，[9月25日全局视频](https://www.xiaohongshu.com/explore/6ab55af30000000018007893?xsec_token=ABwfKEJbYD-1n7bBdOtz_gvlPzb1S7crjMmZsMvGwfjbk=&xsec_source=pc_search)约164赞／6评 | 主体是《王者荣耀》公孙离操作与主播互动：问对线经济、角色位移、练习时长、出装及全局视频。高互动帖为置顶，不能与新帖作同曝光条件比较。 | 可作游戏圈技能／粉丝互动边界样本；未证实与目标受众的生活处境联系，不从“影音娱乐”标签推一般情绪需求。 |
+
+**方法结论仅限本轮：**跨三个供应商类目按榜单顺位取样，能迅速暴露内容类型差异，也会连续遇到受众未知或分类失真。它可建立**供给端候选池**，不能独立建立**目标受众样本框**。下一轮先找能证明目标受众实际观看／发言的锚点，再用跨类目抽样扩展和找反例；不因本轮未出现微环境就断言市场没有机会。
+
 ## 外部方法依据与限度
 
 - [Kozinets 的网络民族志论文](https://journals.sagepub.com/doi/10.1509/jmkr.39.1.61.18935)支持在语境中读在线表达；少量可见评论不等于完成民族志。
