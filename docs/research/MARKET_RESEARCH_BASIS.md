@@ -59,6 +59,18 @@
 
 这轮使“先判评论对象、再判情绪微环境”的排除规则更具体；尤其千瓜“萌宠”可包含虚构幽灵、“动漫”可主要是绘画圈，类目不能替代受众核验。没有产生新的跨账号共同微环境。浏览器一度超时，恢复后补读了奶鹿蟹的普通帖；本轮仍仅是默认排序的可见评论，未核全量回复。
 
+## 9月25日独立账号回查：同词不等于同一微环境
+
+在右侧小红书按可见页面逐帖读取，以下仅覆盖默认显示的部分评论，未核完整视频、全部回复或评论者画像。搜索词会影响样本，本轮不能估计近期内容总量。
+
+| 独立帖 | 可见表达 | 对当前候选的作用 |
+|---|---|---|
+| [向永恒要箴言：穿裙仍被认成男生](https://www.xiaohongshu.com/explore/69fab3a0000000003502fd00?xsec_token=ABcxF30sd1QSF5Nxd7xJCZTZNTie8wme7jYfdWmYk6FJI=&xsec_source=pc_search&source=web_explore_feed)，5月6日 | 作者写到出门、朋友及熟人称呼带来的伤心；靠前评论既有“你怎样都是女生”的支持，也有化妆建议、对误认是否恶意的争论。 | 与9月[是小林吗](https://www.xiaohongshu.com/explore/6aa1367c000000000d026693?xsec_token=ABPOTBmRb70LueImH16s9wBGd1DsAdwh_g6H-pZFZm9ho=&xsec_source=pc_search&source=web_explore_feed)存在“他人称呼与自我定义冲突”的跨作者结构，但时间早，不能证明近两周主升。 |
+| [小鸦：军训出成男工伤](https://www.xiaohongshu.com/explore/6ab34640000000001301817e?xsec_token=ABisw96NKgTmEI4TSB63iq0ETMLvdYXn62qt7sexWa_GU=&xsec_source=pc_search&source=web_explore_feed)与[莫伊拉个瞳瑶：跳舞哪里能看出成男工伤](https://www.xiaohongshu.com/explore/6ab4e56a0000000014000be8?xsec_token=AB5x8cfqLkD3kDT-xLYvRrXavPRI0v6VEuASrleP_zxvk=&xsec_source=pc_search&source=web_explore_feed)，页面显示近两天 | 前者可见评论主要夸外貌、谈漫展；后者主要谈 Cos 角色、舞姿。 | 同一术语近期仍在使用，却不是“现实里不愿被他人定义”的独立评论复现；不能升级候选。 |
+| [太上老君的八卦炉：为什么我全家都感觉好累](https://www.xiaohongshu.com/explore/6aac047a00000000250347d5?xsec_token=ABYbwJOoo6N0gJ9TI6SxWPmNobBQ61jZyxgE5XAjrq7n4=&xsec_source=pc_search&source=web_explore_feed)，页面显示约一周前 | 作者写孩子深夜作业、丈夫持续开会、自己做后勤；靠前评论者讲各自的加班、补课、照护和无暇休息。 | 独立支持“全家无暇休息”的相邻处境，但与[小鹿鸣一家](https://www.xiaohongshu.com/explore/6aae55b6000000002601bb8c?xsec_token=AB-uTuJw9KnqiNwxQI110gUulYDzxi36-SnjrtBWywWvI=&xsec_source=pc_search&source=web_explore_feed)的多份工作及收入／家务公平争论不同；不能以抽象的“累”合并为同一微环境。 |
+
+因此两项仍是待核候选：第1项有跨作者的旧例，第2项有近期相邻例；两者都没有完成目标受众与近期同一具体处境的独立复核。
+
 ## 9月25日历史试验排序的来由（已撤销）
 
 以下保留前次试验顺序的证据来由；该顺序混合了市场情境、热帖看点与创作适配，已撤销，**不能作为当前合适微环境名单**。拍照现场由[清浅iil眼神帖](https://www.xiaohongshu.com/explore/6aaba1a80000000026032176)与[同作者发丝帖](https://www.xiaohongshu.com/explore/6aa7de27000000002b01fde0)支持“尝试—看结果—按条件调整”，但两帖同作者，不能算独立复现。[餐厅叫号帖](https://www.xiaohongshu.com/explore/6aa952730000000029010fa5)的默认排序前20条非作者一级评论中，有追系列、比较表演与跨版本的表达；普通取餐被演成入选仪式的观看机制较清楚，猫角色转译却未核。[西西里柠檬的感谢帖](https://www.xiaohongshu.com/user/profile/5a99992b4eacab01d7621508/6aa129ad0000000011032f1a)与[小鹿鸣一家对分工的讨论](https://www.xiaohongshu.com/explore/6aae55b6000000002601bb8c?xsec_token=AB-uTuJw9KnqiNwxQI110gUulYDzxi36-SnjrtBWywWvI=&xsec_source=pc_search&source=web_explore_feed)方向不同，不能拼成“被看见”的统一需求。三项均未验证目标受众规模或两周增长；第3项暂不进入创作。
