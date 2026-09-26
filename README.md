@@ -8,31 +8,32 @@ zaizai 的识别资产是稳定的关系承诺与行为：**冷脸、补位、�
 
 ## 当前在做什么
 
-当前先开展目标用户市场调查：从国内小红书的宽范围候选中，核对受众关联、近期帖子与评论语境，再以独立账号和反例修正需求假设。暂不预设“下班”“被照顾”或“参加城市活动”就是用户的主要需求。
+在目标用户调查与小规模样片之间迭代：**具体微环境候选 → 有限创作测试 → 复盘 → 返回市场核验或候选补位**。此前 A／B及“三主两备”优先级已撤回；目前仍未建立代表性受众样本，也未确认近期主升需求。调查方法与来源分别见[市场调查 V0.2](MARKET_RESEARCH.md)和[研究依据](docs/research/MARKET_RESEARCH_BASIS.md)。
 
-[市场调查 V0.2](MARKET_RESEARCH.md)汇总当前方法；此前A／B及“三主两备”优先级已撤回。多轮试读修正了取样和评论读法，尚未确认近期主升需求。实际覆盖、证据边界与下一步分别见[研究依据](docs/research/MARKET_RESEARCH_BASIS.md)和[STATUS.md](STATUS.md)。后续研究直接更新这些仓库文件，零散试读稿只作核查底稿。
+本轮已围绕独自用餐完成一次4秒技术样片。由此整理的[视频工作流 V0.1](docs/production/VIDEO_WORKFLOW.md)，说明何时使用 O5.5／G6 辅助 Blender 最小动作预演，并与身份图、终稿关键帧共同约束 Seedance 生成。样片仍有接触、持续动作和钩子强度问题；技术可执行、创作吸引力与市场表现分别验收。当前状态和下一步见[STATUS.md](STATUS.md)。
 
-已有的“未来城市活动雷达＋情绪短片＋参加建议”保留为待验证的商业路线。调查可以支持、缩小或挑战这条路线；进入活动内容制作时，仍须通过商业立项与角色真实性要求。市场观察、制作资格和正式发布结果分别记录，不能互相代替。
+“未来城市活动雷达＋情绪短片＋参加建议”继续保留为待验证的商业路线。经 Lee 选定的有限技术试验不代表该路线或市场需求已经成立；进入活动内容制作时，仍须通过相应商业立项、事实与角色要求。
 
 ## 新加入者阅读顺序
 
-1. [MARKET_RESEARCH.md](MARKET_RESEARCH.md)：理解调查问题、选样、读评论与复核。
-2. [STATUS.md](STATUS.md)：查看本轮阶段、已知与未知、唯一下一动作。
-3. [BUSINESS_MODEL.md](BUSINESS_MODEL.md)：理解商业假设、活动路线及进入制作的资格。
-4. [AGENTS.md](AGENTS.md)：理解角色、身体、内容、真实性和治理契约。
-5. [CHARACTER_BIBLE.md](CHARACTER_BIBLE.md)：制作时使用的女主与在在事件生成规则。
+1. [STATUS.md](STATUS.md)：当前阶段、已知与未知、下一动作。
+2. [MARKET_RESEARCH.md](MARKET_RESEARCH.md)：调查问题、选样、评论与复核方法。
+3. [视频工作流 V0.1](docs/production/VIDEO_WORKFLOW.md)：为何采用、何时不用、素材分工、制作与验收。
+4. [BUSINESS_MODEL.md](BUSINESS_MODEL.md)：商业假设、活动路线、制作资格与停损。
+5. [AGENTS.md](AGENTS.md)、[CHARACTER_BIBLE.md](CHARACTER_BIBLE.md)：角色与真实性契约、人物选择及表演规则。
 
 ## 文档分工
 
 | 文件 | 唯一职责 |
 |---|---|
-| [MARKET_RESEARCH.md](MARKET_RESEARCH.md) | 目标用户调查方法与本项目的选样方案；新证据可修正 |
-| [研究依据](docs/research/MARKET_RESEARCH_BASIS.md) | 各轮数据窗口、关键原页、局部发现与证据边界；不另设执行规则 |
-| [BUSINESS_MODEL.md](BUSINESS_MODEL.md) | 商业模式假设、活动路线、生产资格与商业验证 |
-| [AGENTS.md](AGENTS.md) | 角色、内容与真实性契约；不由市场热度自动改写 |
+| [MARKET_RESEARCH.md](MARKET_RESEARCH.md) | 目标用户调查方法与选样方案 |
+| [研究依据](docs/research/MARKET_RESEARCH_BASIS.md) | 调查窗口、关键原页、局部发现与证据边界 |
+| [视频工作流](docs/production/VIDEO_WORKFLOW.md) | 制作路线、素材分工、技术步骤、实验验收与依据 |
+| [BUSINESS_MODEL.md](BUSINESS_MODEL.md) | 商业模式假设、活动路线、制作资格与商业验证 |
+| [AGENTS.md](AGENTS.md) | 角色、内容与真实性契约 |
 | [CHARACTER_BIBLE.md](CHARACTER_BIBLE.md) | 虚构角色的选择、关系与表演规则；不代替受众画像 |
 | [STATUS.md](STATUS.md) | 当前阶段、证据缺口和下一动作；滚动覆盖 |
 
-在在当前生产母本为 [assets/CHARACTER_MASTER.png](assets/CHARACTER_MASTER.png)；[V2草稿](assets/CHARACTER_V2_DRAFT.png)尚未替代母本。女主视觉母本尚未入库，暂用人物小传的文字锚校准。首次真实发布后再建立 `EXPERIMENT_LOG.csv`，只记录可复核数据。
+在在当前生产母本为 [assets/CHARACTER_MASTER.png](assets/CHARACTER_MASTER.png)；[V2草稿](assets/CHARACTER_V2_DRAFT.png)尚未替代母本。女主视觉母本尚未入库；本轮使用了用户指定的本地参考图，实验素材须注明版本，不自动变更正式母本。首次真实发布后再建立 `EXPERIMENT_LOG.csv`，只记录可复核数据。
 
-同一规则保留一个权威来源；旧版本与决策变更由 Git 历史承担。
+同一规则保留一个权威来源；旧版本与决策变更由 Git 历史承担。后续更新这些文件，不为每轮讨论新建并行规范。

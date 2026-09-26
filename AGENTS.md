@@ -1,6 +1,6 @@
 # AGENTS.md｜zaizai 永久最小契约
 
-本文保存角色、内容与治理契约。市场调查方法以 [MARKET_RESEARCH.md](MARKET_RESEARCH.md) 为唯一入口；商业路线与制作资格写入 `BUSINESS_MODEL.md`，当前阶段、窗口、进度和下一动作写入 `STATUS.md`。
+本文保存角色、内容与治理契约。市场调查方法以 [MARKET_RESEARCH.md](MARKET_RESEARCH.md) 为唯一入口；商业路线与制作资格写入 `BUSINESS_MODEL.md`，当前阶段、窗口、进度和下一动作写入 `STATUS.md`。制作技术与样片验收以[视频工作流](docs/production/VIDEO_WORKFLOW.md)为入口；该流程不改写本文契约。
 
 ## 0. 商业先行与双重硬门
 
