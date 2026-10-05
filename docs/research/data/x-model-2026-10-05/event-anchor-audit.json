@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": "event-anchor-audit-20261005-v1",
+  "observedAt": "2026-10-04T20:57:23Z",
+  "researchDate": "2026-10-05",
+  "researchTimezone": "Asia/Shanghai",
+  "purpose": "核可定位事件日期，区分作品编辑/发布、素材所述事件、评论反应和需求趋势；不把旧成绩、新帖子或IP属地当近期触发证明。",
+  "roleScope": "本审阅者只读本地采集记录与公开primary网页；未操作共享浏览器，未重新观看小红书图片/视频。原平台内容范围沿用采集者记录，官方日期为本次外部核查。",
+  "localInputs": [
+    "native-extension-observations.json",
+    "deep-extension-observations.json",
+    "deep-observations.json"
+  ],
+  "searchLog": {
+    "tool": "web.run",
+    "searchCalls": 2,
+    "totalQueries": 4,
+    "queries": [
+      "\"第五届全球数字贸易博览会\" \"2026\" 举办 时间 官方",
+      "site.news.cn 严子怡 71.74 2026 厦门 70.46 亚运 9月27",
+      "site.news.cn 严子怡 71米74 2026 5月23 厦门",
+      "site.xinhuanet.com 严子怡 71米74 20260523"
+    ],
+    "note": "仅用下列已直接打开正文的primary来源作结论；搜索返回数未逐查询分配，不虚填已读全文数。没有搜索猜测某次地震。"
+  },
+  "sources": [
+    {
+      "id": "S-MOFCOM-20260921",
+      "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_c91d7c144ec141c6904104d03d3416e5.html",
+      "title": "李强将出席第五届全球数字贸易博览会启动仪式及相关活动",
+      "publisher": "中华人民共和国商务部新闻办公室",
+      "sourceType": "official_organizer_announcement",
+      "publishedAtRaw": "2026-09-21 10:00",
+      "retrievedAt": "2026-10-04T20:57:23Z",
+      "accessLevel": "full_text_opened",
+      "shortQuote": "2026年9月23—27日",
+      "supportedFacts": [
+        "第五届全球数字贸易博览会官方预告举办时间为2026-09-23至2026-09-27。",
+        "官方预告举办地为浙江省杭州市。"
+      ],
+      "scopeLimit": "预告本身不证明每个参展商到场或OC征集安排；不含用户评论或需求趋势数据。"
+    },
+    {
+      "id": "S-GDTE-20260928",
+      "url": "https://www.gdte.org.cn/content/content_9321172.html",
+      "title": "第五届全球数字贸易博览会成果发布会举办",
+      "publisher": "全球数字贸易博览会组委会办公室（展会官网）",
+      "sourceType": "official_organizer_post_event_release",
+      "publishedAtRaw": "2026-09-28 08:31",
+      "retrievedAt": "2026-10-04T20:57:23Z",
+      "accessLevel": "full_text_opened",
+      "shortQuote": "第五届数贸会已圆满落幕",
+      "supportedFacts": [
+        "9月28日发布的组委会材料明确第五届已闭幕。"
+      ],
+      "scopeLimit": "稿内发言中的“今天”不机械等于网页发布时间；日期区间依前项明确日历日期。官网全展会人次不替代本项目账号/OC活动热度，不摘入趋势数字。"
+    },
+    {
+      "id": "S-XINHUA-20260928",
+      "url": "https://www.news.cn/sports/20260928/84fd4b4cfb0a47818764fde5d58d8b26/c.html",
+      "title": "亚运会｜一枪破纪录 严子怡想要开创自己的时代",
+      "publisher": "新华社/新华网",
+      "sourceType": "primary_reporter_dispatch",
+      "publishedAtRaw": "2026-09-28 00:24:41",
+      "retrievedAt": "2026-10-04T20:57:23Z",
+      "accessLevel": "full_text_opened",
+      "shortQuote": "钻石联赛厦门站首轮投出71米74",
+      "supportedFacts": [
+        "报道把71米74放在当年5月钻石联赛厦门站；同文图片说明明确2026-05-23在福建厦门举行。",
+        "同文9月27日名古屋赛况报道的成绩是70米46。"
+      ],
+      "scopeLimit": "9月报道对5月成绩的回溯，是旧成绩的时间核实，不是5月原始赛事成绩册；此处不核世界排名/纪录全部细节。"
+    },
+    {
+      "id": "S-XINHUA-20260927",
+      "url": "https://www.xinhuanet.com/sports/20260927/121676091b174d2c9254a08930c9c825/c.html",
+      "title": "亚运会｜田径——女子标枪：严子怡夺冠",
+      "publisher": "新华社/新华网",
+      "sourceType": "primary_event_photo_report",
+      "publishedAtRaw": "2026-09-27 21:39:48",
+      "retrievedAt": "2026-10-04T20:57:23Z",
+      "accessLevel": "full_text_opened",
+      "shortQuote": "她以70米46的成绩获得冠军",
+      "supportedFacts": [
+        "当地时间2026-09-27，爱知·名古屋亚运会女子标枪决赛在日本名古屋举行；严子怡成绩70米46。"
+      ],
+      "scopeLimit": "与上一来源同属新华社，不当作两家独立受众/扩散证据。"
+    }
+  ],
+  "events": [
+    {
+      "id": "EA-E21-earthquake-unresolved",
+      "slotId": "XHS-E21",
+      "noteId": "6abd0b9f000000000b004072",
+      "nativeObservationId": "deep-xhs-e21-d",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6abd0b9f000000000b004072?xsec_token=ABeN2GuOImiFq9d0aIbuDlfQ4MgSNBGJbJOszlJDVwdN4=&xsec_source=pc_user",
+      "nativeObservedAt": "2026-10-04T20:53:39.144Z",
+      "postDateRaw": "编辑于 4天前 云南",
+      "postDateMeaning": "编辑相对时间与页面属地显示，不是地震发生日期/地点",
+      "nativeReadingScope": "原帖标题/正文记录及视频抽样；本地description仅前220字摘录，采集者contentObservation报告未给震中/发生时刻；非全视频复看。",
+      "postEvidence": {
+        "title": "一场地震让我意识到，不要再假装有无限时间",
+        "explicitTrigger": "作者自述刚经历地震并在避险后反思时间使用。",
+        "eventLocation": null,
+        "eventOccurredAt": null,
+        "ipDisplay": "云南",
+        "ipUsedForEventOrPersonLocation": false
+      },
+      "externalAnchorStatus": "unresolved_insufficient_event_identifiers",
+      "officialSourceRefs": [],
+      "strongestSupported": "作品自述地震体验为反思起点；已有一条读者评论把内容联系到个人拖延和知行差距。地震的具体身份、发生地和发生时间不能定位。",
+      "notSupported": [
+        "不能从云南属地给地震选震中或给作者定位。",
+        "不能将“编辑于4天前”作为地震时刻或原始发布时间。",
+        "不能由一条读者自我联想认定其亲历同次地震、跨账号扩散或近期需求增长。"
+      ],
+      "nextEvidenceThatCouldChange": "作者明确的事件日期和地点/名称，或可定位原始画面与对应官方震情；取得前不扩展猜测检索。",
+      "decision": "保留未定位的自述触发与单读者联想，不能进入共同外部事件计数。"
+    },
+    {
+      "id": "EA-E24-gdte5-2026",
+      "slotId": "XHS-E24",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "nativeObservationId": "deep-xhs-e24-d",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6abdb16d000000001c01d5b5?xsec_token=ABeN2GuOImiFq9d0aIbuDlfQL81LMoET5kMrxAb4-q_zo=&xsec_source=pc_user",
+      "nativeObservedAt": "2026-10-04T20:55:14.687Z",
+      "postDateRaw": "编辑于 3天前 美国",
+      "postDateMeaning": "原页面编辑相对时间和属地；不转换成参展/拍摄/征集时间",
+      "nativeReadingScope": "采集者记录为2图图文的首图+标题/正文/指标与默认10条非作者父评论；本地scope模板仍写视频抽样，具体以contentObservation为准，未看第二张图。",
+      "postEvidence": {
+        "title": "带百位oc妈参加全球数字贸易博览会",
+        "visibleEdition": "第五届全球数字贸易博览会",
+        "captionTimingClue": "为前段时间的征集做一个收尾",
+        "ipDisplay": "美国",
+        "ipUsedForEventOrPersonLocation": false
+      },
+      "externalAnchorStatus": "event_name_and_edition_anchored_content_participation_not_independently_verified",
+      "officialSourceRefs": [
+        "S-MOFCOM-20260921",
+        "S-GDTE-20260928"
+      ],
+      "externalEvent": {
+        "name": "第五届全球数字贸易博览会",
+        "startDate": "2026-09-23",
+        "endDate": "2026-09-27",
+        "city": "杭州",
+        "statusAsOfResearchDate": "已结束",
+        "dateBasis": "官方明确预告区间＋组委会会后材料"
+      },
+      "temporalAssessment": {
+        "editionYearContradiction": false,
+        "explanation": "第五届与2026年无矛盾；截至10月5日展会已结束。正文把作品作为此前征集的收尾，与会后回顾相容。编辑于3天前不证明当时展会还在进行，也不能确证首次发布时间。",
+        "latestEditConvertedToExactDate": false
+      },
+      "strongestSupported": "可把帖子所指展会定位到2026年第五届数贸会，作品内容呈现征集展示后的回顾语境。两条原评论自述在屏幕上看到自己，支持这两名留言者对展示结果的个人认领。",
+      "notSupported": [
+        "官方展会存在不独立证明小森邻实际到场、百位OC数目、每位OC的真实展示或图片拍摄时间。",
+        "不从美国属地推断作者身处美国或不能在杭州参展。",
+        "不能把标题/会次、两条个人认领或全展会规模升级成女性个人创作者热点、跨账号传播或初升。",
+        "当前仍是工具/团队形态账号资格诊断样本，不自动进入女性个人创作者核心统计。"
+      ],
+      "nextEvidenceThatCouldChange": "参展商/展台名录、明确展示日期和原始现场证据；若问共同事件扩散，还需独立账号相同事件引用与可比时间基线。",
+      "decision": "外部展会锚点成立；参与事实与需求趋势仍待核。保留会后回顾，不标正在发生的新展会热点。"
+    },
+    {
+      "id": "EA-XHS23-yan7174",
+      "slotId": "XHS-23",
+      "noteId": "6aba5aaa00000000140024e7",
+      "nativeObservationId": "deep-xhs-23-t",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6aba5aaa00000000140024e7?xsec_token=ABS8pZUasPfZ29hQXlEnV1a5SXQSFecVE_OtMAFxusfFo=&xsec_source=pc_user",
+      "nativeObservedAt": "2026-10-04T20:00:38.428Z",
+      "postDateRaw": "6天前 江西",
+      "postDateMeaning": "帖子相对日期及属地，不是71米74成绩发生日期",
+      "nativeReadingScope": "239秒视频仅抽样画面、标题/正文/默认评论；没有完整观看或核实家庭叙事。",
+      "postEvidence": {
+        "title": "71 米 74的距离，从来不是及格，而是极致！",
+        "identityClue": "正文含严子怡/标枪/夺冠话题，亦有京东家装节、送装一体等商业标签；页面含AI生成声明。",
+        "ipDisplay": "江西",
+        "ipUsedForEventOrPersonLocation": false
+      },
+      "externalAnchorStatus": "old_performance_identified_recent_trigger_unproven",
+      "officialSourceRefs": [
+        "S-XINHUA-20260928",
+        "S-XINHUA-20260927"
+      ],
+      "eventsToKeepSeparate": [
+        {
+          "name": "世界田联钻石联赛厦门站女子标枪",
+          "eventDate": "2026-05-23",
+          "performanceMetres": 71.74
+        },
+        {
+          "name": "爱知·名古屋亚运会女子标枪决赛",
+          "eventDate": "2026-09-27",
+          "performanceMetres": 70.46
+        }
+      ],
+      "strongestSupported": "71米74对应5月23日厦门成绩；9月27日亚运成绩为70米46，是另一场比赛。该帖可以使用旧成绩/商业故事重新叙述，但发帖时间不能把71米74变成本周新成绩。",
+      "notSupported": [
+        "不能将71米74标成9月27日亚运成绩。",
+        "不能仅因9月27日另有新赛事，就补成该帖由亚运夺冠触发或其传播由该赛事催化。",
+        "不能由旧成绩被近期叙述证明旧话题重新爆发、女性情绪上涨或纯家庭情绪导致高赞。",
+        "官方赛事信息不核实视频中家庭故事、商业脚本或AI画面的真实性。"
+      ],
+      "nextEvidenceThatCouldChange": "原帖明确谈及亚运时间/70米46的段落、作者说明或可追溯素材；再以独立作品引用与前后基线核验重新传播。",
+      "decision": "排除“71米74是本周新纪录”解释；近期再传播的外部催化仍未知。"
+    }
+  ],
+  "limits": [
+    "查明外部事件不等于识别事件对评论或曝光的因果作用。",
+    "编辑时间、第一次发布时间、素材拍摄时间、事件发生时间、评论日期、研究读取时间分开。",
+    "未使用小红书页面IP属地推断人的位置或事件地点。",
+    "本审阅不重编评论、不改变冻结面板资格与计数，不将局部题材升级为趋势。"
+  ],
+  "failedOrUnusedPrimaryReads": [
+    {
+      "url": "https://ent.people.com.cn/n1/2026/0525/c1012-40726324.html",
+      "status": "search_index_available_but_direct_open_502",
+      "useInConclusion": false,
+      "note": "已由直接读取新华社9月28日原记者稿核实5月日期，不将此摘要升级全文。"
+    }
+  ]
+}

@@ -1,0 +1,3141 @@
+{
+  "schemaVersion": 1,
+  "batchId": "comment-batch03",
+  "stage": "blind_coding_preserved_with_context_review",
+  "createdAt": "2026-10-04T20:58:49.918Z",
+  "codebookId": "xhs-comment-mechanism-codebook-v2",
+  "source": {
+    "blindFile": "blind-comments-v3.json",
+    "blindFileSha256": "2d50e150769eacd31421ed587648e1804fc1a578b225f44a68c3ddb346d53904",
+    "originalFile": "deep-extension-observations.json",
+    "originalSha256": "10aa3681a701d04cc7fc79addf7c5c4f8db38e3864bc41b4d67de3f6a1468e1b"
+  },
+  "masking": {
+    "notRead": [
+      "post title",
+      "metrics",
+      "description",
+      "contentObservation",
+      "interpretation"
+    ],
+    "limitations": "同一模型此前制作标题矩阵且根说明采样账号角色，故不是独立人员真正双盲；本阶段逐条以遮蔽评论文字为依据。"
+  },
+  "codebookErratum": {
+    "path": "codebook-v2.json countingRules.denominator",
+    "issue": "遗留v1的54/6字样，不代表v2固定分母；不更改旧码本。",
+    "appliedDenominator": "本批实际6帖51评论记录；v2全部12标签施测51条。"
+  },
+  "denominator": {
+    "posts": 6,
+    "commentRecords": 51,
+    "localAuthorKeys": 50,
+    "globalUniqueUsers": null
+  },
+  "records": [
+    {
+      "blindId": "6ac0708d000000000a027504:c01",
+      "noteId": "6ac0708d000000000a027504",
+      "localAuthorAlias": "R01",
+      "text": "龟龟，我要置顶",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "我要置顶",
+        "rationale": "要求置顶，直接互动参与，不证明内容机制。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 1,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步+喜羊羊=？",
+        "publicationDateRaw": "1天前 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac0708d000000000a027504:c02",
+      "noteId": "6ac0708d000000000a027504",
+      "localAuthorAlias": "R02",
+      "text": "老师交友嘛",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "老师交友嘛",
+        "rationale": "邀请交友，属于社交互动，不是具体制作方法询问。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 2,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "2",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步+喜羊羊=？",
+        "publicationDateRaw": "1天前 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac0708d000000000a027504:c03",
+      "noteId": "6ac0708d000000000a027504",
+      "localAuthorAlias": "R03",
+      "text": "等于帅",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "等于帅",
+        "rationale": "明确外观/表现赞许；赞许的具体对象未在评论展开。",
+        "confidence": "medium",
+        "limits": "不能仅凭“帅”归因到动作、角色或剪辑。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 3,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步+喜羊羊=？",
+        "publicationDateRaw": "1天前 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac0708d000000000a027504:c04",
+      "noteId": "6ac0708d000000000a027504",
+      "localAuthorAlias": "R04",
+      "text": "小洛",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "小洛",
+        "rationale": "称呼式短评，可作为互动；所指及语用未知。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 4,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步+喜羊羊=？",
+        "publicationDateRaw": "1天前 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac0708d000000000a027504:c05",
+      "noteId": "6ac0708d000000000a027504",
+      "localAuthorAlias": "R01",
+      "text": "",
+      "blindCoding": {
+        "codes": [
+          "U"
+        ],
+        "evidence": "",
+        "rationale": "空文本，不能还原附带内容。",
+        "confidence": "low",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 5,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步+喜羊羊=？",
+        "publicationDateRaw": "1天前 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "空文本且hasImage记录为false；缺失原因未知，不认证没有表情/媒体。",
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac0708d000000000a027504:c06",
+      "noteId": "6ac0708d000000000a027504",
+      "localAuthorAlias": "R05",
+      "text": "来啦",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "来啦",
+        "rationale": "到场式参与。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 6,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步+喜羊羊=？",
+        "publicationDateRaw": "1天前 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac0708d000000000a027504:c07",
+      "noteId": "6ac0708d000000000a027504",
+      "localAuthorAlias": "R06",
+      "text": "",
+      "blindCoding": {
+        "codes": [
+          "U"
+        ],
+        "evidence": "",
+        "rationale": "空文本。",
+        "confidence": "low",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 7,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步+喜羊羊=？",
+        "publicationDateRaw": "1天前 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "空文本且hasImage记录为false；缺失原因未知，不认证没有表情/媒体。",
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac0708d000000000a027504:c08",
+      "noteId": "6ac0708d000000000a027504",
+      "localAuthorAlias": "R07",
+      "text": "来了",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "来了",
+        "rationale": "到场式参与。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 8,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步+喜羊羊=？",
+        "publicationDateRaw": "1天前 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac0708d000000000a027504:c09",
+      "noteId": "6ac0708d000000000a027504",
+      "localAuthorAlias": "R08",
+      "text": "帅的",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "帅的",
+        "rationale": "明确赞许，未指明属性。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 9,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步+喜羊羊=？",
+        "publicationDateRaw": "1天前 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac0708d000000000a027504:c10",
+      "noteId": "6ac0708d000000000a027504",
+      "localAuthorAlias": "R09",
+      "text": "小洛[回招呼]",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "小洛[回招呼]",
+        "rationale": "称呼并打招呼式互动。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 10,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步+喜羊羊=？",
+        "publicationDateRaw": "1天前 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac20eb6000000000a020b5c:c01",
+      "noteId": "6ac20eb6000000000a020b5c",
+      "localAuthorAlias": "R01",
+      "text": "噢小洛洛，小银银在嘞@薯队长 @小红书REDesign @热点薯 @小红书创作学院 creator academy @小红书成长笔记 @小红书创作助手 @会火",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "小银银在嘞",
+        "rationale": "自报到场并@多个账号；不是对作品效果的具体反馈。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 1,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "2",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "这叫夫妻相",
+        "publicationDateRaw": "昨天 16:30 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac20eb6000000000a020b5c:c02",
+      "noteId": "6ac20eb6000000000a020b5c",
+      "localAuthorAlias": "R02",
+      "text": "凑洛洛",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "凑洛洛",
+        "rationale": "短称呼/隐语，参与性明确但语义不全。",
+        "confidence": "low",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 2,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "8",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "这叫夫妻相",
+        "publicationDateRaw": "昨天 16:30 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac20eb6000000000a020b5c:c03",
+      "noteId": "6ac20eb6000000000a020b5c",
+      "localAuthorAlias": "R03",
+      "text": "小洛洛[捂嘴笑R]",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "小洛洛[捂嘴笑R]",
+        "rationale": "称呼/表情互动；表情符号不认证真的发笑。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 3,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "这叫夫妻相",
+        "publicationDateRaw": "昨天 16:30 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac20eb6000000000a020b5c:c04",
+      "noteId": "6ac20eb6000000000a020b5c",
+      "localAuthorAlias": "R04",
+      "text": "小洛要不要来我的列表群耍一耍",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "来我的列表群耍一耍",
+        "rationale": "邀请进入群聊，是互动招呼。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 4,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "3",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "这叫夫妻相",
+        "publicationDateRaw": "昨天 16:30 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac20eb6000000000a020b5c:c05",
+      "noteId": "6ac20eb6000000000a020b5c",
+      "localAuthorAlias": "R05",
+      "text": "小洛",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "小洛",
+        "rationale": "称呼式短评，内容指代不明。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 5,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "这叫夫妻相",
+        "publicationDateRaw": "昨天 16:30 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac20eb6000000000a020b5c:c06",
+      "noteId": "6ac20eb6000000000a020b5c",
+      "localAuthorAlias": "R06",
+      "text": "一个回眸含温柔，一个回首带锋芒",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "一个回眸含温柔，一个回首带锋芒",
+        "rationale": "针对两个回眸/回首的气质差异作明确审美评价。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 6,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "这叫夫妻相",
+        "publicationDateRaw": "昨天 16:30 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac20eb6000000000a020b5c:c07",
+      "noteId": "6ac20eb6000000000a020b5c",
+      "localAuthorAlias": "R07",
+      "text": "",
+      "blindCoding": {
+        "codes": [
+          "U"
+        ],
+        "evidence": "",
+        "rationale": "空文本无法还原。",
+        "confidence": "low",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 7,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "这叫夫妻相",
+        "publicationDateRaw": "昨天 16:30 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "空文本且hasImage记录为false；缺失原因未知，不认证没有表情/媒体。",
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac20eb6000000000a020b5c:c08",
+      "noteId": "6ac20eb6000000000a020b5c",
+      "localAuthorAlias": "R08",
+      "text": "美儿惊鸿一瞥，把我当年迷成……",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "M",
+          "V"
+        ],
+        "evidence": "美儿惊鸿一瞥，把我当年迷成",
+        "rationale": "本人明确回想当年的着迷，兼审美评价；不推断性别。",
+        "confidence": "high",
+        "limits": "未明具体记忆年代、角色或音轨。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "E",
+          "M",
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 8,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "这叫夫妻相",
+        "publicationDateRaw": "昨天 16:30 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac20eb6000000000a020b5c:c09",
+      "noteId": "6ac20eb6000000000a020b5c",
+      "localAuthorAlias": "R09",
+      "text": "小洛",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "小洛",
+        "rationale": "称呼式短评，语用待上下文。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 9,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "这叫夫妻相",
+        "publicationDateRaw": "昨天 16:30 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6ac20eb6000000000a020b5c:c10",
+      "noteId": "6ac20eb6000000000a020b5c",
+      "localAuthorAlias": "R10",
+      "text": "来啦",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "来啦",
+        "rationale": "到场互动。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 10,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "这叫夫妻相",
+        "publicationDateRaw": "昨天 16:30 辽宁",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "帖子正文含个人话题、素材群和角色标签；短称呼/来啦不自动解释为陌生目标用户被动作击中。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abba223000000001c02d990:c01",
+      "noteId": "6abba223000000001c02d990",
+      "localAuthorAlias": "R01",
+      "text": "聪明的古人已经知道怎么做了",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "U"
+        ],
+        "evidence": "聪明的古人已经知道怎么做了",
+        "rationale": "“古人”组织戏谑表达，具体梗义尚不明。",
+        "confidence": "medium",
+        "limits": "不按字面当历史事实。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "H",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 1,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "512",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "5天前 广东",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abba223000000001c02d990:c02",
+      "noteId": "6abba223000000001c02d990",
+      "localAuthorAlias": "R02",
+      "text": "如果我进了恐怖游戏的话……老师，别让我看见你",
+      "blindCoding": {
+        "codes": [
+          "H"
+        ],
+        "evidence": "如果我进了恐怖游戏的话……老师，别让我看见你",
+        "rationale": "用假设恐怖游戏情境调侃，不是实际恐惧/经历。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "H"
+        ],
+        "changes": [],
+        "sourceOrdinal": 2,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "14",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "5天前 广东",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "附图未看，不能据评论主题或语气补画面含义。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abba223000000001c02d990:c03",
+      "noteId": "6abba223000000001c02d990",
+      "localAuthorAlias": "R03",
+      "text": "无限流遇到就是另一回事了",
+      "blindCoding": {
+        "codes": [
+          "H"
+        ],
+        "evidence": "无限流遇到就是另一回事了",
+        "rationale": "用虚构类型语境调侃。",
+        "confidence": "medium",
+        "limits": "无法仅文本确认赞许或不适。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "H"
+        ],
+        "changes": [],
+        "sourceOrdinal": 3,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "2",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "5天前 广东",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "附图未看，不能据评论主题或语气补画面含义。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abba223000000001c02d990:c04",
+      "noteId": "6abba223000000001c02d990",
+      "localAuthorAlias": "R04",
+      "text": "好干脆的留头甩头转！",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "好干脆的留头甩头转",
+        "rationale": "明确点名动作细节并赞许其干脆，较一般“帅”更具体。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 4,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "13",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "5天前 广东",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "评论确实点名留头/甩头/转的干脆；审计者未直接观察动作或证明该细节造成流量。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abba223000000001c02d990:c05",
+      "noteId": "6abba223000000001c02d990",
+      "localAuthorAlias": "R05",
+      "text": "感觉会被一直扇巴掌直到被香晕",
+      "blindCoding": {
+        "codes": [
+          "H"
+        ],
+        "evidence": "感觉会被一直扇巴掌直到被香晕",
+        "rationale": "未来/假设的夸张比喻，不是当下实际身体反应F。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "H"
+        ],
+        "changes": [],
+        "sourceOrdinal": 5,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "5天前 广东",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abba223000000001c02d990:c06",
+      "noteId": "6abba223000000001c02d990",
+      "localAuthorAlias": "R06",
+      "text": "花爷生日快乐",
+      "blindCoding": {
+        "codes": [
+          "R"
+        ],
+        "evidence": "花爷生日快乐",
+        "rationale": "明确生日祝福；并不证明日期或角色真实生日。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "R"
+        ],
+        "changes": [],
+        "sourceOrdinal": 6,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "5天前 广东",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {
+          "R": "birthday_blessing"
+        },
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abba223000000001c02d990:c07",
+      "noteId": "6abba223000000001c02d990",
+      "localAuthorAlias": "R07",
+      "text": "为啥好几个这样的视频,后面那个都一样",
+      "blindCoding": {
+        "codes": [
+          "P",
+          "O"
+        ],
+        "evidence": "为啥好几个这样的视频,后面那个都一样",
+        "rationale": "询问多个视频的重复对象/片段原因，指出可见相似而非直接表达喜爱。",
+        "confidence": "high",
+        "limits": "“后面那个”指代待核；多视频数量是评论者主张，非独立采样结果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "P",
+          "O"
+        ],
+        "changes": [],
+        "sourceOrdinal": 7,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "5天前 广东",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "用户称看到多个相似视频/相同后段，可作模板重复感知线索；不是经审计的采用者数或初升时序。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abba223000000001c02d990:c08",
+      "noteId": "6abba223000000001c02d990",
+      "localAuthorAlias": "R08",
+      "text": "根本没有这样的视频和动作！！！",
+      "blindCoding": {
+        "codes": [
+          "D",
+          "U"
+        ],
+        "evidence": "根本没有这样的视频和动作",
+        "rationale": "字面否认，存在玩梗可能；先保留质疑与语用不明。",
+        "confidence": "medium",
+        "limits": "不能直接算负面不喜欢，或自动反转为赞许。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "D",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 8,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "8",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "5天前 广东",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "附图未看，不能据评论主题或语气补画面含义。",
+          "附图未读；“根本没有”仍可能是梗，不能升级为真实反对或消解为夸奖。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abba223000000001c02d990:c09",
+      "noteId": "6abba223000000001c02d990",
+      "localAuthorAlias": "R09",
+      "text": "！",
+      "blindCoding": {
+        "codes": [
+          "V",
+          "U"
+        ],
+        "evidence": "！",
+        "rationale": "标点可读为惊叹，正负与对象不明。",
+        "confidence": "low",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 9,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "5天前 广东",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abba223000000001c02d990:c10",
+      "noteId": "6abba223000000001c02d990",
+      "localAuthorAlias": "R10",
+      "text": "这在古代是很帅的了",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "V"
+        ],
+        "evidence": "这在古代是很帅的了",
+        "rationale": "帅是明确赞许，古代语境带调侃。",
+        "confidence": "medium",
+        "limits": "不是过去记忆自述。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "H",
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 10,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "T",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "5天前 广东",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abf986a0000000015001a84:c01",
+      "noteId": "6abf986a0000000015001a84",
+      "localAuthorAlias": "R01",
+      "text": "……古人？",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "U"
+        ],
+        "evidence": "……古人？",
+        "rationale": "疑问式古人隐语/梗，未明字面所指。",
+        "confidence": "low",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "H",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 1,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "17",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "2天前 湖南",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abf986a0000000015001a84:c02",
+      "noteId": "6abf986a0000000015001a84",
+      "localAuthorAlias": "R02",
+      "text": "古人？",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "U"
+        ],
+        "evidence": "古人？",
+        "rationale": "同词不代表同用户；隐语尚未确认。",
+        "confidence": "low",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "H",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 2,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "7",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "2天前 湖南",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abf986a0000000015001a84:c03",
+      "noteId": "6abf986a0000000015001a84",
+      "localAuthorAlias": "R03",
+      "text": "老师，难道不晕吗？",
+      "blindCoding": {
+        "codes": [
+          "P"
+        ],
+        "evidence": "老师，难道不晕吗",
+        "rationale": "询问创作者做动作后的眩晕情况；不是评论者当下反应F。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "P"
+        ],
+        "changes": [],
+        "sourceOrdinal": 3,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "9",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "2天前 湖南",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abf986a0000000015001a84:c04",
+      "noteId": "6abf986a0000000015001a84",
+      "localAuthorAlias": "R04",
+      "text": "哇塞，最像小花的老师来了",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "最像小花的老师来了",
+        "rationale": "明确角色还原/相似度评价。",
+        "confidence": "high",
+        "limits": "小花身份未在此纯文本阶段补完。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 4,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "2天前 湖南",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "附图未看，不能据评论主题或语气补画面含义。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abf986a0000000015001a84:c05",
+      "noteId": "6abf986a0000000015001a84",
+      "localAuthorAlias": "R05",
+      "text": "我就静等他破万",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "我就静等他破万",
+        "rationale": "对后续数值门槛的参与式期待，指标与所指不明。",
+        "confidence": "medium",
+        "limits": "不能当已破万或未来趋势预测。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 5,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "2天前 湖南",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abf986a0000000015001a84:c06",
+      "noteId": "6abf986a0000000015001a84",
+      "localAuthorAlias": "R06",
+      "text": "老师高质火",
+      "blindCoding": {
+        "codes": [
+          "V",
+          "S"
+        ],
+        "evidence": "老师高质火",
+        "rationale": "称赞高质量并带助推/期待式短语。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V",
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 6,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "2",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "2天前 湖南",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abf986a0000000015001a84:c07",
+      "noteId": "6abf986a0000000015001a84",
+      "localAuthorAlias": "R07",
+      "text": "我有预感。",
+      "blindCoding": {
+        "codes": [
+          "U"
+        ],
+        "evidence": "我有预感。",
+        "rationale": "预感内容未说，不能补“会火”或喜欢。",
+        "confidence": "low",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 7,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "2天前 湖南",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abf986a0000000015001a84:c08",
+      "noteId": "6abf986a0000000015001a84",
+      "localAuthorAlias": "R08",
+      "text": "以为是小众老师 结果是一分钟前",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "S"
+        ],
+        "evidence": "以为是小众老师 结果是一分钟前",
+        "rationale": "报告自己对作者规模/发布时间的初始理解并到场参与。",
+        "confidence": "medium",
+        "limits": "不是粉丝规模或真实发布时间证据，也不因“一分钟前”自动判初升。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "E",
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 8,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "2天前 湖南",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "评论者自述“一分钟前”不替代帖子发布时间，不能据此判断账号小众或内容将爆。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abf986a0000000015001a84:c09",
+      "noteId": "6abf986a0000000015001a84",
+      "localAuthorAlias": "R09",
+      "text": "古人。",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "U"
+        ],
+        "evidence": "古人。",
+        "rationale": "隐语/梗，含义未知。",
+        "confidence": "low",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "H",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 9,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "2天前 湖南",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": []
+      }
+    },
+    {
+      "blindId": "6abf986a0000000015001a84:c10",
+      "noteId": "6abf986a0000000015001a84",
+      "localAuthorAlias": "R10",
+      "text": "我丢，快占个屁股",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "快占个屁股",
+        "rationale": "明确占位参与。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 10,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "shared_form_paired_core",
+        "pairRole": "C",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "",
+        "publicationDateRaw": "2天前 湖南",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "附图未看，不能据评论主题或语气补画面含义。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abd0b9f000000000b004072:c01",
+      "noteId": "6abd0b9f000000000b004072",
+      "localAuthorAlias": "R01",
+      "text": "希望我自己也能尽快明白这个道理，因为总是喜欢把有限的事情扔到未知的明天去做，导致今天什么都没有完成只有空欢喜，知道一个道理和明白一个道理是不一样的，所以希望我自己尽快明白另外你的文字写的好好啊，好厉害，好久之前就关注你了，大家都在慢慢的进步，加油！",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "I",
+          "R",
+          "V"
+        ],
+        "evidence": "希望我自己也能尽快明白这个道理",
+        "rationale": "叙述本人拖延经历；区分知道与明白的道理；表达改善生活的希望并赞许文字。",
+        "confidence": "high",
+        "limits": "不是“被某事件触发”的独立确认；评论未直接命名外部事件，不能推定全体读者共鸣。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "E",
+          "I",
+          "R",
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 1,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "event_location_diagnostic",
+        "pairRole": "D",
+        "creatorOperationalQualification": "qualified",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "一场地震让我意识到，不要再假装有无限时间",
+        "publicationDateRaw": "编辑于 4天前 云南",
+        "descriptionTruncated": true,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {
+          "R": "self_life_improvement_wish"
+        },
+        "notes": [
+          "创作者操作性qualified，但本帖为事件定位D诊断；仅1条父评论和未读1回复，不能进入成对核心分母。文字未给地震时间/地点/名称，不能确认是哪场地震。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abdb16d000000001c01d5b5:c01",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "localAuthorAlias": "R01",
+      "text": "哇塞我也在屏幕上诶！爱死这个软件了！",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "V"
+        ],
+        "evidence": "我也在屏幕上诶！爱死这个软件了",
+        "rationale": "自述在屏幕中看到自己，同时明确喜爱软件。",
+        "confidence": "high",
+        "limits": "自己可能指形象/作品，不认证真人露脸或实际参会。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "E",
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 1,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "eligibility_diagnostic",
+        "pairRole": "D",
+        "creatorOperationalQualification": "uncertain",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "带百位oc妈参加全球数字贸易博览会",
+        "publicationDateRaw": "编辑于 3天前 美国",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "工具/产品账号性质，冻结资格uncertain；节日祝福与自我形象出现不等于女性创作者普遍需求。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abdb16d000000001c01d5b5:c02",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "localAuthorAlias": "R02",
+      "text": "我看到我自己了！国庆节快乐！",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "R",
+          "S"
+        ],
+        "evidence": "我看到我自己了！国庆节快乐",
+        "rationale": "自我识别，加节日祝福/互动。",
+        "confidence": "high",
+        "limits": "节日祝福不能自动编码为深层关系向往。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "E",
+          "R",
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 2,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "eligibility_diagnostic",
+        "pairRole": "D",
+        "creatorOperationalQualification": "uncertain",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "带百位oc妈参加全球数字贸易博览会",
+        "publicationDateRaw": "编辑于 3天前 美国",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {
+          "R": "holiday_greeting_not_relationship_aspiration"
+        },
+        "notes": [
+          "工具/产品账号性质，冻结资格uncertain；节日祝福与自我形象出现不等于女性创作者普遍需求。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abdb16d000000001c01d5b5:c03",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "localAuthorAlias": "R03",
+      "text": "国庆快乐！",
+      "blindCoding": {
+        "codes": [
+          "R",
+          "S"
+        ],
+        "evidence": "国庆快乐",
+        "rationale": "节日祝愿兼仪式性互动。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "R",
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 4,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "eligibility_diagnostic",
+        "pairRole": "D",
+        "creatorOperationalQualification": "uncertain",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "带百位oc妈参加全球数字贸易博览会",
+        "publicationDateRaw": "编辑于 3天前 美国",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {
+          "R": "holiday_greeting_not_relationship_aspiration"
+        },
+        "notes": [
+          "工具/产品账号性质，冻结资格uncertain；节日祝福与自我形象出现不等于女性创作者普遍需求。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abdb16d000000001c01d5b5:c04",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "localAuthorAlias": "R04",
+      "text": "国庆快乐！",
+      "blindCoding": {
+        "codes": [
+          "R",
+          "S"
+        ],
+        "evidence": "国庆快乐",
+        "rationale": "节日祝愿兼互动；相同文本不去重为同一用户。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "R",
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 5,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "eligibility_diagnostic",
+        "pairRole": "D",
+        "creatorOperationalQualification": "uncertain",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "带百位oc妈参加全球数字贸易博览会",
+        "publicationDateRaw": "编辑于 3天前 美国",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {
+          "R": "holiday_greeting_not_relationship_aspiration"
+        },
+        "notes": [
+          "工具/产品账号性质，冻结资格uncertain；节日祝福与自我形象出现不等于女性创作者普遍需求。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abdb16d000000001c01d5b5:c05",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "localAuthorAlias": "R05",
+      "text": "感觉超级伟大的说……",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "感觉超级伟大",
+        "rationale": "明确评价；评价具体对象未在评论中说出。",
+        "confidence": "medium",
+        "limits": "“感觉”不等于F身体/当下反应自述。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 6,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "eligibility_diagnostic",
+        "pairRole": "D",
+        "creatorOperationalQualification": "uncertain",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "带百位oc妈参加全球数字贸易博览会",
+        "publicationDateRaw": "编辑于 3天前 美国",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "工具/产品账号性质，冻结资格uncertain；节日祝福与自我形象出现不等于女性创作者普遍需求。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abdb16d000000001c01d5b5:c06",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "localAuthorAlias": "R06",
+      "text": "国庆快乐",
+      "blindCoding": {
+        "codes": [
+          "R",
+          "S"
+        ],
+        "evidence": "国庆快乐",
+        "rationale": "节日祝愿兼互动。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "R",
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 7,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "eligibility_diagnostic",
+        "pairRole": "D",
+        "creatorOperationalQualification": "uncertain",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "带百位oc妈参加全球数字贸易博览会",
+        "publicationDateRaw": "编辑于 3天前 美国",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {
+          "R": "holiday_greeting_not_relationship_aspiration"
+        },
+        "notes": [
+          "工具/产品账号性质，冻结资格uncertain；节日祝福与自我形象出现不等于女性创作者普遍需求。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abdb16d000000001c01d5b5:c07",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "localAuthorAlias": "R07",
+      "text": "😍啊啊啊好厉害！！！小森邻真的牛逼起来了❤️❤️",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "好厉害！！！小森邻真的牛逼起来了",
+        "rationale": "明确对命名对象的赞许。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 8,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "eligibility_diagnostic",
+        "pairRole": "D",
+        "creatorOperationalQualification": "uncertain",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "带百位oc妈参加全球数字贸易博览会",
+        "publicationDateRaw": "编辑于 3天前 美国",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {},
+        "notes": [
+          "工具/产品账号性质，冻结资格uncertain；节日祝福与自我形象出现不等于女性创作者普遍需求。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abdb16d000000001c01d5b5:c08",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "localAuthorAlias": "R08",
+      "text": "国庆快乐！",
+      "blindCoding": {
+        "codes": [
+          "R",
+          "S"
+        ],
+        "evidence": "国庆快乐",
+        "rationale": "节日祝愿兼互动。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "R",
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 9,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "eligibility_diagnostic",
+        "pairRole": "D",
+        "creatorOperationalQualification": "uncertain",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "带百位oc妈参加全球数字贸易博览会",
+        "publicationDateRaw": "编辑于 3天前 美国",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {
+          "R": "holiday_greeting_not_relationship_aspiration"
+        },
+        "notes": [
+          "工具/产品账号性质，冻结资格uncertain；节日祝福与自我形象出现不等于女性创作者普遍需求。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abdb16d000000001c01d5b5:c09",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "localAuthorAlias": "R09",
+      "text": "国庆快乐",
+      "blindCoding": {
+        "codes": [
+          "R",
+          "S"
+        ],
+        "evidence": "国庆快乐",
+        "rationale": "节日祝愿兼互动。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "R",
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 10,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "eligibility_diagnostic",
+        "pairRole": "D",
+        "creatorOperationalQualification": "uncertain",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "带百位oc妈参加全球数字贸易博览会",
+        "publicationDateRaw": "编辑于 3天前 美国",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {
+          "R": "holiday_greeting_not_relationship_aspiration"
+        },
+        "notes": [
+          "工具/产品账号性质，冻结资格uncertain；节日祝福与自我形象出现不等于女性创作者普遍需求。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abdb16d000000001c01d5b5:c10",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "localAuthorAlias": "R10",
+      "text": "国庆快乐",
+      "blindCoding": {
+        "codes": [
+          "R",
+          "S"
+        ],
+        "evidence": "国庆快乐",
+        "rationale": "节日祝愿兼互动。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "R",
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 11,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "eligibility_diagnostic",
+        "pairRole": "D",
+        "creatorOperationalQualification": "uncertain",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "带百位oc妈参加全球数字贸易博览会",
+        "publicationDateRaw": "编辑于 3天前 美国",
+        "descriptionTruncated": false,
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "media metadata only"
+        ],
+        "codeQualifiers": {
+          "R": "holiday_greeting_not_relationship_aspiration"
+        },
+        "notes": [
+          "工具/产品账号性质，冻结资格uncertain；节日祝福与自我形象出现不等于女性创作者普遍需求。"
+        ]
+      }
+    }
+  ],
+  "codeFrequencies": {
+    "P": 2,
+    "I": 1,
+    "E": 5,
+    "R": 9,
+    "V": 13,
+    "D": 1,
+    "H": 8,
+    "O": 1,
+    "S": 24,
+    "U": 15,
+    "M": 1,
+    "F": 0
+  },
+  "perPost": [
+    {
+      "noteId": "6ac0708d000000000a027504",
+      "commentRecords": 10,
+      "localAuthorKeys": 9,
+      "frequencies": {
+        "P": 0,
+        "I": 0,
+        "E": 0,
+        "R": 0,
+        "V": 2,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 6,
+        "U": 3,
+        "M": 0,
+        "F": 0
+      }
+    },
+    {
+      "noteId": "6ac20eb6000000000a020b5c",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 0,
+        "I": 0,
+        "E": 1,
+        "R": 0,
+        "V": 2,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 7,
+        "U": 4,
+        "M": 1,
+        "F": 0
+      }
+    },
+    {
+      "noteId": "6abba223000000001c02d990",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 1,
+        "I": 0,
+        "E": 0,
+        "R": 1,
+        "V": 3,
+        "D": 1,
+        "H": 5,
+        "O": 1,
+        "S": 0,
+        "U": 3,
+        "M": 0,
+        "F": 0
+      }
+    },
+    {
+      "noteId": "6abf986a0000000015001a84",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 1,
+        "I": 0,
+        "E": 1,
+        "R": 0,
+        "V": 2,
+        "D": 0,
+        "H": 3,
+        "O": 0,
+        "S": 4,
+        "U": 5,
+        "M": 0,
+        "F": 0
+      }
+    },
+    {
+      "noteId": "6abd0b9f000000000b004072",
+      "commentRecords": 1,
+      "localAuthorKeys": 1,
+      "frequencies": {
+        "P": 0,
+        "I": 1,
+        "E": 1,
+        "R": 1,
+        "V": 1,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 0,
+        "U": 0,
+        "M": 0,
+        "F": 0
+      }
+    },
+    {
+      "noteId": "6abdb16d000000001c01d5b5",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 0,
+        "I": 0,
+        "E": 2,
+        "R": 7,
+        "V": 3,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 7,
+        "U": 0,
+        "M": 0,
+        "F": 0
+      }
+    }
+  ],
+  "contextReviewCompletedAt": "2026-10-04T21:01:54.583Z",
+  "contextAudit": {
+    "sourceFile": "deep-extension-observations.json",
+    "sourceSha256": "10aa3681a701d04cc7fc79addf7c5c4f8db38e3864bc41b4d67de3f6a1468e1b",
+    "initialCodingFile": "comment-coding-c-blind.json",
+    "initialCodingSha256": "0e6cc66aeb010646ef71cfd14175c5571eb5069a80cc8a2c3e7eb9e15e816691",
+    "frozenFile": "extension-stage2-frozen.json",
+    "frozenSha256": "6d042b1d1f044562018e7af89a513edd54dec5de178286461cddcc5060caeeaf",
+    "frozenPostMatches": 6,
+    "unexpectedPostIds": [],
+    "recordsReviewed": 51,
+    "recordsWithCodeChange": 0,
+    "rootInterpretationRead": false,
+    "contentObservationRead": false,
+    "metricsUsedForCoding": false,
+    "directMediaViewedByAuditor": false,
+    "commentImagesFlagged": 5,
+    "replyBodiesRead": 0,
+    "emptyTextRecords": 3,
+    "stalePageGuardBoundary": "Active saved IDs/slot/role/URL paths match frozen sample; auditor did not operate browser or inspect discarded scratch. This verifies saved association, not independent live DOM binding."
+  },
+  "contextReviewedCodeFrequencies": {
+    "P": 2,
+    "I": 1,
+    "E": 5,
+    "R": 9,
+    "V": 13,
+    "D": 1,
+    "H": 8,
+    "O": 1,
+    "S": 24,
+    "U": 15,
+    "M": 1,
+    "F": 0
+  },
+  "contextReviewedPerPost": [
+    {
+      "noteId": "6ac0708d000000000a027504",
+      "commentRecords": 10,
+      "localAuthorKeys": 9,
+      "frequencies": {
+        "P": 0,
+        "I": 0,
+        "E": 0,
+        "R": 0,
+        "V": 2,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 6,
+        "U": 3,
+        "M": 0,
+        "F": 0
+      },
+      "scopeGroup": "shared_form_paired_core"
+    },
+    {
+      "noteId": "6ac20eb6000000000a020b5c",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 0,
+        "I": 0,
+        "E": 1,
+        "R": 0,
+        "V": 2,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 7,
+        "U": 4,
+        "M": 1,
+        "F": 0
+      },
+      "scopeGroup": "shared_form_paired_core"
+    },
+    {
+      "noteId": "6abba223000000001c02d990",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 1,
+        "I": 0,
+        "E": 0,
+        "R": 1,
+        "V": 3,
+        "D": 1,
+        "H": 5,
+        "O": 1,
+        "S": 0,
+        "U": 3,
+        "M": 0,
+        "F": 0
+      },
+      "scopeGroup": "shared_form_paired_core"
+    },
+    {
+      "noteId": "6abf986a0000000015001a84",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 1,
+        "I": 0,
+        "E": 1,
+        "R": 0,
+        "V": 2,
+        "D": 0,
+        "H": 3,
+        "O": 0,
+        "S": 4,
+        "U": 5,
+        "M": 0,
+        "F": 0
+      },
+      "scopeGroup": "shared_form_paired_core"
+    },
+    {
+      "noteId": "6abd0b9f000000000b004072",
+      "commentRecords": 1,
+      "localAuthorKeys": 1,
+      "frequencies": {
+        "P": 0,
+        "I": 1,
+        "E": 1,
+        "R": 1,
+        "V": 1,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 0,
+        "U": 0,
+        "M": 0,
+        "F": 0
+      },
+      "scopeGroup": "event_location_diagnostic"
+    },
+    {
+      "noteId": "6abdb16d000000001c01d5b5",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 0,
+        "I": 0,
+        "E": 2,
+        "R": 7,
+        "V": 3,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 7,
+        "U": 0,
+        "M": 0,
+        "F": 0
+      },
+      "scopeGroup": "eligibility_diagnostic"
+    }
+  ],
+  "pairAssessment": [
+    {
+      "slotId": "XHS-E17",
+      "scopeGroup": "shared_form_paired_core",
+      "posts": {
+        "T": "6ac0708d000000000a027504",
+        "C": "6ac20eb6000000000a020b5c"
+      },
+      "comparability": "same_creator_related_character_hashtags_but_different_topic_length_and_exposure_age",
+      "supportedDescription": "T10条V2/S6；C10条V2/S7。大部分是称呼、到场、群聊邀请；C有1条当年着迷的明确回想。",
+      "limits": "两条均有审美肯定；当前窗口不能证明闪身步比非闪身步更取悦观众。正文个人话题/素材群不证明评论者都是互关，也不应忽略这一采样偏向可能。"
+    },
+    {
+      "slotId": "XHS-E19",
+      "scopeGroup": "shared_form_paired_core",
+      "posts": {
+        "T": "6abba223000000001c02d990",
+        "C": "6abf986a0000000015001a84"
+      },
+      "comparability": "same_named_character_transition_family_but_T5days_C2days_duration_6_27_vs9_23_seconds_and_different_choreography",
+      "supportedDescription": "T10条有具体赞许留头甩头转干脆、多个视频相同后段的询问、恐怖游戏/古人等调侃；C10条有角色还原赞许、询问晕不晕、古人隐语、占位及会火式期待。",
+      "limits": "具体动作细节响应存在，但与角色、梗、转场难拆；T较早且部分图片/大量回复未读，不能把T/C频次当因果效果或初升证据。"
+    },
+    {
+      "slotId": "XHS-E21",
+      "scopeGroup": "event_location_diagnostic",
+      "posts": {
+        "D": "6abd0b9f000000000b004072"
+      },
+      "creatorOperationalQualification": "qualified",
+      "supportedDescription": "仅1条已读父评论，把文字关联自己的拖延/有限时间并赞许写作。作者保存的开头自述地震后反思。",
+      "limits": "正文被截断；没有可定位的地震日期地点。不能确认某场当前地震，更不能说同一地震触发跨账号共同情绪。资格qualified不等于此诊断帖属于成对核心。"
+    },
+    {
+      "slotId": "XHS-E24",
+      "scopeGroup": "eligibility_diagnostic",
+      "posts": {
+        "D": "6abdb16d000000001c01d5b5"
+      },
+      "creatorOperationalQualification": "uncertain",
+      "supportedDescription": "10条中7条包含国庆祝福，2条自我形象识别，3条明确赞许。正文说明此前征集收尾及博览会呈现。",
+      "limits": "回应可能来自参与征集/产品社区，尚无陌生受众与跨账号跟进证据；国庆祝福不是共鸣强度。工具账号资格未定，不并入女性创作者核心。"
+    }
+  ],
+  "overallAssessment": {
+    "scope": "6帖51评论；共享形式成对40条，事件定位诊断1条，资格诊断10条",
+    "findings": [
+      "共同动作名得到有限具体动作评价，但大量短互动和圈内梗不能全部解释为动作愉悦。",
+      "E17的T/C同有2条明确评价；无法证明闪身步增益。",
+      "E19有一条用户称多个视频后段相同，支持重复形式被注意，不证明增长速度。",
+      "E21仅一条自身经历关联；事件时间地点仍缺。",
+      "E24节日祝福与自我呈现居多，受众和账号性质限定明显。"
+    ],
+    "noClaim": [
+      "未认证评论者性别/年龄/目标人群。",
+      "未声称独立人工双盲或因果试验。",
+      "未从高点赞或复用次数断言初主升。"
+    ]
+  }
+}

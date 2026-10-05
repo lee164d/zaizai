@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "testedAt": "2026-10-04T21:13:01.662Z",
+  "newSelectedMatches": 2,
+  "newRecords": 20,
+  "allRecords": 176,
+  "allLocalAuthorKeys": 174,
+  "coreRecords": 135,
+  "diagnosticRecords": 21,
+  "externalRecords": 20,
+  "old156Hashes": {
+    "deep-observations.json": "b91810d7bdc8edd7d60f0359b823c6476c786f41e6ee011af5a798d391f3d4c4",
+    "deep-extension-observations.json": "10aa3681a701d04cc7fc79addf7c5c4f8db38e3864bc41b4d67de3f6a1468e1b",
+    "comment-coding-a.json": "a67747076045f7b1fe2c67880241a061385fc31f6da44e9e469a1c9ed0a4d724",
+    "comment-coding-b.json": "551f71b44b84f8329b0be8aec02a564dc1e781cf27b3eed21c1387a2a5cb29b1",
+    "comment-coding-c.json": "65b02fb05a36c5c12caad205b413470b7c2c65a5c3df6145e5b3552ec450959e"
+  },
+  "old156Unchanged": true,
+  "coreAndDiagnosticCodeCountsUnchanged": true,
+  "allMFAssessed": 122,
+  "coreMFAssessed": 81,
+  "notAssessedOldMF": 54,
+  "searchActualNotes": 11,
+  "searchRecommendationModules": 1,
+  "panelSlotsUnchanged": 48,
+  "candidatePoolUnchanged": 353
+}

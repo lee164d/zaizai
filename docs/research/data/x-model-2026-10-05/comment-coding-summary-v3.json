@@ -1,0 +1,5492 @@
+{
+  "schemaVersion": 1,
+  "artifactType": "comment-coding-audit-summary",
+  "summaryId": "xhs-comment-coding-latest-20261005-v3",
+  "generatedAt": "2026-10-04T21:01:54.588Z",
+  "platform": "xiaohongshu",
+  "publication": {
+    "targetVisibility": "private GitHub research repository",
+    "publicPublicationReviewed": false,
+    "publicSourceLinkParameters": "public page xsec parameters retained for revisiting; not cookie/login credentials"
+  },
+  "codingMode": "模型在标题/指标/root解释遮蔽下初码，再读已保存语境核对；非独立人工双盲",
+  "sourceArtifacts": [
+    {
+      "file": "deep-observations.json",
+      "sha256": "b91810d7bdc8edd7d60f0359b823c6476c786f41e6ee011af5a798d391f3d4c4"
+    },
+    {
+      "file": "comment-coding-a.json",
+      "sha256": "a67747076045f7b1fe2c67880241a061385fc31f6da44e9e469a1c9ed0a4d724"
+    },
+    {
+      "file": "comment-coding-b.json",
+      "sha256": "551f71b44b84f8329b0be8aec02a564dc1e781cf27b3eed21c1387a2a5cb29b1"
+    },
+    {
+      "file": "codebook-v1.json",
+      "sha256": "70ae36521b69f4b262a8d9ed5d56c844864a823741a1db6742ba7e49c68e8fca"
+    },
+    {
+      "file": "codebook-v2.json",
+      "sha256": "15ac7bd1b36c6a32ad08d90c27ba6d4a7a44869802b5b1060ab73ad93236e20e"
+    },
+    {
+      "file": "deep-extension-observations.json",
+      "sha256": "10aa3681a701d04cc7fc79addf7c5c4f8db38e3864bc41b4d67de3f6a1468e1b"
+    },
+    {
+      "file": "extension-stage2-frozen.json",
+      "sha256": "6d042b1d1f044562018e7af89a513edd54dec5de178286461cddcc5060caeeaf"
+    },
+    {
+      "file": "comment-coding-c.json",
+      "sha256": "65b02fb05a36c5c12caad205b413470b7c2c65a5c3df6145e5b3552ec450959e"
+    }
+  ],
+  "denominators": {
+    "all": {
+      "accountsWithPosts": 11,
+      "posts": 19,
+      "commentRecords": 156,
+      "localAuthorKeys": 154,
+      "globalUniqueUsers": null
+    },
+    "operationalCore": {
+      "accounts": 8,
+      "posts": 16,
+      "commentRecords": 135,
+      "localAuthorKeys": 133,
+      "label": "前批成对核心95+新增共享形式成对40；创作者操作性qualified，不是女性评论者样本"
+    },
+    "diagnostic": {
+      "accountsWithPosts": 3,
+      "posts": 3,
+      "commentRecords": 21,
+      "localAuthorKeys": 21,
+      "label": "诊断21：资格未定20＋资格已定但事件定位诊断1；不并入成对核心"
+    },
+    "diagnosticSubgroups": {
+      "eligibilityUncertain": {
+        "accounts": 2,
+        "posts": 2,
+        "commentRecords": 20
+      },
+      "eventLocationQualified": {
+        "accounts": 1,
+        "posts": 1,
+        "commentRecords": 1
+      }
+    },
+    "creatorQualificationAxis": {
+      "operationalQualified": {
+        "accounts": 9,
+        "posts": 17,
+        "commentRecords": 136
+      },
+      "uncertain": {
+        "accounts": 2,
+        "posts": 2,
+        "commentRecords": 20
+      },
+      "note": "资格轴与采样分析组不是同一个分组；E21为qualified的D诊断"
+    },
+    "emptyDiagnosticSlot": {
+      "slotId": "XHS-22",
+      "status": "public_profile_reports_no_posts",
+      "posts": 0,
+      "commentRecords": 0,
+      "hasBeenReplaced": false
+    },
+    "batch01": {
+      "posts": 6,
+      "commentRecords": 54,
+      "codebookId": "xhs-comment-mechanism-codebook-v1"
+    },
+    "batch02": {
+      "posts": 7,
+      "commentRecords": 51,
+      "codebookId": "xhs-comment-mechanism-codebook-v2"
+    },
+    "batch03": {
+      "posts": 6,
+      "commentRecords": 51,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "sharedFormPairedRecords": 40,
+      "eventLocationDiagnosticRecords": 1,
+      "eligibilityDiagnosticRecords": 10
+    }
+  },
+  "displayWarnings": [
+    "这不是市场情绪排行榜、初升榜或用户需求比例。",
+    "156是已保存评论记录；154是帖子内别名键，跨帖真实人数未知。",
+    "成对核心135条与诊断21条分开展示；E21资格qualified但采样角色D，不能把diagnostic一律叫身份未知。",
+    "M/F仅在后两批102条施测；第一批54条未施测，不能填0。核心M/F施测81条，缺码54条。",
+    "R包含节日/生日祝愿及生活愿望，不得全部解释为关系向往；E24主要为国庆祝福。",
+    "默认顺序、互称/到场/梗、附图及未读回复会限制解释；不能自动把参与者当陌生目标用户。",
+    "T/C日期、长度、内容、曝光及商业语境未充分匹配，不是因果比较。",
+    "编码附件不产生新原平台证据。"
+  ],
+  "codeCounts": {
+    "core": [
+      {
+        "code": "P",
+        "label": "实用询问/索取",
+        "count": 21,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 135,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "I",
+        "label": "信息解释/建议",
+        "count": 9,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 135,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "E",
+        "label": "自身/身边经历关联",
+        "count": 19,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 135,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "R",
+        "label": "关系向往/祝愿",
+        "count": 5,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 135,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "V",
+        "label": "明确评价/感叹",
+        "count": 19,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 135,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "D",
+        "label": "质疑/规范争论",
+        "count": 7,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 135,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "H",
+        "label": "玩梗/比喻/调侃",
+        "count": 25,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 135,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "O",
+        "label": "对象注意/识别",
+        "count": 11,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 135,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "S",
+        "label": "占位/互动参与",
+        "count": 34,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 135,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "U",
+        "label": "语义/媒介难判",
+        "count": 50,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 135,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "M",
+        "label": "记忆唤起/过去经验回想",
+        "count": 7,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 81,
+        "notAssessedCommentRecords": 54,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "F",
+        "label": "当下感受/身体反应自述",
+        "count": 2,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 81,
+        "notAssessedCommentRecords": 54,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      }
+    ],
+    "diagnostic": [
+      {
+        "code": "P",
+        "label": "实用询问/索取",
+        "count": 1,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "I",
+        "label": "信息解释/建议",
+        "count": 2,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "E",
+        "label": "自身/身边经历关联",
+        "count": 5,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "R",
+        "label": "关系向往/祝愿",
+        "count": 8,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "V",
+        "label": "明确评价/感叹",
+        "count": 4,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "D",
+        "label": "质疑/规范争论",
+        "count": 0,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "H",
+        "label": "玩梗/比喻/调侃",
+        "count": 3,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "O",
+        "label": "对象注意/识别",
+        "count": 5,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "S",
+        "label": "占位/互动参与",
+        "count": 8,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "U",
+        "label": "语义/媒介难判",
+        "count": 3,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "M",
+        "label": "记忆唤起/过去经验回想",
+        "count": 1,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "F",
+        "label": "当下感受/身体反应自述",
+        "count": 2,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 21,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      }
+    ],
+    "all": [
+      {
+        "code": "P",
+        "label": "实用询问/索取",
+        "count": 22,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 156,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "I",
+        "label": "信息解释/建议",
+        "count": 11,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 156,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "E",
+        "label": "自身/身边经历关联",
+        "count": 24,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 156,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "R",
+        "label": "关系向往/祝愿",
+        "count": 13,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 156,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "V",
+        "label": "明确评价/感叹",
+        "count": 23,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 156,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "D",
+        "label": "质疑/规范争论",
+        "count": 7,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 156,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "H",
+        "label": "玩梗/比喻/调侃",
+        "count": 28,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 156,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "O",
+        "label": "对象注意/识别",
+        "count": 16,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 156,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "S",
+        "label": "占位/互动参与",
+        "count": 42,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 156,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "U",
+        "label": "语义/媒介难判",
+        "count": 53,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 156,
+        "notAssessedCommentRecords": 0,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "M",
+        "label": "记忆唤起/过去经验回想",
+        "count": 8,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 102,
+        "notAssessedCommentRecords": 54,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      },
+      {
+        "code": "F",
+        "label": "当下感受/身体反应自述",
+        "count": 4,
+        "assessmentStatus": "assessed",
+        "assessedCommentRecords": 102,
+        "notAssessedCommentRecords": 54,
+        "multiLabel": true,
+        "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+      }
+    ]
+  },
+  "postSummaries": [
+    {
+      "noteId": "6aa133c2000000000d02558b",
+      "slotId": "XHS-12",
+      "pairRole": "T",
+      "scopeGroup": "core",
+      "title": "这些化妆品过期了千万不能用❗❗",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6aa133c2000000000d02558b?xsec_token=ABoyo47HTNZ3bmJbYBxXRr1QCcm0rbjRWMtf29Dro2ObI=&xsec_source=pc_user",
+      "publishedAtRaw": "09-09 湖南",
+      "observedAt": "2026-10-04T19:36:30.397Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 9,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "451",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": null,
+      "codebookId": "xhs-comment-mechanism-codebook-v1",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 3,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 5,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 3,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 3,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 10,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 10,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6aa133c2000000000d02558b:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "E",
+            "H",
+            "U"
+          ],
+          "excerpt": "除了粉底液，其他的化妆品在我这里",
+          "reason": "以自己存放/使用化妆品作回应，并使用夸张比喻。",
+          "confidence": "medium",
+          "limits": "“野生狗奶”的具体隐语未核；不能推出实际继续使用或安全性。"
+        },
+        {
+          "recordId": "6aa133c2000000000d02558b:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "I"
+          ],
+          "excerpt": "过期的液体有可能有细菌",
+          "reason": "提出过期物品可能产生细菌、结块、变干的信息主张。",
+          "confidence": "high",
+          "limits": "只编码主张；不验证科学结论。"
+        },
+        {
+          "recordId": "6aa133c2000000000d02558b:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "H",
+            "U"
+          ],
+          "excerpt": "绷不住了(自行看图片)",
+          "reason": "字面自述发笑，并要求看附图；具体笑点取决于未读图。",
+          "confidence": "high",
+          "limits": "初码缺图，不能认定笑点或赞同作者内容。"
+        },
+        {
+          "recordId": "6aa133c2000000000d02558b:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "I"
+          ],
+          "excerpt": "合着除了气垫以外",
+          "reason": "尝试总结不同品类过期后能否使用的规则。",
+          "confidence": "high",
+          "limits": "总结是否正确、是否反讽未核。"
+        },
+        {
+          "recordId": "6aa133c2000000000d02558b:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "I"
+          ],
+          "excerpt": "总结就是液体不行，但是固体可以",
+          "reason": "对材料给出可用/不可用的规则总结。",
+          "confidence": "high",
+          "limits": "不能当普遍安全建议。"
+        },
+        {
+          "recordId": "6aa133c2000000000d02558b:c06",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "I"
+          ],
+          "excerpt": "因为气垫好像不属于液体",
+          "reason": "以不确定措辞对前面的气垫分类及使用规则作解释。",
+          "confidence": "high",
+          "limits": "同帖与c04别名相同，不能另算一个独立受众。"
+        },
+        {
+          "recordId": "6aa133c2000000000d02558b:c07",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "P",
+            "E"
+          ],
+          "excerpt": "修容粉可以吗，已经留了6年了",
+          "reason": "询问自己的旧修容粉能否用，同时明确找不到替代且舍不得丢。",
+          "confidence": "high",
+          "limits": "对保留旧物的原因有本人明示；不推断真实使用或医学风险水平。"
+        },
+        {
+          "recordId": "6aa133c2000000000d02558b:c08",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "口红是什么色号",
+          "reason": "具体询问口红色号。",
+          "confidence": "high",
+          "limits": "可由物品注意解释，不必归于过期议题共鸣。"
+        },
+        {
+          "recordId": "6aa133c2000000000d02558b:c09",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "P",
+            "E",
+            "U"
+          ],
+          "excerpt": "眼影可以吗？已经长霉了",
+          "reason": "问自身过期眼影能否用，并描述长霉情况。",
+          "confidence": "medium",
+          "limits": "可为真问或反讽，仅文字不能判定事实性。"
+        },
+        {
+          "recordId": "6aa133c2000000000d02558b:c10",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "I"
+          ],
+          "excerpt": "在国外根本就没有保质期",
+          "reason": "提出“国外”标注方式的广泛事实主张。",
+          "confidence": "high",
+          "limits": "国家/品类不明，未核真假；不能当权威解释。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6ac2290c000000000a023470",
+      "slotId": "XHS-12",
+      "pairRole": "C",
+      "scopeGroup": "core",
+      "title": "只要84的傣族妆造到底是惊喜还是惊吓❗❓",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ac2290c000000000a023470?xsec_token=AB9kVveIJoZDGEbj9S4C-puL8k-KSejBnd9rE5iVehVZg=&xsec_source=pc_user",
+      "publishedAtRaw": "昨天 18:23 湖南",
+      "observedAt": "2026-10-04T19:38:19.177Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "22",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": null,
+      "codebookId": "xhs-comment-mechanism-codebook-v1",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 4,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 4,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 7,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 10,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 10,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6ac2290c000000000a023470:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "V",
+            "P"
+          ],
+          "excerpt": "好好看 这是哪家",
+          "reason": "明确审美肯定，并询问商家/地点。",
+          "confidence": "high",
+          "limits": "欣赏对象仍需原帖定位。"
+        },
+        {
+          "recordId": "6ac2290c000000000a023470:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "好好看啊",
+          "reason": "明确审美肯定。",
+          "confidence": "high",
+          "limits": "无足够细节定位喜欢的属性。"
+        },
+        {
+          "recordId": "6ac2290c000000000a023470:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "V",
+            "U"
+          ],
+          "excerpt": "哇塞",
+          "reason": "存在惊叹，但对象和具体评价缺失。",
+          "confidence": "medium",
+          "limits": "不能单独归为特定审美动机。"
+        },
+        {
+          "recordId": "6ac2290c000000000a023470:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "V",
+            "U"
+          ],
+          "excerpt": "哇塞",
+          "reason": "存在惊叹，但对象和具体评价缺失。",
+          "confidence": "medium",
+          "limits": "不能单独归为特定审美动机。"
+        },
+        {
+          "recordId": "6ac2290c000000000a023470:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "1",
+          "reason": "短编号式参与，缺乏具体对象或理由。",
+          "confidence": "low",
+          "limits": "可能是占位/选项/约定用语，不能确定。"
+        },
+        {
+          "recordId": "6ac2290c000000000a023470:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "前排",
+          "reason": "明确位置/抢先参与表达。",
+          "confidence": "high",
+          "limits": "不代表实质内容认同。"
+        },
+        {
+          "recordId": "6ac2290c000000000a023470:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "1",
+          "reason": "短编号式参与，缺乏具体对象或理由。",
+          "confidence": "low",
+          "limits": "可能是占位/选项/约定用语，不能确定。"
+        },
+        {
+          "recordId": "6ac2290c000000000a023470:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "U"
+          ],
+          "excerpt": "",
+          "reason": "空文本不能支持语义标签。",
+          "confidence": "high",
+          "limits": "可能有表情/图片，须复核媒介，不能说该评论没有内容。"
+        },
+        {
+          "recordId": "6ac2290c000000000a023470:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "前",
+          "reason": "可能是前排的缩写式参与。",
+          "confidence": "medium",
+          "limits": "单字有歧义，保留难判。"
+        },
+        {
+          "recordId": "6ac2290c000000000a023470:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "U"
+          ],
+          "excerpt": "",
+          "reason": "空文本不能支持语义标签。",
+          "confidence": "high",
+          "limits": "可能有表情/图片，须复核媒介，不能说该评论没有内容。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6abdf074000000001802f792",
+      "slotId": "XHS-13",
+      "pairRole": "T",
+      "scopeGroup": "core",
+      "title": "当你有个玩重装的老妈手把手教你打包装备",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6abdf074000000001802f792?xsec_token=ABeN2GuOImiFq9d0aIbuDlfRvDlwoX8Ql3bGwhZTA4d7k=&xsec_source=pc_user",
+      "publishedAtRaw": "3天前 四川",
+      "observedAt": "2026-10-04T19:40:14.945Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "885",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": null,
+      "codebookId": "xhs-comment-mechanism-codebook-v1",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 6,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 10,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 10,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6abdf074000000001802f792:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "H"
+          ],
+          "excerpt": "母狼教小狼生存",
+          "reason": "用母狼教小狼的比喻理解画面关系。",
+          "confidence": "high",
+          "limits": "没有明确表示自己渴望此关系或报告自己的经历。"
+        },
+        {
+          "recordId": "6abdf074000000001802f792:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "H"
+          ],
+          "excerpt": "妈妈越看越满意，半夜背着包就出门了",
+          "reason": "为妈妈虚构后续行动/角色台词式调侃。",
+          "confidence": "high",
+          "limits": "不是对事件真实后续的事实报道。"
+        },
+        {
+          "recordId": "6abdf074000000001802f792:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "H"
+          ],
+          "excerpt": "徒步佬的小孩是小徒步佬",
+          "reason": "对亲子同类行为作戏谑类比。",
+          "confidence": "high",
+          "limits": "不能自动编码安全感、母爱或向往。"
+        },
+        {
+          "recordId": "6abdf074000000001802f792:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "H",
+            "O",
+            "U"
+          ],
+          "excerpt": "军火展示",
+          "reason": "以军火类比某类物品的展示。",
+          "confidence": "medium",
+          "limits": "具体所指要看画面；不按真实武器解释。"
+        },
+        {
+          "recordId": "6abdf074000000001802f792:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "去多久啊带这么多吃的",
+          "reason": "询问出行时长与食物携带量。",
+          "confidence": "high",
+          "limits": "问句也可能轻微质疑，但无足够字面证据确定负面。"
+        },
+        {
+          "recordId": "6abdf074000000001802f792:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "H"
+          ],
+          "excerpt": "打包完毕，妈妈可以出发了",
+          "reason": "把打包受益者转向妈妈的角色式调侃。",
+          "confidence": "high",
+          "limits": "没有本人向往陈述。"
+        },
+        {
+          "recordId": "6abdf074000000001802f792:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "H"
+          ],
+          "excerpt": "老妈：gogogo出发咯",
+          "reason": "替老妈配台词的玩笑。",
+          "confidence": "high",
+          "limits": "不是实际发言转录。"
+        },
+        {
+          "recordId": "6abdf074000000001802f792:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "E"
+          ],
+          "excerpt": "我老公买了一个这个大尺寸的始祖鸟的背包",
+          "reason": "用自身伴侣购包后旅行实际使用不便的经历作关联。",
+          "confidence": "high",
+          "limits": "回应对象是装备尺寸/使用，不必归于亲子关系。"
+        },
+        {
+          "recordId": "6abdf074000000001802f792:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "I",
+            "D"
+          ],
+          "excerpt": "最不用带的就是这些吃的",
+          "reason": "直接反对携带这些食物并给出建议。",
+          "confidence": "high",
+          "limits": "构成对画面做法的不同意见，不代表全面否定视频。"
+        },
+        {
+          "recordId": "6abdf074000000001802f792:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "是在外面过夜吗",
+          "reason": "询问出行是否露宿。",
+          "confidence": "high",
+          "limits": "无明确情绪或个人经历。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6aabd3890000000028003f12",
+      "slotId": "XHS-13",
+      "pairRole": "C",
+      "scopeGroup": "core",
+      "title": "爱瑜伽的户外老妈10年前在雨崩的神级pose",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6aabd3890000000028003f12?xsec_token=AB0W_0aYA-2O8-n1ZZHO1PW1H-inpGtaPpXW7ZrgBP-Gs=&xsec_source=pc_user",
+      "publishedAtRaw": "09-17 安徽",
+      "observedAt": "2026-10-04T19:41:25.017Z",
+      "commentsRead": 4,
+      "localAuthorKeys": 4,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "5",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": null,
+      "codebookId": "xhs-comment-mechanism-codebook-v1",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 1,
+          "assessedCommentRecords": 4,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessedCommentRecords": 4,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 1,
+          "assessedCommentRecords": 4,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessedCommentRecords": 4,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 2,
+          "assessedCommentRecords": 4,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessedCommentRecords": 4,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 0,
+          "assessedCommentRecords": 4,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessedCommentRecords": 4,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 0,
+          "assessedCommentRecords": 4,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 0,
+          "assessedCommentRecords": 4,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 4,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 4,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6aabd3890000000028003f12:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "好有活力",
+          "reason": "直接赞赏人物活力。",
+          "confidence": "high",
+          "limits": "赞赏对象需原帖确认；不能推出行动采用。"
+        },
+        {
+          "recordId": "6aabd3890000000028003f12:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "不抓紧剪唐古拉天路视频",
+          "reason": "催更某个指定旅途视频。",
+          "confidence": "high",
+          "limits": "可体现对其他内容的兴趣，不等于对当前帖机制支持。"
+        },
+        {
+          "recordId": "6aabd3890000000028003f12:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "阿姨太棒了",
+          "reason": "明确赞赏被称为阿姨的人。",
+          "confidence": "high",
+          "limits": "不能用称谓推断作者/评论者身份。"
+        },
+        {
+          "recordId": "6aabd3890000000028003f12:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "E"
+          ],
+          "excerpt": "我爸是健身大佬",
+          "reason": "以父亲健身情况作自身家庭关联。",
+          "confidence": "high",
+          "limits": "未明示赞同哪项内容或情绪价值。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6aa4fdbb000000001203e39a",
+      "slotId": "XHS-20",
+      "pairRole": "T",
+      "scopeGroup": "core",
+      "title": "当你有个很抠的男朋友",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6aa4fdbb000000001203e39a?xsec_token=ABGXvOKBy1mVVk7q_AGlDtfQWghaQVnexAg6Jp_RY4ICs=&xsec_source=pc_user",
+      "publishedAtRaw": "09-12 中国香港",
+      "observedAt": "2026-10-04T19:44:21.523Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "538",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 1,
+      "codebookId": "xhs-comment-mechanism-codebook-v1",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 4,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 3,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 10,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 10,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6aa4fdbb000000001203e39a:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "D",
+            "U"
+          ],
+          "excerpt": "想看换个性别拍的",
+          "reason": "要求性别互换版本，提示角色规范的反事实比较。",
+          "confidence": "medium",
+          "limits": "也可能只是内容请求；不凭此断言敌意或评论者性别。"
+        },
+        {
+          "recordId": "6aa4fdbb000000001203e39a:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "E"
+          ],
+          "excerpt": "我爸就是这种，对我妈贼大方",
+          "reason": "用父亲对母亲慷慨、对自己节俭的具体家庭经历关联。",
+          "confidence": "high",
+          "limits": "关系评价隐含但未直接给出本人向往；不自动加R。"
+        },
+        {
+          "recordId": "6aa4fdbb000000001203e39a:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "R"
+          ],
+          "excerpt": "姐妹们梦想的生活",
+          "reason": "明确把画面生活称为梦想生活。",
+          "confidence": "high",
+          "limits": "在替群体代言，不能当该群体实际需求统计，也不证明本人身份。"
+        },
+        {
+          "recordId": "6aa4fdbb000000001203e39a:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "D",
+            "I"
+          ],
+          "excerpt": "不管男女我都不理解",
+          "reason": "明确质疑对己节俭对他人大方的矛盾，并尝试提出环境/人格解释。",
+          "confidence": "high",
+          "limits": "既有规范争论又有推理；不是高赞等于一致欣赏。"
+        },
+        {
+          "recordId": "6aa4fdbb000000001203e39a:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "E"
+          ],
+          "excerpt": "我男朋友每个月发工资都要给我买",
+          "reason": "叙述伴侣慷慨且自己定期给伴侣换新衣的互惠经历。",
+          "confidence": "high",
+          "limits": "“不忍心”是本人反应；不推断总体关系质量。"
+        },
+        {
+          "recordId": "6aa4fdbb000000001203e39a:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "E"
+          ],
+          "excerpt": "这完全就是我爸啊",
+          "reason": "叙述家庭成员节俭、照顾与互相体贴的经历。",
+          "confidence": "high",
+          "limits": "不将辛劳时长当事实已核或理想关系标准。"
+        },
+        {
+          "recordId": "6aa4fdbb000000001203e39a:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "O",
+            "V"
+          ],
+          "excerpt": "你男朋友好多肌肉啊",
+          "reason": "注意肌肉并以惊叹语气评价。",
+          "confidence": "medium",
+          "limits": "可以是外形吸引的替代路径；具体愉悦或性欲未明示。"
+        },
+        {
+          "recordId": "6aa4fdbb000000001203e39a:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "D",
+            "I"
+          ],
+          "excerpt": "只拍了男方这边的视角",
+          "reason": "回应别人不舒服的看法，提出双向爱与未展示视角的解释。",
+          "confidence": "high",
+          "limits": "“女方估计也很好”是评论者推测，不是双方行为已核。"
+        },
+        {
+          "recordId": "6aa4fdbb000000001203e39a:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "R",
+            "H"
+          ],
+          "excerpt": "吃的好好啊…祝99",
+          "reason": "以双关称赞伴侣关系并明确祝福长久。",
+          "confidence": "medium",
+          "limits": "吃得好可能兼指外形/生活，不唯一指慷慨。"
+        },
+        {
+          "recordId": "6aa4fdbb000000001203e39a:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "E",
+            "U"
+          ],
+          "excerpt": "我对象也这样",
+          "reason": "明确以自己的伴侣作相似经历关联。",
+          "confidence": "medium",
+          "limits": "“这样”的具体属性仅靠此句未知。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6ab392fa0000000012036e2c",
+      "slotId": "XHS-20",
+      "pairRole": "C",
+      "scopeGroup": "core",
+      "title": "一旦沾上了贤惠男人，这辈子就定型了",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ab392fa0000000012036e2c?xsec_token=ABp9-Jzi9gO1mfapXCCu6_AImlpoPg_uqpyMsE-P2pPNQ=&xsec_source=pc_user",
+      "publishedAtRaw": "09-23 广东",
+      "observedAt": "2026-10-04T19:45:48.293Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "61",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 1,
+      "codebookId": "xhs-comment-mechanism-codebook-v1",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 4,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 5,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 10,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": null,
+          "assessedCommentRecords": 0,
+          "notAssessedCommentRecords": 10,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "not_assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6ab392fa0000000012036e2c:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "D"
+          ],
+          "excerpt": "根本就没有这样的老公",
+          "reason": "对这类丈夫的现实存在性作否定。",
+          "confidence": "high",
+          "limits": "可能是夸张/羡慕式表达；字面不信与真实态度须区分。"
+        },
+        {
+          "recordId": "6ab392fa0000000012036e2c:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "O",
+            "U"
+          ],
+          "excerpt": "裸体围裙",
+          "reason": "点名穿着/身体呈现，没有明确赞赏或原因。",
+          "confidence": "medium",
+          "limits": "可为注意、玩梗或欲望表达，不能单独确定。"
+        },
+        {
+          "recordId": "6ab392fa0000000012036e2c:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "O"
+          ],
+          "excerpt": "腹肌",
+          "reason": "只点名身体部位。",
+          "confidence": "high",
+          "limits": "注意不等于喜欢，不能直接当关系向往。"
+        },
+        {
+          "recordId": "6ab392fa0000000012036e2c:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "R",
+            "P",
+            "H"
+          ],
+          "excerpt": "谈个同市的",
+          "reason": "通过询问地区调侃自己也想找类似伴侣。",
+          "confidence": "medium",
+          "limits": "有明确择偶向往，但地域推断为玩笑，不作实际行动预测。"
+        },
+        {
+          "recordId": "6ab392fa0000000012036e2c:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "D",
+            "H"
+          ],
+          "excerpt": "贤惠老婆…享受小红书围剿",
+          "reason": "用性别互换及讽刺的惩罚预期评论平台规范。",
+          "confidence": "high",
+          "limits": "可为争议/反讽，不能当对视频关系模式的一致支持。"
+        },
+        {
+          "recordId": "6ab392fa0000000012036e2c:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "O"
+          ],
+          "excerpt": "女的好像维嘉",
+          "reason": "外貌相似性识别。",
+          "confidence": "high",
+          "limits": "不是评论者性别证据，也没有明确好恶。"
+        },
+        {
+          "recordId": "6ab392fa0000000012036e2c:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "R",
+            "H"
+          ],
+          "excerpt": "幸福的夫妻…好好的…（咬牙切齿）",
+          "reason": "明确祝福幸福关系，并用咬牙切齿调侃羡慕/复杂语气。",
+          "confidence": "medium",
+          "limits": "不将戏谑的咬牙切齿解释为真实敌意。"
+        },
+        {
+          "recordId": "6ab392fa0000000012036e2c:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "H",
+            "O",
+            "U"
+          ],
+          "excerpt": "光不出溜四目相对，想不累都难",
+          "reason": "对身体呈现和相处作可能带双关的调侃。",
+          "confidence": "medium",
+          "limits": "确切含义依赖语境，不断言真实活动。"
+        },
+        {
+          "recordId": "6ab392fa0000000012036e2c:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "O"
+          ],
+          "excerpt": "这不是旺旺吗…经常健身",
+          "reason": "人物识别与健身习惯推测。",
+          "confidence": "high",
+          "limits": "不是已核身份或健身频率，也不是本人经验。"
+        },
+        {
+          "recordId": "6ab392fa0000000012036e2c:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "E",
+            "P"
+          ],
+          "excerpt": "这是我家附近诶",
+          "reason": "询问居住范围，并表达自己熟悉此地点。",
+          "confidence": "high",
+          "limits": "不记录或推断更具体住址；可由地域关联解释参与。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6abf789a000000001b01ea9b",
+      "slotId": "XHS-08",
+      "pairRole": "T",
+      "scopeGroup": "core",
+      "title": "香蕉黑芝麻蛋糕| 无油无糖不回缩配方❗️",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6abf789a000000001b01ea9b?xsec_token=ABGA4ucJIX55XNLcnl6vUtLsnvIvhZzc2yoYjlH-rEsWQ=&xsec_source=pc_user",
+      "publishedAtRaw": "2天前 山东",
+      "observedAt": "2026-10-04T19:49:10.915Z",
+      "commentsRead": 9,
+      "localAuthorKeys": 9,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "13",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 6,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 1,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 0,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 0,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 2,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 2,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 0,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 0,
+          "assessedCommentRecords": 9,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6abf789a000000001b01ea9b:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "为啥要盖保鲜膜",
+          "reason": "询问覆盖保鲜膜的操作理由。",
+          "confidence": "high",
+          "limits": "不推断担忧、安全焦虑或观看动机。"
+        },
+        {
+          "recordId": "6abf789a000000001b01ea9b:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "烤箱的话多少度多久",
+          "reason": "询问烤箱温度和时长。",
+          "confidence": "high",
+          "limits": "是否亲自尝试未知。"
+        },
+        {
+          "recordId": "6abf789a000000001b01ea9b:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "P",
+            "E"
+          ],
+          "excerpt": "我做的为啥缩回去了",
+          "reason": "自述制作遇到回缩并求解。",
+          "confidence": "high",
+          "limits": "是个人尝试反馈，不代表所有人的配方效果。"
+        },
+        {
+          "recordId": "6abf789a000000001b01ea9b:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "U"
+          ],
+          "excerpt": "",
+          "reason": "空文本无法文字判读。",
+          "confidence": "high",
+          "limits": "需检查表情/附图是否漏采。"
+        },
+        {
+          "recordId": "6abf789a000000001b01ea9b:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "模具是多少寸",
+          "reason": "询问模具尺寸。",
+          "confidence": "high",
+          "limits": "不推断消费或购买意愿。"
+        },
+        {
+          "recordId": "6abf789a000000001b01ea9b:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "蒸的烤的可以吗",
+          "reason": "注意制作方式并询问替代方法。",
+          "confidence": "high",
+          "limits": "“居然”可有惊讶，但不足以证明情绪核心。"
+        },
+        {
+          "recordId": "6abf789a000000001b01ea9b:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "这么一份热量多少",
+          "reason": "向被@对象询问热量。",
+          "confidence": "high",
+          "limits": "不能推断减肥、体型焦虑、疾病或身份。"
+        },
+        {
+          "recordId": "6abf789a000000001b01ea9b:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "@反过来是全宇宙.",
+          "reason": "单纯召唤另一账号参与/查看。",
+          "confidence": "high",
+          "limits": "@对象名不用于推断关系或身份。"
+        },
+        {
+          "recordId": "6abf789a000000001b01ea9b:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "回个表情",
+          "reason": "以号召回应组织互动，斑斑具体含义及与帖子关系未明。",
+          "confidence": "medium",
+          "limits": "可能导流或无关文本，但初码不先定为广告/机器人。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6ac218ce000000001c02c7d7",
+      "slotId": "XHS-08",
+      "pairRole": "C",
+      "scopeGroup": "core",
+      "title": "用家里吃不完的奶粉就可以做的棒棒糖🍭",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ac218ce000000001c02c7d7?xsec_token=AB9kVveIJoZDGEbj9S4C-puBTBe-9Pz70xtSaDWfPBwbQ=&xsec_source=pc_user",
+      "publishedAtRaw": "昨天 17:13 山东",
+      "observedAt": "2026-10-04T19:50:12.091Z",
+      "commentsRead": 1,
+      "localAuthorKeys": 1,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "5",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 1,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6ac218ce000000001c02c7d7:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "脱模很整齐",
+          "reason": "询问脱模操作/结果差异。",
+          "confidence": "high",
+          "limits": "没有明示自己的结果或情绪。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6ac0ebc700000000150070a3",
+      "slotId": "XHS-24",
+      "pairRole": "T",
+      "scopeGroup": "core",
+      "title": "迎接另一个晨曦",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ac0ebc700000000150070a3?xsec_token=ABx1tOmflVZ_ep0789UbdpygJkc7HgjK7mZPloFZQTlg8=&xsec_source=pc_user",
+      "publishedAtRaw": "1天前 浙江",
+      "observedAt": "2026-10-04T19:51:57.191Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "869",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 4,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 5,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6ac0ebc700000000150070a3:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "H",
+            "U"
+          ],
+          "excerpt": "走马东了",
+          "reason": "疑似走马灯式谐音/梗。",
+          "confidence": "low",
+          "limits": "不自动当成童年回忆；文字可能是错字或特定梗。"
+        },
+        {
+          "recordId": "6ac0ebc700000000150070a3:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "H",
+            "I"
+          ],
+          "excerpt": "反派听见儿时的歌曲为什么愣一下",
+          "reason": "用虚构反派的反应作理解/类比。",
+          "confidence": "medium",
+          "limits": "并未直接叙述自己儿时经历；不能据此确定当下BGM。"
+        },
+        {
+          "recordId": "6ac0ebc700000000150070a3:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "设计的完全legend",
+          "reason": "明确赞赏吉祥物设计。",
+          "confidence": "high",
+          "limits": "赞的是设计，不必归于童年怀旧。"
+        },
+        {
+          "recordId": "6ac0ebc700000000150070a3:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "E",
+            "M",
+            "O"
+          ],
+          "excerpt": "小时候看的CCTV6的造型味道",
+          "reason": "关联个人童年电视造型记忆，并提及昨晚拍摄妮妮。",
+          "confidence": "high",
+          "limits": "不是CCTV6播出事实或该角色来源已核。"
+        },
+        {
+          "recordId": "6ac0ebc700000000150070a3:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "E",
+            "M",
+            "F"
+          ],
+          "excerpt": "大晚上刷到我泪目哩",
+          "reason": "详细叙述童年玩偶与祖辈陪伴，并明确当下泪目、回不去童年。",
+          "confidence": "high",
+          "limits": "这是本人回忆与反应自述，不推广为所有留守/童年群体。"
+        },
+        {
+          "recordId": "6ac0ebc700000000150070a3:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "O"
+          ],
+          "excerpt": "欢欢",
+          "reason": "点名角色/对象。",
+          "confidence": "high",
+          "limits": "无明确喜欢或怀旧表达。"
+        },
+        {
+          "recordId": "6ac0ebc700000000150070a3:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "F"
+          ],
+          "excerpt": "我有点流泪了",
+          "reason": "直接自述流泪。",
+          "confidence": "high",
+          "limits": "触发原因和情绪正负未明。"
+        },
+        {
+          "recordId": "6ac0ebc700000000150070a3:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "E",
+            "M"
+          ],
+          "excerpt": "小时候舍不得玩，搬家了摆出来了",
+          "reason": "回忆童年物品珍惜及后来摆放经历。",
+          "confidence": "high",
+          "limits": "对象需上下文确认。"
+        },
+        {
+          "recordId": "6ac0ebc700000000150070a3:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "M",
+            "U"
+          ],
+          "excerpt": "突然想起来了",
+          "reason": "明确发生记忆回想。",
+          "confidence": "medium",
+          "limits": "想起的具体对象/年代未明。"
+        },
+        {
+          "recordId": "6ac0ebc700000000150070a3:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "E",
+            "M"
+          ],
+          "excerpt": "当时很纠结到底该选哪只福娃",
+          "reason": "叙述过去挑选福娃的经历。",
+          "confidence": "high",
+          "limits": "不因此推断现在的购买意愿或满意度。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6ac1ef51000000001402c1eb",
+      "slotId": "XHS-24",
+      "pairRole": "C",
+      "scopeGroup": "core",
+      "title": "豆巴黎豆油~",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ac1ef51000000001402c1eb?xsec_token=ABDs4pk0ESdDsO6QzqLvHE_l7ML8PBxpqNpMF1_Ugw4PU=&xsec_source=pc_user",
+      "publishedAtRaw": "昨天 14:16 浙江",
+      "observedAt": "2026-10-04T19:55:55.657Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "272",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 6,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6ac1ef51000000001402c1eb:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "E",
+            "U"
+          ],
+          "excerpt": "这是我画的你",
+          "reason": "自述绘画参与并指向作品。",
+          "confidence": "medium",
+          "limits": "未看画作，不能判定还原、好坏或是否调侃。"
+        },
+        {
+          "recordId": "6ac1ef51000000001402c1eb:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "U"
+          ],
+          "excerpt": "[视频] 20s",
+          "reason": "只有附视频标记和时长，无法从文字编码。",
+          "confidence": "high",
+          "limits": "不能把媒体时长当正文内容或情绪。"
+        },
+        {
+          "recordId": "6ac1ef51000000001402c1eb:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "E",
+            "M",
+            "V"
+          ],
+          "excerpt": "小时候最喜欢的角色",
+          "reason": "明确过去喜爱某角色的记忆与评价。",
+          "confidence": "high",
+          "limits": "具体角色需上下文，不等于当前事件响应。"
+        },
+        {
+          "recordId": "6ac1ef51000000001402c1eb:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "U"
+          ],
+          "excerpt": "[视频] 14s",
+          "reason": "只有附视频标记和时长。",
+          "confidence": "high",
+          "limits": "未看视频不能判内容。"
+        },
+        {
+          "recordId": "6ac1ef51000000001402c1eb:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "U"
+          ],
+          "excerpt": "",
+          "reason": "空文本无法判读。",
+          "confidence": "high",
+          "limits": "保留缺失，不作无响应。"
+        },
+        {
+          "recordId": "6ac1ef51000000001402c1eb:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "O",
+            "P",
+            "U"
+          ],
+          "excerpt": "有点儿像9月建议那个9月吧",
+          "reason": "疑似相似性识别及角色建议。",
+          "confidence": "low",
+          "limits": "“9月”指代与句法不明，不能擅自补成特定角色。"
+        },
+        {
+          "recordId": "6ac1ef51000000001402c1eb:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "H",
+            "U"
+          ],
+          "excerpt": "同人图和原作be like",
+          "reason": "用同人/原作对照梗回应。",
+          "confidence": "medium",
+          "limits": "未看关联图片，不能判对照方向是赞赏还是讽刺。"
+        },
+        {
+          "recordId": "6ac1ef51000000001402c1eb:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "H",
+            "S"
+          ],
+          "excerpt": "巴黎豆 哟",
+          "reason": "重复拟声/歌词式文本配表情，属于接梗参与。",
+          "confidence": "medium",
+          "limits": "不认定具体音频或复制来源；重复文本不能证明机器人。"
+        },
+        {
+          "recordId": "6ac1ef51000000001402c1eb:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "好还原，好萌",
+          "reason": "明确赞赏还原度和可爱。",
+          "confidence": "high",
+          "limits": "作品对象需上下文确认。"
+        },
+        {
+          "recordId": "6ac1ef51000000001402c1eb:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "先留个屁股",
+          "reason": "明确占位并预测会火。",
+          "confidence": "high",
+          "limits": "用户预测不是实际趋势证据。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6abf23ce0000000018039e71",
+      "slotId": "XHS-07",
+      "pairRole": "T",
+      "scopeGroup": "core",
+      "title": "懒人一个动作瘦全身，急性子版3.0",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6abf23ce0000000018039e71?xsec_token=ABGA4ucJIX55XNLcnl6vUtLlK9vb7kgjKQQ_8KseV3Rzc=&xsec_source=pc_user",
+      "publishedAtRaw": "2天前 韩国",
+      "observedAt": "2026-10-04T19:57:58.296Z",
+      "commentsRead": 1,
+      "localAuthorKeys": 1,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "2",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 1,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 1,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 0,
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6abf23ce0000000018039e71:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "第一天",
+          "reason": "可能是开始/打卡参与。",
+          "confidence": "medium",
+          "limits": "只有两字，不能确认已执行动作或有效果。"
+        }
+      ],
+      "specialCase": {
+        "capturedParentRecords": 1,
+        "listedReplyCount": 1,
+        "replyBodiesRead": 0,
+        "totalDisplayedCommentsRaw": "2"
+      }
+    },
+    {
+      "noteId": "6abf1f6a0000000012039247",
+      "slotId": "XHS-07",
+      "pairRole": "C",
+      "scopeGroup": "core",
+      "title": "day33| 每日2分钟瘦脸操打卡跟练",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6abf1f6a0000000012039247?xsec_token=ABGA4ucJIX55XNLcnl6vUtLpkSLLjkUfg4D3ObLd4D8aA=&xsec_source=pc_user",
+      "publishedAtRaw": "2天前 韩国",
+      "observedAt": "2026-10-04T19:58:49.313Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "23",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 8,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 9,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6abf1f6a0000000012039247:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "躺着练的能行吗",
+          "reason": "询问替代练习姿态是否可行。",
+          "confidence": "high",
+          "limits": "不验证任何训练功效。"
+        },
+        {
+          "recordId": "6abf1f6a0000000012039247:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "OK",
+          "reason": "简短确认或口令式互动。",
+          "confidence": "medium",
+          "limits": "不能确认已练习、收到教程或效果。"
+        },
+        {
+          "recordId": "6abf1f6a0000000012039247:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "OK",
+          "reason": "简短确认或口令式互动。",
+          "confidence": "medium",
+          "limits": "不能确认已练习、收到教程或效果。"
+        },
+        {
+          "recordId": "6abf1f6a0000000012039247:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "ok",
+          "reason": "简短确认或口令式互动。",
+          "confidence": "medium",
+          "limits": "不能确认已练习、收到教程或效果。"
+        },
+        {
+          "recordId": "6abf1f6a0000000012039247:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "ok",
+          "reason": "简短确认或口令式互动。",
+          "confidence": "medium",
+          "limits": "不能确认已练习、收到教程或效果。"
+        },
+        {
+          "recordId": "6abf1f6a0000000012039247:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "OK",
+          "reason": "简短确认或口令式互动。",
+          "confidence": "medium",
+          "limits": "不能确认已练习、收到教程或效果。"
+        },
+        {
+          "recordId": "6abf1f6a0000000012039247:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "Ok",
+          "reason": "简短确认或口令式互动。",
+          "confidence": "medium",
+          "limits": "不能确认已练习、收到教程或效果。"
+        },
+        {
+          "recordId": "6abf1f6a0000000012039247:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "OK",
+          "reason": "简短确认或口令式互动。",
+          "confidence": "medium",
+          "limits": "不能确认已练习、收到教程或效果。"
+        },
+        {
+          "recordId": "6abf1f6a0000000012039247:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "欧kei",
+          "reason": "OK的谐音式简短回应。",
+          "confidence": "medium",
+          "limits": "不能确认已练习、收到教程或效果。"
+        },
+        {
+          "recordId": "6abf1f6a0000000012039247:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "P",
+            "U"
+          ],
+          "excerpt": "是不是没做够时间",
+          "reason": "询问时间不足的可能性。",
+          "confidence": "medium",
+          "limits": "谁做、何结果未明，不能擅自编码为自己失败经历。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6aba5aaa00000000140024e7",
+      "slotId": "XHS-23",
+      "pairRole": "T",
+      "scopeGroup": "diagnostic",
+      "title": "71 米 74的距离，从来不是及格，而是极致！",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6aba5aaa00000000140024e7?xsec_token=ABS8pZUasPfZ29hQXlEnV1a5SXQSFecVE_OtMAFxusfFo=&xsec_source=pc_user",
+      "publishedAtRaw": "6天前 江西",
+      "observedAt": "2026-10-04T20:00:38.428Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "875",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复",
+      "verifiedCommentLayer": "collector_reported_top_level",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 3,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 5,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 3,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 1,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 2,
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达标签的描述计数；非独立人数、非情绪强度",
+          "assessmentStatus": "assessed"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6aba5aaa00000000140024e7:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "想让某个妈妈看看",
+          "reason": "表达希望转给某人看的互动意愿。",
+          "confidence": "medium",
+          "limits": "某妈妈及理由未知，不直接推断亲子情绪或性别争议。"
+        },
+        {
+          "recordId": "6aba5aaa00000000140024e7:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "P",
+            "O",
+            "I"
+          ],
+          "excerpt": "爸妈不是在现场吗",
+          "reason": "识别被提及人物，并就父母是否到场发问/纠偏。",
+          "confidence": "medium",
+          "limits": "真实到场情况未核；可能是事实争议，但不确定是否反对。"
+        },
+        {
+          "recordId": "6aba5aaa00000000140024e7:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "O"
+          ],
+          "excerpt": "严子怡也是宁波的",
+          "reason": "注意人物地域关联。",
+          "confidence": "high",
+          "limits": "身份及籍贯不作核实结论。"
+        },
+        {
+          "recordId": "6aba5aaa00000000140024e7:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "H",
+            "F"
+          ],
+          "excerpt": "笑出猪叫声",
+          "reason": "夸张自述笑的反应。",
+          "confidence": "high",
+          "limits": "笑点/态度未明，不等于支持故事。"
+        },
+        {
+          "recordId": "6aba5aaa00000000140024e7:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "F",
+            "U"
+          ],
+          "excerpt": "阳光下看不见",
+          "reason": "自述当前可见性困难并称无力。",
+          "confidence": "medium",
+          "limits": "可能是阅读屏幕困难；不解释成生活无力/情绪耗竭。"
+        },
+        {
+          "recordId": "6aba5aaa00000000140024e7:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "U"
+          ],
+          "excerpt": "醢",
+          "reason": "单字语义/语用无法定位。",
+          "confidence": "high",
+          "limits": "可能误输入或有图/梗，不能强归情绪。"
+        },
+        {
+          "recordId": "6aba5aaa00000000140024e7:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "E",
+            "O"
+          ],
+          "excerpt": "比赛直播上看过",
+          "reason": "以自己观看比赛直播的经历识别人。",
+          "confidence": "high",
+          "limits": "不能确认姓名拼写、比赛及日期。"
+        },
+        {
+          "recordId": "6aba5aaa00000000140024e7:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "H",
+            "O"
+          ],
+          "excerpt": "广告闪亮登场",
+          "reason": "用押韵/套话调侃识别到广告。",
+          "confidence": "high",
+          "limits": "没有明确反感程度，不直接加负面情绪。"
+        },
+        {
+          "recordId": "6aba5aaa00000000140024e7:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "E",
+            "M"
+          ],
+          "excerpt": "听到这个歌，我就想起了小学的跑操",
+          "reason": "明确把听歌与自己小学跑操经历相连。",
+          "confidence": "high",
+          "limits": "支持这一评论者的音乐触发回忆，不证明多数观众或外部趋势。"
+        },
+        {
+          "recordId": "6aba5aaa00000000140024e7:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "H",
+            "O"
+          ],
+          "excerpt": "原本以为是痛苦的一生。结果是推销",
+          "reason": "以预期反差识别推销内容。",
+          "confidence": "medium",
+          "limits": "可有失望/讽刺，但字面没有明确抵制或负面强度。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6ac0708d000000000a027504",
+      "slotId": "XHS-E17",
+      "pairRole": "T",
+      "scopeGroup": "core",
+      "diagnosticKind": null,
+      "analysisCohort": "shared_form_paired_core",
+      "creatorOperationalQualification": "qualified",
+      "title": "闪身步+喜羊羊=？",
+      "titleAsRecorded": "闪身步+喜羊羊=？",
+      "titleDisplaySource": "deep_saved_title",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ac0708d000000000a027504?xsec_token=ABx1tOmflVZ_ep0789UbdpyhKUAnxvCVtd7kEptvdEBjQ=&xsec_source=pc_user",
+      "publishedAtRaw": "1天前 辽宁",
+      "observedAt": "2026-10-04T20:47:36.614Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 9,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "58",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复；包含置顶时保留并披露",
+      "verifiedCommentLayer": "collector_reported_top_level_with_parentScope_flag",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 2,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 6,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 3,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6ac0708d000000000a027504:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "我要置顶",
+          "reason": "要求置顶，直接互动参与，不证明内容机制。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac0708d000000000a027504:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "老师交友嘛",
+          "reason": "邀请交友，属于社交互动，不是具体制作方法询问。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac0708d000000000a027504:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "等于帅",
+          "reason": "明确外观/表现赞许；赞许的具体对象未在评论展开。",
+          "confidence": "medium",
+          "limits": "不能仅凭“帅”归因到动作、角色或剪辑。"
+        },
+        {
+          "recordId": "6ac0708d000000000a027504:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "小洛",
+          "reason": "称呼式短评，可作为互动；所指及语用未知。",
+          "confidence": "medium",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac0708d000000000a027504:c05",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "U"
+          ],
+          "excerpt": "",
+          "reason": "空文本，不能还原附带内容。",
+          "confidence": "low",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac0708d000000000a027504:c06",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "来啦",
+          "reason": "到场式参与。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac0708d000000000a027504:c07",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "U"
+          ],
+          "excerpt": "",
+          "reason": "空文本。",
+          "confidence": "low",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac0708d000000000a027504:c08",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "来了",
+          "reason": "到场式参与。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac0708d000000000a027504:c09",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "帅的",
+          "reason": "明确赞许，未指明属性。",
+          "confidence": "medium",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac0708d000000000a027504:c10",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "小洛[回招呼]",
+          "reason": "称呼并打招呼式互动。",
+          "confidence": "high",
+          "limits": ""
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6ac20eb6000000000a020b5c",
+      "slotId": "XHS-E17",
+      "pairRole": "C",
+      "scopeGroup": "core",
+      "diagnosticKind": null,
+      "analysisCohort": "shared_form_paired_core",
+      "creatorOperationalQualification": "qualified",
+      "title": "这叫夫妻相",
+      "titleAsRecorded": "这叫夫妻相",
+      "titleDisplaySource": "deep_saved_title",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6ac20eb6000000000a020b5c?xsec_token=AB9kVveIJoZDGEbj9S4C-puM7KeUY4VDMx65qq8Tqn1SQ=&xsec_source=pc_user",
+      "publishedAtRaw": "昨天 16:30 辽宁",
+      "observedAt": "2026-10-04T20:49:13.752Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "52",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复；包含置顶时保留并披露",
+      "verifiedCommentLayer": "collector_reported_top_level_with_parentScope_flag",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 2,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 7,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 4,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6ac20eb6000000000a020b5c:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "小银银在嘞",
+          "reason": "自报到场并@多个账号；不是对作品效果的具体反馈。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac20eb6000000000a020b5c:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "凑洛洛",
+          "reason": "短称呼/隐语，参与性明确但语义不全。",
+          "confidence": "low",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac20eb6000000000a020b5c:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "小洛洛[捂嘴笑R]",
+          "reason": "称呼/表情互动；表情符号不认证真的发笑。",
+          "confidence": "medium",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac20eb6000000000a020b5c:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "来我的列表群耍一耍",
+          "reason": "邀请进入群聊，是互动招呼。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac20eb6000000000a020b5c:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "小洛",
+          "reason": "称呼式短评，内容指代不明。",
+          "confidence": "medium",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac20eb6000000000a020b5c:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "一个回眸含温柔，一个回首带锋芒",
+          "reason": "针对两个回眸/回首的气质差异作明确审美评价。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac20eb6000000000a020b5c:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "U"
+          ],
+          "excerpt": "",
+          "reason": "空文本无法还原。",
+          "confidence": "low",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac20eb6000000000a020b5c:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "E",
+            "M",
+            "V"
+          ],
+          "excerpt": "美儿惊鸿一瞥，把我当年迷成",
+          "reason": "本人明确回想当年的着迷，兼审美评价；不推断性别。",
+          "confidence": "high",
+          "limits": "未明具体记忆年代、角色或音轨。"
+        },
+        {
+          "recordId": "6ac20eb6000000000a020b5c:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "小洛",
+          "reason": "称呼式短评，语用待上下文。",
+          "confidence": "medium",
+          "limits": ""
+        },
+        {
+          "recordId": "6ac20eb6000000000a020b5c:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "来啦",
+          "reason": "到场互动。",
+          "confidence": "high",
+          "limits": ""
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6abba223000000001c02d990",
+      "slotId": "XHS-E19",
+      "pairRole": "T",
+      "scopeGroup": "core",
+      "diagnosticKind": null,
+      "analysisCohort": "shared_form_paired_core",
+      "creatorOperationalQualification": "qualified",
+      "title": "蹦沙卡拉卡蹦蹦蹦～转场 解雨臣 盗墓笔记闪身步",
+      "titleAsRecorded": "",
+      "titleDisplaySource": "frozen_profile_card_fallback",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6abba223000000001c02d990?xsec_token=ABdHpgiKotmtyFtqIZq4q8A8L-GHN-Q8h-4OC_SbtMMSc=&xsec_source=pc_user",
+      "publishedAtRaw": "5天前 广东",
+      "observedAt": "2026-10-04T20:50:42.218Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "1114",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复；包含置顶时保留并披露",
+      "verifiedCommentLayer": "collector_reported_top_level_with_parentScope_flag",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 3,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 5,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 3,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6abba223000000001c02d990:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "H",
+            "U"
+          ],
+          "excerpt": "聪明的古人已经知道怎么做了",
+          "reason": "“古人”组织戏谑表达，具体梗义尚不明。",
+          "confidence": "medium",
+          "limits": "不按字面当历史事实。"
+        },
+        {
+          "recordId": "6abba223000000001c02d990:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "H"
+          ],
+          "excerpt": "如果我进了恐怖游戏的话……老师，别让我看见你",
+          "reason": "用假设恐怖游戏情境调侃，不是实际恐惧/经历。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6abba223000000001c02d990:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "H"
+          ],
+          "excerpt": "无限流遇到就是另一回事了",
+          "reason": "用虚构类型语境调侃。",
+          "confidence": "medium",
+          "limits": "无法仅文本确认赞许或不适。"
+        },
+        {
+          "recordId": "6abba223000000001c02d990:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "好干脆的留头甩头转",
+          "reason": "明确点名动作细节并赞许其干脆，较一般“帅”更具体。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6abba223000000001c02d990:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "H"
+          ],
+          "excerpt": "感觉会被一直扇巴掌直到被香晕",
+          "reason": "未来/假设的夸张比喻，不是当下实际身体反应F。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6abba223000000001c02d990:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "R"
+          ],
+          "excerpt": "花爷生日快乐",
+          "reason": "明确生日祝福；并不证明日期或角色真实生日。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6abba223000000001c02d990:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "P",
+            "O"
+          ],
+          "excerpt": "为啥好几个这样的视频,后面那个都一样",
+          "reason": "询问多个视频的重复对象/片段原因，指出可见相似而非直接表达喜爱。",
+          "confidence": "high",
+          "limits": "“后面那个”指代待核；多视频数量是评论者主张，非独立采样结果。"
+        },
+        {
+          "recordId": "6abba223000000001c02d990:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "D",
+            "U"
+          ],
+          "excerpt": "根本没有这样的视频和动作",
+          "reason": "字面否认，存在玩梗可能；先保留质疑与语用不明。",
+          "confidence": "medium",
+          "limits": "不能直接算负面不喜欢，或自动反转为赞许。"
+        },
+        {
+          "recordId": "6abba223000000001c02d990:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "V",
+            "U"
+          ],
+          "excerpt": "！",
+          "reason": "标点可读为惊叹，正负与对象不明。",
+          "confidence": "low",
+          "limits": ""
+        },
+        {
+          "recordId": "6abba223000000001c02d990:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "H",
+            "V"
+          ],
+          "excerpt": "这在古代是很帅的了",
+          "reason": "帅是明确赞许，古代语境带调侃。",
+          "confidence": "medium",
+          "limits": "不是过去记忆自述。"
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6abf986a0000000015001a84",
+      "slotId": "XHS-E19",
+      "pairRole": "C",
+      "scopeGroup": "core",
+      "diagnosticKind": null,
+      "analysisCohort": "shared_form_paired_core",
+      "creatorOperationalQualification": "qualified",
+      "title": "一 二 三 四…转场 解雨臣 盗墓笔记 无限流",
+      "titleAsRecorded": "",
+      "titleDisplaySource": "frozen_profile_card_fallback",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6abf986a0000000015001a84?xsec_token=ABGA4ucJIX55XNLcnl6vUtLlUPkkly0IumtkMChDOKTeE=&xsec_source=pc_user",
+      "publishedAtRaw": "2天前 湖南",
+      "observedAt": "2026-10-04T20:51:50.392Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "116",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复；包含置顶时保留并披露",
+      "verifiedCommentLayer": "collector_reported_top_level_with_parentScope_flag",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 2,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 3,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 4,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 5,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6abf986a0000000015001a84:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "H",
+            "U"
+          ],
+          "excerpt": "……古人？",
+          "reason": "疑问式古人隐语/梗，未明字面所指。",
+          "confidence": "low",
+          "limits": ""
+        },
+        {
+          "recordId": "6abf986a0000000015001a84:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "H",
+            "U"
+          ],
+          "excerpt": "古人？",
+          "reason": "同词不代表同用户；隐语尚未确认。",
+          "confidence": "low",
+          "limits": ""
+        },
+        {
+          "recordId": "6abf986a0000000015001a84:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "P"
+          ],
+          "excerpt": "老师，难道不晕吗",
+          "reason": "询问创作者做动作后的眩晕情况；不是评论者当下反应F。",
+          "confidence": "medium",
+          "limits": ""
+        },
+        {
+          "recordId": "6abf986a0000000015001a84:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "最像小花的老师来了",
+          "reason": "明确角色还原/相似度评价。",
+          "confidence": "high",
+          "limits": "小花身份未在此纯文本阶段补完。"
+        },
+        {
+          "recordId": "6abf986a0000000015001a84:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "S",
+            "U"
+          ],
+          "excerpt": "我就静等他破万",
+          "reason": "对后续数值门槛的参与式期待，指标与所指不明。",
+          "confidence": "medium",
+          "limits": "不能当已破万或未来趋势预测。"
+        },
+        {
+          "recordId": "6abf986a0000000015001a84:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "V",
+            "S"
+          ],
+          "excerpt": "老师高质火",
+          "reason": "称赞高质量并带助推/期待式短语。",
+          "confidence": "medium",
+          "limits": ""
+        },
+        {
+          "recordId": "6abf986a0000000015001a84:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "U"
+          ],
+          "excerpt": "我有预感。",
+          "reason": "预感内容未说，不能补“会火”或喜欢。",
+          "confidence": "low",
+          "limits": ""
+        },
+        {
+          "recordId": "6abf986a0000000015001a84:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "E",
+            "S"
+          ],
+          "excerpt": "以为是小众老师 结果是一分钟前",
+          "reason": "报告自己对作者规模/发布时间的初始理解并到场参与。",
+          "confidence": "medium",
+          "limits": "不是粉丝规模或真实发布时间证据，也不因“一分钟前”自动判初升。"
+        },
+        {
+          "recordId": "6abf986a0000000015001a84:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "H",
+            "U"
+          ],
+          "excerpt": "古人。",
+          "reason": "隐语/梗，含义未知。",
+          "confidence": "low",
+          "limits": ""
+        },
+        {
+          "recordId": "6abf986a0000000015001a84:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "S"
+          ],
+          "excerpt": "快占个屁股",
+          "reason": "明确占位参与。",
+          "confidence": "high",
+          "limits": ""
+        }
+      ],
+      "specialCase": null
+    },
+    {
+      "noteId": "6abd0b9f000000000b004072",
+      "slotId": "XHS-E21",
+      "pairRole": "D",
+      "scopeGroup": "diagnostic",
+      "diagnosticKind": "event_location_diagnostic",
+      "analysisCohort": "event_location_diagnostic",
+      "creatorOperationalQualification": "qualified",
+      "title": "一场地震让我意识到，不要再假装有无限时间",
+      "titleAsRecorded": "一场地震让我意识到，不要再假装有无限时间",
+      "titleDisplaySource": "deep_saved_title",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6abd0b9f000000000b004072?xsec_token=ABeN2GuOImiFq9d0aIbuDlfQ4MgSNBGJbJOszlJDVwdN4=&xsec_source=pc_user",
+      "publishedAtRaw": "编辑于 4天前 云南",
+      "observedAt": "2026-10-04T20:53:39.144Z",
+      "commentsRead": 1,
+      "localAuthorKeys": 1,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "2",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复；包含置顶时保留并披露",
+      "verifiedCommentLayer": "collector_reported_top_level_with_parentScope_flag",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 0,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 1,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 1,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6abd0b9f000000000b004072:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "E",
+            "I",
+            "R",
+            "V"
+          ],
+          "excerpt": "希望我自己也能尽快明白这个道理",
+          "reason": "叙述本人拖延经历；区分知道与明白的道理；表达改善生活的希望并赞许文字。",
+          "confidence": "high",
+          "limits": "不是“被某事件触发”的独立确认；评论未直接命名外部事件，不能推定全体读者共鸣。"
+        }
+      ],
+      "specialCase": {
+        "capturedParentRecords": 1,
+        "listedReplyCount": 1,
+        "replyBodiesRead": 0,
+        "reason": "event_location_diagnostic_despite_qualified_creator"
+      }
+    },
+    {
+      "noteId": "6abdb16d000000001c01d5b5",
+      "slotId": "XHS-E24",
+      "pairRole": "D",
+      "scopeGroup": "diagnostic",
+      "diagnosticKind": "eligibility_diagnostic",
+      "analysisCohort": "eligibility_diagnostic",
+      "creatorOperationalQualification": "uncertain",
+      "title": "带百位oc妈参加全球数字贸易博览会",
+      "titleAsRecorded": "带百位oc妈参加全球数字贸易博览会",
+      "titleDisplaySource": "deep_saved_title",
+      "sourceUrl": "https://www.xiaohongshu.com/explore/6abdb16d000000001c01d5b5?xsec_token=ABeN2GuOImiFq9d0aIbuDlfQL81LMoET5kMrxAb4-q_zo=&xsec_source=pc_user",
+      "publishedAtRaw": "编辑于 3天前 美国",
+      "observedAt": "2026-10-04T20:55:14.687Z",
+      "commentsRead": 10,
+      "localAuthorKeys": 10,
+      "globalUniqueUsers": null,
+      "displayedCommentCountRaw": "17",
+      "reportedSamplingScope": "默认顺序首10条可读非作者顶层评论，未展开回复；包含置顶时保留并披露",
+      "verifiedCommentLayer": "collector_reported_top_level_with_parentScope_flag",
+      "latestOrderAvailable": false,
+      "excludedAuthorComments": 1,
+      "codebookId": "xhs-comment-mechanism-codebook-v2",
+      "codeCounts": [
+        {
+          "code": "P",
+          "label": "实用询问/索取",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "I",
+          "label": "信息解释/建议",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "E",
+          "label": "自身/身边经历关联",
+          "count": 2,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "R",
+          "label": "关系向往/祝愿",
+          "count": 7,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "V",
+          "label": "明确评价/感叹",
+          "count": 3,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "D",
+          "label": "质疑/规范争论",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "H",
+          "label": "玩梗/比喻/调侃",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "O",
+          "label": "对象注意/识别",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "S",
+          "label": "占位/互动参与",
+          "count": 7,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "U",
+          "label": "语义/媒介难判",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "M",
+          "label": "记忆唤起/过去经验回想",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        },
+        {
+          "code": "F",
+          "label": "当下感受/身体反应自述",
+          "count": 0,
+          "assessmentStatus": "assessed",
+          "assessedCommentRecords": 10,
+          "notAssessedCommentRecords": 0,
+          "multiLabel": true,
+          "interpretation": "表达类型描述计数；非独立人数、非情绪强度"
+        }
+      ],
+      "commentEvidence": [
+        {
+          "recordId": "6abdb16d000000001c01d5b5:c01",
+          "localAuthorAlias": "R01",
+          "codes": [
+            "E",
+            "V"
+          ],
+          "excerpt": "我也在屏幕上诶！爱死这个软件了",
+          "reason": "自述在屏幕中看到自己，同时明确喜爱软件。",
+          "confidence": "high",
+          "limits": "自己可能指形象/作品，不认证真人露脸或实际参会。"
+        },
+        {
+          "recordId": "6abdb16d000000001c01d5b5:c02",
+          "localAuthorAlias": "R02",
+          "codes": [
+            "E",
+            "R",
+            "S"
+          ],
+          "excerpt": "我看到我自己了！国庆节快乐",
+          "reason": "自我识别，加节日祝福/互动。",
+          "confidence": "high",
+          "limits": "节日祝福不能自动编码为深层关系向往。"
+        },
+        {
+          "recordId": "6abdb16d000000001c01d5b5:c03",
+          "localAuthorAlias": "R03",
+          "codes": [
+            "R",
+            "S"
+          ],
+          "excerpt": "国庆快乐",
+          "reason": "节日祝愿兼仪式性互动。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6abdb16d000000001c01d5b5:c04",
+          "localAuthorAlias": "R04",
+          "codes": [
+            "R",
+            "S"
+          ],
+          "excerpt": "国庆快乐",
+          "reason": "节日祝愿兼互动；相同文本不去重为同一用户。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6abdb16d000000001c01d5b5:c05",
+          "localAuthorAlias": "R05",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "感觉超级伟大",
+          "reason": "明确评价；评价具体对象未在评论中说出。",
+          "confidence": "medium",
+          "limits": "“感觉”不等于F身体/当下反应自述。"
+        },
+        {
+          "recordId": "6abdb16d000000001c01d5b5:c06",
+          "localAuthorAlias": "R06",
+          "codes": [
+            "R",
+            "S"
+          ],
+          "excerpt": "国庆快乐",
+          "reason": "节日祝愿兼互动。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6abdb16d000000001c01d5b5:c07",
+          "localAuthorAlias": "R07",
+          "codes": [
+            "V"
+          ],
+          "excerpt": "好厉害！！！小森邻真的牛逼起来了",
+          "reason": "明确对命名对象的赞许。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6abdb16d000000001c01d5b5:c08",
+          "localAuthorAlias": "R08",
+          "codes": [
+            "R",
+            "S"
+          ],
+          "excerpt": "国庆快乐",
+          "reason": "节日祝愿兼互动。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6abdb16d000000001c01d5b5:c09",
+          "localAuthorAlias": "R09",
+          "codes": [
+            "R",
+            "S"
+          ],
+          "excerpt": "国庆快乐",
+          "reason": "节日祝愿兼互动。",
+          "confidence": "high",
+          "limits": ""
+        },
+        {
+          "recordId": "6abdb16d000000001c01d5b5:c10",
+          "localAuthorAlias": "R10",
+          "codes": [
+            "R",
+            "S"
+          ],
+          "excerpt": "国庆快乐",
+          "reason": "节日祝愿兼互动。",
+          "confidence": "high",
+          "limits": ""
+        }
+      ],
+      "specialCase": null
+    }
+  ],
+  "pairAssessments": [
+    {
+      "slotId": "XHS-12",
+      "posts": {
+        "T": "6aa133c2000000000d02558b",
+        "C": "6ac2290c000000000a023470"
+      },
+      "comparability": "not_matched_on_topic_format_length_or_age",
+      "observedContext": "T是约25.74秒过期化妆品规则口播，09-09；C是约166.95秒84元妆造体验，采集页显示昨天18:23。",
+      "supportedDescription": "T窗口10条中I5/P3/E3；C窗口10条中V4/S4，2条空文本及多条短评难判。差异为可见回应类型，非效果估计。",
+      "counterToSimpleEmotion": "T中口红色号询问可独立于过期议题；规则总结和材料安全主张不等于同一情绪。",
+      "limits": "新旧帖龄、议题、长度与形式不同；不能凭T/C赞差或评论类型推断触发了更强情绪。健康/保质期说法均未经核实。"
+    },
+    {
+      "slotId": "XHS-13",
+      "posts": {
+        "T": "6abdf074000000001802f792",
+        "C": "6aabd3890000000028003f12"
+      },
+      "comparability": "not_matched_on_format_age_or_event_time",
+      "observedContext": "T为约332.5秒妈妈教打包视频，显示3天前并提国庆；C为09-17图文回忆妈妈约10年前的户外瑜伽照片。",
+      "supportedDescription": "T窗口10条中H6/P2，还有个人购包经历和携带食物的反对意见；C实际只取得4条，含活力赞赏2、催更1、家庭经历1。",
+      "counterToSimpleEmotion": "母狼、小徒步佬等是关系识别/玩梗；文本没有明确“我也想要这样的妈妈”类本人向往，不应直接写成女性受众被照顾/安全感得到验证。",
+      "limits": "母女关系来自作者叙述；跨窗10与4条不等量，不能比较情绪强度；国庆只是背景，尚无具体新共同事件传播证据。"
+    },
+    {
+      "slotId": "XHS-20",
+      "posts": {
+        "T": "6aa4fdbb000000001203e39a",
+        "C": "6ab392fa0000000012036e2c"
+      },
+      "comparability": "partially_similar_relationship_video_but_age_and_content_differ",
+      "observedContext": "T显示09-12、虚构演绎和会员商业标签，约79秒；C显示09-23、做饭照顾及团购标签，约56秒。",
+      "supportedDescription": "T10条中E4/R2/D3；C10条中R2/D2/O5。两窗都存在关系向往/祝愿，且均有规范质疑；C更多身体/人物对象注意。",
+      "counterToSimpleEmotion": "关系向往不是T独有；肌肉、围裙、地点识别可构成其他参与路径。质疑/性别互换讨论不能当作一致赞同。",
+      "limits": "商业标签不证明付费投流；表演内容不证明真实伴侣关系；T/C相隔11日且缺曝光，不能把评论模式解释为高显示点赞的原因。"
+    },
+    {
+      "slotId": "XHS-08",
+      "scopeGroup": "operational_core",
+      "posts": {
+        "T": "6abf789a000000001b01ea9b",
+        "C": "6ac218ce000000001c02c7d7"
+      },
+      "comparability": "same_general_recipe_format_but_recipe_age_length_and_comment_volume_differ",
+      "supportedDescription": "T9条中P6，包含温度时长、回缩、模具、替代烤法和热量；C仅1条，亦为脱模实用询问。",
+      "limits": "9比1不能比较回应强度；没有证明健康焦虑或正向犒赏是共同驱动力。T一条斑斑召唤疑似离题、另一条空文本，不能替作者健康主张背书。"
+    },
+    {
+      "slotId": "XHS-24",
+      "scopeGroup": "operational_core",
+      "posts": {
+        "T": "6ac0ebc700000000150070a3",
+        "C": "6ac1ef51000000001402c1eb"
+      },
+      "comparability": "both_short_cos_videos_and_close_raw_dates_but_character_music_and_media_responses_differ",
+      "supportedDescription": "T10条M5/F2，有具体童年玩偶、电视形象及选择记忆；C10条M1，另有还原/可爱评价、接梗、创作或附视频。",
+      "limits": "M只描述该窗口明示的过去记忆，不能把走马东等隐语强计；T的音乐、角色、记忆与形式难拆分。C也有童年喜爱，因此不是怀旧有无的简单实验；未见同一当前新触发跨独立账号响应。"
+    },
+    {
+      "slotId": "XHS-07",
+      "scopeGroup": "operational_core",
+      "posts": {
+        "T": "6abf23ce0000000018039e71",
+        "C": "6abf1f6a0000000012039247"
+      },
+      "comparability": "both_exercise_content_but_different_body_target_duration_and_comment_availability",
+      "supportedDescription": "T仅1条“第一天”parent，另有1回复计数未读；C10条中8个OK/谐音口令加2条练习问题。",
+      "limits": "口令与打卡不证明练过或有效；不能认定脸/体型焦虑、满足感或减脂效果。总评论显示2不能当2个已读用户。"
+    },
+    {
+      "slotId": "XHS-23",
+      "scopeGroup": "eligibility_diagnostic",
+      "posts": {
+        "T": "6aba5aaa00000000140024e7",
+        "C": null
+      },
+      "comparability": "no_core_eligibility_and_no_control_pair",
+      "supportedDescription": "10条涉及人物/赛事识别、事实追问、广告识别、观看困难、笑和音乐引发小学回忆；不统一归为家庭温暖。",
+      "limits": "AI生成声明与京东商业标签、严子怡命名话题共现；未核叙事事实或事件时序，也不能把未明运营者归为女性个人提供者。此10条仅诊断层。"
+    },
+    {
+      "slotId": "XHS-E17",
+      "scopeGroup": "shared_form_paired_core",
+      "posts": {
+        "T": "6ac0708d000000000a027504",
+        "C": "6ac20eb6000000000a020b5c"
+      },
+      "comparability": "same_creator_related_character_hashtags_but_different_topic_length_and_exposure_age",
+      "supportedDescription": "T10条V2/S6；C10条V2/S7。大部分是称呼、到场、群聊邀请；C有1条当年着迷的明确回想。",
+      "limits": "两条均有审美肯定；当前窗口不能证明闪身步比非闪身步更取悦观众。正文个人话题/素材群不证明评论者都是互关，也不应忽略这一采样偏向可能。"
+    },
+    {
+      "slotId": "XHS-E19",
+      "scopeGroup": "shared_form_paired_core",
+      "posts": {
+        "T": "6abba223000000001c02d990",
+        "C": "6abf986a0000000015001a84"
+      },
+      "comparability": "same_named_character_transition_family_but_T5days_C2days_duration_6_27_vs9_23_seconds_and_different_choreography",
+      "supportedDescription": "T10条有具体赞许留头甩头转干脆、多个视频相同后段的询问、恐怖游戏/古人等调侃；C10条有角色还原赞许、询问晕不晕、古人隐语、占位及会火式期待。",
+      "limits": "具体动作细节响应存在，但与角色、梗、转场难拆；T较早且部分图片/大量回复未读，不能把T/C频次当因果效果或初升证据。"
+    },
+    {
+      "slotId": "XHS-E21",
+      "scopeGroup": "event_location_diagnostic",
+      "posts": {
+        "D": "6abd0b9f000000000b004072"
+      },
+      "creatorOperationalQualification": "qualified",
+      "supportedDescription": "仅1条已读父评论，把文字关联自己的拖延/有限时间并赞许写作。作者保存的开头自述地震后反思。",
+      "limits": "正文被截断；没有可定位的地震日期地点。不能确认某场当前地震，更不能说同一地震触发跨账号共同情绪。资格qualified不等于此诊断帖属于成对核心。"
+    },
+    {
+      "slotId": "XHS-E24",
+      "scopeGroup": "eligibility_diagnostic",
+      "posts": {
+        "D": "6abdb16d000000001c01d5b5"
+      },
+      "creatorOperationalQualification": "uncertain",
+      "supportedDescription": "10条中7条包含国庆祝福，2条自我形象识别，3条明确赞许。正文说明此前征集收尾及博览会呈现。",
+      "limits": "回应可能来自参与征集/产品社区，尚无陌生受众与跨账号跟进证据；国庆祝福不是共鸣强度。工具账号资格未定，不并入女性创作者核心。"
+    }
+  ],
+  "audit": {
+    "priorAudit": {
+      "sourceSha256": "b91810d7bdc8edd7d60f0359b823c6476c786f41e6ee011af5a798d391f3d4c4",
+      "posts": 13,
+      "records": 105,
+      "uniquePostIds": 13,
+      "uniqueDeepIds": 13,
+      "localAuthorKeys": 104,
+      "globalUniqueUsers": null,
+      "emptyTextRecords": 4,
+      "imageFlagRecords": 14,
+      "videoTextPlaceholders": 2,
+      "missingParentIdFields": 105,
+      "missingPerRecordAuthorFlags": 105,
+      "missingExcludedAuthorCountPosts": [
+        "deep-xhs-12-t",
+        "deep-xhs-12-c",
+        "deep-xhs-13-t",
+        "deep-xhs-13-c"
+      ],
+      "recordedExcludedAuthorCount": 2,
+      "aliasCountMismatches": [],
+      "sourceOrdinalDuplicatePosts": [],
+      "fieldMissing": {
+        "dateRaw": 0,
+        "hasImage": 0,
+        "likesRaw": 0,
+        "localAuthorAlias": 0,
+        "repliesRaw": 0,
+        "sourceOrdinal": 0,
+        "text": 0
+      },
+      "notes": [
+        "所有记录scope声称为非作者顶层评论，但缺少逐条parentId/isAuthor/原生commentId；可报告按采集者标注，不能独立验证每条层级。",
+        "旧4帖excludedAuthorComments缺失应为unknown，不与新7帖明确0混为0。两条情侣帖记各排除1条作者评论，原序号2起与其一致，尚不是独立作者身份审查。",
+        "07T保存1条parent，repliesRaw=1，页面commentsRaw=2；未保存回复文本，不进入已编码105分母。",
+        "重复文本OK/1由不同本地别名发出，不因文字相同删除记录，也不认定刷量。",
+        "同帖R04重复为已保存局部别名证据；跨帖别名R01不合并。",
+        "hasImage不能表示所有媒介；2条[视频]时长占位须保留为未读媒体，不能当纯文字评论。"
+      ]
+    },
+    "extensionAudit": {
+      "sourceSha256": "10aa3681a701d04cc7fc79addf7c5c4f8db38e3864bc41b4d67de3f6a1468e1b",
+      "frozenSha256": "6d042b1d1f044562018e7af89a513edd54dec5de178286461cddcc5060caeeaf",
+      "activePosts": 6,
+      "commentRecords": 51,
+      "localAuthorKeys": 50,
+      "globalUniqueUsers": null,
+      "expectedNoteIdMatches": [
+        {
+          "noteId": "6ac0708d000000000a027504",
+          "slotId": "XHS-E17",
+          "pairRole": "T",
+          "matched": true,
+          "urlContainsExpectedId": true
+        },
+        {
+          "noteId": "6ac20eb6000000000a020b5c",
+          "slotId": "XHS-E17",
+          "pairRole": "C",
+          "matched": true,
+          "urlContainsExpectedId": true
+        },
+        {
+          "noteId": "6abba223000000001c02d990",
+          "slotId": "XHS-E19",
+          "pairRole": "T",
+          "matched": true,
+          "urlContainsExpectedId": true
+        },
+        {
+          "noteId": "6abf986a0000000015001a84",
+          "slotId": "XHS-E19",
+          "pairRole": "C",
+          "matched": true,
+          "urlContainsExpectedId": true
+        },
+        {
+          "noteId": "6abd0b9f000000000b004072",
+          "slotId": "XHS-E21",
+          "pairRole": "D",
+          "matched": true,
+          "urlContainsExpectedId": true
+        },
+        {
+          "noteId": "6abdb16d000000001c01d5b5",
+          "slotId": "XHS-E24",
+          "pairRole": "D",
+          "matched": true,
+          "urlContainsExpectedId": true
+        }
+      ],
+      "aliasCountMismatches": [],
+      "duplicateSourceOrdinalPosts": [],
+      "emptyTextRecords": 3,
+      "imageFlagRecords": 5,
+      "parentScopeTrue": 51,
+      "authorExcludedTrue": 51,
+      "missingNativeCommentIds": 51,
+      "missingParentIds": 51,
+      "excludedAuthorComments": [
+        {
+          "noteId": "6ac0708d000000000a027504",
+          "count": 0,
+          "sourceOrdinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "noteId": "6ac20eb6000000000a020b5c",
+          "count": 0,
+          "sourceOrdinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "noteId": "6abba223000000001c02d990",
+          "count": 0,
+          "sourceOrdinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "noteId": "6abf986a0000000015001a84",
+          "count": 0,
+          "sourceOrdinals": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "noteId": "6abd0b9f000000000b004072",
+          "count": 0,
+          "sourceOrdinals": [
+            1
+          ]
+        },
+        {
+          "noteId": "6abdb16d000000001c01d5b5",
+          "count": 1,
+          "sourceOrdinals": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "fieldMeaning": "authorExcluded=true is interpreted together with collector scope as author-filter applied, not evidence that this retained row IS the author. No independent native-ID verification.",
+      "limits": [
+        "scope与两个布尔标志比前批更明确，但仍无原生commentId/parentId/isAuthor，因此不能独立核验每条作者/层级。",
+        "E17T本帖R01两条之一为空；只在同帖合并局部键，不跨帖合并。",
+        "E24序号3缺席与排除1作者评相符；保留实际sourceOrdinal，不用数组位置冒充。",
+        "E19两帖deep title空字符串，展示用冻结卡题fallback并标来源，不修改原始记录。",
+        "统一scope写首10是上限；E21实际只有1条父评及未读1回复，不能补满10。",
+        "metadata中的media未被本审计者播放；未读取contentObservation，不能据通用scope认定每帖为已完整观看视频。"
+      ]
+    },
+    "allRecords": 156,
+    "allPosts": 19,
+    "allLocalAuthorKeys": 154,
+    "old105CodingUnchanged": true
+  },
+  "conclusions": [
+    {
+      "id": "practical_questions",
+      "text": "食谱与化妆品窗口出现具体操作、材料和使用规则询问；支持解决问题的表达存在，未证明焦虑或某热点驱动。",
+      "supportPosts": [
+        "6aa133c2000000000d02558b",
+        "6abf789a000000001b01ea9b",
+        "6ac218ce000000001c02c7d7"
+      ],
+      "level": "descriptive_across_different_topics_not_same_current_event"
+    },
+    {
+      "id": "memory_cue",
+      "text": "福娃cos窗口有明确童年物品/电视/选择记忆和泪目自述；安吉拉对照亦有童年喜爱。可提出熟悉角色触发记忆的假说，尚不能确定音乐贡献或跨账号初升。",
+      "supportPosts": [
+        "6ac0ebc700000000150070a3",
+        "6ac1ef51000000001402c1eb"
+      ],
+      "level": "single_creator_paired_window_hypothesis"
+    },
+    {
+      "id": "multiple_paths",
+      "text": "关系内容同时出现经历关联、祝愿、身体注意和性别规范争论；徒步窗口同时有亲子玩梗、装备问题和反对意见，不能只归成一种正向价值。",
+      "supportPosts": [
+        "6aa4fdbb000000001203e39a",
+        "6ab392fa0000000012036e2c",
+        "6abdf074000000001802f792"
+      ],
+      "level": "multiple_response_types_observed"
+    },
+    {
+      "id": "diagnostic_boundary",
+      "text": "命名赛事/运动员、AI叙事和商业标签在资格诊断帖共现，评论还识别推销及音乐回忆；不能作为女性个人创作者已跟进热点的合格证据。",
+      "supportPosts": [
+        "6aba5aaa00000000140024e7"
+      ],
+      "level": "diagnostic_only"
+    },
+    {
+      "id": "specific_movement_response",
+      "text": "E19窗口有对留头甩头转干脆的具体赞许，也有同后段复用询问和恐怖游戏/古人梗；E17主要是到场/称呼。共同动作词存在，响应路径不相同，不能由此确定初升。",
+      "supportPosts": [
+        "6ac0708d000000000a027504",
+        "6ac20eb6000000000a020b5c",
+        "6abba223000000001c02d990",
+        "6abf986a0000000015001a84"
+      ],
+      "level": "limited_paired_windows_not_causal_or_growth_evidence"
+    },
+    {
+      "id": "event_location_still_unknown",
+      "text": "E21作者自述地震后的有限时间反思，1条评论关联自身拖延；保存正文未命名地震时间地点，尚不能形成同一事件跨账号证据。",
+      "supportPosts": [
+        "6abd0b9f000000000b004072"
+      ],
+      "level": "qualified_creator_event_diagnostic_only"
+    },
+    {
+      "id": "community_display_and_greetings",
+      "text": "E24博览会帖的窗口主要是国庆祝福、自我形象识别与软件赞许；工具账号性质和参与征集背景限制了对女性个人创作者市场机会的外推。",
+      "supportPosts": [
+        "6abdb16d000000001c01d5b5"
+      ],
+      "level": "eligibility_diagnostic_only"
+    }
+  ],
+  "previousSummary": {
+    "file": "comment-coding-summary-v2.json",
+    "sha256": "41e9816388627330198b9d1f798add1d6b2886e50198c58294a7157b9a001090"
+  },
+  "codebookErrata": [
+    {
+      "path": "codebook-v2.json countingRules.denominator",
+      "issue": "遗留v1的54/6字样，不代表v2固定分母；不更改旧码本。",
+      "appliedDenominator": "本批实际6帖51评论记录；v2全部12标签施测51条。"
+    }
+  ]
+}

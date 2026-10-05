@@ -1,0 +1,1385 @@
+{
+  "schemaVersion": 1,
+  "codingId": "comment-coding-b-20261005-batch02",
+  "batchId": "comment-batch02",
+  "stage": "blind_coding_locked_before_context_review",
+  "createdAt": "2026-10-04T20:04:57.886Z",
+  "codebookId": "xhs-comment-mechanism-codebook-v2",
+  "blindInput": {
+    "file": "blind-comments-v2.json",
+    "sha256": "0b03dcc5684aa38c119f361ac51eed78a2d27d1cb09173507ee3907bee0c2f5f",
+    "sourceSha256": "b91810d7bdc8edd7d60f0359b823c6476c786f41e6ee011af5a798d391f3d4c4"
+  },
+  "methodLimitations": [
+    "仅文本、帖内别名、帖子ID；不读标题/指标/root interpretation。",
+    "与批1同一模型审计，非独立人工双盲；先前知道固定面板设计。",
+    "局部别名跨帖不可去重，线程层级待语境审计。"
+  ],
+  "coverage": {
+    "comments": 51,
+    "posts": 7,
+    "localAuthorKeys": 51,
+    "globalUniqueUsers": null
+  },
+  "codeFrequencies": {
+    "P": 11,
+    "I": 2,
+    "E": 9,
+    "R": 0,
+    "V": 3,
+    "D": 0,
+    "H": 7,
+    "O": 8,
+    "S": 14,
+    "U": 23,
+    "M": 7,
+    "F": 4
+  },
+  "perPost": [
+    {
+      "noteId": "6abf789a000000001b01ea9b",
+      "comments": 9,
+      "localAuthorKeys": 9,
+      "frequencies": {
+        "P": 6,
+        "I": 0,
+        "E": 1,
+        "R": 0,
+        "V": 0,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 2,
+        "U": 2,
+        "M": 0,
+        "F": 0
+      }
+    },
+    {
+      "noteId": "6ac218ce000000001c02c7d7",
+      "comments": 1,
+      "localAuthorKeys": 1,
+      "frequencies": {
+        "P": 1,
+        "I": 0,
+        "E": 0,
+        "R": 0,
+        "V": 0,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 0,
+        "U": 0,
+        "M": 0,
+        "F": 0
+      }
+    },
+    {
+      "noteId": "6ac0ebc700000000150070a3",
+      "comments": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 0,
+        "I": 1,
+        "E": 4,
+        "R": 0,
+        "V": 1,
+        "D": 0,
+        "H": 2,
+        "O": 2,
+        "S": 0,
+        "U": 2,
+        "M": 5,
+        "F": 2
+      }
+    },
+    {
+      "noteId": "6ac1ef51000000001402c1eb",
+      "comments": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 1,
+        "I": 0,
+        "E": 2,
+        "R": 0,
+        "V": 2,
+        "D": 0,
+        "H": 2,
+        "O": 1,
+        "S": 2,
+        "U": 6,
+        "M": 1,
+        "F": 0
+      }
+    },
+    {
+      "noteId": "6abf23ce0000000018039e71",
+      "comments": 1,
+      "localAuthorKeys": 1,
+      "frequencies": {
+        "P": 0,
+        "I": 0,
+        "E": 0,
+        "R": 0,
+        "V": 0,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 1,
+        "U": 1,
+        "M": 0,
+        "F": 0
+      }
+    },
+    {
+      "noteId": "6abf1f6a0000000012039247",
+      "comments": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 2,
+        "I": 0,
+        "E": 0,
+        "R": 0,
+        "V": 0,
+        "D": 0,
+        "H": 0,
+        "O": 0,
+        "S": 8,
+        "U": 9,
+        "M": 0,
+        "F": 0
+      }
+    },
+    {
+      "noteId": "6aba5aaa00000000140024e7",
+      "comments": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 1,
+        "I": 1,
+        "E": 2,
+        "R": 0,
+        "V": 0,
+        "D": 0,
+        "H": 3,
+        "O": 5,
+        "S": 1,
+        "U": 3,
+        "M": 1,
+        "F": 2
+      }
+    }
+  ],
+  "records": [
+    {
+      "blindId": "6abf789a000000001b01ea9b:c01",
+      "noteId": "6abf789a000000001b01ea9b",
+      "localAuthorAlias": "R01",
+      "text": "为啥要盖保鲜膜",
+      "blindCoding": {
+        "codes": [
+          "P"
+        ],
+        "evidence": "为啥要盖保鲜膜",
+        "rationale": "询问覆盖保鲜膜的操作理由。",
+        "confidence": "high",
+        "limits": "不推断担忧、安全焦虑或观看动机。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf789a000000001b01ea9b:c02",
+      "noteId": "6abf789a000000001b01ea9b",
+      "localAuthorAlias": "R02",
+      "text": "请问用烤箱的话多少度多久呀",
+      "blindCoding": {
+        "codes": [
+          "P"
+        ],
+        "evidence": "烤箱的话多少度多久",
+        "rationale": "询问烤箱温度和时长。",
+        "confidence": "high",
+        "limits": "是否亲自尝试未知。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf789a000000001b01ea9b:c03",
+      "noteId": "6abf789a000000001b01ea9b",
+      "localAuthorAlias": "R03",
+      "text": "我做的为啥缩回去了",
+      "blindCoding": {
+        "codes": [
+          "P",
+          "E"
+        ],
+        "evidence": "我做的为啥缩回去了",
+        "rationale": "自述制作遇到回缩并求解。",
+        "confidence": "high",
+        "limits": "是个人尝试反馈，不代表所有人的配方效果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf789a000000001b01ea9b:c04",
+      "noteId": "6abf789a000000001b01ea9b",
+      "localAuthorAlias": "R04",
+      "text": "",
+      "blindCoding": {
+        "codes": [
+          "U"
+        ],
+        "evidence": "",
+        "rationale": "空文本无法文字判读。",
+        "confidence": "high",
+        "limits": "需检查表情/附图是否漏采。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf789a000000001b01ea9b:c05",
+      "noteId": "6abf789a000000001b01ea9b",
+      "localAuthorAlias": "R05",
+      "text": "请问那个蛋糕模具是多少寸的？",
+      "blindCoding": {
+        "codes": [
+          "P"
+        ],
+        "evidence": "模具是多少寸",
+        "rationale": "询问模具尺寸。",
+        "confidence": "high",
+        "limits": "不推断消费或购买意愿。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf789a000000001b01ea9b:c06",
+      "noteId": "6abf789a000000001b01ea9b",
+      "localAuthorAlias": "R06",
+      "text": "居然是蒸的烤的可以吗",
+      "blindCoding": {
+        "codes": [
+          "P"
+        ],
+        "evidence": "蒸的烤的可以吗",
+        "rationale": "注意制作方式并询问替代方法。",
+        "confidence": "high",
+        "limits": "“居然”可有惊讶，但不足以证明情绪核心。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf789a000000001b01ea9b:c07",
+      "noteId": "6abf789a000000001b01ea9b",
+      "localAuthorAlias": "R07",
+      "text": "@点点 这么一份热量多少呀",
+      "blindCoding": {
+        "codes": [
+          "P"
+        ],
+        "evidence": "这么一份热量多少",
+        "rationale": "向被@对象询问热量。",
+        "confidence": "high",
+        "limits": "不能推断减肥、体型焦虑、疾病或身份。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf789a000000001b01ea9b:c08",
+      "noteId": "6abf789a000000001b01ea9b",
+      "localAuthorAlias": "R08",
+      "text": "@反过来是全宇宙.",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "@反过来是全宇宙.",
+        "rationale": "单纯召唤另一账号参与/查看。",
+        "confidence": "high",
+        "limits": "@对象名不用于推断关系或身份。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf789a000000001b01ea9b:c09",
+      "noteId": "6abf789a000000001b01ea9b",
+      "localAuthorAlias": "R09",
+      "text": "谁还为斑斑而焦虑，告诉我，回个表情，我要做一个对社会有贡献的人",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "回个表情",
+        "rationale": "以号召回应组织互动，斑斑具体含义及与帖子关系未明。",
+        "confidence": "medium",
+        "limits": "可能导流或无关文本，但初码不先定为广告/机器人。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac218ce000000001c02c7d7:c01",
+      "noteId": "6ac218ce000000001c02c7d7",
+      "localAuthorAlias": "R01",
+      "text": "为什么你的脱模很整齐",
+      "blindCoding": {
+        "codes": [
+          "P"
+        ],
+        "evidence": "脱模很整齐",
+        "rationale": "询问脱模操作/结果差异。",
+        "confidence": "high",
+        "limits": "没有明示自己的结果或情绪。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac0ebc700000000150070a3:c01",
+      "noteId": "6ac0ebc700000000150070a3",
+      "localAuthorAlias": "R01",
+      "text": "走马东了…",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "U"
+        ],
+        "evidence": "走马东了",
+        "rationale": "疑似走马灯式谐音/梗。",
+        "confidence": "low",
+        "limits": "不自动当成童年回忆；文字可能是错字或特定梗。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac0ebc700000000150070a3:c02",
+      "noteId": "6ac0ebc700000000150070a3",
+      "localAuthorAlias": "R02",
+      "text": "我突然明白反派听见儿时的歌曲为什么愣一下了",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "I"
+        ],
+        "evidence": "反派听见儿时的歌曲为什么愣一下",
+        "rationale": "用虚构反派的反应作理解/类比。",
+        "confidence": "medium",
+        "limits": "并未直接叙述自己儿时经历；不能据此确定当下BGM。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac0ebc700000000150070a3:c03",
+      "noteId": "6ac0ebc700000000150070a3",
+      "localAuthorAlias": "R03",
+      "text": "这个吉祥物设计的完全legend",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "设计的完全legend",
+        "rationale": "明确赞赏吉祥物设计。",
+        "confidence": "high",
+        "limits": "赞的是设计，不必归于童年怀旧。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac0ebc700000000150070a3:c04",
+      "noteId": "6ac0ebc700000000150070a3",
+      "localAuthorAlias": "R04",
+      "text": "好有小时候看的CCTV6的造型味道…正好有一张昨晚拍的妮妮",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "M",
+          "O"
+        ],
+        "evidence": "小时候看的CCTV6的造型味道",
+        "rationale": "关联个人童年电视造型记忆，并提及昨晚拍摄妮妮。",
+        "confidence": "high",
+        "limits": "不是CCTV6播出事实或该角色来源已核。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac0ebc700000000150070a3:c05",
+      "noteId": "6ac0ebc700000000150070a3",
+      "localAuthorAlias": "R05",
+      "text": "我是当年出生的孩子呀...小时候没有手机父母外出务工后陪伴我的只有玩偶和爷爷。因为不知道妮妮的名字加上妮妮是绿色的头上是燕子的造型一直以为妮妮是掌管春日的燕灵神，玩偶身体上还有我出生年份误以为是家里请来保佑陪伴我的分身燕灵经常在下午放学后在阳台等燕子窝里的小燕子回家时絮絮叨叨的讲述小愿望小烦恼小趣事什么的...大晚上刷到我泪目哩...回不到的是童年找不到的是小燕子..",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "M",
+          "F"
+        ],
+        "evidence": "大晚上刷到我泪目哩",
+        "rationale": "详细叙述童年玩偶与祖辈陪伴，并明确当下泪目、回不去童年。",
+        "confidence": "high",
+        "limits": "这是本人回忆与反应自述，不推广为所有留守/童年群体。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac0ebc700000000150070a3:c06",
+      "noteId": "6ac0ebc700000000150070a3",
+      "localAuthorAlias": "R06",
+      "text": "欢欢",
+      "blindCoding": {
+        "codes": [
+          "O"
+        ],
+        "evidence": "欢欢",
+        "rationale": "点名角色/对象。",
+        "confidence": "high",
+        "limits": "无明确喜欢或怀旧表达。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac0ebc700000000150070a3:c07",
+      "noteId": "6ac0ebc700000000150070a3",
+      "localAuthorAlias": "R07",
+      "text": "我有点流泪了",
+      "blindCoding": {
+        "codes": [
+          "F"
+        ],
+        "evidence": "我有点流泪了",
+        "rationale": "直接自述流泪。",
+        "confidence": "high",
+        "limits": "触发原因和情绪正负未明。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac0ebc700000000150070a3:c08",
+      "noteId": "6ac0ebc700000000150070a3",
+      "localAuthorAlias": "R08",
+      "text": "小时候舍不得玩，搬家了摆出来了",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "M"
+        ],
+        "evidence": "小时候舍不得玩，搬家了摆出来了",
+        "rationale": "回忆童年物品珍惜及后来摆放经历。",
+        "confidence": "high",
+        "limits": "对象需上下文确认。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac0ebc700000000150070a3:c09",
+      "noteId": "6ac0ebc700000000150070a3",
+      "localAuthorAlias": "R09",
+      "text": "wc突然想起来了",
+      "blindCoding": {
+        "codes": [
+          "M",
+          "U"
+        ],
+        "evidence": "突然想起来了",
+        "rationale": "明确发生记忆回想。",
+        "confidence": "medium",
+        "limits": "想起的具体对象/年代未明。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac0ebc700000000150070a3:c10",
+      "noteId": "6ac0ebc700000000150070a3",
+      "localAuthorAlias": "R10",
+      "text": "当时很纠结到底该选哪只福娃",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "M"
+        ],
+        "evidence": "当时很纠结到底该选哪只福娃",
+        "rationale": "叙述过去挑选福娃的经历。",
+        "confidence": "high",
+        "limits": "不因此推断现在的购买意愿或满意度。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac1ef51000000001402c1eb:c01",
+      "noteId": "6ac1ef51000000001402c1eb",
+      "localAuthorAlias": "R01",
+      "text": "老师，这是我画的你",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "U"
+        ],
+        "evidence": "这是我画的你",
+        "rationale": "自述绘画参与并指向作品。",
+        "confidence": "medium",
+        "limits": "未看画作，不能判定还原、好坏或是否调侃。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac1ef51000000001402c1eb:c02",
+      "noteId": "6ac1ef51000000001402c1eb",
+      "localAuthorAlias": "R02",
+      "text": "[视频] 20s",
+      "blindCoding": {
+        "codes": [
+          "U"
+        ],
+        "evidence": "[视频] 20s",
+        "rationale": "只有附视频标记和时长，无法从文字编码。",
+        "confidence": "high",
+        "limits": "不能把媒体时长当正文内容或情绪。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac1ef51000000001402c1eb:c03",
+      "noteId": "6ac1ef51000000001402c1eb",
+      "localAuthorAlias": "R03",
+      "text": "小时候最喜欢的角色",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "M",
+          "V"
+        ],
+        "evidence": "小时候最喜欢的角色",
+        "rationale": "明确过去喜爱某角色的记忆与评价。",
+        "confidence": "high",
+        "limits": "具体角色需上下文，不等于当前事件响应。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac1ef51000000001402c1eb:c04",
+      "noteId": "6ac1ef51000000001402c1eb",
+      "localAuthorAlias": "R04",
+      "text": " [视频] 14s",
+      "blindCoding": {
+        "codes": [
+          "U"
+        ],
+        "evidence": "[视频] 14s",
+        "rationale": "只有附视频标记和时长。",
+        "confidence": "high",
+        "limits": "未看视频不能判内容。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac1ef51000000001402c1eb:c05",
+      "noteId": "6ac1ef51000000001402c1eb",
+      "localAuthorAlias": "R05",
+      "text": "",
+      "blindCoding": {
+        "codes": [
+          "U"
+        ],
+        "evidence": "",
+        "rationale": "空文本无法判读。",
+        "confidence": "high",
+        "limits": "保留缺失，不作无响应。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac1ef51000000001402c1eb:c06",
+      "noteId": "6ac1ef51000000001402c1eb",
+      "localAuthorAlias": "R06",
+      "text": "有点儿像9月建议那个9月吧。",
+      "blindCoding": {
+        "codes": [
+          "O",
+          "P",
+          "U"
+        ],
+        "evidence": "有点儿像9月建议那个9月吧",
+        "rationale": "疑似相似性识别及角色建议。",
+        "confidence": "low",
+        "limits": "“9月”指代与句法不明，不能擅自补成特定角色。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac1ef51000000001402c1eb:c07",
+      "noteId": "6ac1ef51000000001402c1eb",
+      "localAuthorAlias": "R07",
+      "text": "同人图和原作be like",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "U"
+        ],
+        "evidence": "同人图和原作be like",
+        "rationale": "用同人/原作对照梗回应。",
+        "confidence": "medium",
+        "limits": "未看关联图片，不能判对照方向是赞赏还是讽刺。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac1ef51000000001402c1eb:c08",
+      "noteId": "6ac1ef51000000001402c1eb",
+      "localAuthorAlias": "R08",
+      "text": "巴黎豆 哟～🤔豆～巴黎豆～😜豆～巴黎豆哟～🤫豆～巴黎豆～🧐豆～巴黎豆哟～😋豆～巴黎豆～😨豆～巴黎豆哟～😡豆～巴黎豆～🥰豆～巴黎豆哟～😂豆～巴黎豆～😛豆～巴黎豆哟～🤔豆～巴黎豆～😜豆～巴黎豆哟～🤫豆～巴黎豆～🧐豆～巴黎豆哟～😋豆～巴黎豆～😨豆～巴黎豆哟～😡豆～巴黎豆～🥰豆～巴黎豆哟～😂豆～巴黎豆～😛豆～巴黎豆哟～🤔豆～巴黎豆～😜豆～巴黎豆哟～🤫豆～巴黎豆～🧐豆～巴黎豆哟～😋豆～巴黎豆～😨豆～巴黎豆哟～😡豆～巴黎豆～🥰豆～巴黎豆哟～😂豆～巴黎豆～😛豆～巴黎豆哟～🤔豆～巴黎豆～😜豆～巴黎豆哟～🤫豆～巴黎豆～🧐豆～巴黎豆哟～😋豆～巴黎豆～😨豆～巴黎豆哟～😡豆～巴黎豆～🥰豆～巴黎豆哟～😂豆～巴黎豆～😛",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "S"
+        ],
+        "evidence": "巴黎豆 哟",
+        "rationale": "重复拟声/歌词式文本配表情，属于接梗参与。",
+        "confidence": "medium",
+        "limits": "不认定具体音频或复制来源；重复文本不能证明机器人。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac1ef51000000001402c1eb:c09",
+      "noteId": "6ac1ef51000000001402c1eb",
+      "localAuthorAlias": "R09",
+      "text": "你这个好还原，好萌啊，我去",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "好还原，好萌",
+        "rationale": "明确赞赏还原度和可爱。",
+        "confidence": "high",
+        "limits": "作品对象需上下文确认。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6ac1ef51000000001402c1eb:c10",
+      "noteId": "6ac1ef51000000001402c1eb",
+      "localAuthorAlias": "R10",
+      "text": "感觉会火先留个屁股",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "先留个屁股",
+        "rationale": "明确占位并预测会火。",
+        "confidence": "high",
+        "limits": "用户预测不是实际趋势证据。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf23ce0000000018039e71:c01",
+      "noteId": "6abf23ce0000000018039e71",
+      "localAuthorAlias": "R01",
+      "text": "第一天",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "第一天",
+        "rationale": "可能是开始/打卡参与。",
+        "confidence": "medium",
+        "limits": "只有两字，不能确认已执行动作或有效果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf1f6a0000000012039247:c01",
+      "noteId": "6abf1f6a0000000012039247",
+      "localAuthorAlias": "R01",
+      "text": "ok，躺着练的能行吗",
+      "blindCoding": {
+        "codes": [
+          "P"
+        ],
+        "evidence": "躺着练的能行吗",
+        "rationale": "询问替代练习姿态是否可行。",
+        "confidence": "high",
+        "limits": "不验证任何训练功效。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf1f6a0000000012039247:c02",
+      "noteId": "6abf1f6a0000000012039247",
+      "localAuthorAlias": "R02",
+      "text": "OK",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "OK",
+        "rationale": "简短确认或口令式互动。",
+        "confidence": "medium",
+        "limits": "不能确认已练习、收到教程或效果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf1f6a0000000012039247:c03",
+      "noteId": "6abf1f6a0000000012039247",
+      "localAuthorAlias": "R03",
+      "text": "OK",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "OK",
+        "rationale": "简短确认或口令式互动。",
+        "confidence": "medium",
+        "limits": "不能确认已练习、收到教程或效果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf1f6a0000000012039247:c04",
+      "noteId": "6abf1f6a0000000012039247",
+      "localAuthorAlias": "R04",
+      "text": "ok",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "ok",
+        "rationale": "简短确认或口令式互动。",
+        "confidence": "medium",
+        "limits": "不能确认已练习、收到教程或效果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf1f6a0000000012039247:c05",
+      "noteId": "6abf1f6a0000000012039247",
+      "localAuthorAlias": "R05",
+      "text": "ok",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "ok",
+        "rationale": "简短确认或口令式互动。",
+        "confidence": "medium",
+        "limits": "不能确认已练习、收到教程或效果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf1f6a0000000012039247:c06",
+      "noteId": "6abf1f6a0000000012039247",
+      "localAuthorAlias": "R06",
+      "text": "OK",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "OK",
+        "rationale": "简短确认或口令式互动。",
+        "confidence": "medium",
+        "limits": "不能确认已练习、收到教程或效果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf1f6a0000000012039247:c07",
+      "noteId": "6abf1f6a0000000012039247",
+      "localAuthorAlias": "R07",
+      "text": "Ok",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "Ok",
+        "rationale": "简短确认或口令式互动。",
+        "confidence": "medium",
+        "limits": "不能确认已练习、收到教程或效果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf1f6a0000000012039247:c08",
+      "noteId": "6abf1f6a0000000012039247",
+      "localAuthorAlias": "R08",
+      "text": "OK",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "OK",
+        "rationale": "简短确认或口令式互动。",
+        "confidence": "medium",
+        "limits": "不能确认已练习、收到教程或效果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf1f6a0000000012039247:c09",
+      "noteId": "6abf1f6a0000000012039247",
+      "localAuthorAlias": "R09",
+      "text": "欧kei",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "欧kei",
+        "rationale": "OK的谐音式简短回应。",
+        "confidence": "medium",
+        "limits": "不能确认已练习、收到教程或效果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6abf1f6a0000000012039247:c10",
+      "noteId": "6abf1f6a0000000012039247",
+      "localAuthorAlias": "R10",
+      "text": "是不是没做够时间",
+      "blindCoding": {
+        "codes": [
+          "P",
+          "U"
+        ],
+        "evidence": "是不是没做够时间",
+        "rationale": "询问时间不足的可能性。",
+        "confidence": "medium",
+        "limits": "谁做、何结果未明，不能擅自编码为自己失败经历。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6aba5aaa00000000140024e7:c01",
+      "noteId": "6aba5aaa00000000140024e7",
+      "localAuthorAlias": "R01",
+      "text": "好想让某个妈妈看看",
+      "blindCoding": {
+        "codes": [
+          "S",
+          "U"
+        ],
+        "evidence": "想让某个妈妈看看",
+        "rationale": "表达希望转给某人看的互动意愿。",
+        "confidence": "medium",
+        "limits": "某妈妈及理由未知，不直接推断亲子情绪或性别争议。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6aba5aaa00000000140024e7:c02",
+      "noteId": "6aba5aaa00000000140024e7",
+      "localAuthorAlias": "R02",
+      "text": "我记得子怡他爸妈不是在现场吗",
+      "blindCoding": {
+        "codes": [
+          "P",
+          "O",
+          "I"
+        ],
+        "evidence": "爸妈不是在现场吗",
+        "rationale": "识别被提及人物，并就父母是否到场发问/纠偏。",
+        "confidence": "medium",
+        "limits": "真实到场情况未核；可能是事实争议，但不确定是否反对。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6aba5aaa00000000140024e7:c03",
+      "noteId": "6aba5aaa00000000140024e7",
+      "localAuthorAlias": "R03",
+      "text": "严子怡也是宁波的啊",
+      "blindCoding": {
+        "codes": [
+          "O"
+        ],
+        "evidence": "严子怡也是宁波的",
+        "rationale": "注意人物地域关联。",
+        "confidence": "high",
+        "limits": "身份及籍贯不作核实结论。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6aba5aaa00000000140024e7:c04",
+      "noteId": "6aba5aaa00000000140024e7",
+      "localAuthorAlias": "R04",
+      "text": "不是我笑出猪叫声了",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "F"
+        ],
+        "evidence": "笑出猪叫声",
+        "rationale": "夸张自述笑的反应。",
+        "confidence": "high",
+        "limits": "笑点/态度未明，不等于支持故事。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6aba5aaa00000000140024e7:c05",
+      "noteId": "6aba5aaa00000000140024e7",
+      "localAuthorAlias": "R05",
+      "text": "我去我好无力呀，我现在在阳光下看不见",
+      "blindCoding": {
+        "codes": [
+          "F",
+          "U"
+        ],
+        "evidence": "阳光下看不见",
+        "rationale": "自述当前可见性困难并称无力。",
+        "confidence": "medium",
+        "limits": "可能是阅读屏幕困难；不解释成生活无力/情绪耗竭。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6aba5aaa00000000140024e7:c06",
+      "noteId": "6aba5aaa00000000140024e7",
+      "localAuthorAlias": "R06",
+      "text": "醢",
+      "blindCoding": {
+        "codes": [
+          "U"
+        ],
+        "evidence": "醢",
+        "rationale": "单字语义/语用无法定位。",
+        "confidence": "high",
+        "limits": "可能误输入或有图/梗，不能强归情绪。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6aba5aaa00000000140024e7:c07",
+      "noteId": "6aba5aaa00000000140024e7",
+      "localAuthorAlias": "R07",
+      "text": "闫子怡，我在那个比赛直播上看过",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "O"
+        ],
+        "evidence": "比赛直播上看过",
+        "rationale": "以自己观看比赛直播的经历识别人。",
+        "confidence": "high",
+        "limits": "不能确认姓名拼写、比赛及日期。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6aba5aaa00000000140024e7:c08",
+      "noteId": "6aba5aaa00000000140024e7",
+      "localAuthorAlias": "R08",
+      "text": "天空一声巨响。广告闪亮登场。",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "O"
+        ],
+        "evidence": "广告闪亮登场",
+        "rationale": "用押韵/套话调侃识别到广告。",
+        "confidence": "high",
+        "limits": "没有明确反感程度，不直接加负面情绪。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6aba5aaa00000000140024e7:c09",
+      "noteId": "6aba5aaa00000000140024e7",
+      "localAuthorAlias": "R09",
+      "text": "哎呀，不行了，我听到这个歌，我就想起了小学的跑操然后就让我们一直跑，后面我们5年级都没人管了",
+      "blindCoding": {
+        "codes": [
+          "E",
+          "M"
+        ],
+        "evidence": "听到这个歌，我就想起了小学的跑操",
+        "rationale": "明确把听歌与自己小学跑操经历相连。",
+        "confidence": "high",
+        "limits": "支持这一评论者的音乐触发回忆，不证明多数观众或外部趋势。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    },
+    {
+      "blindId": "6aba5aaa00000000140024e7:c10",
+      "noteId": "6aba5aaa00000000140024e7",
+      "localAuthorAlias": "R10",
+      "text": "原本以为是痛苦的一生。结果是推销。",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "O"
+        ],
+        "evidence": "原本以为是痛苦的一生。结果是推销",
+        "rationale": "以预期反差识别推销内容。",
+        "confidence": "medium",
+        "limits": "可有失望/讽刺，但字面没有明确抵制或负面强度。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown",
+        "commentLayer": "not_yet_audited"
+      },
+      "contextReview": {
+        "status": "not_yet_read",
+        "codesAfterContext": null,
+        "changes": []
+      }
+    }
+  ]
+}

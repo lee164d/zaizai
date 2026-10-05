@@ -1,0 +1,43 @@
+新增6帖51评论编码及归属审计 v3
+
+程序与文件
+先从deep-extension-observations.json输出blind-comments-v3.json，只读帖子ID、帖内匿名别名、文本；不含标题、指标、正文、contentObservation、interpretation。逐条初码落comment-coding-c-blind.json后，才读取保存的title/description/scope/媒体元数据复核。未读root interpretation或contentObservation，未直接播放媒体。该模型先前制作过标题矩阵且已由根告知样本角色，因此不能宣称人员独立或真正双盲；所有初码逐条保存，不作不可审计改写。
+沿用codebook-v2的12个标签，没有新造分类。51条语境复核没有改标签，追加采样角色/资格/媒体限制和R祝福类型。comment-coding-c.json为最终含初码与复核的版本。
+旧comment-coding-a/b及deep-observations.json未改，旧105条源/编码hash保存在comment-coding-validation-v3.json。旧汇总快照保存comment-coding-summary-v2.json，再更新comment-coding-latest-summary.json。
+
+实际分母
+旧13帖105条；新6帖51条。合并19帖156条、11个有深读帖的账号。154是noteId+本帖localAuthorAlias键，不是跨帖独立人数。
+分析分组：成对核心8账号16帖135条（旧95+E17/E19四帖40），诊断3账号3帖21条。
+诊断细分：XHS23资格未定10；E24工具账号资格未定10；E21创作者操作性qualified，但本帖选择角色D为事件定位诊断，仅1条。
+资格维度另存：qualified来源9账号17帖136条；uncertain来源2账号2帖20条。不能把diagnostic一律解释成性别/身份不明，也不能因E21 qualified就并入成对效果对照。
+M/F在后两批102条施测，旧54条仍未施测；核心M/F施测81、未施测54。全体M8/F4仅在102分母；不能用156或把旧54填零。多标签总和允许超过评论数。
+
+码本勘误（旧文件保留）
+codebook-v2的countingRules.denominator仍含v1的“54 records across 6 posts”遗留文字，但其batchScope是7帖51。该文字不能当码本固定分母。summary.codebookErrata以及c.codebookErratum已明确；实际分母以各batch records与逐码assessedCommentRecords为准。
+R原定义涵盖关系/生活的向往或祝福，本批包含生日祝福、国庆问候、自我成长希望。contextReview.codeQualifiers.R区分三者；不能把R9全部宣传为关系向往。E24的7条R均包含国庆问候，兼S互动。
+
+保存数据关联验证
+6个active noteId、slotId、pairRole全部与extension-stage2-frozen.json严格一致，所有sourceUrl路径含相应noteId；没有额外/遗漏冻结帖子。E19 T选中的是6abba223000000001c02d990，C是6abf986a0000000015001a84，不把另一条同闪身步标题误绑。
+这是保存数据之间的对应验证；审计者未操作浏览器、未检查已丢弃scratch，不能独立认证每次实时DOM绑定。root说明记录器已加expectedNoteId校验，未把这一说明升级成自身实测。
+E19 T/C原生deep title为空字符串，正文有对应话题串；summary显示用冻结卡题fallback，titleAsRecorded保留空并标titleDisplaySource，未改raw。
+
+评论结构
+51条parentScope=true、authorExcluded=true。按scope理解为“采集者执行非作者过滤且保留父评论”，不是51条全是要排除的作者评论。仍缺原生commentId/parentId/isAuthor，层级/身份不是本审计独立认证。
+E24 excludedAuthorComments=1，保存原序号1、2、4…11，恰跳3；与排除1作者评相符。数组索引blindId:c03对应sourceOrdinal4，网站关联请优先noteId+sourceOrdinal并校验alias/text。
+E17T别名R01出现两次，其中一条空文本，10记录9局部作者键；不删除重复记录、不跨帖合并R01。
+新增3空文本；记录hasImage=false，缺失原因未知，不能断言没有媒体。另5条hasImage=true均未看。所有回复仅有计数，回复正文未读；E21一条父评论显示1回复，不能补成第二条已读。
+统一scope的“首10”是上限；E21只有1条。media元数据未播放，scope通用描述不能证明每帖均完整观看。
+
+独立评论判断
+E17 T：10条V2/S6/U3；C：10条V2/S7/U4/M1。称呼、到场、交友/邀群占多数，两边都有明确赞许。C还有“当年迷成”的过去记忆自述。仅此窗口不能说闪身步比对照更有愉悦增量。个人话题/素材群背景使熟人式互动成为一种可能偏差，但不能据此断言所有评论互关或刷量。
+E19 T：具体“好干脆的留头甩头转”支持动作执行细节被一位评论者注意并赞许；“为啥好几个这样的视频,后面那个都一样”支持重复形式被注意，不能当已核实多个采用者。“古人”、恐怖游戏、无限流等可能是语境梗，不统一算赞美或害怕。“根本没有这样的视频和动作”字面否认但附图未读，保留D+U，不直接当反对也不抹成夸奖。
+E19 C：有“最像小花”的还原评价、问晕不晕、古人梗和占位/会火式表达。问晕不晕不是评论者自身眩晕，假设“香晕”也不是F当下反应。T5天前/C2天前、时长约6.27/9.23秒及动作内容不同；评论窗口不能做因果效果检验。
+E21 D：唯一评论明确联系自己的拖延/有限时间、希望改变并称赞文字。保存正文为作者自述经历地震后的开头且被截断，没有地震发生日期地点；“云南”是原页面显示归属，不等于震中。评论也未直接命名地震，不能据此确立同一热点事件跨账号回应。
+E24 D：10条中7条含国庆祝福、2条自我形象识别、3条赞许。正文说明此前征集收尾与博览会呈现；可提出产品社区/参与者回应的解释，不能以此当女性个人创作者面向陌生目标用户的普遍需求验证。自我形象上屏不证明真人露脸或本人到场。
+
+对共同形式的结论边界
+可以说标题/正文存在共同动作标签，且E19有限窗口中存在具体动作评价与模板重复感知。不能说两个账号都因同一动作获得同一受众响应，也不能说共同BGM已确认、真实动作完全一致或正处初主升。保留不同响应路径和有限反例，比把全部反馈收敛成一种情绪更符合当前证据。
+
+站点
+comment-coding-latest-summary.json可继续按原schema读取，新增diagnosticSubgroups/creatorQualificationAxis、每帖analysisCohort/diagnosticKind/creatorOperationalQualification。core/diagnostic基础字段仍兼容，但请读取新label和displayWarnings，不使用旧“诊断都资格未知”的文案。
+旧6/7帖和新6帖合为19帖，编码附件不新增原平台证据条数。所有公开内容链接保留回访参数。目标可见性仍private GitHub研究仓库，公开发布未另审。

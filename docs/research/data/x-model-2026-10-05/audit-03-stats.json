@@ -1,0 +1,775 @@
+{
+  "scope": "provider records, not native-verified people",
+  "inputHashes": {
+    "xhs-all-01.json": "fd1c54bdac12f249a4d669fbe42aa521f7c083d17c054c8a2716b4f17d7ea8ff",
+    "xhs-category-sweep-01.json": "03286648f9484108c612e4ed1b03d08690b4539cdd54667661165e24cb1d4119"
+  },
+  "initial": {
+    "rows": 30,
+    "unique": 30
+  },
+  "sweep": {
+    "storedBatches": 34,
+    "excludedBatches": 3,
+    "excludedRows": 30,
+    "validCategories": 31,
+    "validRows": 310,
+    "unique": 310,
+    "duplicateExcessRows": 0
+  },
+  "combined": {
+    "rows": 340,
+    "unique": 313,
+    "duplicateExcessRows": 27,
+    "duplicateExcessRate": 0.07941176470588235,
+    "accountsWithMultipleOccurrences": 27,
+    "publicIdUnique": 313
+  },
+  "bins": {
+    "initialUnique": {
+      "10000–<30000": 6,
+      "30000–<50000": 9,
+      "50000–100000": 15,
+      "missingOrUnparseable": 0,
+      "outOfBand": 0
+    },
+    "sweepUnique": {
+      "10000–<30000": 95,
+      "30000–<50000": 77,
+      "50000–100000": 138,
+      "missingOrUnparseable": 0,
+      "outOfBand": 0
+    },
+    "combinedUniqueLatest": {
+      "10000–<30000": 96,
+      "30000–<50000": 78,
+      "50000–100000": 139,
+      "missingOrUnparseable": 0,
+      "outOfBand": 0
+    }
+  },
+  "missing": {
+    "initial": {
+      "publicId": {
+        "missing": 0,
+        "zero": 0,
+        "total": 30
+      },
+      "name": {
+        "missing": 0,
+        "zero": 0,
+        "total": 30
+      },
+      "providerRow": {
+        "missing": 0,
+        "zero": 0,
+        "total": 30
+      },
+      "providerIndex": {
+        "missing": 0,
+        "zero": 0,
+        "total": 30
+      },
+      "providerTag": {
+        "missing": 3,
+        "zero": 0,
+        "total": 30
+      },
+      "notesLast7Days": {
+        "missing": 0,
+        "zero": 4,
+        "total": 30
+      },
+      "followers": {
+        "missing": 0,
+        "zero": 0,
+        "total": 30
+      },
+      "totalLikesCollects": {
+        "missing": 0,
+        "zero": 0,
+        "total": 30
+      },
+      "noteCount": {
+        "missing": 0,
+        "zero": 0,
+        "total": 30
+      },
+      "averageLikes": {
+        "missing": 0,
+        "zero": 0,
+        "total": 30
+      },
+      "averageCollects": {
+        "missing": 0,
+        "zero": 0,
+        "total": 30
+      },
+      "averageComments": {
+        "missing": 0,
+        "zero": 0,
+        "total": 30
+      }
+    },
+    "sweepValid": {
+      "sourceRowOrdinal": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      },
+      "providerRow": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      },
+      "publicId": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      },
+      "name": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      },
+      "providerIndex": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      },
+      "providerTags": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      },
+      "notesLast7Days": {
+        "missing": 0,
+        "zero": 72,
+        "total": 310
+      },
+      "followersRaw": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      },
+      "totalLikesCollectsRaw": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      },
+      "noteCountRaw": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      },
+      "averageLikesRaw": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      },
+      "averageCollectsRaw": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      },
+      "averageCommentsRaw": {
+        "missing": 0,
+        "zero": 0,
+        "total": 310
+      }
+    }
+  },
+  "identityConflicts": [],
+  "publicIdConflicts": [],
+  "changed": [
+    {
+      "candidateKey": "xiaohongshu:huitun:1428493180",
+      "name": "小小米娅",
+      "from": {
+        "batchId": "xhs-all-01",
+        "category": "全部",
+        "observedAt": "2026-10-04T17:36:23.960Z",
+        "sourceRowOrdinal": 3
+      },
+      "to": {
+        "batchId": "xhs-category-sweep-01",
+        "category": "游戏",
+        "batchIndex": 27,
+        "observedAt": "2026-10-04T18:15:50.813Z",
+        "sourceRowOrdinal": 1
+      },
+      "changes": [
+        {
+          "field": "followersRaw",
+          "before": "5.50w",
+          "after": "5.54w"
+        },
+        {
+          "field": "totalLikesCollectsRaw",
+          "before": "91.7w",
+          "after": "93.1w"
+        }
+      ]
+    }
+  ],
+  "perCategory": [
+    {
+      "category": "美妆",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1w+个结果）",
+      "sourceBatchIndex": 0,
+      "observedAt": "2026-10-04T18:04:06.169Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 1,
+        "30000–<50000": 2,
+        "50000–100000": 7,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "护肤",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1w+个结果）",
+      "sourceBatchIndex": 2,
+      "observedAt": "2026-10-04T18:06:32.731Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 2,
+        "30000–<50000": 4,
+        "50000–100000": 4,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "个护香氛",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到2000+个结果）",
+      "sourceBatchIndex": 3,
+      "observedAt": "2026-10-04T18:07:04.108Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 5,
+        "30000–<50000": 1,
+        "50000–100000": 4,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "潮流",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到2000+个结果）",
+      "sourceBatchIndex": 6,
+      "observedAt": "2026-10-04T18:08:12.976Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 4,
+        "30000–<50000": 3,
+        "50000–100000": 3,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "母婴育儿",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1w+个结果）",
+      "sourceBatchIndex": 7,
+      "observedAt": "2026-10-04T18:08:15.895Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 4,
+        "30000–<50000": 3,
+        "50000–100000": 3,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "时尚",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到5w+个结果）",
+      "sourceBatchIndex": 8,
+      "observedAt": "2026-10-04T18:09:12.870Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 1,
+        "30000–<50000": 3,
+        "50000–100000": 6,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "美食饮品",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到4w+个结果）",
+      "sourceBatchIndex": 9,
+      "observedAt": "2026-10-04T18:09:14.930Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 1,
+        "30000–<50000": 6,
+        "50000–100000": 3,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "家居家装",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到2w+个结果）",
+      "sourceBatchIndex": 10,
+      "observedAt": "2026-10-04T18:09:17.224Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 2,
+        "30000–<50000": 3,
+        "50000–100000": 5,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "二次元",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到6000+个结果）",
+      "sourceBatchIndex": 11,
+      "observedAt": "2026-10-04T18:10:25.258Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 6,
+        "30000–<50000": 2,
+        "50000–100000": 2,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "户外",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到2000+个结果）",
+      "sourceBatchIndex": 12,
+      "observedAt": "2026-10-04T18:10:27.941Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 3,
+        "30000–<50000": 1,
+        "50000–100000": 6,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "萌宠动物",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到8000+个结果）",
+      "sourceBatchIndex": 13,
+      "observedAt": "2026-10-04T18:12:53.108Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 2,
+        "30000–<50000": 1,
+        "50000–100000": 7,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "健身减肥",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到5000+个结果）",
+      "sourceBatchIndex": 14,
+      "observedAt": "2026-10-04T18:12:55.929Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 4,
+        "30000–<50000": 3,
+        "50000–100000": 3,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "婚嫁",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1000+个结果）",
+      "sourceBatchIndex": 15,
+      "observedAt": "2026-10-04T18:12:58.716Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 3,
+        "30000–<50000": 1,
+        "50000–100000": 6,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "教育学习",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1w+个结果）",
+      "sourceBatchIndex": 16,
+      "observedAt": "2026-10-04T18:13:01.371Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 2,
+        "30000–<50000": 1,
+        "50000–100000": 7,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "影音娱乐",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1w+个结果）",
+      "sourceBatchIndex": 17,
+      "observedAt": "2026-10-04T18:13:38.252Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 1,
+        "30000–<50000": 3,
+        "50000–100000": 6,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "新闻资讯",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1000+个结果）",
+      "sourceBatchIndex": 18,
+      "observedAt": "2026-10-04T18:13:40.836Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 4,
+        "30000–<50000": 3,
+        "50000–100000": 3,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "体育运动",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到2000+个结果）",
+      "sourceBatchIndex": 19,
+      "observedAt": "2026-10-04T18:13:43.736Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 2,
+        "30000–<50000": 4,
+        "50000–100000": 4,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "生活记录",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到4000+个结果）",
+      "sourceBatchIndex": 20,
+      "observedAt": "2026-10-04T18:13:46.716Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 1,
+        "30000–<50000": 2,
+        "50000–100000": 7,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "职场",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到5000+个结果）",
+      "sourceBatchIndex": 21,
+      "observedAt": "2026-10-04T18:13:49.820Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 2,
+        "30000–<50000": 4,
+        "50000–100000": 4,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "情感",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1000+个结果）",
+      "sourceBatchIndex": 22,
+      "observedAt": "2026-10-04T18:15:09.159Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 4,
+        "30000–<50000": 1,
+        "50000–100000": 5,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "艺术",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1w+个结果）",
+      "sourceBatchIndex": 23,
+      "observedAt": "2026-10-04T18:15:12.237Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 3,
+        "30000–<50000": 2,
+        "50000–100000": 5,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "人文社科",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到2000+个结果）",
+      "sourceBatchIndex": 24,
+      "observedAt": "2026-10-04T18:15:15.219Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 5,
+        "30000–<50000": 3,
+        "50000–100000": 2,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "兴趣爱好",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1w+个结果）",
+      "sourceBatchIndex": 25,
+      "observedAt": "2026-10-04T18:15:18.201Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 5,
+        "30000–<50000": 1,
+        "50000–100000": 4,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "摄影",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到4000+个结果）",
+      "sourceBatchIndex": 26,
+      "observedAt": "2026-10-04T18:15:20.816Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 4,
+        "30000–<50000": 2,
+        "50000–100000": 4,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "游戏",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1w+个结果）",
+      "sourceBatchIndex": 27,
+      "observedAt": "2026-10-04T18:15:50.813Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 3,
+        "30000–<50000": 3,
+        "50000–100000": 4,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "科技数码",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到4000+个结果）",
+      "sourceBatchIndex": 28,
+      "observedAt": "2026-10-04T18:15:53.935Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 3,
+        "30000–<50000": 1,
+        "50000–100000": 6,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "星座命理",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到598个结果）",
+      "sourceBatchIndex": 29,
+      "observedAt": "2026-10-04T18:15:56.877Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 3,
+        "30000–<50000": 5,
+        "50000–100000": 2,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "出行旅游",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1w+个结果）",
+      "sourceBatchIndex": 30,
+      "observedAt": "2026-10-04T18:15:59.928Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 3,
+        "30000–<50000": 1,
+        "50000–100000": 6,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "医疗养生",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到4000+个结果）",
+      "sourceBatchIndex": 31,
+      "observedAt": "2026-10-04T18:18:13.149Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 2,
+        "30000–<50000": 4,
+        "50000–100000": 4,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "汽车交通",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到1000+个结果）",
+      "sourceBatchIndex": 32,
+      "observedAt": "2026-10-04T18:18:15.952Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 5,
+        "30000–<50000": 2,
+        "50000–100000": 3,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    },
+    {
+      "category": "素材",
+      "rows": 10,
+      "uniqueProviderIds": 10,
+      "reportedCountRaw": "达人信息（共搜索到986个结果）",
+      "sourceBatchIndex": 33,
+      "observedAt": "2026-10-04T18:18:18.909Z",
+      "ordinalValid": true,
+      "rowLengthsValid": true,
+      "indexNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 5,
+        "30000–<50000": 2,
+        "50000–100000": 3,
+        "missingOrUnparseable": 0,
+        "outOfBand": 0
+      }
+    }
+  ]
+}

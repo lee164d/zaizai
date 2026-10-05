@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "batchId": "comment-batch03",
+  "sourceFile": "deep-extension-observations.json",
+  "sourceSha256": "10aa3681a701d04cc7fc79addf7c5c4f8db38e3864bc41b4d67de3f6a1468e1b",
+  "createdAt": "2026-10-04T20:56:54.314Z",
+  "excluded": [
+    "title",
+    "metrics",
+    "interpretation",
+    "contentObservation",
+    "content",
+    "slotId",
+    "pairRole"
+  ],
+  "posts": [
+    {
+      "noteId": "6ac0708d000000000a027504",
+      "comments": [
+        {
+          "blindId": "6ac0708d000000000a027504:c01",
+          "noteId": "6ac0708d000000000a027504",
+          "localAuthorAlias": "R01",
+          "text": "龟龟，我要置顶"
+        },
+        {
+          "blindId": "6ac0708d000000000a027504:c02",
+          "noteId": "6ac0708d000000000a027504",
+          "localAuthorAlias": "R02",
+          "text": "老师交友嘛"
+        },
+        {
+          "blindId": "6ac0708d000000000a027504:c03",
+          "noteId": "6ac0708d000000000a027504",
+          "localAuthorAlias": "R03",
+          "text": "等于帅"
+        },
+        {
+          "blindId": "6ac0708d000000000a027504:c04",
+          "noteId": "6ac0708d000000000a027504",
+          "localAuthorAlias": "R04",
+          "text": "小洛"
+        },
+        {
+          "blindId": "6ac0708d000000000a027504:c05",
+          "noteId": "6ac0708d000000000a027504",
+          "localAuthorAlias": "R01",
+          "text": ""
+        },
+        {
+          "blindId": "6ac0708d000000000a027504:c06",
+          "noteId": "6ac0708d000000000a027504",
+          "localAuthorAlias": "R05",
+          "text": "来啦"
+        },
+        {
+          "blindId": "6ac0708d000000000a027504:c07",
+          "noteId": "6ac0708d000000000a027504",
+          "localAuthorAlias": "R06",
+          "text": ""
+        },
+        {
+          "blindId": "6ac0708d000000000a027504:c08",
+          "noteId": "6ac0708d000000000a027504",
+          "localAuthorAlias": "R07",
+          "text": "来了"
+        },
+        {
+          "blindId": "6ac0708d000000000a027504:c09",
+          "noteId": "6ac0708d000000000a027504",
+          "localAuthorAlias": "R08",
+          "text": "帅的"
+        },
+        {
+          "blindId": "6ac0708d000000000a027504:c10",
+          "noteId": "6ac0708d000000000a027504",
+          "localAuthorAlias": "R09",
+          "text": "小洛[回招呼]"
+        }
+      ]
+    },
+    {
+      "noteId": "6ac20eb6000000000a020b5c",
+      "comments": [
+        {
+          "blindId": "6ac20eb6000000000a020b5c:c01",
+          "noteId": "6ac20eb6000000000a020b5c",
+          "localAuthorAlias": "R01",
+          "text": "噢小洛洛，小银银在嘞@薯队长 @小红书REDesign @热点薯 @小红书创作学院 creator academy @小红书成长笔记 @小红书创作助手 @会火"
+        },
+        {
+          "blindId": "6ac20eb6000000000a020b5c:c02",
+          "noteId": "6ac20eb6000000000a020b5c",
+          "localAuthorAlias": "R02",
+          "text": "凑洛洛"
+        },
+        {
+          "blindId": "6ac20eb6000000000a020b5c:c03",
+          "noteId": "6ac20eb6000000000a020b5c",
+          "localAuthorAlias": "R03",
+          "text": "小洛洛[捂嘴笑R]"
+        },
+        {
+          "blindId": "6ac20eb6000000000a020b5c:c04",
+          "noteId": "6ac20eb6000000000a020b5c",
+          "localAuthorAlias": "R04",
+          "text": "小洛要不要来我的列表群耍一耍"
+        },
+        {
+          "blindId": "6ac20eb6000000000a020b5c:c05",
+          "noteId": "6ac20eb6000000000a020b5c",
+          "localAuthorAlias": "R05",
+          "text": "小洛"
+        },
+        {
+          "blindId": "6ac20eb6000000000a020b5c:c06",
+          "noteId": "6ac20eb6000000000a020b5c",
+          "localAuthorAlias": "R06",
+          "text": "一个回眸含温柔，一个回首带锋芒"
+        },
+        {
+          "blindId": "6ac20eb6000000000a020b5c:c07",
+          "noteId": "6ac20eb6000000000a020b5c",
+          "localAuthorAlias": "R07",
+          "text": ""
+        },
+        {
+          "blindId": "6ac20eb6000000000a020b5c:c08",
+          "noteId": "6ac20eb6000000000a020b5c",
+          "localAuthorAlias": "R08",
+          "text": "美儿惊鸿一瞥，把我当年迷成……"
+        },
+        {
+          "blindId": "6ac20eb6000000000a020b5c:c09",
+          "noteId": "6ac20eb6000000000a020b5c",
+          "localAuthorAlias": "R09",
+          "text": "小洛"
+        },
+        {
+          "blindId": "6ac20eb6000000000a020b5c:c10",
+          "noteId": "6ac20eb6000000000a020b5c",
+          "localAuthorAlias": "R10",
+          "text": "来啦"
+        }
+      ]
+    },
+    {
+      "noteId": "6abba223000000001c02d990",
+      "comments": [
+        {
+          "blindId": "6abba223000000001c02d990:c01",
+          "noteId": "6abba223000000001c02d990",
+          "localAuthorAlias": "R01",
+          "text": "聪明的古人已经知道怎么做了"
+        },
+        {
+          "blindId": "6abba223000000001c02d990:c02",
+          "noteId": "6abba223000000001c02d990",
+          "localAuthorAlias": "R02",
+          "text": "如果我进了恐怖游戏的话……老师，别让我看见你"
+        },
+        {
+          "blindId": "6abba223000000001c02d990:c03",
+          "noteId": "6abba223000000001c02d990",
+          "localAuthorAlias": "R03",
+          "text": "无限流遇到就是另一回事了"
+        },
+        {
+          "blindId": "6abba223000000001c02d990:c04",
+          "noteId": "6abba223000000001c02d990",
+          "localAuthorAlias": "R04",
+          "text": "好干脆的留头甩头转！"
+        },
+        {
+          "blindId": "6abba223000000001c02d990:c05",
+          "noteId": "6abba223000000001c02d990",
+          "localAuthorAlias": "R05",
+          "text": "感觉会被一直扇巴掌直到被香晕"
+        },
+        {
+          "blindId": "6abba223000000001c02d990:c06",
+          "noteId": "6abba223000000001c02d990",
+          "localAuthorAlias": "R06",
+          "text": "花爷生日快乐"
+        },
+        {
+          "blindId": "6abba223000000001c02d990:c07",
+          "noteId": "6abba223000000001c02d990",
+          "localAuthorAlias": "R07",
+          "text": "为啥好几个这样的视频,后面那个都一样"
+        },
+        {
+          "blindId": "6abba223000000001c02d990:c08",
+          "noteId": "6abba223000000001c02d990",
+          "localAuthorAlias": "R08",
+          "text": "根本没有这样的视频和动作！！！"
+        },
+        {
+          "blindId": "6abba223000000001c02d990:c09",
+          "noteId": "6abba223000000001c02d990",
+          "localAuthorAlias": "R09",
+          "text": "！"
+        },
+        {
+          "blindId": "6abba223000000001c02d990:c10",
+          "noteId": "6abba223000000001c02d990",
+          "localAuthorAlias": "R10",
+          "text": "这在古代是很帅的了"
+        }
+      ]
+    },
+    {
+      "noteId": "6abf986a0000000015001a84",
+      "comments": [
+        {
+          "blindId": "6abf986a0000000015001a84:c01",
+          "noteId": "6abf986a0000000015001a84",
+          "localAuthorAlias": "R01",
+          "text": "……古人？"
+        },
+        {
+          "blindId": "6abf986a0000000015001a84:c02",
+          "noteId": "6abf986a0000000015001a84",
+          "localAuthorAlias": "R02",
+          "text": "古人？"
+        },
+        {
+          "blindId": "6abf986a0000000015001a84:c03",
+          "noteId": "6abf986a0000000015001a84",
+          "localAuthorAlias": "R03",
+          "text": "老师，难道不晕吗？"
+        },
+        {
+          "blindId": "6abf986a0000000015001a84:c04",
+          "noteId": "6abf986a0000000015001a84",
+          "localAuthorAlias": "R04",
+          "text": "哇塞，最像小花的老师来了"
+        },
+        {
+          "blindId": "6abf986a0000000015001a84:c05",
+          "noteId": "6abf986a0000000015001a84",
+          "localAuthorAlias": "R05",
+          "text": "我就静等他破万"
+        },
+        {
+          "blindId": "6abf986a0000000015001a84:c06",
+          "noteId": "6abf986a0000000015001a84",
+          "localAuthorAlias": "R06",
+          "text": "老师高质火"
+        },
+        {
+          "blindId": "6abf986a0000000015001a84:c07",
+          "noteId": "6abf986a0000000015001a84",
+          "localAuthorAlias": "R07",
+          "text": "我有预感。"
+        },
+        {
+          "blindId": "6abf986a0000000015001a84:c08",
+          "noteId": "6abf986a0000000015001a84",
+          "localAuthorAlias": "R08",
+          "text": "以为是小众老师 结果是一分钟前"
+        },
+        {
+          "blindId": "6abf986a0000000015001a84:c09",
+          "noteId": "6abf986a0000000015001a84",
+          "localAuthorAlias": "R09",
+          "text": "古人。"
+        },
+        {
+          "blindId": "6abf986a0000000015001a84:c10",
+          "noteId": "6abf986a0000000015001a84",
+          "localAuthorAlias": "R10",
+          "text": "我丢，快占个屁股"
+        }
+      ]
+    },
+    {
+      "noteId": "6abd0b9f000000000b004072",
+      "comments": [
+        {
+          "blindId": "6abd0b9f000000000b004072:c01",
+          "noteId": "6abd0b9f000000000b004072",
+          "localAuthorAlias": "R01",
+          "text": "希望我自己也能尽快明白这个道理，因为总是喜欢把有限的事情扔到未知的明天去做，导致今天什么都没有完成只有空欢喜，知道一个道理和明白一个道理是不一样的，所以希望我自己尽快明白另外你的文字写的好好啊，好厉害，好久之前就关注你了，大家都在慢慢的进步，加油！"
+        }
+      ]
+    },
+    {
+      "noteId": "6abdb16d000000001c01d5b5",
+      "comments": [
+        {
+          "blindId": "6abdb16d000000001c01d5b5:c01",
+          "noteId": "6abdb16d000000001c01d5b5",
+          "localAuthorAlias": "R01",
+          "text": "哇塞我也在屏幕上诶！爱死这个软件了！"
+        },
+        {
+          "blindId": "6abdb16d000000001c01d5b5:c02",
+          "noteId": "6abdb16d000000001c01d5b5",
+          "localAuthorAlias": "R02",
+          "text": "我看到我自己了！国庆节快乐！"
+        },
+        {
+          "blindId": "6abdb16d000000001c01d5b5:c03",
+          "noteId": "6abdb16d000000001c01d5b5",
+          "localAuthorAlias": "R03",
+          "text": "国庆快乐！"
+        },
+        {
+          "blindId": "6abdb16d000000001c01d5b5:c04",
+          "noteId": "6abdb16d000000001c01d5b5",
+          "localAuthorAlias": "R04",
+          "text": "国庆快乐！"
+        },
+        {
+          "blindId": "6abdb16d000000001c01d5b5:c05",
+          "noteId": "6abdb16d000000001c01d5b5",
+          "localAuthorAlias": "R05",
+          "text": "感觉超级伟大的说……"
+        },
+        {
+          "blindId": "6abdb16d000000001c01d5b5:c06",
+          "noteId": "6abdb16d000000001c01d5b5",
+          "localAuthorAlias": "R06",
+          "text": "国庆快乐"
+        },
+        {
+          "blindId": "6abdb16d000000001c01d5b5:c07",
+          "noteId": "6abdb16d000000001c01d5b5",
+          "localAuthorAlias": "R07",
+          "text": "😍啊啊啊好厉害！！！小森邻真的牛逼起来了❤️❤️"
+        },
+        {
+          "blindId": "6abdb16d000000001c01d5b5:c08",
+          "noteId": "6abdb16d000000001c01d5b5",
+          "localAuthorAlias": "R08",
+          "text": "国庆快乐！"
+        },
+        {
+          "blindId": "6abdb16d000000001c01d5b5:c09",
+          "noteId": "6abdb16d000000001c01d5b5",
+          "localAuthorAlias": "R09",
+          "text": "国庆快乐"
+        },
+        {
+          "blindId": "6abdb16d000000001c01d5b5:c10",
+          "noteId": "6abdb16d000000001c01d5b5",
+          "localAuthorAlias": "R10",
+          "text": "国庆快乐"
+        }
+      ]
+    }
+  ]
+}

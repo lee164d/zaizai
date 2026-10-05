@@ -1,0 +1,200 @@
+{
+  "sourceSha256": "90ebea8549f62d3a69600473bc21d405f524ed1fc48a8e28bd8901eb29ec6ae1",
+  "searchSha256": "6849a5967678ff7e34b8a12e4eeb6d6215b27b2f52038c9e5187d0179d3f4eb5",
+  "frozenSha256": "6d042b1d1f044562018e7af89a513edd54dec5de178286461cddcc5060caeeaf",
+  "activePosts": 2,
+  "commentRecords": 20,
+  "localAuthorKeys": 20,
+  "globalUniqueUsers": null,
+  "selectedNoteIdMatches": [
+    {
+      "ordinal": 1,
+      "noteId": "6abe981d000000001403af43",
+      "publicId": "154736054",
+      "matched": true,
+      "outsideExistingPanelByPublicId": true
+    },
+    {
+      "ordinal": 3,
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "publicId": "508440564",
+      "matched": true,
+      "outsideExistingPanelByPublicId": true
+    }
+  ],
+  "searchRealization": {
+    "frozenCardBudget": 12,
+    "observedDomSlots": 12,
+    "actualNoteCards": 11,
+    "recommendationModules": 1,
+    "noteSelectionOrdinals": [
+      1,
+      3
+    ],
+    "firstTwoEligibleTitleMatches": true,
+    "allSlotsRetained": true,
+    "unitDeviation": "冻结文本称12卡；实际保留12个DOM位置，其中1个推荐模块。达到12位置而非12帖；不补造缺的帖子，不把模块作为帖。",
+    "selectionCandidateAudit": [
+      {
+        "ordinal": 1,
+        "noteId": "6abe981d000000001403af43",
+        "title": "势必带着闪身步退场",
+        "profilePath": "https://www.xiaohongshu.com/user/profile/5bb08087e617cb0001a9b4a6",
+        "recordType": "note",
+        "explicitLiteralMatch": true
+      },
+      {
+        "ordinal": 2,
+        "noteId": "6abe45ea0000000018010b62",
+        "title": null,
+        "profilePath": "https://www.xiaohongshu.com/user/profile/6aaf458e0000000013020c01",
+        "recordType": "note",
+        "explicitLiteralMatch": false
+      },
+      {
+        "ordinal": 3,
+        "noteId": "6aa7ff0c000000000d0245a3",
+        "title": "闪身步，快来学！",
+        "profilePath": "https://www.xiaohongshu.com/user/profile/5c3e7afb000000000603472c",
+        "recordType": "note",
+        "explicitLiteralMatch": true
+      },
+      {
+        "ordinal": 4,
+        "noteId": "6abccaf1000000001c02f627",
+        "title": "《GO》版闪身步哈哈哈哈哈",
+        "profilePath": "https://www.xiaohongshu.com/user/profile/5b92bb1cc4631c0001d010dc",
+        "recordType": "note",
+        "explicitLiteralMatch": true
+      },
+      {
+        "ordinal": 5,
+        "noteId": "6abedf33000000000a027726",
+        "title": "珠珠閃身步",
+        "profilePath": "https://www.xiaohongshu.com/user/profile/5943f4986a6a6948bc43d230",
+        "recordType": "note",
+        "explicitLiteralMatch": false
+      },
+      {
+        "ordinal": 6,
+        "noteId": "6aaaca5900000000110337db",
+        "title": "下班就要这么闪",
+        "profilePath": "https://www.xiaohongshu.com/user/profile/5c4858ef000000001100690c",
+        "recordType": "note",
+        "explicitLiteralMatch": false
+      },
+      {
+        "ordinal": 7,
+        "noteId": null,
+        "title": null,
+        "profilePath": null,
+        "recordType": "recommendation_module",
+        "explicitLiteralMatch": false
+      },
+      {
+        "ordinal": 8,
+        "noteId": "6ab5ee3f000000001203cbd1",
+        "title": "学 以 致 用",
+        "profilePath": "https://www.xiaohongshu.com/user/profile/6294260f00000000210210fd",
+        "recordType": "note",
+        "explicitLiteralMatch": false
+      },
+      {
+        "ordinal": 9,
+        "noteId": "6ab3a9c4000000001802b5d1",
+        "title": null,
+        "profilePath": "https://www.xiaohongshu.com/user/profile/667bd02200000000070067f3",
+        "recordType": "note",
+        "explicitLiteralMatch": false
+      },
+      {
+        "ordinal": 10,
+        "noteId": "6ab4e62e000000001b033334",
+        "title": null,
+        "profilePath": "https://www.xiaohongshu.com/user/profile/61d806e0000000001000dce1",
+        "recordType": "note",
+        "explicitLiteralMatch": false
+      },
+      {
+        "ordinal": 11,
+        "noteId": "6aad0852000000002902d6e9",
+        "title": "我就说在网络能学到东西！",
+        "profilePath": "https://www.xiaohongshu.com/user/profile/695b636e0000000032028f44",
+        "recordType": "note",
+        "explicitLiteralMatch": false
+      },
+      {
+        "ordinal": 12,
+        "noteId": "6aaf7418000000002b0275a5",
+        "title": "柴犬版《闪身步》",
+        "profilePath": "https://www.xiaohongshu.com/user/profile/55818dece58d13305032c121",
+        "recordType": "note",
+        "explicitLiteralMatch": true
+      }
+    ]
+  },
+  "aliasCountMismatches": [],
+  "duplicateSourceOrdinalPosts": [],
+  "emptyTextRecords": 1,
+  "imageFlagRecords": 7,
+  "videoPlaceholderRecords": 1,
+  "parentScopeTrue": 20,
+  "authorExcludedTrue": 20,
+  "missingNativeCommentIds": 20,
+  "missingParentIds": 20,
+  "excludedAuthorComments": [
+    {
+      "noteId": "6abe981d000000001403af43",
+      "count": 0,
+      "sourceOrdinals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "count": 0,
+      "sourceOrdinals": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ],
+  "timeCaveat": {
+    "editedNoteId": "6aa7ff0c000000000d0245a3",
+    "postTimeField": "编辑于 1天前 福建",
+    "commentDateDisplays": [
+      "09-17",
+      "09-26",
+      "昨天 23:27",
+      "09-15",
+      "09-14",
+      "09-16",
+      "5天前",
+      "09-21",
+      "3天前",
+      "09-16"
+    ],
+    "earliestMonthDay": "09-14",
+    "yearNotShown": true,
+    "conclusion": "保留原始月日显示，仅作线程已存在的时间约束；既不是首发/起源日期，也不保证当前编辑后标题和视频在该日相同。"
+  },
+  "fieldMeaning": "authorExcluded=true结合采集scope解释为作者过滤已施行，不表示保留行是作者。缺少原生commentId/parentId/isAuthor，无法独立复核身份/层级。",
+  "scopeWarning": "外部横查不并入48槽面板、353候选池、135条核心或21条诊断。"
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "freezeId": "extension-stage2-20261005-v1",
+  "frozenAt": "2026-10-04T20:44:18.513Z",
+  "state": "frozen_before_deepread",
+  "input": {
+    "file": "native-extension-observations.json",
+    "sha256": "4f9d5d18a14f08b46c85439198864ad6fa238344488c6419cc179c2389b032b9"
+  },
+  "reason": "扩展面板独立24槽完成后，追加6帖定性核对。四帖核同词动作是否真同传播形式，两帖核明确事件线索。不是原stage2的重新抽样或替换。",
+  "selection": {
+    "T": "E17仅一条闪身步；E19该词多条，取最高显示下界的一条，10万+保留右删失。",
+    "C": "各账户可见6卡中第一条标题不含闪身步的卡；控制只是内容对照，并不构成因果对照。",
+    "diagnostic": "E21一场地震与E24明确博览会活动，事件实体/日期尚未知，不因效果好坏替换。",
+    "scope": "固定6帖，每帖默认可见顺序最多10非作者父评论，图片未知保留；不按立场挑评论，不切换热度排序。"
+  },
+  "posts": [
+    {
+      "slotId": "XHS-E17",
+      "pairRole": "T",
+      "authorName": "桉洛^（雨雨10.21srkl）",
+      "noteId": "6ac0708d000000000a027504",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5ebf90c6000000000101f254/6ac0708d000000000a027504?xsec_token=ABx1tOmflVZ_ep0789UbdpyhKUAnxvCVtd7kEptvdEBjQ=&xsec_source=pc_user",
+      "title": "闪身步+喜羊羊=？ ",
+      "qualificationStatus": "qualified"
+    },
+    {
+      "slotId": "XHS-E17",
+      "pairRole": "C",
+      "authorName": "桉洛^（雨雨10.21srkl）",
+      "noteId": "6ac20eb6000000000a020b5c",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5ebf90c6000000000101f254/6ac20eb6000000000a020b5c?xsec_token=AB9kVveIJoZDGEbj9S4C-puM7KeUY4VDMx65qq8Tqn1SQ=&xsec_source=pc_user",
+      "title": "这叫夫妻相 ",
+      "qualificationStatus": "qualified"
+    },
+    {
+      "slotId": "XHS-E19",
+      "pairRole": "T",
+      "authorName": "瑾木瑶",
+      "noteId": "6abba223000000001c02d990",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62d7bba2000000000303e249/6abba223000000001c02d990?xsec_token=ABdHpgiKotmtyFtqIZq4q8A8L-GHN-Q8h-4OC_SbtMMSc=&xsec_source=pc_user",
+      "title": "蹦沙卡拉卡蹦蹦蹦～转场 解雨臣 盗墓笔记闪身步",
+      "qualificationStatus": "qualified"
+    },
+    {
+      "slotId": "XHS-E19",
+      "pairRole": "C",
+      "authorName": "瑾木瑶",
+      "noteId": "6abf986a0000000015001a84",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/62d7bba2000000000303e249/6abf986a0000000015001a84?xsec_token=ABGA4ucJIX55XNLcnl6vUtLlUPkkly0IumtkMChDOKTeE=&xsec_source=pc_user",
+      "title": "一 二 三 四…转场 解雨臣 盗墓笔记 无限流",
+      "qualificationStatus": "qualified"
+    },
+    {
+      "slotId": "XHS-E21",
+      "pairRole": "D",
+      "authorName": "许姜奕合",
+      "noteId": "6abd0b9f000000000b004072",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/5f0467170000000001005b9b/6abd0b9f000000000b004072?xsec_token=ABeN2GuOImiFq9d0aIbuDlfQ4MgSNBGJbJOszlJDVwdN4=&xsec_source=pc_user",
+      "title": "一场地震让我意识到，不要再假装有无限时间",
+      "qualificationStatus": "qualified"
+    },
+    {
+      "slotId": "XHS-E24",
+      "pairRole": "D",
+      "authorName": "小森邻OCity",
+      "noteId": "6abdb16d000000001c01d5b5",
+      "sourceUrl": "https://www.xiaohongshu.com/user/profile/63ea11a30000000026011c09/6abdb16d000000001c01d5b5?xsec_token=ABeN2GuOImiFq9d0aIbuDlfQL81LMoET5kMrxAb4-q_zo=&xsec_source=pc_user",
+      "title": "带百位oc妈参加全球数字贸易博览会",
+      "qualificationStatus": "uncertain"
+    }
+  ],
+  "crossCheck": {
+    "status": "frozen_before_search",
+    "query": "闪身步",
+    "entry": "小红书原站默认搜索，非随机且可能个性化",
+    "cardBudget": 12,
+    "detailBudget": 2,
+    "selection": "保存最先可见12卡；在排除本轮已读账号后，按显示顺序取首2条标题明确含闪身步的帖（无名标题不猜）；核作者粉丝范围而不因超范围而替换。",
+    "failureRule": "失败保留，不换帖，不把未搜索出的内容当不存在",
+    "interpretation": "只检验形式、时间与观众具体反应的复现；无多日采用序列不得称初主升。"
+  }
+}

@@ -1,6 +1,81 @@
 # 市场调查依据与边界
 
-**研究记录截至2026-09-26；2026-09-27更新文档分工｜调查规则见[MARKET_RESEARCH.md](../../MARKET_RESEARCH.md)**
+**2026-10-05更新｜方法唯一入口：[MARKET_RESEARCH.md](../../MARKET_RESEARCH.md)；当前结果与下一动作：[STATUS.md](../../STATUS.md)**
+
+本页保存方法依据、可复查原页和具体解释边界，不另定选样规则。交互入口为[研究工作台](explorer/README.md)。以下先记本轮已封存资料，再保留历史窗口及其原链；历史段落里的“本轮／下一步”只指当时，不代表当前优先级。技术样片不参与市场证据评级。
+
+## 10月5日：入口、两个面板与局部对照
+
+本轮工作开始于2026-10-04 17:26:21 UTC，原定截止23:26:21 UTC（北京时间10月5日01:26:21—07:26:21），属于六小时计划。浏览器文件选择／导入验收调用随后阻塞17067秒（4小时44分27秒），到10月5日约02:11 UTC才返回，原截止已过。该等待不算研究，不宣称完成六小时有效研究；之后只继续工程验收与提交，不新增市场观察。各原平台记录保留各自observedAt，最后两条面板外深读读取到10月4日21:03:20.433 UTC；快照记录截至21:13:01.637还包含模型加工时间。实际交付和后续工程状态见[STATUS](../../STATUS.md)，本文件提交SHA以所在提交为准。
+
+| 证据层 | 已封存基线 | 适用边界 |
+| --- | --- | --- |
+| 小红书供应商 | 31个有效类目各前10行；310唯一类目候选。与全部达人30行合并为313唯一平台账号 | 仍是供应商排序前段，非全市场；另3个探测／过渡批次30行不计有效池 |
+| 抖音供应商 | 全部达人前20＋居家前20，共40唯一平台账号 | 免费额度使其余行业未完成；规划行业数不当实际覆盖 |
+| 两平台合计 | 353条去重平台账号记录 | 不等于跨平台独立创作者、353位合格女性或受众人数；指标不跨平台相加 |
+| 首批小红书 | 24个冻结槽、已存138张可见非置顶卡 | 卡片顺序与日期未必完整；不是138次完整观看或完整十四天窗口 |
+| 扩展小红书 | 另24槽，补7个缺类目＋17个原覆盖类目的不同排名带；2026-10-04T20:09:29.225Z冻结，已读144张卡 | 在旧矩阵已读后追加，非全程事先设计或时间复测；首批＋扩展共48槽282卡，资格轴见逐槽原始记录 |
+| 二阶段 | 原固定A3／B3／C2取得13帖105条；扩展另冻6帖51条，合计19帖156条 | 成对核心8账号16帖135条、不同原因诊断3帖21条；不是随机A/B试验 |
+| 面板外 | 共同动作核查再读2帖20条，总阅读为21帖176条 | 两作者均在本轮粉丝框架之外，不加进353池或48槽；不将176条当独立人数 |
+
+供应商筛选中的“女”、近似总粉、平均点赞和指数仅作为当时显示字段。平均数分母、累计／增量、刷新延迟等未核定义，不按行业惯例补公式。原生对应、公开自填、提供者形态和受众身份分别核；原生与供应商显示差异尚有时间、口径、改名／主体等替代解释。合法入口的覆盖限制比“表格看起来完整”更能决定本轮可说范围。
+
+## 读取批次、编码与当前候选的边界
+
+原13帖105条批次包含核心6账号的12帖95条，以及资格诊断账号1帖10条；另一个诊断槽没有作品，不用成功账号补位。104个“帖子ID＋本帖别名”键不是104名跨帖独立用户。采集者报告默认可见非作者顶层窗口，但105条均缺逐条 parentId／isAuthor，审计者未独立确认每一条层级。4条空文本、14条附图标记、2条视频占位的媒体内容未由编码审计者读取；这些记录不是无情绪或无反应。
+
+初批6帖54条与增量7帖51条分别保存。增量新增记忆与当下反应标签；扩展6帖51条及面板外2帖20条沿用同一码本。因此最新四批54＋51＋51＋20共176条，M／F仅在后三批122条施测，原54条未施测，不能记0后合算。174个帖内别名键仍不是跨帖独立人数；核心135、诊断21、外部20的编码分母分别保留。代码及逐帖结果见[逐批编码汇总](data/x-model-2026-10-05/comment-coding-latest-summary.json)。模型先遮蔽部分标题／数值／解释编码，再加入帖文语境复核；编码者此前可能接触标题矩阵，属于模型编码审计，不是独立人工双盲。标签描述表达类型，不证明性别、内心真实性、需求占比、因果效果或主升。
+
+T／C帖子存在日期、形式、题材、商业或角色语境差异；不能把显示赞差异归给情绪机制。当前模型输出只用于原句回访、歧义和替代解释检查。扩展诊断并非都为身份未知：E21操作性创作者资格通过，但帖子只作事件定位诊断；E24为工具团队形态；原XHS23经营者资格未定。层级布尔字段与采集者执行范围，比缺字段多一层记录，仍不等于独立核验了原生commentId、parentId、isAuthor。
+
+新增资料完整原链、原文与实际范围分别见[扩展6帖](data/x-model-2026-10-05/deep-extension-observations.json)、[面板外2帖](data/x-model-2026-10-05/deep-crosscheck-observations.json)及[原平台扩展24槽](data/x-model-2026-10-05/native-extension-observations.json)。来源文件按原字节保存；完整data.js和单文件ZIP另内嵌来源与哈希。重复的snapshot.json不单独远程发布，[离线重建](data/x-model-2026-10-05/README.md)生成的该文件SHA256为b27e1bfe7f6429d2c8d5919f2a161add4633ca358a21400e605147dc6456e38c。各输入哈希与固定分母见[构建报告](explorer/build-report.json)；离线重建不重新取得网页数值。
+
+[五项候选队列](data/x-model-2026-10-05/event-candidates.json)区分：共同动作复用、长期记忆、征集回顾、未定位自述地震、旧体育成绩再叙事。闪身步在不同账号／语境复用有证据；外部教学帖编辑于1天前，评论却有09-14等较早月日，年份与当时媒体版本未核，不能以编辑日期证明刚出现。大号已使用是传播层级线索，也不是单独的趋势判定；两条面板外材料不改核心分母。其余候选各有单账号、长期资源、资格或时间限制，尚无初升／主升成立。
+
+[外部事件日期审计](data/x-model-2026-10-05/event-anchor-audit.json)以官方原文确认第五届数贸会为2026年9月23—27日，和10月初的收尾回顾相容；71.74米是5月23日厦门成绩，9月27日亚运成绩另为70.46米。新帖子不改旧事件日期，亚运是否催化该帖未证实。地震无定位信息，页面属地不用来推断作者位置或震中。
+
+下表保留当次取得的完整原链。发布日期是页面原文，不自动补年份或精确时点；作品与评论仅按表列范围读取。条数是已存记录，不是全量或独立人数。
+
+| 槽／配对角色 | 原帖 | 日期原文 | 评论记录 | 内容读取范围 |
+| --- | --- | --- | --- | --- |
+| XHS-12／T | [这些化妆品过期了千万不能用❗❗](https://www.xiaohongshu.com/explore/6aa133c2000000000d02558b?xsec_token=ABoyo47HTNZ3bmJbYBxXRr1QCcm0rbjRWMtf29Dro2ObI=&xsec_source=pc_user) | 09-09 湖南 | 10 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+| XHS-12／C | [只要84的傣族妆造到底是惊喜还是惊吓❗❓](https://www.xiaohongshu.com/explore/6ac2290c000000000a023470?xsec_token=AB9kVveIJoZDGEbj9S4C-puL8k-KSejBnd9rE5iVehVZg=&xsec_source=pc_user) | 昨天 18:23 湖南 | 10 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+| XHS-13／T | [当你有个玩重装的老妈手把手教你打包装备](https://www.xiaohongshu.com/explore/6abdf074000000001802f792?xsec_token=ABeN2GuOImiFq9d0aIbuDlfRvDlwoX8Ql3bGwhZTA4d7k=&xsec_source=pc_user) | 3天前 四川 | 10 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+| XHS-13／C | [爱瑜伽的户外老妈10年前在雨崩的神级pose](https://www.xiaohongshu.com/explore/6aabd3890000000028003f12?xsec_token=AB0W_0aYA-2O8-n1ZZHO1PW1H-inpGtaPpXW7ZrgBP-Gs=&xsec_source=pc_user) | 09-17 安徽 | 4 | 原帖标题/正文/指标与首图；未逐张查看全部照片 |
+| XHS-20／T | [当你有个很抠的男朋友](https://www.xiaohongshu.com/explore/6aa4fdbb000000001203e39a?xsec_token=ABGXvOKBy1mVVk7q_AGlDtfQWghaQVnexAg6Jp_RY4ICs=&xsec_source=pc_user) | 09-12 中国香港 | 10 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+| XHS-20／C | [一旦沾上了贤惠男人，这辈子就定型了](https://www.xiaohongshu.com/explore/6ab392fa0000000012036e2c?xsec_token=ABp9-Jzi9gO1mfapXCCu6_AImlpoPg_uqpyMsE-P2pPNQ=&xsec_source=pc_user) | 09-23 广东 | 10 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+| XHS-08／T | [香蕉黑芝麻蛋糕\| 无油无糖不回缩配方❗️](https://www.xiaohongshu.com/explore/6abf789a000000001b01ea9b?xsec_token=ABGA4ucJIX55XNLcnl6vUtLsnvIvhZzc2yoYjlH-rEsWQ=&xsec_source=pc_user) | 2天前 山东 | 9 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+| XHS-08／C | [用家里吃不完的奶粉就可以做的棒棒糖🍭](https://www.xiaohongshu.com/explore/6ac218ce000000001c02c7d7?xsec_token=AB9kVveIJoZDGEbj9S4C-puBTBe-9Pz70xtSaDWfPBwbQ=&xsec_source=pc_user) | 昨天 17:13 山东 | 1 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+| XHS-24／T | [迎接另一个晨曦](https://www.xiaohongshu.com/explore/6ac0ebc700000000150070a3?xsec_token=ABx1tOmflVZ_ep0789UbdpygJkc7HgjK7mZPloFZQTlg8=&xsec_source=pc_user) | 1天前 浙江 | 10 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+| XHS-24／C | [豆巴黎豆油~](https://www.xiaohongshu.com/explore/6ac1ef51000000001402c1eb?xsec_token=ABDs4pk0ESdDsO6QzqLvHE_l7ML8PBxpqNpMF1_Ugw4PU=&xsec_source=pc_user) | 昨天 14:16 浙江 | 10 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+| XHS-07／T | [懒人一个动作瘦全身，急性子版3.0](https://www.xiaohongshu.com/explore/6abf23ce0000000018039e71?xsec_token=ABGA4ucJIX55XNLcnl6vUtLlK9vb7kgjKQQ_8KseV3Rzc=&xsec_source=pc_user) | 2天前 韩国 | 1 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+| XHS-07／C | [day33\| 每日2分钟瘦脸操打卡跟练](https://www.xiaohongshu.com/explore/6abf1f6a0000000012039247?xsec_token=ABGA4ucJIX55XNLcnl6vUtLpkSLLjkUfg4D3ObLd4D8aA=&xsec_source=pc_user) | 2天前 韩国 | 10 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+| XHS-23／T | [71 米 74的距离，从来不是及格，而是极致！](https://www.xiaohongshu.com/explore/6aba5aaa00000000140024e7?xsec_token=ABS8pZUasPfZ29hQXlEnV1a5SXQSFecVE_OtMAFxusfFo=&xsec_source=pc_user) | 6天前 江西 | 10 | 原帖标题/正文/指标与视频抽样画面；未完整逐句观看 |
+
+## 抖音另一合法公开入口的结果
+
+在原站搜索受登录要求限制后，对冻结前6槽进行3个限定 douyin.com 的精确公开ID OR 查询。返回12项中没有目标精确ID匹配；4个官方域名作者页索引显示其他抖音号，其中3页直接获取均为Cache miss。摘要保留 indexed_excerpt，未升级原生；没有新增这6个账号的原生身份、数值或作品核验。此结果只说明本次有界入口尝试未改善覆盖，不证明账号不存在或原页本身必然要求登录。未用第三方宣称代替原生证据，未购买、登录或绕过限制。完整查询与排除来源见[公开入口记录](data/x-model-2026-10-05/dy-public-crosscheck-proposal-results.json)。
+
+## 方法来源与可迁移范围
+
+本轮检索方法资料共3次、每次6个结果位；18是请求结果位，不等于18份独立全文证据。以下8源用于约束解释，具体样本量、评论上限、排名带、六小时预算和七天复访间隔是本项目试用参数，不是行业统一标准。
+
+| 原始／官方来源 | 本项目借鉴 | 限度 |
+| --- | --- | --- |
+| [WHO社会聆听分类](https://iris.who.int/items/d9181845-e481-43d3-b158-62061f98b093)，2023-10-23 | 分类随情境和证据迭代 | 本次读官方摘要／元数据，未读完整22页；公共卫生类别不直接搬为商业题材 |
+| [WHO／UNICEF六步报告方法作者摘要](https://pmc.ncbi.nlm.nih.gov/articles/PMC10596971/)，2023-10-24 | 从问题确定数据与行动 | 会议摘要，不是商业效果验证 |
+| [Quantifying participation biases](https://link.springer.com/article/10.1140/epjds/s13688-023-00405-6)，2023-07-28 | 话题参与者可能再次偏离平台用户构成 | Twitter议题结果不换算成本项目人口比例 |
+| [Imperfect Continuous Panel Survey](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0145406)，2016-01-05 | 保留观察构成与时间变化 | 固定便利面板仍不具总体代表性 |
+| [Distinguishing contagion from homophily](https://www.pnas.org/doi/10.1073/pnas.0908800106)，2009 | 相似和同步也可能来自同质选择或共同来源 | 手工几帖配对不复现论文因果设计，效应量不迁移 |
+| [Social Influence Bias](https://snap.stanford.edu/class/cs224w-readings/muchnik13bias.pdf)，2013-08-09 | 可见评分会影响后续互动 | 不是两平台排序算法证据；原实验站并非热度排序 |
+| [Distilling Outcomes of Personal Experiences](https://www.aolteanu.com/papers/cscw2017_outcome_extraction.pdf)，CSCW2017 | 前置历史、发言时序及未观测混杂需要区分 | 作者未声称真因果；不从不同评论者拼经历链 |
+| [Intercoder Reliability指南](https://journals.sagepub.com/doi/10.1177/1609406919899220)，2020 | 明确代码、例子、分歧和修订过程 | 不提供通用合格率，也不把AI重复编码等同独立人工信度 |
+
+此前粉丝规模、日期、涨粉筛的是阶段、时间与结果，却没有建立统一可比的情境。每类挑一个有趣帖，再分别命名需求，会得到各自合理但难比较的支线。修订保留宽探索，把后续收敛落实为原帖与原句、来源独立性、对照、时间和未知的分开核查；不把探索性异常发现直接升级为需求排序，也不先用角色适配过滤全部市场。
+
+## 历史来源与当时判断
+
+以下保留截至2026-09-27的已存证据与完整原链，没有在本轮重新核验其数值、可访问性或评论范围。现行方法以本文顶部所链 MARKET_RESEARCH 为准；历史候选不自动成为当前唯一工作。
 
 本页保存目标用户具体情绪微环境的调查证据；技术样片不参与市场证据评级。阶段性候选已进入有限制作试验，前因后果与近期制作案例见[视频工作流 V0.1](../production/VIDEO_WORKFLOW.md)，现行取舍见[STATUS.md](../../STATUS.md)。下文各轮结论保留其读取时的窗口与范围。
 
@@ -218,3 +293,4 @@
 - [ICC／ESOMAR 2025 准则](https://iccwbo.org/wp-content/uploads/sites/3/2025/09/ICC-ESOMAR-International-Code-on-Market-Opinion-and-Social-Research-and-Data-Analytics-2.pdf)要求说明研究适用性、覆盖与解释边界；规范合规也不等于本项目方法效果已验证。
 
 本项目曾提出A／B与“三主两备”作为试跑配置，随后按更广范围材料撤回其当前优先级。三项选样原则仍是工作假设，尚未在同等投入下证明比旧搜寻方式更高效。市场观察、在在能否演绎、真实观看与商业转化分别需要验证；当前唯一工作见[STATUS.md](../../STATUS.md)。
+

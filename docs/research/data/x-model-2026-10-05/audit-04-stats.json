@@ -1,0 +1,226 @@
+{
+  "scope": "two provider result windows; not native-verified people",
+  "inputHashes": {
+    "dy-all-01.json": "d5973fd42863b47ff145f93187800dedded2e792e5a1aed58ab836fe19ed5ff4",
+    "dy-category-sweep-01.json": "56a16224c04162ef02e5f8050890f55d9194beb7e0b7e2b518709901dcc2cfee"
+  },
+  "combined": {
+    "rowObservations": 40,
+    "uniquePublicIds": 40,
+    "duplicateExcessRows": 0,
+    "duplicateExcessRate": 0,
+    "identityConflicts": []
+  },
+  "bySource": [
+    {
+      "sourceBatchId": "dy-all-01",
+      "sourceCategory": "全部",
+      "rows": 20,
+      "uniquePublicIds": 20,
+      "ordinalValid": true,
+      "rowLengthValid": true,
+      "providerRowPrefixMatchesZeroBasedOrdinal": true,
+      "averageLikesNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 10,
+        "30000–<50000": 8,
+        "50000–100000": 2,
+        "unknown": 0,
+        "outOfBand": 0
+      },
+      "averageLikesDisplayConvertedRange": [
+        743000,
+        6599000
+      ],
+      "newFollowersMissing": 13,
+      "missing": {
+        "sourceRowOrdinal": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "providerRow": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "publicId": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "name": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "followersRaw": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "addedFollowersRaw": {
+          "missing": 13,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "averageLikesRaw": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        }
+      }
+    },
+    {
+      "sourceBatchId": "dy-category-sweep-01",
+      "sourceCategory": "居家",
+      "rows": 20,
+      "uniquePublicIds": 20,
+      "ordinalValid": true,
+      "rowLengthValid": true,
+      "providerRowPrefixMatchesZeroBasedOrdinal": true,
+      "averageLikesNonIncreasing": true,
+      "followers": {
+        "10000–<30000": 10,
+        "30000–<50000": 3,
+        "50000–100000": 7,
+        "unknown": 0,
+        "outOfBand": 0
+      },
+      "averageLikesDisplayConvertedRange": [
+        29000,
+        216000
+      ],
+      "newFollowersMissing": 1,
+      "missing": {
+        "sourceRowOrdinal": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "providerRow": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "publicId": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "name": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "providerTags": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "followersRaw": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        },
+        "newFollowersRaw": {
+          "missing": 1,
+          "explicitZero": 0,
+          "negativeNumeric": 1,
+          "total": 20
+        },
+        "averageLikesRaw": {
+          "missing": 0,
+          "explicitZero": 0,
+          "negativeNumeric": 0,
+          "total": 20
+        }
+      }
+    }
+  ],
+  "followersUnique": {
+    "10000–<30000": 20,
+    "30000–<50000": 11,
+    "50000–100000": 9,
+    "unknown": 0,
+    "outOfBand": 0
+  },
+  "providerTagCounts": {
+    "(not captured)": 20,
+    "居家": 8,
+    "二次元": 1,
+    "生活家居": 5,
+    "时尚": 1,
+    "亲子": 2,
+    "随拍": 1,
+    "体育": 1,
+    "三农": 1
+  },
+  "newFollowersNegative": [
+    {
+      "candidateKey": "douyin:publicId:22117249736",
+      "sourceCategory": "居家",
+      "sourceRowOrdinal": 12,
+      "valueRaw": "-84"
+    }
+  ],
+  "allAverageLikesLargerThanDisplayedFollowers": 33,
+  "roundedLowerBoundaryCandidates": [
+    {
+      "candidateKey": "douyin:publicId:G080529happy",
+      "followersRaw": "1.0w"
+    },
+    {
+      "candidateKey": "douyin:publicId:174101940",
+      "followersRaw": "1.0w"
+    }
+  ],
+  "limitation": {
+    "observedAt": "2026-10-04T18:35:41.079Z",
+    "text": "免费会员，当日访问次数已达上限；尝试居家+影视时触发。未继续访问受限数据。额度耗尽后的示例表格未采集。",
+    "plannedCategories": [
+      "居家",
+      "影视",
+      "美食",
+      "亲子",
+      "随拍",
+      "时尚",
+      "汽车",
+      "舞蹈",
+      "个人管理",
+      "旅游",
+      "医疗健康",
+      "科技",
+      "时政社会",
+      "人文社科",
+      "三农",
+      "健身",
+      "萌宠",
+      "二次元",
+      "校园教育",
+      "剧情演绎",
+      "休闲",
+      "财经",
+      "体育",
+      "音乐",
+      "明星八卦",
+      "颜值",
+      "综艺",
+      "游戏",
+      "科普"
+    ]
+  }
+}

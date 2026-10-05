@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "testedAt": "2026-10-04T21:01:54.606Z",
+  "newFrozenMatches": 6,
+  "newRecords": 51,
+  "allRecords": 156,
+  "allLocalAuthorKeys": 154,
+  "coreRecords": 135,
+  "diagnosticRecords": 21,
+  "oldSourceHash": "b91810d7bdc8edd7d60f0359b823c6476c786f41e6ee011af5a798d391f3d4c4",
+  "oldCodingAHash": "a67747076045f7b1fe2c67880241a061385fc31f6da44e9e469a1c9ed0a4d724",
+  "oldCodingBHash": "551f71b44b84f8329b0be8aec02a564dc1e781cf27b3eed21c1387a2a5cb29b1",
+  "old105Unchanged": true,
+  "allMFAssessed": 102,
+  "coreMFAssessed": 81,
+  "notAssessedOldMF": 54
+}

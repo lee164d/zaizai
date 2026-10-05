@@ -1,0 +1,1327 @@
+{
+  "schemaVersion": 1,
+  "batchId": "comment-batch04",
+  "stage": "blind_coding_preserved_with_context_review",
+  "createdAt": "2026-10-04T21:07:10.721Z",
+  "codebookId": "xhs-comment-mechanism-codebook-v2",
+  "source": {
+    "blindFile": "blind-comments-v4.json",
+    "blindFileSha256": "292f6e842faa4cc24cda81e52c57fef8b32a4a84f7df3f3565dd2405cbbcb621",
+    "originalFile": "deep-crosscheck-observations.json",
+    "originalSha256": "90ebea8549f62d3a69600473bc21d405f524ed1fc48a8e28bd8901eb29ec6ae1"
+  },
+  "masking": {
+    "notRead": [
+      "title",
+      "metrics",
+      "description",
+      "contentObservation",
+      "interpretation",
+      "dates"
+    ],
+    "limitations": "根已给外部复核目的及两作者范围信息，因此不宣称真正双盲；逐条仅依据遮蔽文本初码。"
+  },
+  "denominator": {
+    "posts": 2,
+    "commentRecords": 20,
+    "localAuthorKeys": 20,
+    "globalUniqueUsers": null
+  },
+  "records": [
+    {
+      "blindId": "6abe981d000000001403af43:c01",
+      "noteId": "6abe981d000000001403af43",
+      "localAuthorAlias": "R01",
+      "text": "千万不要停更啊，你就是我了解广东的唯一途径",
+      "blindCoding": {
+        "codes": [
+          "P",
+          "E"
+        ],
+        "evidence": "千万不要停更啊，你就是我了解广东的唯一途径",
+        "rationale": "要求持续更新，并自述通过该账号了解广东；不推断真实唯一信息源。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "P",
+          "E"
+        ],
+        "changes": [],
+        "sourceOrdinal": 1,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "152",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "势必带着闪身步退场",
+        "publicationDateRaw": "2天前 广东",
+        "commentDateRaw": "2天前",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "正文有搞笑/闪身步标签，但该条指向账号长期地域内容价值，并不单独评价舞步。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abe981d000000001403af43:c02",
+      "noteId": "6abe981d000000001403af43",
+      "localAuthorAlias": "R02",
+      "text": "看到那么多学的，你是练得最准的果然灵验来源于实操",
+      "blindCoding": {
+        "codes": [
+          "V",
+          "I"
+        ],
+        "evidence": "看到那么多学的，你是练得最准的",
+        "rationale": "明确比较多个学习者的准确程度；后半将效果归于实操是评论者的解释。",
+        "confidence": "high",
+        "limits": "没有独立验证比较对象数、动作准确率或因果。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V",
+          "I"
+        ],
+        "changes": [],
+        "sourceOrdinal": 2,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "24",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "势必带着闪身步退场",
+        "publicationDateRaw": "2天前 广东",
+        "commentDateRaw": "2天前",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "评论者以其他版本为比较背景并赞许本版本；这不是已核实采用者数量、动作准确度或增长率。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abe981d000000001403af43:c03",
+      "noteId": "6abe981d000000001403af43",
+      "localAuthorAlias": "R03",
+      "text": "卧槽你这个最有水平！！！",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "你这个最有水平",
+        "rationale": "明确表现评价。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 3,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "20",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "势必带着闪身步退场",
+        "publicationDateRaw": "2天前 广东",
+        "commentDateRaw": "2天前",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abe981d000000001403af43:c04",
+      "noteId": "6abe981d000000001403af43",
+      "localAuthorAlias": "R04",
+      "text": "終於看到一個有效閃身步了",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "終於看到一個有效閃身步了",
+        "rationale": "点名闪身步并评价有效；不认证实际应用有效。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 4,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "8",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "势必带着闪身步退场",
+        "publicationDateRaw": "2天前 广东",
+        "commentDateRaw": "2天前",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "评论者以其他版本为比较背景并赞许本版本；这不是已核实采用者数量、动作准确度或增长率。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abe981d000000001403af43:c05",
+      "noteId": "6abe981d000000001403af43",
+      "localAuthorAlias": "R05",
+      "text": "笑晕",
+      "blindCoding": {
+        "codes": [
+          "F"
+        ],
+        "evidence": "笑晕",
+        "rationale": "当下笑的夸张自述，不认证生理晕厥。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "F"
+        ],
+        "changes": [],
+        "sourceOrdinal": 5,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "势必带着闪身步退场",
+        "publicationDateRaw": "2天前 广东",
+        "commentDateRaw": "2小时前",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abe981d000000001403af43:c06",
+      "noteId": "6abe981d000000001403af43",
+      "localAuthorAlias": "R06",
+      "text": "峰哥还好吗",
+      "blindCoding": {
+        "codes": [
+          "P",
+          "U"
+        ],
+        "evidence": "峰哥还好吗",
+        "rationale": "询问人物状态；具体人物或关切缘由未明。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "P",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 6,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "16",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "势必带着闪身步退场",
+        "publicationDateRaw": "2天前 广东",
+        "commentDateRaw": "2天前",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "附图未读，不能用帖子主题填补图片内容。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abe981d000000001403af43:c07",
+      "noteId": "6abe981d000000001403af43",
+      "localAuthorAlias": "R07",
+      "text": "别的我没笑，就这个笑了",
+      "blindCoding": {
+        "codes": [
+          "F"
+        ],
+        "evidence": "别的我没笑，就这个笑了",
+        "rationale": "自述对该内容与其他内容的笑反应差异；仅本人表述。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "F"
+        ],
+        "changes": [],
+        "sourceOrdinal": 7,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "势必带着闪身步退场",
+        "publicationDateRaw": "2天前 广东",
+        "commentDateRaw": "2小时前",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abe981d000000001403af43:c08",
+      "noteId": "6abe981d000000001403af43",
+      "localAuthorAlias": "R08",
+      "text": "最有用的出现了，不过要有舞蹈功底啊，我闪到别人身上怎么办",
+      "blindCoding": {
+        "codes": [
+          "V",
+          "I",
+          "H"
+        ],
+        "evidence": "最有用的出现了，不过要有舞蹈功底啊，我闪到别人身上怎么办",
+        "rationale": "用途赞许、舞蹈基础的条件说明及假设失误调侃。",
+        "confidence": "medium",
+        "limits": "假设闪到别人不是已经发生的体验，也不是F当下反应。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V",
+          "I",
+          "H"
+        ],
+        "changes": [],
+        "sourceOrdinal": 8,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "3",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "势必带着闪身步退场",
+        "publicationDateRaw": "2天前 广东",
+        "commentDateRaw": "昨天 12:12",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "附图未读，不能用帖子主题填补图片内容。",
+          "评论者以其他版本为比较背景并赞许本版本；这不是已核实采用者数量、动作准确度或增长率。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abe981d000000001403af43:c09",
+      "noteId": "6abe981d000000001403af43",
+      "localAuthorAlias": "R09",
+      "text": "跳的很好",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "跳的很好",
+        "rationale": "明确对跳动表现的赞许。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 9,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "回复",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "势必带着闪身步退场",
+        "publicationDateRaw": "2天前 广东",
+        "commentDateRaw": "2小时前",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。"
+        ]
+      }
+    },
+    {
+      "blindId": "6abe981d000000001403af43:c10",
+      "noteId": "6abe981d000000001403af43",
+      "localAuthorAlias": "R10",
+      "text": "不是说广东的红包面值都很小的吗？",
+      "blindCoding": {
+        "codes": [
+          "P",
+          "D"
+        ],
+        "evidence": "不是说广东的红包面值都很小的吗",
+        "rationale": "对红包金额印象与所见的差异发问，含疑问/不一致。",
+        "confidence": "medium",
+        "limits": "不能认证地域红包惯例或评论者真实信念。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "P",
+          "D"
+        ],
+        "changes": [],
+        "sourceOrdinal": 10,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "10",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "势必带着闪身步退场",
+        "publicationDateRaw": "2天前 广东",
+        "commentDateRaw": "1天前",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "附图未读，不能用帖子主题填补图片内容。"
+        ]
+      }
+    },
+    {
+      "blindId": "6aa7ff0c000000000d0245a3:c01",
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "localAuthorAlias": "R01",
+      "text": "坐地铁三部曲",
+      "blindCoding": {
+        "codes": [
+          "O",
+          "U"
+        ],
+        "evidence": "坐地铁三部曲",
+        "rationale": "提出地铁/三部曲的对象分类；无语境不能判字面或梗。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "O",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 1,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "311",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步，快来学！",
+        "publicationDateRaw": "编辑于 1天前 福建",
+        "commentDateRaw": "09-17",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "附图未读，不能用帖子主题填补图片内容。",
+          "帖子显示编辑于1天前，但已存父评论出现09-14等日期；编辑时间不能作为首次发布时间。年份未显示，当前标题/视频可能编辑，最多是该评论线程的存在时间约束。"
+        ]
+      }
+    },
+    {
+      "blindId": "6aa7ff0c000000000d0245a3:c02",
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "localAuthorAlias": "R02",
+      "text": "有人看到过这个吗 [视频] 15s",
+      "blindCoding": {
+        "codes": [
+          "P",
+          "U"
+        ],
+        "evidence": "有人看到过这个吗",
+        "rationale": "寻问附带视频线索；视频正文未读。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "P",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 2,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "15",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步，快来学！",
+        "publicationDateRaw": "编辑于 1天前 福建",
+        "commentDateRaw": "09-26",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "文本含视频占位符，15s媒体未观看；hasImage=false不代表没有媒体。",
+          "帖子显示编辑于1天前，但已存父评论出现09-14等日期；编辑时间不能作为首次发布时间。年份未显示，当前标题/视频可能编辑，最多是该评论线程的存在时间约束。"
+        ]
+      }
+    },
+    {
+      "blindId": "6aa7ff0c000000000d0245a3:c03",
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "localAuthorAlias": "R03",
+      "text": "@酱油泡芙 给我学",
+      "blindCoding": {
+        "codes": [
+          "S"
+        ],
+        "evidence": "给我学",
+        "rationale": "@另一账号并要求学，属于社交参与/转介。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 3,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "2",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步，快来学！",
+        "publicationDateRaw": "编辑于 1天前 福建",
+        "commentDateRaw": "昨天 23:27",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "帖子显示编辑于1天前，但已存父评论出现09-14等日期；编辑时间不能作为首次发布时间。年份未显示，当前标题/视频可能编辑，最多是该评论线程的存在时间约束。"
+        ]
+      }
+    },
+    {
+      "blindId": "6aa7ff0c000000000d0245a3:c04",
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "localAuthorAlias": "R04",
+      "text": "张兴朝动作指导",
+      "blindCoding": {
+        "codes": [
+          "O",
+          "U"
+        ],
+        "evidence": "张兴朝动作指导",
+        "rationale": "点名人物与动作指导关系，未验证身份、事实或是否玩梗。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "O",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 4,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "49",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步，快来学！",
+        "publicationDateRaw": "编辑于 1天前 福建",
+        "commentDateRaw": "09-15",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "帖子显示编辑于1天前，但已存父评论出现09-14等日期；编辑时间不能作为首次发布时间。年份未显示，当前标题/视频可能编辑，最多是该评论线程的存在时间约束。",
+          "张兴朝是评论文本提及的姓名；未核实本人参与、指导关系或梗来源。"
+        ]
+      }
+    },
+    {
+      "blindId": "6aa7ff0c000000000d0245a3:c05",
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "localAuthorAlias": "R05",
+      "text": "刷到啥就学啥",
+      "blindCoding": {
+        "codes": [
+          "I",
+          "U"
+        ],
+        "evidence": "刷到啥就学啥",
+        "rationale": "提出随刷随学的概括，主体和语用未知。",
+        "confidence": "medium",
+        "limits": "可能调侃；不认证实际学习行为。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "I",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 5,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "48",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步，快来学！",
+        "publicationDateRaw": "编辑于 1天前 福建",
+        "commentDateRaw": "09-14",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "帖子显示编辑于1天前，但已存父评论出现09-14等日期；编辑时间不能作为首次发布时间。年份未显示，当前标题/视频可能编辑，最多是该评论线程的存在时间约束。"
+        ]
+      }
+    },
+    {
+      "blindId": "6aa7ff0c000000000d0245a3:c06",
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "localAuthorAlias": "R06",
+      "text": "我真的给这个首页排版笑死了",
+      "blindCoding": {
+        "codes": [
+          "F"
+        ],
+        "evidence": "我真的给这个首页排版笑死了",
+        "rationale": "明确自述笑的反应并归给首页排版，而非直接归给视频动作。",
+        "confidence": "high",
+        "limits": "页面排版对象未查看，不能转用为动作有效反馈。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "F"
+        ],
+        "changes": [],
+        "sourceOrdinal": 6,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "29",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步，快来学！",
+        "publicationDateRaw": "编辑于 1天前 福建",
+        "commentDateRaw": "09-16",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "附图未读，不能用帖子主题填补图片内容。",
+          "帖子显示编辑于1天前，但已存父评论出现09-14等日期；编辑时间不能作为首次发布时间。年份未显示，当前标题/视频可能编辑，最多是该评论线程的存在时间约束。",
+          "笑的明确对象为首页排版；不能归因于闪身步本身或本视频剪辑。"
+        ]
+      }
+    },
+    {
+      "blindId": "6aa7ff0c000000000d0245a3:c07",
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "localAuthorAlias": "R07",
+      "text": "闺蜜我的网速永远比你快一步",
+      "blindCoding": {
+        "codes": [
+          "H",
+          "S"
+        ],
+        "evidence": "闺蜜我的网速永远比你快一步",
+        "rationale": "以网速快一步调侃同伴/互动。",
+        "confidence": "medium",
+        "limits": "闺蜜称呼不能推出评论者性别或真实关系。",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "H",
+          "S"
+        ],
+        "changes": [],
+        "sourceOrdinal": 7,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "2",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步，快来学！",
+        "publicationDateRaw": "编辑于 1天前 福建",
+        "commentDateRaw": "5天前",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "附图未读，不能用帖子主题填补图片内容。",
+          "帖子显示编辑于1天前，但已存父评论出现09-14等日期；编辑时间不能作为首次发布时间。年份未显示，当前标题/视频可能编辑，最多是该评论线程的存在时间约束。"
+        ]
+      }
+    },
+    {
+      "blindId": "6aa7ff0c000000000d0245a3:c08",
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "localAuthorAlias": "R08",
+      "text": "感觉老师确实比年轻人做的带感一些",
+      "blindCoding": {
+        "codes": [
+          "V"
+        ],
+        "evidence": "老师确实比年轻人做的带感一些",
+        "rationale": "明确比较表现带感程度，不由此认证人物年龄。",
+        "confidence": "high",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "V"
+        ],
+        "changes": [],
+        "sourceOrdinal": 8,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "5",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步，快来学！",
+        "publicationDateRaw": "编辑于 1天前 福建",
+        "commentDateRaw": "09-21",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "帖子显示编辑于1天前，但已存父评论出现09-14等日期；编辑时间不能作为首次发布时间。年份未显示，当前标题/视频可能编辑，最多是该评论线程的存在时间约束。",
+          "老师/年轻人的比较仅是评论者措辞；未核实名龄、职业或出演者。"
+        ]
+      }
+    },
+    {
+      "blindId": "6aa7ff0c000000000d0245a3:c09",
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "localAuthorAlias": "R09",
+      "text": "",
+      "blindCoding": {
+        "codes": [
+          "U"
+        ],
+        "evidence": "",
+        "rationale": "空文本，媒介和语义未知。",
+        "confidence": "low",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 9,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "1",
+        "commentHasImageAsRecorded": true,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步，快来学！",
+        "publicationDateRaw": "编辑于 1天前 福建",
+        "commentDateRaw": "3天前",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "附图未读，不能用帖子主题填补图片内容。",
+          "空文本且有附图标志，语义保持U；不凭上下文补意。",
+          "帖子显示编辑于1天前，但已存父评论出现09-14等日期；编辑时间不能作为首次发布时间。年份未显示，当前标题/视频可能编辑，最多是该评论线程的存在时间约束。"
+        ]
+      }
+    },
+    {
+      "blindId": "6aa7ff0c000000000d0245a3:c10",
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "localAuthorAlias": "R10",
+      "text": "草原很滑吗",
+      "blindCoding": {
+        "codes": [
+          "P",
+          "U"
+        ],
+        "evidence": "草原很滑吗",
+        "rationale": "询问场地属性；可能为动作相关调侃，但盲码不补语境。",
+        "confidence": "medium",
+        "limits": "",
+        "commenterGender": "not_inferred",
+        "audienceMembership": "unknown"
+      },
+      "contextReview": {
+        "status": "reviewed_saved_title_description_scope_only",
+        "codesAfterContext": [
+          "P",
+          "U"
+        ],
+        "changes": [],
+        "sourceOrdinal": 10,
+        "commentLayer": "collector_reported_top_level",
+        "parentScopeAsRecorded": true,
+        "parentCommentId": null,
+        "authorExcludedAsRecorded": true,
+        "isAuthor": "collector_reports_non_author_filter_not_independently_verified",
+        "replyBodyRead": false,
+        "repliesRaw": "11",
+        "commentHasImageAsRecorded": false,
+        "commentMediaViewedByAuditor": false,
+        "scopeGroup": "external_crosscheck",
+        "pairRole": "X",
+        "creatorOperationalQualification": "outside_core",
+        "audienceMembership": "unknown",
+        "commenterGender": "not_inferred",
+        "contextTitle": "闪身步，快来学！",
+        "publicationDateRaw": "编辑于 1天前 福建",
+        "commentDateRaw": "09-16",
+        "contentScope": "原帖标题/正文/指标与视频抽样画面；未完整逐句观看",
+        "contextFieldsRead": [
+          "title",
+          "description",
+          "scope",
+          "externalIdentity",
+          "media metadata only",
+          "date display strings"
+        ],
+        "notes": [
+          "两位创作者均在原生显示粉丝范围之外；只作为外部形式与响应横查，不进入女性1–10万粉创作者面板或核心评论分母。",
+          "帖子显示编辑于1天前，但已存父评论出现09-14等日期；编辑时间不能作为首次发布时间。年份未显示，当前标题/视频可能编辑，最多是该评论线程的存在时间约束。"
+        ]
+      }
+    }
+  ],
+  "codeFrequencies": {
+    "P": 5,
+    "I": 3,
+    "E": 1,
+    "R": 0,
+    "V": 6,
+    "D": 1,
+    "H": 2,
+    "O": 2,
+    "S": 2,
+    "U": 7,
+    "M": 0,
+    "F": 3
+  },
+  "perPost": [
+    {
+      "noteId": "6abe981d000000001403af43",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 3,
+        "I": 2,
+        "E": 1,
+        "R": 0,
+        "V": 5,
+        "D": 1,
+        "H": 1,
+        "O": 0,
+        "S": 0,
+        "U": 1,
+        "M": 0,
+        "F": 2
+      }
+    },
+    {
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 2,
+        "I": 1,
+        "E": 0,
+        "R": 0,
+        "V": 1,
+        "D": 0,
+        "H": 1,
+        "O": 2,
+        "S": 2,
+        "U": 6,
+        "M": 0,
+        "F": 1
+      }
+    }
+  ],
+  "contextReviewCompletedAt": "2026-10-04T21:13:01.637Z",
+  "contextReviewedCodeFrequencies": {
+    "P": 5,
+    "I": 3,
+    "E": 1,
+    "R": 0,
+    "V": 6,
+    "D": 1,
+    "H": 2,
+    "O": 2,
+    "S": 2,
+    "U": 7,
+    "M": 0,
+    "F": 3
+  },
+  "contextReviewedPerPost": [
+    {
+      "noteId": "6abe981d000000001403af43",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 3,
+        "I": 2,
+        "E": 1,
+        "R": 0,
+        "V": 5,
+        "D": 1,
+        "H": 1,
+        "O": 0,
+        "S": 0,
+        "U": 1,
+        "M": 0,
+        "F": 2
+      },
+      "scopeGroup": "external_crosscheck"
+    },
+    {
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "commentRecords": 10,
+      "localAuthorKeys": 10,
+      "frequencies": {
+        "P": 2,
+        "I": 1,
+        "E": 0,
+        "R": 0,
+        "V": 1,
+        "D": 0,
+        "H": 1,
+        "O": 2,
+        "S": 2,
+        "U": 6,
+        "M": 0,
+        "F": 1
+      },
+      "scopeGroup": "external_crosscheck"
+    }
+  ],
+  "contextAudit": {
+    "sourceFile": "deep-crosscheck-observations.json",
+    "sourceSha256": "90ebea8549f62d3a69600473bc21d405f524ed1fc48a8e28bd8901eb29ec6ae1",
+    "initialCodingFile": "comment-coding-d-blind.json",
+    "initialCodingSha256": "4c81696be12ccf6cfd564610507f451a498f4a790e6552eaf2b27f88dd2e4e9d",
+    "searchFile": "crosscheck-flashstep-search.json",
+    "searchSha256": "6849a5967678ff7e34b8a12e4eeb6d6215b27b2f52038c9e5187d0179d3f4eb5",
+    "frozenFile": "extension-stage2-frozen.json",
+    "frozenSha256": "6d042b1d1f044562018e7af89a513edd54dec5de178286461cddcc5060caeeaf",
+    "selectedPostMatches": 2,
+    "unexpectedPostIds": [],
+    "recordsReviewed": 20,
+    "recordsWithCodeChange": 0,
+    "rootInterpretationRead": false,
+    "contentObservationRead": false,
+    "metricsUsedForCoding": false,
+    "directMediaViewedByAuditor": false,
+    "commentImagesFlagged": 7,
+    "commentVideoPlaceholders": 1,
+    "replyBodiesRead": 0,
+    "emptyTextRecords": 1,
+    "liveBrowserBindingIndependentlyVerified": false
+  },
+  "externalAssessments": [
+    {
+      "slotId": "XHS-CROSS01",
+      "noteId": "6abe981d000000001403af43",
+      "scopeGroup": "external_crosscheck",
+      "supportedDescription": "10条中V5；3条以其他学/有效/有用版本为背景评价本帖，2条自述笑，另有持续更新诉求及广东红包问题。",
+      "limits": "“有效/最有用”说明评论者把形式放进某种情境比较，但本审计未看视频，不能确定具体应用场景。不能把地域账号忠诚、动作准确度、喜剧效果混为同一机制，更不能推出初升。"
+    },
+    {
+      "slotId": "XHS-CROSS02",
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "scopeGroup": "external_crosscheck",
+      "supportedDescription": "10条有给朋友学的招呼、刷到就学的概括、老师与年轻人的评价；一条笑明确指向首页排版。多条附图/视频或隐语使上下文不足。",
+      "limits": "“编辑于1天前”与09-14等父评论不一致并非错误证据，而是不同时间字段；最多说明线程更早存在，不能据此确定首次发布、当前视频形成时间、原作者或趋势起源。"
+    }
+  ],
+  "overallAssessment": {
+    "scope": "2个外部账号2帖20评论；不属于48槽面板，不加入353候选池",
+    "findings": [
+      "闪身步这个明确形式词在外部不同粉丝层账号标题中复现，评论中也出现看过其他版本、跟学和比较评价。",
+      "这些观察扩充的是形式存在及受众比较的证据，不是同一情绪、目标女性受众构成或初主升的证据。",
+      "默认搜索有个性化、曝光和排名筛选；未建立新增采用者时间序列。",
+      "编辑时间不能冒充首发；旧评论也不能认证当前编辑后内容当时已存在。"
+    ],
+    "noClaim": [
+      "不据男性公开性别图标推断真实身份，也不把其评论者当男性或女性样本。",
+      "不把20条当20个跨帖可识别独立用户。",
+      "不把搜索推荐模块算第12篇帖子。",
+      "不将“其他版本”评论当多账号采纳量或因果效果。"
+    ]
+  }
+}

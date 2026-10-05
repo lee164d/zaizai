@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "batchId": "comment-batch04",
+  "sourceFile": "deep-crosscheck-observations.json",
+  "sourceSha256": "90ebea8549f62d3a69600473bc21d405f524ed1fc48a8e28bd8901eb29ec6ae1",
+  "createdAt": "2026-10-04T21:06:02.679Z",
+  "excluded": [
+    "title",
+    "metrics",
+    "interpretation",
+    "contentObservation",
+    "content",
+    "slotId",
+    "pairRole",
+    "date"
+  ],
+  "posts": [
+    {
+      "noteId": "6abe981d000000001403af43",
+      "comments": [
+        {
+          "blindId": "6abe981d000000001403af43:c01",
+          "noteId": "6abe981d000000001403af43",
+          "localAuthorAlias": "R01",
+          "text": "千万不要停更啊，你就是我了解广东的唯一途径"
+        },
+        {
+          "blindId": "6abe981d000000001403af43:c02",
+          "noteId": "6abe981d000000001403af43",
+          "localAuthorAlias": "R02",
+          "text": "看到那么多学的，你是练得最准的果然灵验来源于实操"
+        },
+        {
+          "blindId": "6abe981d000000001403af43:c03",
+          "noteId": "6abe981d000000001403af43",
+          "localAuthorAlias": "R03",
+          "text": "卧槽你这个最有水平！！！"
+        },
+        {
+          "blindId": "6abe981d000000001403af43:c04",
+          "noteId": "6abe981d000000001403af43",
+          "localAuthorAlias": "R04",
+          "text": "終於看到一個有效閃身步了"
+        },
+        {
+          "blindId": "6abe981d000000001403af43:c05",
+          "noteId": "6abe981d000000001403af43",
+          "localAuthorAlias": "R05",
+          "text": "笑晕"
+        },
+        {
+          "blindId": "6abe981d000000001403af43:c06",
+          "noteId": "6abe981d000000001403af43",
+          "localAuthorAlias": "R06",
+          "text": "峰哥还好吗"
+        },
+        {
+          "blindId": "6abe981d000000001403af43:c07",
+          "noteId": "6abe981d000000001403af43",
+          "localAuthorAlias": "R07",
+          "text": "别的我没笑，就这个笑了"
+        },
+        {
+          "blindId": "6abe981d000000001403af43:c08",
+          "noteId": "6abe981d000000001403af43",
+          "localAuthorAlias": "R08",
+          "text": "最有用的出现了，不过要有舞蹈功底啊，我闪到别人身上怎么办"
+        },
+        {
+          "blindId": "6abe981d000000001403af43:c09",
+          "noteId": "6abe981d000000001403af43",
+          "localAuthorAlias": "R09",
+          "text": "跳的很好"
+        },
+        {
+          "blindId": "6abe981d000000001403af43:c10",
+          "noteId": "6abe981d000000001403af43",
+          "localAuthorAlias": "R10",
+          "text": "不是说广东的红包面值都很小的吗？"
+        }
+      ]
+    },
+    {
+      "noteId": "6aa7ff0c000000000d0245a3",
+      "comments": [
+        {
+          "blindId": "6aa7ff0c000000000d0245a3:c01",
+          "noteId": "6aa7ff0c000000000d0245a3",
+          "localAuthorAlias": "R01",
+          "text": "坐地铁三部曲"
+        },
+        {
+          "blindId": "6aa7ff0c000000000d0245a3:c02",
+          "noteId": "6aa7ff0c000000000d0245a3",
+          "localAuthorAlias": "R02",
+          "text": "有人看到过这个吗 [视频] 15s"
+        },
+        {
+          "blindId": "6aa7ff0c000000000d0245a3:c03",
+          "noteId": "6aa7ff0c000000000d0245a3",
+          "localAuthorAlias": "R03",
+          "text": "@酱油泡芙 给我学"
+        },
+        {
+          "blindId": "6aa7ff0c000000000d0245a3:c04",
+          "noteId": "6aa7ff0c000000000d0245a3",
+          "localAuthorAlias": "R04",
+          "text": "张兴朝动作指导"
+        },
+        {
+          "blindId": "6aa7ff0c000000000d0245a3:c05",
+          "noteId": "6aa7ff0c000000000d0245a3",
+          "localAuthorAlias": "R05",
+          "text": "刷到啥就学啥"
+        },
+        {
+          "blindId": "6aa7ff0c000000000d0245a3:c06",
+          "noteId": "6aa7ff0c000000000d0245a3",
+          "localAuthorAlias": "R06",
+          "text": "我真的给这个首页排版笑死了"
+        },
+        {
+          "blindId": "6aa7ff0c000000000d0245a3:c07",
+          "noteId": "6aa7ff0c000000000d0245a3",
+          "localAuthorAlias": "R07",
+          "text": "闺蜜我的网速永远比你快一步"
+        },
+        {
+          "blindId": "6aa7ff0c000000000d0245a3:c08",
+          "noteId": "6aa7ff0c000000000d0245a3",
+          "localAuthorAlias": "R08",
+          "text": "感觉老师确实比年轻人做的带感一些"
+        },
+        {
+          "blindId": "6aa7ff0c000000000d0245a3:c09",
+          "noteId": "6aa7ff0c000000000d0245a3",
+          "localAuthorAlias": "R09",
+          "text": ""
+        },
+        {
+          "blindId": "6aa7ff0c000000000d0245a3:c10",
+          "noteId": "6aa7ff0c000000000d0245a3",
+          "localAuthorAlias": "R10",
+          "text": "草原很滑吗"
+        }
+      ]
+    }
+  ]
+}
