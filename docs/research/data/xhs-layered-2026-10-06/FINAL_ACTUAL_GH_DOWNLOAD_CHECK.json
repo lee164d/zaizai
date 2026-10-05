@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-10-05T23:41:29.437Z",
+  "repository": "lee164d/zaizai",
+  "commit": "3c857cab378f7fb101ebc8adee78fcb619bc1f97",
+  "method": "actual_GitHub_download_button_and_local_readback",
+  "zipBytes": 331466,
+  "zipSha256": "a1713b70a344b6a6f1b37bafaaf852700ef59f96b50f845bbb0d0f319620f330",
+  "shaMatchesPublishedManifest": true,
+  "zipSingleMember": "layered-standalone.html",
+  "htmlBytes": 3586879,
+  "htmlSha256": "513d8dca9bbdf459de4fdbe3e178410ff54203496ce38c070951539de145e493",
+  "crc32Passed": true,
+  "downloadControl": "visible GitHub Download raw file button"
+}

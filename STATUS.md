@@ -34,5 +34,7 @@
 
 本轮的局部所得见[七类配对观察](docs/research/data/xhs-layered-2026-10-06/BASELINE_FINDINGS.md)。下一期按[固定面板复访协议](docs/research/data/xhs-layered-2026-10-06/NEXT_ROUND_PROTOCOL.md)保留同一冻结ID，分开记录事件时间、原帖发布时间精度、首次观察、失访和来源依赖；24小时／72小时／7天仅为试用建议，本轮未创建自动任务。
 
+最终小修版本已实际下载并以25个远端一致的发布输入干净复建：331,466字节新版ZIP与HTML均字节一致；详情与四份核对报告见[最终交付验收](docs/research/data/xhs-layered-2026-10-06/FINAL_DELIVERY.md)。此前331,462字节验收记录只属于旧版本。
+
 本次不修改角色母本、AGENTS或商业路线。进入有限创作仍按[MARKET_RESEARCH.md](MARKET_RESEARCH.md)、[BUSINESS_MODEL.md](BUSINESS_MODEL.md)与[AGENTS.md](AGENTS.md)分别验收。
 
