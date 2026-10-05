@@ -7,9 +7,9 @@ X 研究快照导入管道 V0.1
   读取 docs/research/data/x-model-2026-10-05/，重建 docs/research/explorer/。
   paths.cjs 同时兼容开发工作区的 work/zaizai-x-model/{pipeline,site} 布局。
   --research-dir 和 --output-dir 的相对路径相对于命令当前工作目录解析，不是脚本文件夹。
-  --output-dir 必须已有 index.html/styles.css/core.js/app.js，不接受缺静态壳的空目录。
+  --output-dir 必须已有 index.html/styles.css/core.js/app.js 及 presence-data.js/presence-core.js/presence-view.js，不接受缺静态壳的空目录。
 
-当前10套离线回归（仓库根目录运行）：
+旧研究10套与新增账号感知/传输2套离线回归（仓库根目录运行）：
   node docs/research/pipeline/build-snapshot.test.cjs
   node docs/research/pipeline/native-adapter.test.cjs
   node docs/research/pipeline/deep-adapter.test.cjs
@@ -20,7 +20,21 @@ X 研究快照导入管道 V0.1
   node docs/research/explorer/tests/core.test.cjs
   node docs/research/explorer/tests/audit-02.test.cjs
   node docs/research/explorer/tests/native-readings.test.cjs
+  node docs/research/pipeline/presence.test.cjs
+  node docs/research/pipeline/presence-package.test.cjs
   不运行历史 browser-smoke.cjs；GUI 由根任务统一通过授权 CUA 验收。
+
+新增独立账号感知批次（不把本轮48账号观察并入旧研究统计）：
+  node docs/research/pipeline/build-presence.cjs
+  node docs/research/pipeline/make-standalone.cjs
+  node docs/research/pipeline/make-presence-package.cjs
+  输入 docs/research/data/account-presence-2026-10-05/manifest.json 与 raw/presence-*.json。
+  输出 presence-snapshot.json / presence-chunks.json / 有序presence-data*.js / presence-build-report.json；旧 data.js 与 snapshot.json 不变。
+  开发工作区命令前缀为 work/zaizai-x-model/pipeline/。
+  --presence-dir 与 --output-dir 可指定输入/输出，均按命令当前工作目录解析。
+  实际采集schema按首条raw适配，原始sourceFiles与SHA256完整保留；未知格式报错不忽略。
+  页面 #presence 独立导入/导出本轮JSON；固定48身份、原序与未读槽保留，缺字段不冒称已读0或采样完成。
+  实际未保存的截图引用保持缺失，部分卡标题标DOM全文且可见性未核；不由标题补造封面。
 
 开发工作区输入（只读；仓库中保留相同文件名及 raw/ 层级，根目录改为 docs/research/data/x-model-2026-10-05）：
   research/x-model-v01-2026-10-05/raw/xhs-all-01.json
@@ -113,4 +127,14 @@ X 研究快照导入管道 V0.1
   crosscheck-flashstep-search保留11卡+1建议模块；event-anchor-audit提供官方日期锚点，不证明情绪因果。
   event-candidates是核查队列，按slotIds和noteIds显式关联，不自动宣布初主升。
   构建在本机生成 snapshots/历史归档；本次GH包不带同期中间重建的重复副本，原分阶段数据仍保留。
-  GitHub交付下载 standalone.zip→解压→双击standalone.html；当前是本地快照，未公开在线部署。
+  GitHub完整两轮入口：下载仓库ZIP→解压→docs/research/explorer/index.html；所有数据块须保留。
+  新增 presence-standalone.zip→解压→双击presence-standalone.html，仅含本轮账号感知。
+  旧standalone.zip保留为历史包，不含本轮增量；完整合并单文件仍可本地构建，未公开在线部署。
+
+账号感知独立迭代与小文件传输：
+  node docs/research/pipeline/build-presence.cjs
+  node docs/research/pipeline/make-standalone.cjs
+  node docs/research/pipeline/make-presence-package.cjs
+  node --test docs/research/pipeline/presence.test.cjs docs/research/pipeline/standalone.test.cjs docs/research/pipeline/presence-package.test.cjs
+  分块manifest列出的classic scripts顺序执行，无fetch、无服务器、无外部依赖；JSON无损拼合后才初始化页面。
+  presence-snapshot.json只用于本地导出/重建检验，远端不再传重复副本；旧data.js不因新增本轮数据重传。

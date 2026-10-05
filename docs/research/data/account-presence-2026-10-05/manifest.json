@@ -1,0 +1,1290 @@
+{
+  "schemaVersion": 1,
+  "manifestId": "account-presence-xhs48-20261005-v1",
+  "createdAt": "2026-10-05T03:25:23.671Z",
+  "state": "fixed_order_before_new_presence_reading",
+  "sourceResearch": "x-model-v01-2026-10-05",
+  "selectionRule": "原24槽 selected 数组原序，随后扩展24槽 selected 数组原序；不重新筛选、替换或按资格排序。",
+  "scope": "固定48个已在原站核对的小红书账号；本轮逐个读取当前主页一屏实际可见封面与标题，再读取该屏各帖默认前10条顶层评论。当前清单不表示本轮已读取。",
+  "qualificationScope": "原 qualified 仅为公开自填女性与个人创作者呈现的操作性资格，不是实名或受众核验；uncertain 原样保留，均进入此次固定阅读顺序。",
+  "newSummaryField": {
+    "name": "accountAudienceSummary",
+    "label": "账号与目标用户特征",
+    "scope": "每账号本轮读取后独立记录1句话；区分已见内容/评论线索与受众推断，不能从旧标题或原资格预填。"
+  },
+  "sourceFieldMap": {
+    "order": "panels[original,extension].selected array order",
+    "publicId": "panel.selected[].publicId, exact-matched against native.observations[].publicId",
+    "nativeProfileUrl": "native.observations[].sourceUrl (full URL preserved)",
+    "name": "native.observations[].identity.name; provider name retained separately",
+    "originalQualification": "native.observations[].identity.qualificationStatus/reason/publicIdMatched and observedAt"
+  },
+  "sources": [
+    {
+      "file": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+      "sha256": "a28a05542229367b0b0bc121b76c6fe7d515b32f34a5f064780311e9af19e08b"
+    },
+    {
+      "file": "../x-model-v01-2026-10-05/native-observations.json",
+      "sha256": "f3041feb1839abfe5a0fef9c5496a78a1040633166ce815b32c0d827edfe6b85"
+    },
+    {
+      "file": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+      "sha256": "a42c596c4420ec3b05c5404a3f1382b068c876534c79a82313e59cc06410b908"
+    },
+    {
+      "file": "../x-model-v01-2026-10-05/native-extension-observations.json",
+      "sha256": "4f9d5d18a14f08b46c85439198864ad6fa238344488c6419cc179c2389b032b9"
+    }
+  ],
+  "accounts": [
+    {
+      "ordinal": 1,
+      "slotId": "XHS-01",
+      "cohort": "original",
+      "cohortOrdinal": 1,
+      "platform": "xiaohongshu",
+      "publicId": "49958867382",
+      "providerAccountId": "1428493180",
+      "name": "小小米娅",
+      "originalProviderName": "小小米娅",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/693e664a000000002b01e59f?xsec_token=ABkMIPqZrUI-BD_cIQsBZFT4vj70PmGtMejGogy9ofQZE%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "主页称出镜为朋友家人，账号主体性别未自述；多条内容使用小学生挑战，不代表成年女性价值提供者身份已核。",
+        "observedAt": "2026-10-04T18:49:20.031Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 0,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-01"
+      }
+    },
+    {
+      "ordinal": 2,
+      "slotId": "XHS-02",
+      "cohort": "original",
+      "cohortOrdinal": 2,
+      "platform": "xiaohongshu",
+      "publicId": "1873728510",
+      "providerAccountId": "1336643144",
+      "name": "美国小学课堂全集",
+      "originalProviderName": "美国小学课堂全集",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/61376a1c000000000201f4b0?xsec_token=AB-2OhFIfgfPUPk0yHRRbkLY4lTdaO0o-5hA8ZFz4YWOU%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "英语课程素材分享，个人女性提供者身份未核；年龄为主页自填不作认证。",
+        "observedAt": "2026-10-04T18:51:42.255Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 1,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-02"
+      }
+    },
+    {
+      "ordinal": 3,
+      "slotId": "XHS-03",
+      "cohort": "original",
+      "cohortOrdinal": 3,
+      "platform": "xiaohongshu",
+      "publicId": "4930494251",
+      "providerAccountId": "1328006147",
+      "name": "小王小王",
+      "originalProviderName": "小王小王",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/61377a6c0000000002019562?xsec_token=AB-2OhFIfgfPUPk0yHRRbkLfcENWuR6r2dBqaU6g7PWvE%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性标识；个人日常饮食记录。该资格仅为本轮操作性入组，不是实名或受众确认。",
+        "observedAt": "2026-10-04T18:53:52.728Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 2,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-03"
+      }
+    },
+    {
+      "ordinal": 4,
+      "slotId": "XHS-04",
+      "cohort": "original",
+      "cohortOrdinal": 4,
+      "platform": "xiaohongshu",
+      "publicId": "421296876",
+      "providerAccountId": "1226745790",
+      "name": "ATM流行舞星星",
+      "originalProviderName": "ATM流行舞星星",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/594dc4da6a6a696c1a176a4c?xsec_token=ABpGsfOcBHsoottQ9S479fSRHzOP8G_1vnScNSnW6yFqw%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性，认证舞蹈博主；受众身份未核。",
+        "observedAt": "2026-10-04T18:54:44.424Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 3,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-04"
+      }
+    },
+    {
+      "ordinal": 5,
+      "slotId": "XHS-05",
+      "cohort": "original",
+      "cohortOrdinal": 5,
+      "platform": "xiaohongshu",
+      "publicId": "withruii",
+      "providerAccountId": "478216334",
+      "name": "Ruii",
+      "originalProviderName": "Ruii",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/63de28a3000000002702991a?channel_type=web_search_result_notes&parent_page_channel_type=web_profile_board&xsec_token=ABjc0oqgIzxpP3al8ZDYCl7pYIhFWcwlKTzPK_0N9IVBo=&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性；个人纪录片创作者；受众身份未核。",
+        "observedAt": "2026-10-04T18:56:56.171Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 4,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-05"
+      }
+    },
+    {
+      "ordinal": 6,
+      "slotId": "XHS-06",
+      "cohort": "original",
+      "cohortOrdinal": 6,
+      "platform": "xiaohongshu",
+      "publicId": "7423480931",
+      "providerAccountId": "1030392066",
+      "name": "_精神氮泵",
+      "originalProviderName": "_精神氮泵",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/64017314000000002901754f?xsec_token=AB8GNKKREJ7qpqyeL4fkADh_esI4uputnma9i0ARAtuUk%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性；个人记录账号。尚无受众性别和目标价值的评论证据。",
+        "observedAt": "2026-10-04T18:58:21.160Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 5,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-06"
+      }
+    },
+    {
+      "ordinal": 7,
+      "slotId": "XHS-07",
+      "cohort": "original",
+      "cohortOrdinal": 7,
+      "platform": "xiaohongshu",
+      "publicId": "1652265710",
+      "providerAccountId": "949024351",
+      "name": "方小养",
+      "originalProviderName": "方小养",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/61cb2245000000001000beee?xsec_token=AB97JfxNgsNlfPX5EGuAKXzIDkCn2TEWiwg0oQYepVMlw%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性；个人跟练/养生系列，功效主张未经本研究核实。",
+        "observedAt": "2026-10-04T18:59:46.017Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 6,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-07"
+      }
+    },
+    {
+      "ordinal": 8,
+      "slotId": "XHS-08",
+      "cohort": "original",
+      "cohortOrdinal": 8,
+      "platform": "xiaohongshu",
+      "publicId": "2650291783",
+      "providerAccountId": "909326029",
+      "name": "图图吃饭啦",
+      "originalProviderName": "图图吃饭啦",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/6062e450000000000101fc9f?xsec_token=AB2nPZBK6XbQmdF0lCIEVTsIw30SbVobQGI71vx13nlS4%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性，辅食日记/食谱分享，并有商品橱窗；受众未核。",
+        "observedAt": "2026-10-04T19:00:35.558Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 7,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-08"
+      }
+    },
+    {
+      "ordinal": 9,
+      "slotId": "XHS-09",
+      "cohort": "original",
+      "cohortOrdinal": 9,
+      "platform": "xiaohongshu",
+      "publicId": "1183424235",
+      "providerAccountId": "453488644",
+      "name": "请叫我娱乐酱",
+      "originalProviderName": "请叫我娱乐酱",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/60274e570000000001003926?xsec_token=ABtu71VNOCQHnWVpRHFOljR_vCDXSkkos_PdoFhw0yXOA%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性并自称爱吃瓜小女孩，娱乐博主；个人原创比例与受众未核。",
+        "observedAt": "2026-10-04T19:01:23.367Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 8,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-09"
+      }
+    },
+    {
+      "ordinal": 10,
+      "slotId": "XHS-10",
+      "cohort": "original",
+      "cohortOrdinal": 10,
+      "platform": "xiaohongshu",
+      "publicId": "waixing360",
+      "providerAccountId": "978466942",
+      "name": "小小被被",
+      "originalProviderName": "小小被被",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/631f3c8a0000000023039d67?xsec_token=ABj6TyRbNKc-0Nf7yVCBlW9_Ggw85MBX1aKMHQBXM79P8%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性，发型/穿搭日常分享；受众尚未从评论验证。",
+        "observedAt": "2026-10-04T19:02:16.898Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 9,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-10"
+      }
+    },
+    {
+      "ordinal": 11,
+      "slotId": "XHS-11",
+      "cohort": "original",
+      "cohortOrdinal": 11,
+      "platform": "xiaohongshu",
+      "publicId": "1802033398",
+      "providerAccountId": "875533643",
+      "name": "金毛世界",
+      "originalProviderName": "金毛世界",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/603de70900000000010054cc?xsec_token=ABhOEcN7yLtk5JLAcKkzZ7B7VHEWvJkF39zJZzChTnPYU%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "主页自填女性，但金毛内容集合/运营主体和原创性未核，不把宠物账号标注当作女性个人提供者确认。",
+        "observedAt": "2026-10-04T19:03:04.780Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 10,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-11"
+      }
+    },
+    {
+      "ordinal": 12,
+      "slotId": "XHS-12",
+      "cohort": "original",
+      "cohortOrdinal": 12,
+      "platform": "xiaohongshu",
+      "publicId": "5071019349",
+      "providerAccountId": "337641297",
+      "name": "童万福",
+      "originalProviderName": "童万福",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/63de7b84000000002702999d?xsec_token=ABjc0oqgIzxpP3al8ZDYCl7iU-nYos9GjZH9zW47-TaJs%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性；自述前美妆柜姐和五年美博，未独立认证该履历。",
+        "observedAt": "2026-10-04T19:03:58.528Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 11,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-12"
+      }
+    },
+    {
+      "ordinal": 13,
+      "slotId": "XHS-13",
+      "cohort": "original",
+      "cohortOrdinal": 13,
+      "platform": "xiaohongshu",
+      "publicId": "116548379",
+      "providerAccountId": "110814996",
+      "name": "狼来了",
+      "originalProviderName": "狼来了",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/59117c3b5e87e75051670560?xsec_token=ABG9GxL4wspKlbXnV5y2n1G50qlsSrxDq3sLClylk3a1w%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性、户外博主；与抖音池同名账号可能相关但尚无直接互链，不合并身份。",
+        "observedAt": "2026-10-04T19:06:45.230Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 12,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-13"
+      }
+    },
+    {
+      "ordinal": 14,
+      "slotId": "XHS-14",
+      "cohort": "original",
+      "cohortOrdinal": 14,
+      "platform": "xiaohongshu",
+      "publicId": "737115255",
+      "providerAccountId": "1216412173",
+      "name": "某行歌",
+      "originalProviderName": "某行歌",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5f77008f0000000001007cb6?xsec_token=AB3OQTQVN_GXbAu_1YcmwUdIpbCPLIbRbGESwOm9FYkQw%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页公开自填女性；个人制品创作与开放记录；实际经营者和受众性别未核验",
+        "observedAt": "2026-10-04T19:11:09.043Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 13,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-14"
+      }
+    },
+    {
+      "ordinal": 15,
+      "slotId": "XHS-15",
+      "cohort": "original",
+      "cohortOrdinal": 15,
+      "platform": "xiaohongshu",
+      "publicId": "853738510",
+      "providerAccountId": "143002483",
+      "name": "暴躁奶盖",
+      "originalProviderName": "暴躁奶盖",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5f3740ea000000000101f7b2?xsec_token=ABg8mE03I1mnjipuoE0bcdjhDmalCOGnTBH3nUl9f_ZXE%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性，个人生活内容；受众性别未知",
+        "observedAt": "2026-10-04T19:12:05.891Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 14,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-15"
+      }
+    },
+    {
+      "ordinal": 16,
+      "slotId": "XHS-16",
+      "cohort": "original",
+      "cohortOrdinal": 16,
+      "platform": "xiaohongshu",
+      "publicId": "27769031853",
+      "providerAccountId": "39435637",
+      "name": "sadsay",
+      "originalProviderName": "sadsay",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5ada7e224eacab75b03c738a?xsec_token=ABkKYsQxfDs7LA1cPNWoXhdUbtHXCqJGRbieyariqtgSE%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性、自述护肤公司打工人；未核验职业或受众",
+        "observedAt": "2026-10-04T19:12:59.976Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 15,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-16"
+      }
+    },
+    {
+      "ordinal": 17,
+      "slotId": "XHS-17",
+      "cohort": "original",
+      "cohortOrdinal": 17,
+      "platform": "xiaohongshu",
+      "publicId": "11522462069",
+      "providerAccountId": "1251896125",
+      "name": "兔一",
+      "originalProviderName": "兔一",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/6717a299000000001d0201f4?xsec_token=ABQ_z_BlGn1J5jC-fYWwhKtNzJRnUIviwJtd8P01JIekU%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性，个人兔形象内容及制品展示；经营者/受众未实名核验",
+        "observedAt": "2026-10-04T19:14:04.528Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 16,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-17"
+      }
+    },
+    {
+      "ordinal": 18,
+      "slotId": "XHS-18",
+      "cohort": "original",
+      "cohortOrdinal": 18,
+      "platform": "xiaohongshu",
+      "publicId": "27715743812",
+      "providerAccountId": "1503043393",
+      "name": "你好",
+      "originalProviderName": "你好",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/69fc7c950000000002001404?xsec_token=ABPmmqadWYU71SnDvt3DMIdH17j17awjMxDazAfb-BbVU%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "主页自填女性，但简介和混合内容不足以确认个人价值提供者性质；受众/原创未知",
+        "observedAt": "2026-10-04T19:15:16.154Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 17,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-18"
+      }
+    },
+    {
+      "ordinal": 19,
+      "slotId": "XHS-19",
+      "cohort": "original",
+      "cohortOrdinal": 19,
+      "platform": "xiaohongshu",
+      "publicId": "27760936329",
+      "providerAccountId": "1036349484",
+      "name": "Yuki｜人生体验中",
+      "originalProviderName": "Yuki｜人生体验中",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/56564d8982718c25c930f4db?xsec_token=ABLnfaWWOCDwHhWLUV315RMlKLHLBjvZHCZjr5naWdpvw%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性、夫妻生活叙事；受众性别与婚姻事实未独立核验",
+        "observedAt": "2026-10-04T19:18:15.592Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 18,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-19"
+      }
+    },
+    {
+      "ordinal": 20,
+      "slotId": "XHS-20",
+      "cohort": "original",
+      "cohortOrdinal": 20,
+      "platform": "xiaohongshu",
+      "publicId": "957066220",
+      "providerAccountId": "1088440703",
+      "name": "圆圆大王Sinillona",
+      "originalProviderName": "圆圆大王Sinillona",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5af710a211be10191f5c3ef8?xsec_token=AB5wSGsrgN-V7DQnpv1lCINr-2hZ3fB7MoGbouwI1FCf4%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页自填女性，情侣/搞笑内容个人呈现；受众性别未知",
+        "observedAt": "2026-10-04T19:19:31.870Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 19,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-20"
+      }
+    },
+    {
+      "ordinal": 21,
+      "slotId": "XHS-21",
+      "cohort": "original",
+      "cohortOrdinal": 21,
+      "platform": "xiaohongshu",
+      "publicId": "9503356754",
+      "providerAccountId": "1017074865",
+      "name": "娜女骑180",
+      "originalProviderName": "娜女骑180",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/60fa4de100000000010031f5?xsec_token=ABqi2rJ3GwvjzJJb6wdaBDtCwyU8D5ifLK4GrQDsSwsZc=&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开自填女性；女骑个人记录；受众性别未知",
+        "observedAt": "2026-10-04T19:23:33.953Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 20,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-21"
+      }
+    },
+    {
+      "ordinal": 22,
+      "slotId": "XHS-22",
+      "cohort": "original",
+      "cohortOrdinal": 22,
+      "platform": "xiaohongshu",
+      "publicId": "102351494",
+      "providerAccountId": "108195930",
+      "name": "慢热女孩",
+      "originalProviderName": "慢热女孩",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5592315ca75c9532a71a6116?xsec_token=AB9N85btZrh9Y3CnvsJbJOk4jkOKnMqJErFoJkfu0C-jM%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "主页女性自填与ID一致，但作品区显示“TA还没有发布任何内容哦”，内容供给无法核验",
+        "observedAt": "2026-10-04T19:24:45.351Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 21,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-22"
+      }
+    },
+    {
+      "ordinal": 23,
+      "slotId": "XHS-23",
+      "cohort": "original",
+      "cohortOrdinal": 23,
+      "platform": "xiaohongshu",
+      "publicId": "26867322571",
+      "providerAccountId": "1232300930",
+      "name": "爱是人间底色",
+      "originalProviderName": "爱是人间底色",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/689efa4f000000001a02463c?xsec_token=AB35CFGobjAYLL-Jt8YReQZ4ANlwAWEP4UewVj0XHo18k%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "主页女性自填，明确自述AI生成故事；实际提供者是否女性未知，受众性别未知",
+        "observedAt": "2026-10-04T19:25:38.772Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 22,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-23"
+      }
+    },
+    {
+      "ordinal": 24,
+      "slotId": "XHS-24",
+      "cohort": "original",
+      "cohortOrdinal": 24,
+      "platform": "xiaohongshu",
+      "publicId": "SHEEP_031005",
+      "providerAccountId": "467182951",
+      "name": "SHEEP-羊",
+      "originalProviderName": "SHEEP-羊",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5f5a35ab000000000101ca7e?xsec_token=ABWjjkafioZUuBVjYZ5rGWNOu3alcmR3mbG9Z2Y76zmXM%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "主页女性自填，个人二次元内容呈现；真实经营者/受众性别未核验",
+        "observedAt": "2026-10-04T19:26:24.663Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-frozen.json",
+        "panelId": "xhs-panel-proposal-20261005-v1",
+        "panelFrozenAt": "2026-10-04T18:39:51.5512095Z",
+        "panelSelectedIndex": 23,
+        "nativeFile": "../x-model-v01-2026-10-05/native-observations.json",
+        "nativeObservationId": "native-xhs-24"
+      }
+    },
+    {
+      "ordinal": 25,
+      "slotId": "XHS-E01",
+      "cohort": "extension",
+      "cohortOrdinal": 1,
+      "platform": "xiaohongshu",
+      "publicId": "QT519809",
+      "providerAccountId": "107276291",
+      "name": "LLJ-",
+      "originalProviderName": "LLJ-",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5ec72e2500000000010072d6?xsec_token=ABawn8W215VQy_X2HTxTA9uxyo6sfwLE48CJTu8jqAJbk%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开自填女性，简介个人养发经历，非受众或实名核验。",
+        "observedAt": "2026-10-04T20:12:13.853Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 0,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e01"
+      }
+    },
+    {
+      "ordinal": 26,
+      "slotId": "XHS-E02",
+      "cohort": "extension",
+      "cohortOrdinal": 2,
+      "platform": "xiaohongshu",
+      "publicId": "42275581996",
+      "providerAccountId": "1180838458",
+      "name": "小二上酒",
+      "originalProviderName": "小二上酒",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/6845a351000000001b021ba5?xsec_token=ABNF7pDjqP5TJYzASmNpTLBR6c3vJ-q0sfvVLFL9RhbTM%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "公开女性标签，但简介为侵权私信删除/每日分享；卡片为第三人称家庭故事，原创运营者和女性提供者身份未明确。",
+        "observedAt": "2026-10-04T20:13:02.708Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 1,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e02"
+      }
+    },
+    {
+      "ordinal": 27,
+      "slotId": "XHS-E03",
+      "cohort": "extension",
+      "cohortOrdinal": 3,
+      "platform": "xiaohongshu",
+      "publicId": "hz2020857",
+      "providerAccountId": "1136565235",
+      "name": "开心小鱼",
+      "originalProviderName": "开心小鱼",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5ffb1da7000000000100bc69?xsec_token=ABCAAXhtWkl_W7DwffvZU167EnJYlrC68Org5NOI2slas%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开自填女性，简介为个人萌物收藏分享；资格仅操作性判断。",
+        "observedAt": "2026-10-04T20:13:57.683Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 2,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e03"
+      }
+    },
+    {
+      "ordinal": 28,
+      "slotId": "XHS-E04",
+      "cohort": "extension",
+      "cohortOrdinal": 4,
+      "platform": "xiaohongshu",
+      "publicId": "26439224323",
+      "providerAccountId": "1366612209",
+      "name": "Luna",
+      "originalProviderName": "Luna",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/6986f349000000002100704f?xsec_token=ABHxZZXpg88Rh5IkGaqhAqUO3g11yGTbnhKgYXFnpgbEw%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "公开女性标签但无可辨个人创作简介，首屏题材跨机场/喷雾/角色化/美甲；仅卡片不足确认原始提供者身份。",
+        "observedAt": "2026-10-04T20:14:49.841Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 3,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e04"
+      }
+    },
+    {
+      "ordinal": 29,
+      "slotId": "XHS-E05",
+      "cohort": "extension",
+      "cohortOrdinal": 5,
+      "platform": "xiaohongshu",
+      "publicId": "YTXYW_88888",
+      "providerAccountId": "1606478307",
+      "name": "泡椒娱头",
+      "originalProviderName": "泡椒娱头",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/63a67987000000002600441d?xsec_token=ABkee7QLn5OvPkNwA3Rso6TKgPGD-AHFqUA-8kdBY3TxY%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "公开女性标签，简介明确素材来源网络；运营者与原始创作者身份未核。",
+        "observedAt": "2026-10-04T20:16:03.611Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 4,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e05"
+      }
+    },
+    {
+      "ordinal": 30,
+      "slotId": "XHS-E06",
+      "cohort": "extension",
+      "cohortOrdinal": 6,
+      "platform": "xiaohongshu",
+      "publicId": "ZkaixinL0215",
+      "providerAccountId": "1182200821",
+      "name": "米米在路上",
+      "originalProviderName": "米米在路上",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5c30c9a5000000000601b84c?xsec_token=AB_oXYDs1VkFFm_gLiH_UWl4Vn3dnQ10wfFmAJVUVfehc%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开自填女性，个人编导转创业经历及职场博主简介；经验和效果主张不等于本研究核验。",
+        "observedAt": "2026-10-04T20:16:58.647Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 5,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e06"
+      }
+    },
+    {
+      "ordinal": 31,
+      "slotId": "XHS-E07",
+      "cohort": "extension",
+      "cohortOrdinal": 7,
+      "platform": "xiaohongshu",
+      "publicId": "7423074173",
+      "providerAccountId": "961657200",
+      "name": "175的娜姐爱健身",
+      "originalProviderName": "娜姐爱健身",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/640060ba000000000f010bd7?xsec_token=ABY3YchUCppW_CZ6iGdsANTf3qa6FwnpMDcVOgcX9cAII%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开自填女性，个人健身经历与教程提供者简介；昵称较供应商变长但公开ID一致。",
+        "observedAt": "2026-10-04T20:17:51.273Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 6,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e07"
+      }
+    },
+    {
+      "ordinal": 32,
+      "slotId": "XHS-E08",
+      "cohort": "extension",
+      "cohortOrdinal": 8,
+      "platform": "xiaohongshu",
+      "publicId": "2397625524",
+      "providerAccountId": "1146372419",
+      "name": "爪爪创意日记",
+      "originalProviderName": "爪爪创意日记",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/655241b10000000002035d80?xsec_token=ABO4o7L9RKMRSTlZVvncMamb9HPBdU703Zavt30YuFPSQ%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开自填女性，简介明确AIGC艺术创作者与原创内容声明；仅操作性入组。",
+        "observedAt": "2026-10-04T20:19:21.643Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 7,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e08"
+      }
+    },
+    {
+      "ordinal": 33,
+      "slotId": "XHS-E09",
+      "cohort": "extension",
+      "cohortOrdinal": 9,
+      "platform": "xiaohongshu",
+      "publicId": "18057877415",
+      "providerAccountId": "1189311746",
+      "name": "过马路被屎壳郎无证驾屎撞飞",
+      "originalProviderName": "过马路被屎壳郎无证驾屎撞飞",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/66081e89000000000b00d6b3?xsec_token=ABIwYhr2d9BLujyZwmP3_BX4F7f5tLHRqf8bewTkoCj6A%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开自填女性，简介自述师范生/教师编经历并提供教学资料；未核实经历，仅个人创作者操作性入组。",
+        "observedAt": "2026-10-04T20:20:42.051Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 8,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e09"
+      }
+    },
+    {
+      "ordinal": 34,
+      "slotId": "XHS-E10",
+      "cohort": "extension",
+      "cohortOrdinal": 10,
+      "platform": "xiaohongshu",
+      "publicId": "49759518028",
+      "providerAccountId": "1362070441",
+      "name": "一杯冰咖菲",
+      "originalProviderName": "一杯冰咖菲",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/68d28b0900000000220363ac?xsec_token=ABMQeW1Ekiq74wloQgvMik_EUrmW8PtxfKszl3pU9LIRk%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开自填女性，个人美食研究简介；入组不等于食谱效果已核。",
+        "observedAt": "2026-10-04T20:21:51.453Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 9,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e10"
+      }
+    },
+    {
+      "ordinal": 35,
+      "slotId": "XHS-E11",
+      "cohort": "extension",
+      "cohortOrdinal": 11,
+      "platform": "xiaohongshu",
+      "publicId": "229131911",
+      "providerAccountId": "1329847405",
+      "name": "林小满的好运日记",
+      "originalProviderName": "林小满的好运日记",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5c5ece58000000001a0101c3?xsec_token=ABSk3Zl1iIfs0uLyfXxZ-vSpuTJw5ETe6M-z7e8BVzSLM%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开自填女性且简介以个人好运日记定位；是否虚构演绎/AI形象尚未读作品确认，操作性入组不等于真人认证。",
+        "observedAt": "2026-10-04T20:23:13.833Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 10,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e11"
+      }
+    },
+    {
+      "ordinal": 36,
+      "slotId": "XHS-E12",
+      "cohort": "extension",
+      "cohortOrdinal": 12,
+      "platform": "xiaohongshu",
+      "publicId": "CC778885",
+      "providerAccountId": "230160321",
+      "name": "纵情山水间",
+      "originalProviderName": "纵情山水间",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5c90a7b6000000001102e614?xsec_token=AB8mUMx03rnNOGPx295TmZ1UNtQza7gbOuOGtBLZDcwyc%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "公开女性标签、旅游推荐简介，但首屏是旅游与不明来源生活片段混合，原始个人创作者身份待核。",
+        "observedAt": "2026-10-04T20:24:06.542Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 11,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e12"
+      }
+    },
+    {
+      "ordinal": 37,
+      "slotId": "XHS-E13",
+      "cohort": "extension",
+      "cohortOrdinal": 13,
+      "platform": "xiaohongshu",
+      "publicId": "49328504919",
+      "providerAccountId": "336086230",
+      "name": "就是李大仙儿",
+      "originalProviderName": "就是李大仙儿",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/61a4ef79000000002102b6f9?xsec_token=AB3XBkXE2ZBdw3k3SpqSPYYek4gJfTR6RaK4uBCVawhyw%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开自填女性与个人年龄/教育经历、养生博主定位；经历及护肤医疗效果未经核实。",
+        "observedAt": "2026-10-04T20:25:48.792Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 12,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e13"
+      }
+    },
+    {
+      "ordinal": 38,
+      "slotId": "XHS-E14",
+      "cohort": "extension",
+      "cohortOrdinal": 14,
+      "platform": "xiaohongshu",
+      "publicId": "26167539823",
+      "providerAccountId": "1181290287",
+      "name": "相信光都在",
+      "originalProviderName": "相信光都在",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/6850c5f0000000001e03b78a?xsec_token=ABBb_IgPyl61IBNcrxam1vV6AXFn0BXmQOiZsGfbMN2sk%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "公开女性标签与职业自填，首屏为泛生活道理与社会片段标题，原创提供者身份未核。",
+        "observedAt": "2026-10-04T20:28:01.667Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 13,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e14"
+      }
+    },
+    {
+      "ordinal": 39,
+      "slotId": "XHS-E15",
+      "cohort": "extension",
+      "cohortOrdinal": 15,
+      "platform": "xiaohongshu",
+      "publicId": "6717417386",
+      "providerAccountId": "1313958591",
+      "name": "🐰暗淡色🍉",
+      "originalProviderName": "🐰暗淡色🍉",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/636248290000000024015d04?xsec_token=ABJcSrgY2nQMSQ4iMsk_ltyqK2KLXnbFwDlEZA6rRBOL4%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开female标识，简介明确自述sub内容提供者；不代表受众性别",
+        "observedAt": "2026-10-04T20:32:30.092Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 14,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e15"
+      }
+    },
+    {
+      "ordinal": 40,
+      "slotId": "XHS-E16",
+      "cohort": "extension",
+      "cohortOrdinal": 16,
+      "platform": "xiaohongshu",
+      "publicId": "1099051552",
+      "providerAccountId": "1457411496",
+      "name": "比基蛋尼",
+      "originalProviderName": "比基蛋尼",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5fb9adc50000000001000be9?xsec_token=ABGPAGopeed70KVYWRDqcr-o08qnAwSQRBjfhTgzZaMgg%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开female标识及个人生活创作者自述；自述高中生，需与成人目标样本区分",
+        "observedAt": "2026-10-04T20:33:57.457Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 15,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e16"
+      }
+    },
+    {
+      "ordinal": 41,
+      "slotId": "XHS-E17",
+      "cohort": "extension",
+      "cohortOrdinal": 17,
+      "platform": "xiaohongshu",
+      "publicId": "130609YCQ",
+      "providerAccountId": "1045896398",
+      "name": "桉洛^（雨雨10.21srkl）",
+      "originalProviderName": "桉洛^",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5ebf90c6000000000101f254?xsec_token=ABxtcMruVvAHBQBHDpbL7MvPmYlA38bLvOAFi7iDIV_u0%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开female标识且简介以个人cn及互动身份自述；运营者与观众属性未独立核实",
+        "observedAt": "2026-10-04T20:34:43.141Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 16,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e17"
+      }
+    },
+    {
+      "ordinal": 42,
+      "slotId": "XHS-E18",
+      "cohort": "extension",
+      "cohortOrdinal": 18,
+      "platform": "xiaohongshu",
+      "publicId": "M9990724",
+      "providerAccountId": "182343535",
+      "name": "小团圆",
+      "originalProviderName": "小团圆",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5d2967050000000011013601?xsec_token=ABy2UtsurUL5cxfbUdYyXuHuO-o9EXIyJLxrk3EdWuM88%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开female标识及户外博主自述",
+        "observedAt": "2026-10-04T20:35:28.788Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 17,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e18"
+      }
+    },
+    {
+      "ordinal": 43,
+      "slotId": "XHS-E19",
+      "cohort": "extension",
+      "cohortOrdinal": 19,
+      "platform": "xiaohongshu",
+      "publicId": "3890215315",
+      "providerAccountId": "1188952915",
+      "name": "瑾木瑶",
+      "originalProviderName": "瑾木瑶",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/62d7bba2000000000303e249?xsec_token=ABULqGghHnlNeW_1Z7nseZkcXFzKLje-9w6bOH48a72aw%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开female标识且自述舞蹈生/舞蹈博主",
+        "observedAt": "2026-10-04T20:36:17.988Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 18,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e19"
+      }
+    },
+    {
+      "ordinal": 44,
+      "slotId": "XHS-E20",
+      "cohort": "extension",
+      "cohortOrdinal": 20,
+      "platform": "xiaohongshu",
+      "publicId": "26413232525",
+      "providerAccountId": "1381812915",
+      "name": "变美成长日记",
+      "originalProviderName": "变美成长日记",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/696746ad0000000032016b69?xsec_token=ABhD3RREeT0dGbE8e1DP7eFWBvAwMuEJnCjJ5iINDZGYQ%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "公开female标识，但简介明确店铺、橱窗、客服，个人价值提供者身份待定",
+        "observedAt": "2026-10-04T20:37:57.623Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 19,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e20"
+      }
+    },
+    {
+      "ordinal": 45,
+      "slotId": "XHS-E21",
+      "cohort": "extension",
+      "cohortOrdinal": 21,
+      "platform": "xiaohongshu",
+      "publicId": "p_408050457",
+      "providerAccountId": "35929349",
+      "name": "许姜奕合",
+      "originalProviderName": "许姜奕合",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5f0467170000000001005b9b?xsec_token=ABfiDgFCIoDbcl5QOs_MCT438pElWbW1ElRLbJAux4_BQ%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开female标识，个人口吻内容和付费答疑/课程自述；受众与资质未验证",
+        "observedAt": "2026-10-04T20:38:48.004Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 20,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e21"
+      }
+    },
+    {
+      "ordinal": 46,
+      "slotId": "XHS-E22",
+      "cohort": "extension",
+      "cohortOrdinal": 22,
+      "platform": "xiaohongshu",
+      "publicId": "782371114",
+      "providerAccountId": "654673335",
+      "name": "月亮一猫",
+      "originalProviderName": "月亮一猫",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/5ef32bd30000000001002485?xsec_token=ABwQtq0_HeCCEp96Xw0fl4Pd6An8KHxF2JwZ-J-WFbPwI%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "qualified",
+        "reason": "公开female标识及记录自家猫日常的自述；运营者属性未独立证明",
+        "observedAt": "2026-10-04T20:39:38.375Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 21,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e22"
+      }
+    },
+    {
+      "ordinal": 47,
+      "slotId": "XHS-E23",
+      "cohort": "extension",
+      "cohortOrdinal": 23,
+      "platform": "xiaohongshu",
+      "publicId": "108005149",
+      "providerAccountId": "1092379681",
+      "name": "金刚小草莓Helen🥕",
+      "originalProviderName": "金刚小草莓Helen🥕",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/573c816a6a6a692ce8f8dfaa?xsec_token=AB48ZyXLujla5kk94e4PvIp2XDf11c-AYbG-C5GFfyz_4%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "页面female及运动博主标签，主体自述儿童，不能确定实际运营者是女性；与成人女性提供者框架区分",
+        "observedAt": "2026-10-04T20:40:33.058Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 22,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e23"
+      }
+    },
+    {
+      "ordinal": 48,
+      "slotId": "XHS-E24",
+      "cohort": "extension",
+      "cohortOrdinal": 24,
+      "platform": "xiaohongshu",
+      "publicId": "6107110098",
+      "providerAccountId": "1336720012",
+      "name": "小森邻OCity",
+      "originalProviderName": "小森邻OCity",
+      "nativeProfileUrl": "https://www.xiaohongshu.com/user/profile/63ea11a30000000026011c09?xsec_token=ABMM8paZmQhZTpmmwKN0yITbtmPNF2TsF4MgbVBLQ2OGY%3D&xsec_source=pc_search",
+      "originalQualification": {
+        "status": "uncertain",
+        "reason": "公开female标识，但简介以工具产品团队/服务口吻呈现，个人女性提供者身份未定",
+        "observedAt": "2026-10-04T20:41:26.260Z",
+        "publicIdMatched": true
+      },
+      "provenance": {
+        "panelFile": "../x-model-v01-2026-10-05/panel-xhs-extension-frozen.json",
+        "panelId": "xhs-extension-coverage-24-20261005-v1",
+        "panelFrozenAt": "2026-10-04T20:09:29.225Z",
+        "panelSelectedIndex": 23,
+        "nativeFile": "../x-model-v01-2026-10-05/native-extension-observations.json",
+        "nativeObservationId": "native-xhs-e24"
+      }
+    }
+  ]
+}

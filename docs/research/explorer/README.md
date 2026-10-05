@@ -4,14 +4,14 @@
 
 ## 立即打开
 
-- **推荐方式：** 在私有 GitHub 仓库打开本目录的 `standalone.zip`，点击“下载原始文件 / Download raw file”，下载后解压并双击其中的 `standalone.html`。样式、脚本和当前数据已经内嵌，无需 Node/Python 或服务器。它是本地研究快照，不是在线部署的网站，也不会自行拉取新数据。
-- **已有单文件：** 如果已获得本地 `standalone.html`，直接双击即可；不要在 GitHub 源码预览中尝试运行交互。
-- **目录方式：** 下载整个目录并保留同目录的 `index.html`、`styles.css`、`data.js`、`core.js`、`app.js`，双击 `index.html`。单独拿走这个 `index.html` 不完整。
+- **直接看本轮账号感知：** 打开 [presence-standalone.zip](presence-standalone.zip)，点击“下载原始文件 / Download raw file”，解压后双击 `presence-standalone.html`。此小包只含本轮固定48槽的首屏、评论窗口与单句总结，不包含旧研究模块。页面显示实际读取进度，固定48槽不等于48槽均已完成。
+- **完整工作台（两轮独立保留）：** 下载仓库 ZIP 并解压，在 `docs/research/explorer/` 双击 `index.html`，进入“账号感知”或打开 `index.html#presence`。保留整个目录，包括 `presence-chunks.json` 列出的全部 `presence-data*.js` 数据块；单独下载 `index.html` 不完整。不需要 Node/Python 或服务器。
+- **历史单文件：** 既有 [standalone.zip](standalone.zip) 是上轮研究的历史快照，**不含本轮账号感知增量**。完整合并的 `standalone.html` / ZIP 可在本地重建，但本次没有重新上传该大文件。请勿把旧包当作本轮结果。
 - **可选本机服务器：** 若浏览器限制 `file://` 的本机备注持久化，可在本目录运行 `python -m http.server 8765 --bind 127.0.0.1`，然后打开 `http://127.0.0.1:8765/`。服务器不是阅读必需项，只绑定本机；这也不是互联网部署。
 
-首次从私有仓库取得文件需要有仓库读取权限。GitHub 源码/Raw 文件预览不是此研究工作台的运行环境；先下载再打开。建议交付时给出仓库中本目录与 `standalone.zip` 的链接。页面本地阅读无需联网；打开外部原帖可能需要联网、平台登录及原链接仍有效。
+首次从私有仓库取得文件需要有仓库读取权限。GitHub 源码/Raw 文件预览不是此研究工作台的运行环境；先下载再打开。建议交付时给出本目录与 `presence-standalone.zip` 的链接。页面本地阅读无需联网；打开外部原帖可能需要联网、平台登录及原链接仍有效。
 
-本次远程包保留完整 `data.js` 和 `standalone.zip`，省略与它们内容重复的 `snapshot.json` 及同期中间构建快照，以减少重复传输。全部原始输入与重建管道仍在仓库；需要独立 JSON 时，在仓库根目录运行 `node docs/research/pipeline/build-snapshot.cjs`，会在本目录生成 `snapshot.json`。模块页面直接读取 `data.js`，无需该独立 JSON 文件；本地已有文件保留，不因省略上传而删除。
+本次增量沿用远端原有 `data.js` 和历史 `standalone.zip`，不重新上传。`snapshot.json`、本轮重复的 `presence-snapshot.json` 和同期中间构建快照也不上传；没有因此删除本地文件或原始证据。旧研究由 `build-snapshot.cjs` 重建，本轮由 `build-presence.cjs` 重建。模块页面从本地脚本加载，省略重复 JSON 不影响交互。
 
 ## 私有仓库交付与在线部署边界
 
@@ -22,6 +22,24 @@
 更新维护：在采集工作区更新原始 JSON，再运行 `../pipeline/build-snapshot.cjs`，它会同时重建 `data.js`、`snapshot.json`、`build-report.json`、`standalone.html`。仅修改界面时可运行 `../pipeline/make-standalone.cjs` 更新单文件。制作代码/快照变更后由根任务统一进行 CUA 界面验收；不要只更新多文件版而留下旧单文件。
 
 ## 数据接口
+
+### 独立账号感知批次
+
+`#presence` 是本轮新增的48账号固定顺序视图，按 `presence-chunks.json` 顺序加载 `presence-data*.js`，无损恢复 `window.RESEARCH_PRESENCE_DATA`；旧 `data.js` 与其353账号池、282卡和176评论保持独立。新批次不复用旧卡片充当本轮读取。拆块只是离线传输方式，不改变数据或统计口径。
+
+在采集工作区运行 `node work/zaizai-x-model/pipeline/build-presence.cjs`，再运行同目录 `make-standalone.cjs`（完整两轮本地单文件）和 `make-presence-package.cjs`（仅本轮小包）。仓库布局使用 `node docs/research/pipeline/build-presence.cjs` 及同目录另外两条脚本；输入目录为 `docs/research/data/account-presence-2026-10-05/`。`--presence-dir` / `--output-dir` 按当前工作目录解析。固定 `manifest.json` 与 `raw/presence-*.json` 生成独立快照、分块清单及构建报告；index中的有序脚本标签由构建器同步。旧块即使留在目录也不自动加载，生效列表仅以当前index/清单为准。
+
+每个账号保留当前主页一屏（包括置顶与局部卡）、采集者封面描述、DOM标题和每帖默认前10顶层位置。没有持久图像引用时明确标示，不能把描述当作已归档截图。作者评论、空文本、图片与emoji均占原序位置，图片/emoji标记不表示其含义已读。缺评论数组是未知，明确记录无评论才是零；未完成记录保留缺口，不换成功样本。
+
+账号已访问与评论窗口范围分别统计：记录到10条只是达到本轮位置上限；初始窗口只读到1—9条时，即使有“不足10条”的采集说明，也不证明已到顶层评论终点。页面总评论数可能含回复，不用于倒推顶层耗尽。此类账号仍保留已访问/已记录状态，并显示窗口范围待核。
+
+“账号与目标用户特征”为每账号独立一句话及依据字段，是局部解释；不证明受众人口画像、因果吸引力或初升机会。同账号多次读取保留历史，默认展示最近记录，统计不重复累加。页面固定48个主页入口全部在DOM内，使用 `data-presence-ordinal` 与 `data-presence-slot` 定位。
+
+可选 `audited-summary-overrides.json` 是原始采集之上的独立审计修订层：仅在固定序号、槽位、公开ID、原始来源文件及SHA256全部匹配时应用到对应一次观测，不能套用未来重访。派生 `accountAudienceSummary` 显示审计后单句；`accountAudienceSummaryOriginal` 保留采集原句，`accountAudienceSummaryAudit` 保留理由、范围、审计时间和来源。原始raw及其读取时间不改，审计时间不计为新的原平台观察。哈希或身份不匹配时整个修订层拒绝应用，避免部分错配。
+
+本轮有独立导入/导出按钮，导入受8MB限制并校验固定身份。只替换本页内存里的本轮快照，不修改旧研究；刷新恢复发布记录。顶部工作记录按钮仍只处理旧研究数据，不能用来代替本轮导出。
+
+### 旧研究快照（独立保留）
 
 由 `data.js` 设置 `window.RESEARCH_DATA`，并先于 `core.js`、`app.js` 加载。当前文件由真实采集与冻结面板生成；不包含测试夹具或虚构账号。
 

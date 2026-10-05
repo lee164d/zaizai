@@ -1,3 +1,5 @@
+> 新增账号感知批次：固定48槽，目前已读 48 槽、177 张首屏卡、1389 条默认顶层评论记录。详见 [完整工作台入口](docs/research/explorer/README.md)；本轮小包 [presence-standalone.zip](docs/research/explorer/presence-standalone.zip) 仅含新增批次。原 standalone.zip 保留为上轮历史包，不含本轮增量。此为局部采样，不证明受众画像或初升。
+
 # zaizai｜帮忙猫·在在
 
 一个面向小红书城市年轻女性的商业内容 IP。在在保持完整猫体型，以适度、具体的帮助参与人的日常，保留人的能力与自主性。
@@ -10,9 +12,9 @@ zaizai 的识别资产是稳定的关系承诺与行为：**冷脸、补位、�
 
 当前先完善可复查的市场观察：**跨类目入口 → 固定面板与独立扩展批次 → 原帖／评论对照 → 时间核验 → 候选与有限测试**。创作者规模、点赞差异和评论同词都不能单独证明目标需求或近期主升；目前仍未建立代表性受众样本。
 
-[研究工作台](docs/research/explorer/README.md)可查看账号来源、冻结槽位、局部原帖／评论与证据缺口。有本私库读取权限时，打开 [standalone.zip](docs/research/explorer/standalone.zip) 文件页，点击 **Download raw file／下载原始文件**，解压后双击其中的 standalone.html 即可本机交互；不需安装运行环境。GitHub 文件页本身不会运行该页面，本交付没有在线托管网址。外部原帖链接仍需联网，可能要求平台登录。实际交付与核验状态见[STATUS.md](STATUS.md)，调查方法与来源分别见[市场调查 V0.3](MARKET_RESEARCH.md)和[研究依据](docs/research/MARKET_RESEARCH_BASIS.md)。
+[研究工作台](docs/research/explorer/README.md)在同一入口保留旧研究与本轮账号感知。完整两轮请下载仓库ZIP，解压后打开docs/research/explorer/index.html；只看本轮可下载 [presence-standalone.zip](docs/research/explorer/presence-standalone.zip)，解压后双击HTML。旧standalone.zip保留为历史版，不含本轮增量。GitHub源码页本身不运行交互，未启用公开托管；外部原帖仍可能要求登录。范围与进度见 [STATUS.md](STATUS.md)。
 
-仓库保留完整 data.js、单文件 ZIP、原始输入和离线管道；重复的 snapshot.json 不单独上传，需要时按[重建说明](docs/research/data/x-model-2026-10-05/README.md)在本地生成。该省略不减少研究数据或影响直接打开页面。
+仓库保留旧data.js、新批次有序数据块、分开的原始输入和离线管道；重复生成的snapshot.json与presence-snapshot.json不另行上传。完整重建与单独小包说明见工作台README。该省略不删除原始证据，也不把两轮统计合并。
 
 此前曾围绕独自用餐完成一次4秒技术样片。由此整理的[视频工作流 V0.1](docs/production/VIDEO_WORKFLOW.md)，说明何时使用 O5.5／G6 辅助 Blender 最小动作预演，并与身份图、终稿关键帧共同约束 Seedance 生成。样片仍有接触、持续动作和钩子强度问题；技术可执行、创作吸引力与市场表现分别验收。当前状态和下一步见[STATUS.md](STATUS.md)。
 

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "encoding": "ordered_classic_scripts",
+  "files": [
+    "presence-data.js",
+    "presence-data-001.js",
+    "presence-data-002.js",
+    "presence-data-003.js",
+    "presence-data-004.js",
+    "presence-data-005.js",
+    "presence-data-006.js",
+    "presence-data-007.js",
+    "presence-data-008.js",
+    "presence-data-009.js",
+    "presence-data-010.js",
+    "presence-data-final.js"
+  ],
+  "scope": "Lossless transport chunks; order does not change research data."
+}
