@@ -57,7 +57,7 @@
     const s = row.slot, o = row.observation;
     box.append(n('div', 'micro-kicker', s.slotId + ' · ' + s.layer + ' · ' + s.category), n('h3', '', o?.identity?.nameRaw || s.name));
     if (o?.identity?.nameDisplayPolicy || s.nameDisplayPolicy) box.append(disclosure('展示别名说明', o?.identity?.nameDisplayPolicy || s.nameDisplayPolicy));
-    box.append(field('供应商公开号', s.publicId), field('本轮抽样入口层', s.layer + ' · 固定归属不因原站当前规模改变'), field('供应商粉丝原值 / 规模', [s.followers?.raw, C.followerLayer(s.followers).label]), field('原站访问', statuses[row.status]));
+    box.append(field('供应商公开号', s.publicId), field('本轮抽样入口层', s.layer + ' · 固定归属不因原站当前规模改变'), field('供应商粉丝原值', s.followers?.raw), field('供应商规模判读', C.followerLayer(s.followers).label), field('原站访问', statuses[row.status]));
     if (row.linked) box.append(n('p', 'micro-alert', '本槽引用同一公开号的 ' + o.primarySlotId + ' 访问；没有制造第二次访问。'));
     if (!o) { box.append(n('p', 'micro-muted', '原站尚未读取；不把供应商女性筛选当作原站资格。')); return box; }
     box.append(link('原站主页 ↗', o.identity?.sourceUrl || o.profileScreen?.sourceUrl), field('原站身份匹配', row.matched ? '公开号已精确对应' : '未确认；材料不计入目标内容/评论分母'), field('原站当前规模与精度', nativeScale(o)), field('提供者操作资格', qualification[o.qualification?.qualificationStatus] || '未识别的资格状态，保留未知'), field('账号主体性质', natureLabels[o.qualification?.providerNatureAssessment] || '主体性质尚未形成可映射判断'));

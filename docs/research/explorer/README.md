@@ -16,6 +16,8 @@
 
 本轮可迭代管道在 `../pipeline/layered/`。完整原始档案保存在本地；仓库白名单快照可重建发布界面，不声称仅凭最小化材料即可复演原平台取证。未发布候选解释显示待审，不自动生成热度、初升或情绪排行。
 
+本轮所得见 [七类配对的局部观察](../data/xhs-layered-2026-10-06/BASELINE_FINDINGS.md)，后续执行见 [固定面板复访协议](../data/xhs-layered-2026-10-06/NEXT_ROUND_PROTOCOL.md)。前者记录已审摘要中的共同点和反例，后者尚未启动；两者都不是“哪一层跟热点更快”的已证结论。
+
 ## 历史批次立即打开
 
 - **直接看本轮账号感知：** 打开 [presence-standalone.zip](presence-standalone.zip)，点击“下载原始文件 / Download raw file”，解压后双击 `presence-standalone.html`。此小包只含本轮固定48槽的首屏、评论窗口与单句总结，不包含旧研究模块。页面显示实际读取进度，固定48槽不等于48槽均已完成。

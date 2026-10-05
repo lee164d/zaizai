@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-10-05T23:01:36.064Z",
+  "checkedAt": "2026-10-05T23:31:03.347Z",
   "target": "localhost and standalone derived snapshot",
   "checks": [
     {
@@ -32,6 +32,12 @@
       "observedAt": "2026-10-05T23:01:35.282Z",
       "passed": true,
       "observation": "33个最小事件名称可见；明确区分名称批准、同事件成立与跟进速度，未产生速度排名。"
+    },
+    {
+      "check": "final_detail_readability",
+      "observedAt": "2026-10-05T23:27:16.519Z",
+      "passed": true,
+      "observation": "供应商粉丝原值1.06w与规模判读KOL候选分为两项；原站1.1万与主体未知等状态仍显示。"
     }
   ],
   "priorObservedChecks": [
@@ -42,6 +48,7 @@
   "exportCheck": "ACTUAL_EXPORT_CHECK.json",
   "limitations": [
     "No hosted GitHub deployment tested; private repository has no Pages deployment.",
+    "Direct file:// browser check was blocked by the browser URL policy; no alternate surface or bypass attempted. HTTP interactions and ZIP integrity/rebuild were verified separately.",
     "Default comment positions are a bounded observation, not the population of comments."
   ]
 }

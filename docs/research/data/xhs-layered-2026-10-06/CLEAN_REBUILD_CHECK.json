@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-10-05T23:16:42.605Z",
+  "source": "local staged bytes whose Git blobs were verified in published tree",
+  "commit": "e54babb0151a2d98252a06a410204f2ba8aacc7a",
+  "publishedFileManifest": "published-runtime-manifest.json",
+  "sourceInputCount": 25,
+  "sourceRawMaterialsIncluded": false,
+  "generatedHtmlEqualsActualDownloadedHtml": true,
+  "generatedZipEqualsActualDownloadedZip": true,
+  "newSourceObservation": false,
+  "semanticApprovalPerformed": false,
+  "rebuildReport": {
+    "schemaVersion": 1,
+    "rebuiltAt": "2026-10-05T23:16:41.692Z",
+    "kind": "published_reproduction_only",
+    "sourceManifestSha256": "804bb21f6bb73f9f849160b4d103c56bf3c487b6441ccdfd3b02338373bcb7d6",
+    "dataSha256": "137abc1b22649f145e7faed0059759e827907f77ad8cbd262949ba0b560ab118",
+    "sourceBuildAt": "2026-10-05T22:40:55.447Z",
+    "copiedFiles": 25,
+    "generated": [
+      "index.html",
+      "layered-standalone.html",
+      "layered-standalone.zip",
+      "layered-package-report.json"
+    ],
+    "outputs": {
+      "html": {
+        "file": "layered-standalone.html",
+        "bytes": 3586858,
+        "sha256": "c344ce0381e8ad19d6357960b4b44ef41d2342d9a3f9af97df13c9081f8b8e28",
+        "uploadToGitHub": false
+      },
+      "zip": {
+        "file": "layered-standalone.zip",
+        "bytes": 331462,
+        "sha256": "02ba940a3aa4539b95cefbcd9e5302493a89f452b5358109518d6ea46a0dea53",
+        "uploadToGitHub": true,
+        "base64ToolPayloadBytes": 442026
+      }
+    },
+    "rawNativeSourcesRequired": false,
+    "semanticApprovalPerformed": false,
+    "newObservationClaimed": false,
+    "limitations": [
+      "仅复建已批准发布投影，不能复跑原站取证或验证未上传原件。",
+      "源/输出SHA证明完整性，不是来源真实性或语义批准。",
+      "新增采集、总结或事件文字仍须本地原始证据绑定和真实字段审阅；不能靠生成此清单跳过批准。",
+      "未接受任意JSON输入为已审记录。新版本应先走原本地审阅与最小化投影，再从已发布runtime建立新清单。"
+    ]
+  }
+}

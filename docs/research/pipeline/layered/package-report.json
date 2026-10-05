@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "packagedAt": "2026-10-05T22:47:40.596Z",
+  "packagedAt": "2026-10-05T23:24:26.973Z",
   "sourceBuildAt": "2026-10-05T22:40:55.447Z",
   "observedThrough": "2026-10-05T21:47:06.293Z",
   "manifestHash": "3d836751ea6420fc440cd627d79734a853f122ebbb4c892446d8dee2ca2896fe",
@@ -12,16 +12,16 @@
   "outputs": {
     "html": {
       "file": "layered-standalone.html",
-      "bytes": 3586858,
-      "sha256": "c344ce0381e8ad19d6357960b4b44ef41d2342d9a3f9af97df13c9081f8b8e28",
+      "bytes": 3586879,
+      "sha256": "513d8dca9bbdf459de4fdbe3e178410ff54203496ce38c070951539de145e493",
       "uploadToGitHub": false
     },
     "zip": {
       "file": "layered-standalone.zip",
-      "bytes": 331462,
-      "sha256": "02ba940a3aa4539b95cefbcd9e5302493a89f452b5358109518d6ea46a0dea53",
+      "bytes": 331466,
+      "sha256": "a1713b70a344b6a6f1b37bafaaf852700ef59f96b50f845bbb0d0f319620f330",
       "uploadToGitHub": true,
-      "base64ToolPayloadBytes": 442026
+      "base64ToolPayloadBytes": 442030
     }
   },
   "sourceFiles": [
@@ -137,8 +137,8 @@
     },
     {
       "file": "layered-native-view.js",
-      "bytes": 32674,
-      "sha256": "e4bfe873b10aad75546f9ea5f24096f488032ca5267e056fe97d2053846b0ff1"
+      "bytes": 32695,
+      "sha256": "cb1abe307c3849c976138a409c93cd362504d31768e52327ac49fd9dedd83aaa"
     }
   ],
   "chunkCount": 18,
