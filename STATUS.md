@@ -18,6 +18,6 @@
 
 ## 交付与下一步
 
-交付为私库源码与本地交互，未公开托管。本轮读取范围和原始索引见[数据说明](docs/research/data/account-presence-2026-10-05/README.md)，互动页与本轮小包见[入口](docs/research/explorer/README.md)。主任务已于 2026-10-05T17:04:30Z 通过真实CUA完成本机浏览器验收，覆盖窄屏单句、详情跳转、固定顺序、评论展开与搜索恢复；[验收记录](docs/research/explorer/browser-presence-acceptance.json)保留实际范围与未重测项。本地截图仅作为本机辅助证明，未上传。GitHub本轮提交与远端文件核验尚待执行，不能由本机验收推定远端已更新。现有快照便于逐账号比较与下一次有明确问题的复访，不自动推情绪排行或初升。
+交付为私库源码与本地交互，未公开托管。本轮读取范围和原始索引见[数据说明](docs/research/data/account-presence-2026-10-05/README.md)，互动页与本轮小包见[入口](docs/research/explorer/README.md)。主任务已于 2026-10-05T17:04:30Z 通过真实CUA完成本机浏览器验收，覆盖窄屏单句、详情跳转、固定顺序、评论展开与搜索恢复；[验收记录](docs/research/explorer/browser-presence-acceptance.json)保留实际范围与未重测项。本地截图仅作为本机辅助证明，未上传。GitHub资料提交 [19f304a](https://github.com/lee164d/zaizai/commit/19f304ae0c212f9d0b2757e61c77532f0b345c51) 已完成；主任务于 2026-10-05T17:24:39Z 核对main引用、全部190份预期文件及范围外旧文件哈希，结果一致。[远端验收记录](docs/research/explorer/github-presence-acceptance.json)保留核验对象和范围。现有快照便于逐账号比较与下一次有明确问题的复访，不自动推情绪排行或初升。
 
-本轮未改角色母本、AGENTS或商业路线；后续进入制作仍按[BUSINESS_MODEL.md](BUSINESS_MODEL.md)及[AGENTS.md](AGENTS.md)验收。
+本轮未改角色母本、AGENTS或商业路线；后续进入制作仍按[BUSINESS_MODEL.md](BUSINESS_MODEL.md)及[AGENTS.md](AGENTS.md)验收。 
