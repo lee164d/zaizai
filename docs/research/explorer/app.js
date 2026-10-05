@@ -5,7 +5,7 @@
   const number = n => typeof n === 'number' ? new Intl.NumberFormat('zh-CN').format(n) : '未知';
   const value = v => C.text(v) || '未记录';
   const qualityLabels = {traceable: '结构字段齐全（不含已标局部读取）', provider_only: '仅数据商记录', scope_limited: '局部读取 / 抽样，未完整核验', incomplete: '原文 / 来源信息待补', association_issue: '平台或账号关联异常'};
-  const labels = { overview: '观察总览', accounts: '账号候选池', map:'内容地图', evidence: '事件与证据', method: '方法与迭代', presence:'账号感知' };
+  const labels = { overview: '观察总览', accounts: '账号候选池', map:'内容地图', evidence: '事件与证据', method: '方法与迭代', presence:'账号感知', micro:'KOL / KOC 对照' };
   const storageKey = 'zaizai-x-research-local-review-v1';
   const candidateStorageKey = 'zaizai-x-research-local-candidates-v1';
   const state = { view: 'overview', query: '', platform: '', category: '', verification: '', review: '', min: '', max: '', sort: 'followers', direction: 'desc', page: 1, pageSize: 40, origin: '发布快照',mapMode:'accounts',mapCohort:'',mapTaxonomy:'',mapTrigger:'',mapQualification:'',mapSlot:'' };
@@ -74,6 +74,12 @@
     $('footer-origin').textContent = '当前来源：' + state.origin;
     if(state.view==='presence'&&window.ResearchPresenceView){
       const meta=window.ResearchPresenceView.metadata();
+      $('snapshot-status').textContent=meta.status;$('snapshot-description').textContent=meta.summary;
+      $('snapshot-meta').replaceChildren(timeNode('span',meta.observedAt,'本轮读取截至 '),node('span','','数据来源：'+meta.origin));
+      $('footer-origin').textContent='当前来源：'+meta.origin;
+    }
+    if(state.view==='micro'&&window.ResearchLayeredNativeView){
+      const meta=window.ResearchLayeredNativeView.metadata();
       $('snapshot-status').textContent=meta.status;$('snapshot-description').textContent=meta.summary;
       $('snapshot-meta').replaceChildren(timeNode('span',meta.observedAt,'本轮读取截至 '),node('span','','数据来源：'+meta.origin));
       $('footer-origin').textContent='当前来源：'+meta.origin;
@@ -535,7 +541,7 @@
   function jumpEvent(id) { state.query = ''; $('search').value = ''; const target = 'evidence/event/' + encodeURIComponent(id); if (location.hash.slice(1) === target) route(); else location.hash = target; }
   function render() {
     snapshotHeader();
-    const renderers = {overview, accounts: accountView, map:contentMapView, evidence: evidenceView, method: methodView,presence:()=>window.ResearchPresenceView.render({query:state.query,rerender:render})};
+    const renderers = {overview, accounts: accountView, map:contentMapView, evidence: evidenceView, method: methodView,presence:()=>window.ResearchPresenceView.render({query:state.query,rerender:render}),micro:()=>window.ResearchLayeredNativeView.render({query:state.query,rerender:render})};
     $('view-content').replaceChildren(renderers[state.view]());
   }
   function route() {

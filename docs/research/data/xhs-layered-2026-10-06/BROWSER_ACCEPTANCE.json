@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-10-05T23:01:36.064Z",
+  "target": "localhost and standalone derived snapshot",
+  "checks": [
+    {
+      "case": "coverage_matrix",
+      "at": "2026-10-05T22:55:14.298Z",
+      "result": {
+        "categoryRows": 31,
+        "limitedPairs7": true,
+        "nominalPairs6": true,
+        "pairedCategories17": true,
+        "queryTimeNotFollowSpeed": true
+      }
+    },
+    {
+      "case": "standalone_layer_filter",
+      "at": "2026-10-05T22:57:03.852Z",
+      "result": {
+        "kol31": true,
+        "noLegacy353": true
+      }
+    },
+    {
+      "check": "standalone_detail",
+      "observedAt": "2026-10-05T23:01:09.891Z",
+      "passed": true,
+      "observation": "刘格格独立一句话、KOL 来源层、1.06w / 1.1万原值、主体未知及默认评论窗口元数据均可见。"
+    },
+    {
+      "check": "standalone_event_queue",
+      "observedAt": "2026-10-05T23:01:35.282Z",
+      "passed": true,
+      "observation": "33个最小事件名称可见；明确区分名称批准、同事件成立与跟进速度，未产生速度排名。"
+    }
+  ],
+  "priorObservedChecks": [
+    "KOC/KOL filters, missing slots, institution exclusion, matrix, provider pool, historical module preservation, 390px mobile overflow check"
+  ],
+  "priorChecksNote": "Earlier observations are recorded as prior checks, not re-timed here.",
+  "consoleWarningErrorCount": 0,
+  "exportCheck": "ACTUAL_EXPORT_CHECK.json",
+  "limitations": [
+    "No hosted GitHub deployment tested; private repository has no Pages deployment.",
+    "Default comment positions are a bounded observation, not the population of comments."
+  ]
+}

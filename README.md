@@ -1,4 +1,4 @@
-> 新增账号感知批次：固定48槽，目前已读 48 槽、177 张首屏卡、1389 条默认顶层评论记录。详见 [完整工作台入口](docs/research/explorer/README.md)；本轮小包 [presence-standalone.zip](docs/research/explorer/presence-standalone.zip) 仅含新增批次。原 standalone.zip 保留为上轮历史包，不含本轮增量。此为局部采样，不证明受众画像或初升。
+> 新增 KOC／KOL 分层观察：同一目录分别呈现 1,000–10,000 与 10,000<粉丝≤100,000 粉的项目操作层。供应商候选 483 个唯一身份键；冻结48槽已读204张首屏卡、1,480个默认顶级评论位置。见[分层工作台入口](docs/research/explorer/README.md)及[本轮方法与复用规则](docs/research/data/xhs-layered-2026-10-06/METHOD_REPORT.md)。这些数不是合格女性人数或市场比例；尚无可核的两层同事件速度比较。
 
 # zaizai｜帮忙猫·在在
 
@@ -12,9 +12,9 @@ zaizai 的识别资产是稳定的关系承诺与行为：**冷脸、补位、�
 
 当前先完善可复查的市场观察：**跨类目入口 → 固定面板与独立扩展批次 → 原帖／评论对照 → 时间核验 → 候选与有限测试**。创作者规模、点赞差异和评论同词都不能单独证明目标需求或近期主升；目前仍未建立代表性受众样本。
 
-[研究工作台](docs/research/explorer/README.md)在同一入口保留旧研究与本轮账号感知。完整两轮请下载仓库ZIP，解压后打开docs/research/explorer/index.html；只看本轮可下载 [presence-standalone.zip](docs/research/explorer/presence-standalone.zip)，解压后双击HTML。旧standalone.zip保留为历史版，不含本轮增量。GitHub源码页本身不运行交互，未启用公开托管；外部原帖仍可能要求登录。范围与进度见 [STATUS.md](STATUS.md)。
+[研究工作台](docs/research/explorer/README.md)在同一入口保留旧研究、历史账号感知与本轮KOC／KOL分层。完整多模块可下载仓库ZIP，解压后打开 `docs/research/explorer/index.html#micro`；本轮小包见 [layered-standalone.zip](docs/research/explorer/layered-standalone.zip)，解压后双击HTML。历史 `presence-standalone.zip` 是177卡批次，既有 `standalone.zip` 是更早研究，均不含本轮分层增量。GitHub源码页本身不运行交互，未启用公开托管；外部原帖仍可能要求登录。范围与进度见 [STATUS.md](STATUS.md)。
 
-仓库保留旧data.js、新批次有序数据块、分开的原始输入和离线管道；重复生成的snapshot.json与presence-snapshot.json不另行上传。完整重建与单独小包说明见工作台README。该省略不删除原始证据，也不把两轮统计合并。
+仓库沿用旧data.js及历史原始输入；本轮新增有序白名单数据块和发布界面复建管道，原评论、完整主页及截图仅存本地。复建不重新执行原站取证或语义审批。重复生成的snapshot.json与presence-snapshot.json不另行上传；包与管道说明见工作台README，不把不同批次统计合并。
 
 此前曾围绕独自用餐完成一次4秒技术样片。由此整理的[视频工作流 V0.1](docs/production/VIDEO_WORKFLOW.md)，说明何时使用 O5.5／G6 辅助 Blender 最小动作预演，并与身份图、终稿关键帧共同约束 Seedance 生成。样片仍有接触、持续动作和钩子强度问题；技术可执行、创作吸引力与市场表现分别验收。当前状态和下一步见[STATUS.md](STATUS.md)。
 
@@ -44,4 +44,5 @@ zaizai 的识别资产是稳定的关系承诺与行为：**冷脸、补位、�
 在在当前生产母本为 [assets/CHARACTER_MASTER.png](assets/CHARACTER_MASTER.png)；[V2草稿](assets/CHARACTER_V2_DRAFT.png)尚未替代母本。女主视觉母本尚未入库；先前样片使用了用户指定的本地参考图，实验素材须注明版本，不自动变更正式母本。首次真实发布后再建立 `EXPERIMENT_LOG.csv`，只记录可复核数据。
 
 同一规则保留一个权威来源；旧版本与决策变更由 Git 历史承担。后续更新这些文件，不为每轮讨论新建并行规范。
+
 

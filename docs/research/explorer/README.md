@@ -2,7 +2,21 @@
 
 无运行依赖的静态研究页面。所有资源均为相对路径，不依赖 CDN、不自动请求平台数据。本目录及数据可保存于 GitHub 私有仓库的 `docs/research/explorer/`；保存代码不等于已部署网站。
 
-## 立即打开
+## 最新：KOC／KOL分层观察（2026-10-06）
+
+本轮与旧研究共用工作台，但证据和分母分开。打开完整目录的 `index.html#micro`，进入“07 KOC／KOL分层”；可筛两层、类目、主体审阅与读取状态，比较供应商入口与当前原站规模，查看单独的账号—目标用户一句话、覆盖矩阵和待核同事件队列。
+
+- **本轮轻量离线包：** 下载 [layered-standalone.zip](layered-standalone.zip)，解压双击 `layered-standalone.html`。包含本轮分层数据与交互，不自动联网取数。
+- **结果与边界：** [方法及复用规则](../data/xhs-layered-2026-10-06/METHOD_REPORT.md)、[两项有限事件核验](../data/xhs-layered-2026-10-06/FINITE_EVENT_CHECK.md)。
+- **证据结构：** 483个唯一供应商身份键（480分类＋3入口对照）；62设计槽实际冻结48，14缺KOL。原站204卡与1,480默认顶级位置；22个人呈现有限支持、25个人主体资格未知、1机构失配。这些数字不是女性受众比例或平台排行榜。
+- **时间比较：** 当前0组可核两层同事件速度比较。17个共同类目仅为框架配对，不能给“KOC比KOL更快”的结论。
+- **历史：** 下文所称“本轮账号感知”是2026-10-05的177卡/1,389位置批次，`presence-standalone.zip`只含该历史批次；旧`standalone.zip`更早，均不含本次分层。
+
+发布白名单仅含供应商公开指标、来源哈希、读取计数、必要的证据元数据及逐字段审阅的局部概括。原始评论正文、评论者身份、主页完整内容及截图不随本轮新包上传。公开ID不当作联系方式；个别昵称作最小化显示别名，不改原始身份键或来源哈希。发布审批是主模型语义审阅及同团队复核，不是独立人工双盲。
+
+本轮可迭代管道在 `../pipeline/layered/`。完整原始档案保存在本地；仓库白名单快照可重建发布界面，不声称仅凭最小化材料即可复演原平台取证。未发布候选解释显示待审，不自动生成热度、初升或情绪排行。
+
+## 历史批次立即打开
 
 - **直接看本轮账号感知：** 打开 [presence-standalone.zip](presence-standalone.zip)，点击“下载原始文件 / Download raw file”，解压后双击 `presence-standalone.html`。此小包只含本轮固定48槽的首屏、评论窗口与单句总结，不包含旧研究模块。页面显示实际读取进度，固定48槽不等于48槽均已完成。
 - **完整工作台（两轮独立保留）：** 下载仓库 ZIP 并解压，在 `docs/research/explorer/` 双击 `index.html`，进入“账号感知”或打开 `index.html#presence`。保留整个目录，包括 `presence-chunks.json` 列出的全部 `presence-data*.js` 数据块；单独下载 `index.html` 不完整。不需要 Node/Python 或服务器。
@@ -172,3 +186,4 @@ node tests/audit-02.test.cjs
 仓库布局为 `docs/research/explorer/`、`docs/research/pipeline/`、`docs/research/data/x-model-2026-10-05/` 时，可从仓库根目录运行 `node docs/research/pipeline/build-snapshot.cjs`。`paths.cjs` 自动识别仓库及本工作区布局；也可传 `--research-dir` 与 `--output-dir`。这是离线复建，不会抓取网页或写入 GitHub。
 
 界面平台和状态用中文；可解析的 ISO 读取时间显示北京时间，并在悬停提示中保留原值。来源“昨天”“3天前”等日期原文不自动换算。类目数排除“全部”入口，后者另列。
+

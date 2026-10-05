@@ -1,0 +1,27 @@
+{
+  "files": [
+    "layered-native-data.js",
+    "layered-native-data-001.js",
+    "layered-native-data-002.js",
+    "layered-native-data-003.js",
+    "layered-native-data-004.js",
+    "layered-native-data-005.js",
+    "layered-native-data-006.js",
+    "layered-native-data-007.js",
+    "layered-native-data-008.js",
+    "layered-native-data-009.js",
+    "layered-native-data-010.js",
+    "layered-native-data-011.js",
+    "layered-native-data-012.js",
+    "layered-native-data-013.js",
+    "layered-native-data-014.js",
+    "layered-native-data-015.js",
+    "layered-native-data-016.js",
+    "layered-native-data-017.js",
+    "layered-native-data-018.js",
+    "layered-native-data-final.js"
+  ],
+  "chunkCount": 18,
+  "jsonBytes": 3174074,
+  "sha256": "137abc1b22649f145e7faed0059759e827907f77ad8cbd262949ba0b560ab118"
+}

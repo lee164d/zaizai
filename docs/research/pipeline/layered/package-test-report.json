@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-10-05T22:41:37.775Z",
+  "status": "PASS",
+  "chunkCount": 18,
+  "dataAndIdentityUnchanged": true,
+  "summaryCount": 48,
+  "zipCRCAndRoundtrip": true,
+  "oldArchivesUnchanged": 1,
+  "runtimeSourceFilesUnchanged": 23,
+  "inMemoryDOMSearchAndFiveSections": true,
+  "zipBytes": 331386,
+  "payloadBytes": 441922,
+  "browserVisualQA": "not performed"
+}

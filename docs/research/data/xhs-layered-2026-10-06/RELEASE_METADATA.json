@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "batchId": "xhs-layered-2026-10-06",
+  "preparedAt": "2026-10-05T22:49:42.401Z",
+  "repository": "lee164d/zaizai",
+  "publicationDestination": "private_repository_and_local_website",
+  "publicHosting": false,
+  "reviewKind": "primary_model_semantic_review_and_same_team_audit_not_independent_human",
+  "approvedSummaryFields": 240,
+  "approvedEventDisplayLabels": 33,
+  "coreEvents": 0,
+  "coreCounters": {
+    "providerBatches": 53,
+    "providerAppearances": 510,
+    "uniqueProviderIds": 483,
+    "classifiedProviderIds": 480,
+    "entryOnlyControlIds": 3,
+    "plannedSlots": 62,
+    "frozenSlots": 48,
+    "kocSlots": 31,
+    "kolSlots": 17,
+    "pairedCategories": 17,
+    "missingKolCategories": 14,
+    "nativeCards": 204,
+    "topLevelPositions": 1480,
+    "qualifiedTwoLayerSameEventSpeedGroups": 0
+  },
+  "sourceRefs": [
+    {
+      "localEvidenceRef": "00-charter.txt",
+      "sha256": "fa936292fb70540abef5d6457733f523f1dce4dc9c733b0081941272c0af0368"
+    },
+    {
+      "localEvidenceRef": "core-panel-partial-frozen.json",
+      "sha256": "3d836751ea6420fc440cd627d79734a853f122ebbb4c892446d8dee2ca2896fe"
+    },
+    {
+      "localEvidenceRef": "publication/release-approvals.json",
+      "sha256": "443052b9d7fc0b26f438ef8310ff2c26554288d2f0cb6d6c3065493679e0c9d2"
+    },
+    {
+      "localEvidenceRef": "events/approved-event-seed-labels.json",
+      "sha256": "639f932ef06445099838d26649554e098e4f1deeea74e48f029dae46a238768d"
+    }
+  ],
+  "knownExceptions": [
+    "001_first_screen_archive_loss",
+    "009_source_koc_native_nominal_kol",
+    "045_institution_excluded_from_personal_comparison"
+  ],
+  "excludedNewPublications": [
+    "raw_comment_text",
+    "commenter_identity",
+    "full_native_profile",
+    "native_screenshots",
+    "unreviewed_semantic_drafts"
+  ],
+  "history": "old353_and_old48_preserved_with_separate_denominators",
+  "limits": [
+    "provider_prefix_not_probability_sample",
+    "no_confirmed_operator_or_audience_gender",
+    "no_verified_early_rise_or_layer_speed_difference",
+    "rebuild_does_not_repeat_native_collection_or_semantic_review"
+  ]
+}

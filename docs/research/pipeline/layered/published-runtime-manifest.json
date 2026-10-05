@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "kind": "reviewed_published_runtime_reproduction",
+  "preparedAt": "2026-10-05T22:47:40.762Z",
+  "sourceBuildAt": "2026-10-05T22:40:55.447Z",
+  "dataSha256": "137abc1b22649f145e7faed0059759e827907f77ad8cbd262949ba0b560ab118",
+  "frozenManifestHash": "3d836751ea6420fc440cd627d79734a853f122ebbb4c892446d8dee2ca2896fe",
+  "scope": "Reproduction of an already-reviewed publication projection only; this file is an integrity inventory, not a semantic publication approval.",
+  "entries": [
+    {
+      "file": "core.js",
+      "bytes": 29981,
+      "sha256": "1c257947be2b5b1dd1cc30cad7ee92d8d9f996b29eb5398a8227496a057fa750"
+    },
+    {
+      "file": "layered-native.module.css",
+      "bytes": 4814,
+      "sha256": "dc337b39406534dfeaf76fb0a9eac0b62c48acc94c95cb96fbd4bded7ee3ea5b"
+    },
+    {
+      "file": "layered-native-chunks.json",
+      "bytes": 822,
+      "sha256": "d1fa0c68c0c9cc22195e1bd22a4f8a5bc337f3fac7a004d9050d51ecf379f4d5"
+    },
+    {
+      "file": "layered-native-data.js",
+      "bytes": 42,
+      "sha256": "794e7a3fd9a5274c992c91b973eb6656e1f479d6ccb3b9a9a720aa2c8a64fb4c"
+    },
+    {
+      "file": "layered-native-data-001.js",
+      "bytes": 198603,
+      "sha256": "a759e95c8007cfab7aba5a2d6e542d1a9adf96104ef2716bb0ae5236513559e8"
+    },
+    {
+      "file": "layered-native-data-002.js",
+      "bytes": 199534,
+      "sha256": "aaa613215100f1f5e0ac82cf556298544025d54e84a2b234f99c2873bab1405d"
+    },
+    {
+      "file": "layered-native-data-003.js",
+      "bytes": 200171,
+      "sha256": "0849ca47109f1dd3ae695f747361a637b3ad43693742d6c97a7a2701909e598d"
+    },
+    {
+      "file": "layered-native-data-004.js",
+      "bytes": 197956,
+      "sha256": "765861a5a8bc0f9206469755d897059a2fa294d0ef267860bb419361aca73d2d"
+    },
+    {
+      "file": "layered-native-data-005.js",
+      "bytes": 195714,
+      "sha256": "b0fc00cb336aec3c652fe2a27844a1ed967139737a0f9db2a9affcf14df67fa9"
+    },
+    {
+      "file": "layered-native-data-006.js",
+      "bytes": 195512,
+      "sha256": "e28489823a3bc1c3ff58b6114198c235a82e30c6fa4e441ee84ce0b95ccaed7c"
+    },
+    {
+      "file": "layered-native-data-007.js",
+      "bytes": 195516,
+      "sha256": "e60a656633bf0b86914e36131dba0aa5feb283b659262a0084e934b05af488cb"
+    },
+    {
+      "file": "layered-native-data-008.js",
+      "bytes": 195451,
+      "sha256": "ef045751aaaeaf59c181bdfa9a9c3b8501844fdb03bda8de57457bc5ee450a0e"
+    },
+    {
+      "file": "layered-native-data-009.js",
+      "bytes": 195535,
+      "sha256": "23c2259d1ae445a39bc91dfca9fee53cc667001bf19fc5145e5ef771e42dfffe"
+    },
+    {
+      "file": "layered-native-data-010.js",
+      "bytes": 195626,
+      "sha256": "7e8df4bc26ffd38c5fbd72a6f6aa921d1fc4347a955804ba483bc4fa142a6cdd"
+    },
+    {
+      "file": "layered-native-data-011.js",
+      "bytes": 198652,
+      "sha256": "2212d298275c71ad556ddb92ca1de8a27862e98f36f6374ea9804b7f910df822"
+    },
+    {
+      "file": "layered-native-data-012.js",
+      "bytes": 201423,
+      "sha256": "6a3e82cfbcca2712c9f38739529607116b97d3f4191ecb5ba3dff38cf66853e6"
+    },
+    {
+      "file": "layered-native-data-013.js",
+      "bytes": 201586,
+      "sha256": "fc59bf83353a35989bab79faa84ff3326e4b4857b810455f75e6fdced57fe8c7"
+    },
+    {
+      "file": "layered-native-data-014.js",
+      "bytes": 201803,
+      "sha256": "bc0cc9ab1b688256f92ada77629db1b359d8f36b4d7ba915732ad942ecfcc8bb"
+    },
+    {
+      "file": "layered-native-data-015.js",
+      "bytes": 200819,
+      "sha256": "1ec824065bca48d2e1454719a58bdd8eda46845a625ada83383c9de6f393ca46"
+    },
+    {
+      "file": "layered-native-data-016.js",
+      "bytes": 200260,
+      "sha256": "442dee5aea316ce10030a2059d2e269c71bf538fec99b6644e3919cf6914386c"
+    },
+    {
+      "file": "layered-native-data-017.js",
+      "bytes": 199387,
+      "sha256": "6702b32f54426b25fc6088d136884e53d96e5f3647ad98a348fa42ad0dde4075"
+    },
+    {
+      "file": "layered-native-data-018.js",
+      "bytes": 123294,
+      "sha256": "40c7222ab8c5a5de03ac18417f0b45826d7b3b89701b23791205ee56dd4cc36e"
+    },
+    {
+      "file": "layered-native-data-final.js",
+      "bytes": 141,
+      "sha256": "cd0a34025c6cfe3e2d67b952296b4f57b4ba14aafaad779b7dd7f3b42cc83a09"
+    },
+    {
+      "file": "layered-native-core.js",
+      "bytes": 18285,
+      "sha256": "df073728e0b9b16fae82dc014aca592cc3c417badbc4193510a7b22d0952c9ce"
+    },
+    {
+      "file": "layered-native-view.js",
+      "bytes": 32674,
+      "sha256": "e4bfe873b10aad75546f9ea5f24096f488032ca5267e056fe97d2053846b0ff1"
+    }
+  ]
+}
