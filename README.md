@@ -18,6 +18,8 @@ zaizai 的识别资产是稳定的关系承诺与行为：**冷脸、补位、�
 
 此前曾围绕独自用餐完成一次4秒技术样片。由此整理的[视频工作流 V0.1](docs/production/VIDEO_WORKFLOW.md)，说明何时使用 O5.5／G6 辅助 Blender 最小动作预演，并与身份图、终稿关键帧共同约束 Seedance 生成。样片仍有接触、持续动作和钩子强度问题；技术可执行、创作吸引力与市场表现分别验收。当前状态和下一步见[STATUS.md](STATUS.md)。
 
+新增[前沿模型视频能力观察 V0.1](docs/production/FRONTIER_VIDEO_CAPABILITIES.md)：核查 Opus 5.5 等公开作品的传播数据、作者披露、固定源码、工具集与反例，区分程序渲染、资产配动画、白膜驱动生成及多工具制作。它是持续更新的外部技术资料，不代表在在角色资产、稳定产能或市场效果已经通过验收。
+
 “未来城市活动雷达＋情绪短片＋参加建议”继续保留为待验证的商业路线。经 Lee 选定的有限技术试验不代表该路线或市场需求已经成立；进入活动内容制作时，仍须通过相应商业立项、事实与角色要求。
 
 ## 新加入者阅读顺序
@@ -36,6 +38,7 @@ zaizai 的识别资产是稳定的关系承诺与行为：**冷脸、补位、�
 | [研究依据](docs/research/MARKET_RESEARCH_BASIS.md) | 方法来源、调查窗口、关键原页与证据边界 |
 | [观察工作台](docs/research/explorer/README.md) | 来源与研究快照的交互查看、下载和更新说明；不另定研究规则 |
 | [视频工作流](docs/production/VIDEO_WORKFLOW.md) | 制作路线、素材分工、技术步骤、实验验收与依据 |
+| [前沿视频能力观察](docs/production/FRONTIER_VIDEO_CAPABILITIES.md) | 外部作品、传播快照、源码与工具链证据；不另定角色或制作规则 |
 | [BUSINESS_MODEL.md](BUSINESS_MODEL.md) | 商业模式假设、活动路线、制作资格与商业验证 |
 | [AGENTS.md](AGENTS.md) | 角色、内容与真实性契约 |
 | [CHARACTER_BIBLE.md](CHARACTER_BIBLE.md) | 虚构角色的选择、关系与表演规则；不代替受众画像 |
@@ -44,5 +47,6 @@ zaizai 的识别资产是稳定的关系承诺与行为：**冷脸、补位、�
 在在当前生产母本为 [assets/CHARACTER_MASTER.png](assets/CHARACTER_MASTER.png)；[V2草稿](assets/CHARACTER_V2_DRAFT.png)尚未替代母本。女主视觉母本尚未入库；先前样片使用了用户指定的本地参考图，实验素材须注明版本，不自动变更正式母本。首次真实发布后再建立 `EXPERIMENT_LOG.csv`，只记录可复核数据。
 
 同一规则保留一个权威来源；旧版本与决策变更由 Git 历史承担。后续更新这些文件，不为每轮讨论新建并行规范。
+
 
 

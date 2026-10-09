@@ -1,0 +1,803 @@
+{
+  "schema_version": "0.1.0",
+  "updated_at": "2026-10-09T18:25:00Z",
+  "scope": "Tessel、Howseen、Ishu 三个公开代码工具链的可复用模块；只读源码和依赖/许可记录，不安装或运行。",
+  "provenance_policy": [
+    "源码存在只证明该快照实现了某机制，不证明已成功导出或原片使用了完全相同版本。",
+    "作者对模型、迭代次数、耗时和费用的描述单独归为 author_report。",
+    "迁移难度为工程判断，不给未经验证的工时或成本。",
+    "项目 MIT 不覆盖第三方音乐、字体、标志或所有依赖库。"
+  ],
+  "modules": [
+    {
+      "id": "tessel-shared-cues-and-render",
+      "repository": "Leonxlnx/claude-launchvideo",
+      "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+      "source_snapshot_type": "author_repository",
+      "license": {
+        "code": "MIT, copyright 2026 Leonxlnx; 保留许可和署名通知。",
+        "evidence": [
+          {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/LICENSE#L1",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "LICENSE",
+            "lines": [
+              1,
+              21
+            ]
+          },
+          {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/package-lock.json#L4559",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "package-lock.json",
+            "lines": [
+              4559,
+              4564
+            ]
+          },
+          {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/package-lock.json#L859",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "package-lock.json",
+            "lines": [
+              859,
+              864
+            ]
+          }
+        ],
+        "dependencies_not_covered_by_project_license": [
+          "Remotion 4.0.529 在 lockfile 中标明独立许可，不是 MIT。",
+          "Geist、Geist Mono、Inter、Inter Tight 的 fontsource 5.3.0 条目是 OFL。"
+        ],
+        "remotion_current_terms": {
+          "checked_at": "2026-10-09",
+          "sources": [
+            "https://www.remotion.dev/docs/license/pricing",
+            "https://www.remotion.dev/docs/license/faq"
+          ],
+          "summary": "Remotion 是 source-available，适用自有许可。官方当前免费条件包含个人和不超过三人的组织；应按实际团队、用途及当时条款核对，不能从本项目 MIT 推导依赖免费。"
+        }
+      },
+      "dependencies": {
+        "node_locked": {
+          "remotion": "4.0.529",
+          "react": "19.3.0",
+          "tsx": "4.23.15",
+          "typescript": "7.0.2"
+        },
+        "python": [
+          "numpy",
+          "scipy",
+          "soundfile",
+          "pyloudnorm",
+          "opencv-python（速度测量）"
+        ],
+        "system": [
+          "Node/npm",
+          "Remotion 可用的 Chromium/Chrome",
+          "FFmpeg / ffprobe",
+          "scripts/render.sh 所需 POSIX shell；Windows 需适配"
+        ],
+        "evidence": [
+          {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/package.json#L7",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "package.json",
+            "lines": [
+              7,
+              35
+            ]
+          },
+          {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/package-lock.json#L1",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "package-lock.json",
+            "lines": [
+              1,
+              30
+            ]
+          },
+          {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/scripts/render.sh#L1",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "scripts/render.sh",
+            "lines": [
+              1,
+              29
+            ]
+          },
+          {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/scripts/soundtrack.py#L1",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "scripts/soundtrack.py",
+            "lines": [
+              1,
+              26
+            ]
+          },
+          {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/scripts/soundtrack.py#L860",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "scripts/soundtrack.py",
+            "lines": [
+              860,
+              874
+            ]
+          },
+          {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/scripts/measure-speed.py#L11",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "scripts/measure-speed.py",
+            "lines": [
+              11,
+              17
+            ]
+          }
+        ]
+      },
+      "actual_mechanism": [
+        {
+          "claim": "视觉和配乐从同一 cue 数据读事件；该例 60fps、120BPM、1920×1080、33秒。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/src/timeline.ts#L1",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "src/timeline.ts",
+            "lines": [
+              1,
+              57
+            ]
+          }
+        },
+        {
+          "claim": "先渲 sharp 帧，光流估计画面速度，再生成可变子帧数；静止帧少采样，运动帧多采样。",
+          "level": "code_inspected",
+          "evidence": [
+            {
+              "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/scripts/measure-speed.py#L1",
+              "repository": "Leonxlnx/claude-launchvideo",
+              "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+              "path": "scripts/measure-speed.py",
+              "lines": [
+                1,
+                72
+              ]
+            },
+            {
+              "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/scripts/render.sh#L1",
+              "repository": "Leonxlnx/claude-launchvideo",
+              "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+              "path": "scripts/render.sh",
+              "lines": [
+                1,
+                29
+              ]
+            }
+          ]
+        },
+        {
+          "claim": "240° shutter 的采样只保证不跨 ACT 边界；新增硬切也需加入边界，不能宣称任意镜头都自动隔离。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/src/blur.ts#L12",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "src/blur.ts",
+            "lines": [
+              12,
+              31
+            ]
+          }
+        },
+        {
+          "claim": "外部 float32 累积与固定种子抖动，编码时显式 RGB→BT.709 TV-range 矩阵和色彩标签。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/scripts/accumulate.py#L24",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "scripts/accumulate.py",
+            "lines": [
+              24,
+              60
+            ]
+          }
+        },
+        {
+          "claim": "check-sync 仅三个指定窗口，不是全片所有情绪点或接触事件的自动评审。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo/blob/f0906e8629fa524c7cedc1ac959bf987005ee846/scripts/check-sync.py#L1",
+            "repository": "Leonxlnx/claude-launchvideo",
+            "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+            "path": "scripts/check-sync.py",
+            "lines": [
+              1,
+              30
+            ]
+          }
+        }
+      ],
+      "inputs": [
+        "React/Remotion composition 与字体",
+        "src/timeline.ts 中镜头、节拍、动作和音效 cues",
+        "生成的 cue JSON",
+        "可选 sharp-render 光流与每帧采样数"
+      ],
+      "outputs": [
+        "sharp MP4",
+        "subsample MP4 和 picture MP4",
+        "48kHz 配乐/音效 WAV 及 stems",
+        "最终 MP4",
+        "同步窗口检测输出"
+      ],
+      "zaizai_transfer": {
+        "reuse_now": [
+          "共享 timeline / cue 数据结构",
+          "光流自适应子帧和跨镜头隔离的思想",
+          "高精度外部累积及明确颜色编码",
+          "音画同步窗口工具"
+        ],
+        "required_changes": [
+          "竖屏尺寸、7秒总时长、真实候选 BGM 节拍，而非固定复用 120BPM。",
+          "替换产品界面 composition，接入已锁定的猫资产、动作和相机。",
+          "把检测窗口 4、14、28 秒改为 7秒内真正的关键事件。",
+          "Bash/工具路径适配 Windows。",
+          "同时交付无 motion blur 对照片，防止模糊掩盖脚滑或关节错误。"
+        ],
+        "migration_assessment": {
+          "timing_and_capture": "中等：工程可读，仍需改配置、路径和验收。",
+          "cat_asset_and_motion": "高且未验证：该库未提供猫解剖、身份、groom 或动作迁移。"
+        },
+        "not_supported": [
+          "本案例能自动做出高保真在在。",
+          "增加采样数量就会改善动作节奏、肢体接触或观众偏好。",
+          "后来的 Cinetic 技能/消融结果就是此原片初始流程。"
+        ]
+      },
+      "minimum_acceptance": [
+        "7秒 sharp 与 blurred MP4，同一帧号/时钟/分辨率；画面内容相同。",
+        "动作接触±2帧的联系表和有帧号的音频峰值表。",
+        "ffprobe 的时长、帧率、音视频流和色彩标记；已知色卡经过最终 encode 的差异。",
+        "固定种子、提交号、依赖锁和导出日志。"
+      ],
+      "execution_status": "not_installed_not_executed"
+    },
+    {
+      "id": "howseen-seek-audio-capture",
+      "repository": "howseen-ai/claude-motion-design",
+      "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+      "source_snapshot_type": "author_repository",
+      "source_snapshot_date": "2026-10-02T07:21:26Z",
+      "license": {
+        "code": "MIT, copyright 2026 Howseen AI / Raphaël Aubry; 保留通知。",
+        "media": "第三方素材各自许可。README 指出 Mixkit/Pexels/Unsplash/Geist OFL；品牌标志归权利人。",
+        "evidence": [
+          {
+            "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/LICENSE#L1",
+            "repository": "howseen-ai/claude-motion-design",
+            "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+            "path": "LICENSE",
+            "lines": [
+              1,
+              22
+            ]
+          },
+          {
+            "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/README.md#L50",
+            "repository": "howseen-ai/claude-motion-design",
+            "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+            "path": "README.md",
+            "lines": [
+              50,
+              54
+            ]
+          }
+        ]
+      },
+      "dependencies": {
+        "python": [
+          "playwright",
+          "imageio-ffmpeg",
+          "numpy",
+          "pillow"
+        ],
+        "system": [
+          "Playwright Chromium",
+          "本地 HTTP server",
+          "最终 README mux 命令另依赖 ffmpeg CLI"
+        ],
+        "reproducibility_gap": "未见锁定 Python 依赖文件；不同版本、字体及缺失素材可能改变结果。",
+        "evidence": {
+          "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/README.md#L18",
+          "repository": "howseen-ai/claude-motion-design",
+          "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+          "path": "README.md",
+          "lines": [
+            18,
+            37
+          ]
+        }
+      },
+      "author_report": {
+        "model": "Claude Opus 5.5",
+        "iterations": 5,
+        "evidence": {
+          "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/README.md#L7",
+          "repository": "howseen-ai/claude-motion-design",
+          "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+          "path": "README.md",
+          "lines": [
+            7,
+            9
+          ]
+        },
+        "boundary": "代码和 co-author 标签不独立证明全部代码的模型作者或迭代日志。"
+      },
+      "actual_mechanism": [
+        {
+          "claim": "例片是 HTML 视觉 seek(t)，130BPM，固定时间命名场景。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/examples/howseen-launch/film.html#L130",
+            "repository": "howseen-ai/claude-motion-design",
+            "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+            "path": "examples/howseen-launch/film.html",
+            "lines": [
+              130,
+              143
+            ]
+          }
+        },
+        {
+          "claim": "例片 render.py 固定24秒、60fps、8子帧。该例没有完整实现后来模板的0.5 shutter和硬切隔离。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/examples/howseen-launch/render.py#L14",
+            "repository": "howseen-ai/claude-motion-design",
+            "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+            "path": "examples/howseen-launch/render.py",
+            "lines": [
+              14,
+              67
+            ]
+          }
+        },
+        {
+          "claim": "通用 render_template 才有暂停网页动画、等字体、seek 后两次 rAF、0.5 shutter 与 CUTS clamp。CUTS 初始为空且 URL/时长写死，必须改。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/skill/motion-design/scripts/render_template.py#L18",
+            "repository": "howseen-ai/claude-motion-design",
+            "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+            "path": "skill/motion-design/scripts/render_template.py",
+            "lines": [
+              18,
+              84
+            ]
+          }
+        },
+        {
+          "claim": "音乐 drop 使用起点 14.769−8 秒；SFX 按波形最大绝对能量位置对齐事件；两遍 loudnorm。声音是第三方资产，不是程序从零作曲。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/examples/howseen-launch/audio.py#L9",
+            "repository": "howseen-ai/claude-motion-design",
+            "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+            "path": "examples/howseen-launch/audio.py",
+            "lines": [
+              9,
+              44
+            ]
+          }
+        },
+        {
+          "claim": "下载清单真实列出 Mixkit、svgl、simple-icons@13 和 Geist 来源；本审计没有执行下载。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/examples/howseen-launch/fetch_assets.py#L9",
+            "repository": "howseen-ai/claude-motion-design",
+            "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+            "path": "examples/howseen-launch/fetch_assets.py",
+            "lines": [
+              9,
+              24
+            ]
+          }
+        }
+      ],
+      "inputs": [
+        "可 seek(t) 的 HTML 与 #stage",
+        "外部音乐/SFX/字体/标志",
+        "cut 列表、shutter、FPS、时长、URL、viewport",
+        "具体动作或转场的事件时间"
+      ],
+      "outputs": [
+        "probe 联系表",
+        "draft MP4",
+        "全分辨率无声 MP4",
+        "raw.wav / audio.wav",
+        "外部 mux 后 final.mp4"
+      ],
+      "gaps_and_failure_modes": [
+        {
+          "finding": "技能文字要求 BT.709 TV-range，但读取的 example 和 template FFmpeg 命令只有 yuv420p，未显式给矩阵/范围。",
+          "evidence": [
+            {
+              "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/README.md#L41",
+              "repository": "howseen-ai/claude-motion-design",
+              "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+              "path": "README.md",
+              "lines": [
+                41,
+                45
+              ]
+            },
+            {
+              "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/skill/motion-design/scripts/render_template.py#L82",
+              "repository": "howseen-ai/claude-motion-design",
+              "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+              "path": "skill/motion-design/scripts/render_template.py",
+              "lines": [
+                82,
+                84
+              ]
+            }
+          ],
+          "action": "按最终像素路径补矩阵/范围并做色卡往返，不直接宣称当前输出一定错色。"
+        },
+        {
+          "finding": "例片 beat probe 使用0.5秒步长，不匹配130BPM的60/130秒。",
+          "evidence": {
+            "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/examples/howseen-launch/render.py#L80",
+            "repository": "howseen-ai/claude-motion-design",
+            "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+            "path": "examples/howseen-launch/render.py",
+            "lines": [
+              80,
+              91
+            ]
+          },
+          "action": "从实际BGM cue map生成检查时刻。"
+        },
+        {
+          "finding": "audio_template 与例片一样写死24秒及具体EV序列，注释37.66秒过时。",
+          "evidence": {
+            "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/skill/motion-design/scripts/audio_template.py#L1",
+            "repository": "howseen-ai/claude-motion-design",
+            "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+            "path": "skill/motion-design/scripts/audio_template.py",
+            "lines": [
+              1,
+              44
+            ]
+          },
+          "action": "重写7秒 cue 参数；不要把模板拷贝视为已迁移。"
+        },
+        {
+          "finding": "网页图片加载 onerror 也结束等待，可能静默缺图；pageerror仅打印，未见全局fail-fast。",
+          "evidence": [
+            {
+              "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/examples/howseen-launch/film.html#L222",
+              "repository": "howseen-ai/claude-motion-design",
+              "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+              "path": "examples/howseen-launch/film.html",
+              "lines": [
+                222,
+                224
+              ]
+            },
+            {
+              "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/skill/motion-design/scripts/render_template.py#L26",
+              "repository": "howseen-ai/claude-motion-design",
+              "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+              "path": "skill/motion-design/scripts/render_template.py",
+              "lines": [
+                26,
+                38
+              ]
+            }
+          ],
+          "action": "资产清单核验和pageerror应成为失败条件。"
+        },
+        {
+          "finding": "pops/loop 用帧差等指标，不能确认猫形态、表情、爪部接触或情绪价值。",
+          "evidence": {
+            "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/skill/motion-design/scripts/render_template.py#L99",
+            "repository": "howseen-ai/claude-motion-design",
+            "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+            "path": "skill/motion-design/scripts/render_template.py",
+            "lines": [
+              99,
+              151
+            ]
+          },
+          "action": "保留锐利关键姿态和接触专门验收。"
+        }
+      ],
+      "zaizai_transfer": {
+        "reuse_now": [
+          "seek(t) 契约",
+          "音乐drop反推截取起点",
+          "SFX峰值对齐",
+          "等待字体与绘制完成的截帧纪律"
+        ],
+        "required_changes": [
+          "用真实7秒BGM测量 cue，替换24秒时间表。",
+          "接入猫渲染函数，不能把网页弹簧动效当猫舞蹈。",
+          "模板优先于旧例片，但仍需补色彩矩阵、错误退出和依赖锁。",
+          "修改原生纵横比、资源URL及硬切列表。"
+        ],
+        "migration_assessment": {
+          "capture_and_audio": "中等：素材齐备后逻辑直接，参数和脚本可靠性仍需整合。",
+          "cat_identity_motion": "独立高难任务；没有现成猫rig或groom。"
+        },
+        "not_supported": [
+          "README说免费意味着模型生成、商业素材、算力总成本为零。",
+          "skill声明的每项技术都已在例片实现。"
+        ]
+      },
+      "minimum_acceptance": [
+        "带资源SHA的本地素材清单与可见许可来源。",
+        "从BGM测出的drop/重拍/动作事件表，而非固定BPM等间隔猜拍。",
+        "probe、无模糊draft、blurred final及峰值对照。",
+        "缺素材/页面报错/FFmpeg非零退出都能让任务失败。"
+      ],
+      "execution_status": "not_installed_not_executed"
+    },
+    {
+      "id": "ishu-canvas-reference-render-kit",
+      "repository": "ishuagrawal/skills",
+      "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+      "source_snapshot_type": "author_repository_later_template",
+      "license": {
+        "code": "MIT, copyright 2026 Ishu Agrawal; 保留通知。",
+        "boundary": "未来用户加入的图像、字体、声音或参考片不自动获得MIT授权。",
+        "evidence": [
+          {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/LICENSE#L1",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "LICENSE",
+            "lines": [
+              1,
+              21
+            ]
+          }
+        ]
+      },
+      "dependencies": {
+        "hard_or_documented": [
+          "Node >=22（SKILL要求）",
+          "可找到的 Chrome/Chromium/headless-shell",
+          "FFmpeg / ffprobe",
+          "Python（review脚本实际为标准库）"
+        ],
+        "not_required_by_actual_renderer": [
+          "Remotion",
+          "Playwright npm package"
+        ],
+        "npm": "engine/package.json没有dependencies；render.mjs直接使用Chrome DevTools协议和Node内置WebSocket。",
+        "evidence": [
+          {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference/SKILL.md#L85",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "skills/video-by-reference/SKILL.md",
+            "lines": [
+              85,
+              92
+            ]
+          },
+          {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference/assets/engine/package.json#L1",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "skills/video-by-reference/assets/engine/package.json",
+            "lines": [
+              1,
+              11
+            ]
+          },
+          {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference/assets/engine/render/render.mjs#L1",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "skills/video-by-reference/assets/engine/render/render.mjs",
+            "lines": [
+              1,
+              60
+            ]
+          }
+        ]
+      },
+      "attribution_boundary": "该模板可查Initial release在Oct8；Day off原帖为Oct6。源码证实后继工具链，不构成原片完整工作流或所有资产的证据。",
+      "actual_mechanism": [
+        {
+          "claim": "统一 FILM ready/info/frame(t,scale)/audioWav 接口，可确定时刻输出PNG，音频先离线合成为WAV。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference/assets/engine/src/main.js#L41",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "skills/video-by-reference/assets/engine/src/main.js",
+            "lines": [
+              41,
+              63
+            ]
+          }
+        },
+        {
+          "claim": "预览以 AudioContext.currentTime 为时钟；未见 outputLatency 补偿。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference/assets/engine/src/main.js#L84",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "skills/video-by-reference/assets/engine/src/main.js",
+            "lines": [
+              84,
+              95
+            ]
+          }
+        },
+        {
+          "claim": "Node以CDP精确取帧，支持stills/contactsheet、audio-only、from/to局部渲染，PNG管道背压后给FFmpeg。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference/assets/engine/render/render.mjs#L173",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "skills/video-by-reference/assets/engine/render/render.mjs",
+            "lines": [
+              173,
+              241
+            ]
+          }
+        },
+        {
+          "claim": "review.py读取ffprobe、联系表、ebur128、RMS和频谱；它是技术QA，不是动物解剖或审美自动评判。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference/scripts/review.py#L42",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "skills/video-by-reference/scripts/review.py",
+            "lines": [
+              42,
+              134
+            ]
+          }
+        }
+      ],
+      "inputs": [
+        "film.draw(t) / film.duration / film.load",
+        "统一timeline cue",
+        "程序配乐 score 或需自行接入的已许可BGM",
+        "Canvas输出和固定种子"
+      ],
+      "outputs": [
+        "PNG stills/contactsheet",
+        "WAV",
+        "全片或局部 MP4",
+        "cue JSON",
+        "ffprobe/响度/RMS/频谱与检查报告"
+      ],
+      "gaps_and_failure_modes": [
+        {
+          "finding": "FFmpeg仅添加BT.709标签，没有显式矩阵/范围转换参数。",
+          "evidence": {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference/assets/engine/render/render.mjs#L219",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "skills/video-by-reference/assets/engine/render/render.mjs",
+            "lines": [
+              219,
+              225
+            ]
+          },
+          "action": "做色卡往返并按来源补转换；标签不等于像素已经按所标矩阵转换。"
+        },
+        {
+          "finding": "等待FFmpeg exit后直接打印wrote，没有检查退出code。",
+          "evidence": {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference/assets/engine/render/render.mjs#L235",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "skills/video-by-reference/assets/engine/render/render.mjs",
+            "lines": [
+              235,
+              237
+            ]
+          },
+          "action": "检查退出code、文件存在、ffprobe流和时长后才能报告成功。"
+        },
+        {
+          "finding": "默认联系表抽样不能排除快速动作中间帧的肢体错乱。",
+          "evidence": {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference/scripts/review.py#L58",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "skills/video-by-reference/scripts/review.py",
+            "lines": [
+              58,
+              64
+            ]
+          },
+          "action": "在contact、转身极值、换镜前后及运动峰值加密抽帧。"
+        },
+        {
+          "finding": "原始模板Canvas draw不自带3D猫资产和动物步态；把高保真原图贴进去不等于完整动作。",
+          "evidence": {
+            "url": "https://github.com/ishuagrawal/skills/blob/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference/assets/engine/src/film.js#L1",
+            "repository": "ishuagrawal/skills",
+            "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+            "path": "skills/video-by-reference/assets/engine/src/film.js",
+            "lines": [
+              1,
+              40
+            ]
+          },
+          "action": "锁定资产层和猫姿态集合后再接该导出框架。"
+        }
+      ],
+      "zaizai_transfer": {
+        "reuse_now": [
+          "较少npm依赖的Canvas捕获入口",
+          "audio-only重用和局部重渲",
+          "时间码/联系表/技术QA",
+          "稳定种子与音画共时"
+        ],
+        "required_changes": [
+          "替换示例film与score为猫部件rig/图集或3D输出。",
+          "7秒内统一cue，用真实BGM而非随意让动作追赶播放时钟。",
+          "对涉及物理/状态的3D动画加reset+固定步长replay，不能直接假装纯frame(t)。",
+          "补错误退出、色彩和接触专门测试。"
+        ],
+        "migration_assessment": {
+          "fixed_view_2d_capture": "中等偏低：导出接口简单；视觉与动作依然需要制作。",
+          "webgl_or_3d_adaptation": "中等偏高：需另建渲染器、资源与状态管理。",
+          "cat_identity_and_movement": "高且未验证，模板不提供。"
+        },
+        "not_supported": [
+          "通用技能已证明原片在所有环节都使用同一实现。",
+          "模板只用代码意味着视频资产完全程序生成。"
+        ]
+      },
+      "minimum_acceptance": [
+        "7秒同一时间能任意顺序seek并得到一致画面；状态式动作须明确reset/replay测试。",
+        "锐利关键视图+动画接触表+带/不带模糊视频。",
+        "非零FFmpeg退出被捕获；ffprobe核验成功才标完成。",
+        "角色身份、肢体数量、爪长、头颈连接和尾根逐项人工视觉通过。"
+      ],
+      "execution_status": "not_installed_not_executed"
+    }
+  ],
+  "common_migration_principle": {
+    "recommended_join": "选一个捕获/音画时钟作为主框架，借另一库的单个模块；不要先把三个框架全叠加。",
+    "suggested_minimum": "已锁定在在资产 + frame(t)或可reset的状态动画 + 一份cue map + 7秒sharp/blur pair + 音频波形/接触/色彩/规格验收。",
+    "layer_ownership": [
+      "猫比例、头身、肢体和groom：资产/rig/material层。",
+      "丝滑动作：姿态轨迹、预备/反应/回稳、接触和次级动作层。",
+      "节奏愉悦：镜头/事件和音乐共同的cue层。",
+      "运动模糊：在动作正确后负责采样与视觉积分。",
+      "成功导出：捕获、编码、失败传播和最终文件probe层。"
+    ],
+    "prohibited_shortcuts": [
+      "用更多blur代替肢体和脚滑修复。",
+      "把音画技术QA通过视为目标用户情绪价值通过。",
+      "从README效果宣传推出源码已在当前机器跑通。"
+    ]
+  },
+  "execution_status": "静态读取，未安装或执行第三方代码"
+}

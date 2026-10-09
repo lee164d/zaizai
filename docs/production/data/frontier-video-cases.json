@@ -1,0 +1,4373 @@
+{
+  "schema_version": "0.1.0",
+  "updated_at": "2026-10-09T19:07:45Z",
+  "scope": {
+    "title": "Opus 5.5 视觉作品与制作流程证据库",
+    "primary_window": "2026-09-25 至 2026-10-09",
+    "exceptions": "保留发布期高证据案例及 7–8 月方法历史，逐项标注日期。",
+    "unit": "不同作品、工程参考、独立支持实验或方法材料；记录数不等于独立已观看视频数。",
+    "selection_role_definitions": {
+      "main_case": "作品或公开交互实例；含明确待补核的前作，证据强弱逐项标注。",
+      "engineering_reference": "源码、工程和待补审入口；侧重机制，不当作独立高传播成功。",
+      "counterevidence": "对照或失败材料；没有通用模型总排名含义。",
+      "method_history": "方法先例或专业回应；不混算模型作品。"
+    },
+    "comparison_goal": "理解角色、音画节奏、素材与工具链；不据这些选择样本断言当前最强模型。",
+    "record_count": 46,
+    "role_counts": {
+      "main_case": 23,
+      "engineering_reference": 12,
+      "counterevidence": 8,
+      "method_history": 3
+    },
+    "related_model_references": "少量明确标记的非 5.5 工程参考用于理解路线和边界，不计作 5.5 创作案例。"
+  },
+  "method": {
+    "collection": "多轮检索只用于找线索，再回作者原帖、第一手文章、仓库和实际代码核对。",
+    "native_metrics": "仅使用 root-native-observations.json 的原站可见计数，保留观察时间；镜像与聚合站的互动数不冒充原站。",
+    "source_audit": "静态读取，不执行陌生源码；commit 有值时为审计快照，null 表示未固定。",
+    "visual_review": "只报告已记录抽帧或 artifact 观察；未连续观看的片段不评价完整动作或音频。",
+    "attribution": "作者声明、prompt 要求、源码实现、实际 API 调用和推断分开。",
+    "deduplication": "同一原始 X status ID 只设一条主记录；源码、披露和相关互动可跨记录引用，不算新作品。",
+    "privacy": "只发布公开作者和作品资料；不含登录信息、私人文件路径、用户账号数据或完整 prompt/原文。",
+    "source_distribution": {
+      "static_code_cases": 18,
+      "native_metrics_cases": 17,
+      "note": "两组有重叠，不相加；源码组含一份有署名的原片副本，不含执行成功保证。"
+    },
+    "empty_lists": "空列表表示未记录已确认项目，不保证零外部字体、程序库、媒体或人工介入；未核实部分见 unknowns。"
+  },
+  "limitations": [
+    "选择样本同时含成功案例、源码和反例，不是全市场随机抽样，不能估计普通新账号成功率。",
+    "公开作者归因不能核实每行代码、所有 API 调用或完整人工介入。",
+    "主分支源码可能晚于首次上传；固定 commit 也不等于获得原始生成会话。",
+    "浏览量包含传播、作者影响力和引用放大，不能单独证明审美、技术质量或因果。",
+    "one-shot 常指一次起始 brief，仍可能含长上下文、多代理、自审修订、素材和人工准备。",
+    "美元数字按作者口径记录；API 等价、订阅分摊、额度与真实现金支付不混用。",
+    "对照大多单次、非等预算或非盲评；不能据此称某模型所有视觉子任务最强。",
+    "人物/动物的造型、rig、接触、动作和毛流仍需独立检查；动效模板的流畅不保证猫身份准确。"
+  ],
+  "cases": [
+    {
+      "id": "plush-frog",
+      "title": "Plush Frog：毛绒青蛙交互",
+      "creator": {
+        "name": "NinjaCodex",
+        "handle": "N1njaCodex"
+      },
+      "publication_date": "2026-10-04",
+      "category": "程序化角色交互",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5 Extra 编写 WebGPU 毛绒交互。",
+        "evidence": [
+          {
+            "url": "https://x.com/N1njaCodex/status/2106535130550472707",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://x.com/N1njaCodex/status/2106540085432787044",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/N1njaCodex/status/2106535130550472707",
+        "source": [],
+        "live": [
+          "https://claude.ai/artifact/2TuoziKbWZEbbkDs8s6Aux"
+        ],
+        "disclosures": [
+          "https://x.com/N1njaCodex/status/2106535862733263311",
+          "https://x.com/N1njaCodex/status/2107104841910845779"
+        ]
+      },
+      "source_audit": {
+        "level": "live_observed_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "浏览器程序渲染",
+        "steps": [
+          "作者描述目标并请 AI 整理技术 prompt。",
+          "公开规格包含 SDF、软体约束、shell fur 和交互。",
+          "公开 artifact 可观察毛绒轮廓、眼部高光与接触阴影；完整运动与物理真实性未独立验证。"
+        ],
+        "boundary": "算法和数量主要是作者及页面自述；未取得完整原始源码，本轮也未确认瞬态翻滚或形变。"
+      },
+      "external_assets": [
+        "作者称未导入扫描模型；全部素材清单未独立审计。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人定义目标并发布作品。"
+        ],
+        "unknown": [
+          "完整迭代历史、制作总时长"
+        ]
+      },
+      "known_failures": [
+        "作者称 40 shells，当前页面称 22；未核实是否因质量降档。"
+      ],
+      "unknowns": [
+        "246k strands 为页面读数，不等于同量独立物理毛发。",
+        "11.80 美元为作者估算，不能推广为复刻预算。",
+        "早轮形变/翻滚记录不能作为本轮完整连续播放或独立物理验证。"
+      ],
+      "zaizai_relevance": "可借鉴毛流、材质、柔软接触；猫解剖、四足 rig 与表演需另建。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/N1njaCodex/status/2106535130550472707",
+          "observed_at": "2026-10-09T18:06:00Z",
+          "time_precision": "约至分钟",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 6230,
+            "reposts": 13,
+            "replies": 17,
+            "bookmarks": 63,
+            "likes": 133
+          },
+          "interpretation": "原帖计数较低；视觉质感与高传播不能视为同一结论。"
+        }
+      ],
+      "visual_verification": {
+        "status": "公开 artifact 分段观察与原帖抽帧",
+        "scope": "可核毛绒、眼部高光和接触阴影；早轮记录曾描述形变/翻滚，本轮按钮交互使角色滚出画面，未独立确认瞬态细节、正常速度完整运动或物理真实性。算法及数量仍是自述。",
+        "observed_at": "2026-10-09"
+      },
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "claudes-day-off",
+      "title": "Claude’s day off",
+      "creator": {
+        "name": "Ishu Agrawal",
+        "handle": "ishuagra02"
+      },
+      "publication_date": "2026-10-06",
+      "category": "程序渲染叙事短片",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者归因 Opus 5.5，明确称未用视频生成模型、Blender 或 skills；JavaScript 的说法带保留。",
+        "evidence": [
+          {
+            "url": "https://x.com/ishuagra02/status/2107488996490166538",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://x.com/ishuagra02/status/2107665711015366674",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/ishuagra02/status/2107488996490166538",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/ishuagra02/status/2107537573350666351",
+          "https://x.com/ishuagra02/status/2107548436170199297",
+          "https://x.com/ishuagra02/status/2107550326878330903",
+          "https://x.com/ishuagra02/status/2107665711015366674"
+        ]
+      },
+      "source_audit": {
+        "level": "native_frames_and_author_disclosure",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "参考驱动的代码动画；具体引擎未定",
+        "steps": [
+          "作者提供参考。",
+          "多场景角色、光照与摄影形成连续短片。",
+          "此前浏览记录抽看 0 至 65 秒多个节点。"
+        ],
+        "boundary": "10 月 8 日公开的 video-by-reference 技能不是已确认的本片原始工程。"
+      },
+      "external_assets": [
+        "参考材料已披露；每个视觉及音频元素的来源未知。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人给参考并定义创意。"
+        ],
+        "unknown": [
+          "人工导演次数、手工后期、总成本"
+        ]
+      },
+      "unknowns": [
+        "具体 3D 库、渲染后端、声音工具和编码流程",
+        "本轮重播尝试未取得可核连续播放；保留此前分段抽帧，不据新截图评整片流畅度。"
+      ],
+      "zaizai_relevance": "整体场景调度与统一美术的参考，不能从画面反推已获得相同角色系统。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/ishuagra02/status/2107488996490166538",
+          "observed_at": "2026-10-09T18:14:00Z",
+          "time_precision": "约至分钟",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 74699,
+            "reposts": 86,
+            "bookmarks": 597,
+            "replies": 37,
+            "likes": 1382
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站多节点抽帧",
+        "scope": "此前抽看约 0、5、15、25、35、45、55、65 秒；未取得原始工程。",
+        "observed_at": "2026-10-09"
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "clodyssey",
+      "title": "The Clodyssey",
+      "creator": {
+        "name": "anabology",
+        "handle": "anabology"
+      },
+      "publication_date": "2026-09-30",
+      "category": "混合媒介音乐叙事",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者归因 Opus 5.5，但披露更多人工参与；音乐由 Suno、Claude 和本人共同完成。",
+        "evidence": [
+          {
+            "url": "https://x.com/anabology/status/2105325733312884869",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://x.com/anabology/status/2105340970967646444",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/anabology/status/2105325733312884869",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/anabology/status/2105340970967646444",
+          "https://x.com/anabology/status/2105413291019272521"
+        ]
+      },
+      "source_audit": {
+        "level": "native_primary_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "多工具音乐片，完整工具链未公开",
+        "steps": [
+          "约 3 分 12 秒成片。",
+          "作者披露人参与创作与音乐。",
+          "Elon 公开引用，并另发偏好前作的比较回复。"
+        ],
+        "boundary": "大号互动说明注意力与偏好，不是独立模型技术评测。"
+      },
+      "external_assets": [
+        "Suno 音乐；完整图像和视频资产来源未核实。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者明确称本作人工参与增加。",
+          "音乐有本人参与。"
+        ],
+        "unknown": [
+          "实际 API 清单、剪辑工程"
+        ]
+      },
+      "unknowns": [
+        "原帖与引用帖受众重叠，浏览量不能相加当独立触达。",
+        "未取得原始代码与制作日志。"
+      ],
+      "zaizai_relevance": "提示节奏、音乐与叙事可有传播力；不能用高浏览量证明全代码或低人工制作。",
+      "public_interactions": [
+        {
+          "url": "https://x.com/elonmusk/status/2106685209085202535",
+          "kind": "quote",
+          "evidence": "root_native",
+          "metrics_snapshot": {
+            "observed_at": "2026-10-09T16:18:00Z",
+            "provenance": "root_native_visible_page",
+            "values": {
+              "views": 5819120,
+              "likes": 16361,
+              "reposts": 2330,
+              "replies": 2064,
+              "bookmarks": 2952
+            },
+            "interpretation": "相关引用/回复的计数，不与原作浏览量相加。"
+          }
+        },
+        {
+          "url": "https://x.com/elonmusk/status/2105338968329884044",
+          "kind": "comparative_reply",
+          "evidence": "root_native",
+          "metrics_snapshot": {
+            "observed_at": "2026-10-09T16:23:00Z",
+            "provenance": "root_native_visible_page",
+            "values": {
+              "views": 210637,
+              "likes": 2760,
+              "reposts": 154,
+              "replies": 247,
+              "bookmarks": 92
+            },
+            "interpretation": "相关引用/回复的计数，不与原作浏览量相加。"
+          }
+        }
+      ],
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/anabology/status/2105325733312884869",
+          "observed_at": "2026-10-09T16:22:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 6192346,
+            "likes": 9102,
+            "reposts": 1276,
+            "replies": 461,
+            "bookmarks": 5527
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站抽帧观察",
+        "scope": "只抽样画面，不等于连续动作、全片或声音评价。",
+        "observed_at": "2026-10-09T16:22:00Z",
+        "observed_visuals": [
+          "暗绿光中的胡须角色。",
+          "走廊尽头发光门口。"
+        ]
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "tidewater",
+      "title": "Tidewater",
+      "creator": {
+        "name": "Dan Greenheck",
+        "handle": "dangreenheck"
+      },
+      "publication_date": "2026-09-23",
+      "category": "程序化实时场景",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5 多代理构建 WebGPU 场景；源码存在复用资产和既有研究。",
+        "evidence": [
+          {
+            "url": "https://x.com/dangreenheck/status/2102878170089169235",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/dangreenheck/status/2102878170089169235",
+        "source": [
+          "https://github.com/dgreenheck/tidewater"
+        ],
+        "live": [
+          "https://dgreenheck.github.io/tidewater/"
+        ],
+        "disclosures": [
+          "https://x.com/dangreenheck/status/2102878171796222160",
+          "https://x.com/dangreenheck/status/2103111455386055014"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "4811ba48d795197de5621985f404e765c0b7c0ef",
+        "modules": [
+          {
+            "name": "OceanFFT.js",
+            "finding": "WGSL FFT 海面及 mip 调度。"
+          },
+          {
+            "name": "Clouds.js",
+            "finding": "体积云、重投影与时间历史。"
+          },
+          {
+            "name": "tools/characters/convert.py",
+            "finding": "Blender 重定向、烘焙 NLA、导出 GLB。"
+          },
+          {
+            "name": "Skinning.js",
+            "finding": "动画混合及前后帧蒙皮矩阵。"
+          },
+          {
+            "name": "CREDITS.md",
+            "finding": "环境录音、模型、头像和动画来源。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "程序场景加既有角色与声音资产",
+        "steps": [
+          "多代理生成和集成。",
+          "修复折射、边缘、闪烁并优化。",
+          "实时 GPU 渲染。"
+        ],
+        "boundary": "作者称约八小时；1874.40 美元是 API 等价，不是核实现金支出；后续订阅分摊约 25 美元。"
+      },
+      "external_assets": [
+        "42 条 CC0 Freesound 环境录音",
+        "Poly Haven 模型及纹理",
+        "Microsoft Rocketbox 角色和既有动作",
+        "作者已有 Sky Pro 云实现及研究"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者设定任务并继续迭代。"
+        ],
+        "unknown": [
+          "完整会话及捕获流程"
+        ]
+      },
+      "known_failures": [
+        "提交历史修复折射条纹、边缘接缝和远处闪烁。"
+      ],
+      "unknowns": [
+        "当前源码可能晚于首次上传。",
+        "未实测 GPU 性能或制作成本。"
+      ],
+      "zaizai_relevance": "可直接支持现成 rig、动作重定向和代码整合路线，不能证明从零猫形体质量。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/dangreenheck/status/2102878170089169235",
+          "observed_at": "2026-10-09T17:09:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 892528,
+            "likes": 5865,
+            "reposts": 564,
+            "replies": 434,
+            "bookmarks": 3425
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站文字核对",
+        "scope": "媒体未完整观察；只确认原帖及披露。",
+        "observed_at": "2026-10-09T17:09:00Z",
+        "observed_visuals": []
+      },
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "ex-nihilo",
+      "title": "Ex Nihilo",
+      "creator": {
+        "name": "Justin Perea",
+        "handle": "JustinPerea",
+        "source_copy_maintainer": "Erwann Robin"
+      },
+      "publication_date": "2026-09-23",
+      "category": "程序化音乐短片",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5 制作；可读副本证实程序渲染和音画共用时间结构，不证实每行代码的作者。",
+        "evidence": [
+          {
+            "url": "https://x.com/JustinPerea/status/2102893186330841502",
+            "level": "author_primary_via_mirror"
+          },
+          {
+            "url": "https://github.com/ErwannRobin/ex-nihilo/blob/e87a5a56c3884b07a932408ff76990c47004995c/ex-nihilo.html",
+            "level": "code_copy_inspected"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/JustinPerea/status/2102893186330841502",
+        "source": [
+          "https://github.com/ErwannRobin/ex-nihilo"
+        ],
+        "live": [
+          "https://ex-nihilo-experience.vercel.app/"
+        ],
+        "disclosures": [
+          "https://justinperea.com/lab/ex-nihilo",
+          "https://github.com/ErwannRobin/ex-nihilo/blob/main/README.md"
+        ]
+      },
+      "source_audit": {
+        "level": "credited_copy_code_inspected",
+        "commit": "e87a5a56c3884b07a932408ff76990c47004995c",
+        "modules": [
+          {
+            "name": "ex-nihilo.html / shaders",
+            "finding": "WebGL2 场景 GLSL、SDF、噪声和摄影。"
+          },
+          {
+            "name": "score / renderFrame(t)",
+            "finding": "节拍包络驱动画面，JavaScript 合成立体声。"
+          },
+          {
+            "name": "capture interface",
+            "finding": "初始副本已有确定时刻绘帧及子帧累积。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "程序画面和程序合成音乐",
+        "steps": [
+          "多代理场景与作曲。",
+          "批评、修订和逐帧捕获。",
+          "公开副本可交互。"
+        ],
+        "boundary": "约五小时活跃、十九小时墙钟为作者报告；后加 WebCodecs 播放器与 MP4 导出属于副本维护者。"
+      },
+      "external_assets": [
+        "作者称原片无图片、模型或音频文件；副本来源清晰但原会话未审计。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人给宽泛创作指令。"
+        ],
+        "unknown": [
+          "完整原始会话与成本凭据"
+        ]
+      },
+      "unknowns": [
+        "副本不是原始生成日志。",
+        "不构成猫解剖或毛发基准。"
+      ],
+      "zaizai_relevance": "共享节拍包络、确定时间变形及离线多采样，是丝滑节奏的强工程参考。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "本分代理只读文本或源码；原站观察另行附加"
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "invisible-cities",
+      "title": "Invisible Cities",
+      "creator": {
+        "name": "Piotr Migdał"
+      },
+      "publication_date": "2026-10-07",
+      "category": "程序化交互世界",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5 六代理制作；另一次 Astra 运行预算不同。",
+        "evidence": [
+          {
+            "url": "https://quesma.com/blog/invisible-cities-one-shot/",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [
+          "https://github.com/stared/invisible-cities-opus-5.5"
+        ],
+        "live": [
+          "https://p.migdal.pl/invisible-cities-opus-5.5/"
+        ],
+        "disclosures": [
+          "https://quesma.com/blog/invisible-cities-one-shot/",
+          "https://news.ycombinator.com/item?id=50004790"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "3c2d0cc6657d053d5c36802db359ce8bb3820aa1",
+        "modules": [
+          {
+            "name": "src/main.js",
+            "finding": "Three.js WebGLRenderer，时间缓动摄影及自适应质量。"
+          },
+          {
+            "name": "src/post.js",
+            "finding": "GTAO、bloom、自定义调色与模糊。"
+          },
+          {
+            "name": "src/audio.js",
+            "finding": "WebAudio 合成音乐，含随机参数。"
+          },
+          {
+            "name": "scripts/shot.mjs",
+            "finding": "固定时间截图与错误检查。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "过程式几何、交互摄影及合成声",
+        "steps": [
+          "分代理构建城市。",
+          "共享几何和材质 kit。",
+          "截图检查并发布交互。"
+        ],
+        "boundary": "作者称 85 分钟墙钟、约七代理小时及 74 美元；Astra 53 分钟中等 effort、约 10 美元，并非等预算比较。"
+      },
+      "external_assets": [
+        "具体外部素材未完整审计；代码含共享程序 kit。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人给目标与时间窗口并评价成品。"
+        ],
+        "unknown": [
+          "完整六代理日志"
+        ]
+      },
+      "known_failures": [
+        "评论提出桥梁连接及文学语义问题；本轮未重现桥梁缺陷。"
+      ],
+      "unknowns": [
+        "当前两次打包提交不等于全部生成过程。",
+        "随机音频不保证全片逐像素、逐样本可复现。"
+      ],
+      "zaizai_relevance": "需要分开评估外观、语义正确性与动作正确性。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "本分代理只读文本或源码；原站观察另行附加"
+      },
+      "publication_date_basis": "作者第一手文章所示 2026-10-07；源码提交另为 2026-10-05，不混作一日。"
+    },
+    {
+      "id": "gigacity",
+      "title": "Gigacity",
+      "creator": {
+        "name": "Ryan Sael",
+        "handle": "RyanSael"
+      },
+      "publication_date": "unknown",
+      "category": "程序化实时城市",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者镜像自述 Opus 5.5、WebGPU；明确反对转载所称的一句话完成。",
+        "evidence": [
+          {
+            "url": "https://sael.net/gigacity/",
+            "level": "creator_live_description"
+          },
+          {
+            "url": "https://zamantika.com/profile/RyanSael",
+            "level": "author_via_mirror"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [],
+        "live": [
+          "https://sael.net/gigacity/"
+        ],
+        "disclosures": [
+          "https://sael.net/worlds/"
+        ]
+      },
+      "source_audit": {
+        "level": "creator_page_read_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "作者称程序生成世界",
+        "steps": [
+          "种子城市及参数化建筑。",
+          "解析交通和大气。",
+          "继续处理异常。"
+        ],
+        "boundary": "未取得精确原帖、源码和原站互动；不并入 mrdoob 的 Unity Megacity 数据。"
+      },
+      "external_assets": [
+        "作者页面称无模型或纹理；未源码核验。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者回应转载误称 one prompt。"
+        ],
+        "unknown": [
+          "实际人工修订与总费用"
+        ]
+      },
+      "known_failures": [
+        "作者承认汽车生成异常及多处 bug。"
+      ],
+      "unknowns": [
+        "原帖日期、完整运行源码、实际性能"
+      ],
+      "zaizai_relevance": "适合环境范围参考，证据不足以证明特定角色或从零 one-shot。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "本分代理只读文本或源码；原站观察另行附加"
+      },
+      "publication_date_basis": "未找到可靠精确发表日。"
+    },
+    {
+      "id": "donald-claude-pop",
+      "title": "Donald 的混合媒介视听作品",
+      "creator": {
+        "name": "Donald Jewkes",
+        "handle": "donaldjewkes"
+      },
+      "publication_date": "2026-09-23",
+      "category": "代理组织混合媒介",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者归因 Opus 5.5；公开设置允许访问 SD2.5、ElevenLabs、参考库和先前仓库，实际逐 API 调用尚未核验。",
+        "evidence": [
+          {
+            "url": "https://x.com/donaldjewkes/status/2102801274173587569",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://x.com/donaldjewkes/status/2102801906573935057",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/donaldjewkes/status/2102801274173587569",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/donaldjewkes/status/2102801469976248500",
+          "https://x.com/donaldjewkes/status/2102801906573935057"
+        ]
+      },
+      "source_audit": {
+        "level": "native_primary_prompt_not_project",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "有外部媒体工具访问权限的代理创作；实际调用未核",
+        "steps": [
+          "人提供详细 brief、参考工程和工具权限。",
+          "设置允许调用视频与声音模型。",
+          "作者公开成片；未取得足以逐项还原实际制作链的 API 日志。"
+        ],
+        "boundary": "工具权限与 prompt 不等于每个工具实际调用；未取得完整 API 清单。",
+        "actual_api_manifest_status": "unknown"
+      },
+      "external_assets": [
+        "可访问 SD2.5、ElevenLabs、参考库和相关 repo；实际素材清单未知。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人提供详细目标、参考及工具权限。"
+        ],
+        "unknown": [
+          "完整修改次数、实际开销"
+        ]
+      },
+      "unknowns": [
+        "不是已经核实的全程序无媒体资产成片。",
+        "Donald 与所引用 NotinReality / other__reality 为不同账号。"
+      ],
+      "zaizai_relevance": "同样可让代码承担节奏与组织，生成模型承担材质和画面；需分清访问和实际使用。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/donaldjewkes/status/2102801274173587569",
+          "observed_at": "2026-10-09T17:24:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 3941479,
+            "likes": 11068,
+            "reposts": 1392,
+            "replies": 487,
+            "bookmarks": 11762
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站抽帧观察",
+        "scope": "只抽样画面，不等于连续动作、全片或声音评价。",
+        "observed_at": "2026-10-09T17:24:00Z",
+        "observed_visuals": [
+          "纸张与网点风格女人从敞篷车探身。"
+        ]
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "shneural-showreel",
+      "title": "I make it loud：程序动效对照",
+      "creator": {
+        "name": "kirill sh",
+        "handle": "shneural"
+      },
+      "publication_date": "2026-09-24",
+      "category": "程序音画模型对照",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5 与 GPT-6 Astra 同 prompt、同机器与权限。",
+        "evidence": [
+          {
+            "url": "https://x.com/shneural/status/2103151003272962130",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://x.com/shneural/status/2103441806532706655",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/shneural/status/2103151003272962130",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/shneural/status/2103441806532706655",
+          "https://x.com/shneural/status/2103472385563459833"
+        ]
+      },
+      "source_audit": {
+        "level": "native_primary_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "Skia Python 2D、Blender 脚本 3D、Python 音频",
+        "steps": [
+          "共享 909/808 与免费样本、Surge XT、VST、Blender MCP。",
+          "Python 排列样本并混音到节拍网格。",
+          "代码绘制与合成视频。"
+        ],
+        "boundary": "Astra 约 35 分钟，Claude 约 90 分钟，不含渲染；不是等计算预算或多次独立 benchmark。"
+      },
+      "external_assets": [
+        "预装鼓机与免费音频包、合成器插件"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人准备机器和工具环境。",
+          "作者称未手工改成片。"
+        ],
+        "unknown": [
+          "原始会话与独立复现"
+        ]
+      },
+      "unknowns": [
+        "没有公开原始工程。",
+        "只抽看一帧不能评价全片音画同步。"
+      ],
+      "zaizai_relevance": "直接支持统一音频网格与动作时间，但不保证猫的造型与表演。",
+      "also_supports": [
+        "counterevidence"
+      ],
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/shneural/status/2103151003272962130",
+          "observed_at": "2026-10-09T17:35:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 1882983,
+            "likes": 6784,
+            "reposts": 598,
+            "replies": 140,
+            "bookmarks": 6423
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站抽帧观察",
+        "scope": "只抽样画面，不等于连续动作、全片或声音评价。",
+        "observed_at": "2026-10-09T17:35:00Z",
+        "observed_visuals": [
+          "带黄绿高光的反光抽象铬形体和大字。"
+        ]
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "domenic-scaling",
+      "title": "We Didn’t Start the Scaling：六风格专辑",
+      "creator": {
+        "name": "Domenic Denicola",
+        "handle": "domenic",
+        "identity": "网页平台工程师；不是已核实的专业动画师"
+      },
+      "publication_date": "2026-09-26",
+      "category": "代码编排图像音乐",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者将代码编排归因 Opus 5.5；9 月 26 日称首发其他五版为 Canvas、日漫版含 Anima 静帧。当前专辑后续部分已加入视频生成片段，不应统称纯代码。",
+        "evidence": [
+          {
+            "url": "https://domenic.me/how-we-didnt-start-the-scaling/",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://x.com/domenic/status/2103971818717720842",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/domenic/status/2103846928027160609",
+        "source": [
+          "https://github.com/domenic/domenic.me/tree/43b171f66faae3817a21299d635fd1ac57d93f18/src/we-didnt-start-the-scaling"
+        ],
+        "live": [
+          "https://domenic.me/we-didnt-start-the-scaling/"
+        ],
+        "disclosures": [
+          "https://domenic.me/how-we-didnt-start-the-scaling/",
+          "https://x.com/domenic/status/2103971818717720842",
+          "https://domenic.me/we-didnt-start-the-scaling/"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "43b171f66faae3817a21299d635fd1ac57d93f18",
+        "modules": [
+          {
+            "name": "assets/engine/anisong.js",
+            "finding": "日漫版 Anima 静帧、裁片、眨眼 patch、视差与摄影；三姿态有限帧循环。"
+          },
+          {
+            "name": "timing/*.json",
+            "finding": "歌词时间与节拍网格；不同歌曲版本需各自追踪。"
+          },
+          {
+            "name": "worker.js / page.mjs",
+            "finding": "OffscreenCanvas 与歌曲时间驱动引擎。"
+          },
+          {
+            "name": "assets/engine/k-pop.js — 图集声明",
+            "finding": "后续 v2 将生成舞蹈片段预处理为 12fps、4×3 格 WebP sprite sheets；离线构建工具只见注释，未在公开树找到。"
+          },
+          {
+            "name": "assets/engine/k-pop.js — 合成",
+            "finding": "歌曲时间按 rate/hold/pingpong 取帧并以 WebGL 纹理平面合成，四成员统一时间与尺度；Wan 迁移归作者披露，非运行时重算。"
+          }
+        ],
+        "execution_status": "未运行源码",
+        "scope": "日漫引擎及共享时序、页面调度，另静态核后续 k-pop.js 的生成片段图集与运行时合成；未审到离线图集构建工具。43b171… 是 10 月 6 日全站快照。"
+      },
+      "workflow": {
+        "route": "日漫版静帧资产加代码动画；专辑其他版本需分别追踪",
+        "steps": [
+          "日漫版以歌词、Suno 音乐和静帧资产组织风格。",
+          "生成 Anima 设定静帧并管理裁片。",
+          "按音乐切镜、视差、闪光和有限帧循环。",
+          "后续 K-pop v2 的生成舞蹈先打成 WebP 图集，运行时按歌曲时间取帧并在 WebGL 合成；不能据渲染代码推出舞姿本身由代码生成。"
+        ],
+        "boundary": "‘其他五版 Canvas’仅对应 9 月 26 日作者回复和首发；不能推广到当前 43b171… 全专辑快照。"
+      },
+      "external_assets": [
+        "已审日漫版：Anima 静帧与裁片、Suno 音乐；不等于连续三维角色动画。",
+        "全专辑作者列 Lyria 与 Suno；后续 K-pop 生成舞蹈和 RVC 声音按版本另记。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "多天远程会话。",
+          "人要求补跑步帧，修正单张图上下浮动。",
+          "选择风格并处理子代理错误。"
+        ],
+        "unknown": [
+          "完整实际现金费用"
+        ]
+      },
+      "known_failures": [
+        "初版跑步仅一张 sprite 晃动，之后补帧。"
+      ],
+      "unknowns": [
+        "263 个图像文件不是 263 张独立成品画。",
+        "没有审到最终 MP4 导出脚本。",
+        "不同专辑版本的媒体条件已发生变化，首发帖指标不代表后续每版各自传播。",
+        "K-pop 离线 images.py 构建仅见代码注释，公开树未找到；不保证从原始生成片段完整复跑资产管线。",
+        "固定公开树未发现 LICENSE/COPYING，源码可读不自动等于可复制商用。"
+      ],
+      "zaizai_relevance": "固定高质角色图、少量姿态与代码节奏可以组合；有限帧不等于完整连续舞姿。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/domenic/status/2103846928027160609",
+          "observed_at": "2026-10-09T16:29:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 571408,
+            "likes": 1560,
+            "reposts": 265,
+            "replies": 93,
+            "bookmarks": 472
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站抽帧观察",
+        "scope": "只抽样画面，不等于连续动作、全片或声音评价。",
+        "observed_at": "2026-10-09T16:29:00Z",
+        "observed_visuals": [
+          "夕阳下三名奔跑学生，前景文字及胶片元素。"
+        ]
+      },
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。",
+      "later_version_note": "当前主页 Discography 披露全专辑使用 Lyria 与 Suno，不能统称最终音乐全是 Suno；已审日漫版为 Suno。9 月 29 日 K-pop v2.0 加入 Nano Banana 图像、Veo / Grok Imagine / HappyHorse 舞蹈片段，并经 Wan Animate 迁移角色后由 live WebGL 合成；10 月 1 日后续 RVC 声音版本，10 月 6 日竖版。后续生成媒体不应倒算为首发纯代码。",
+      "version_history": [
+        {
+          "phase": "首发页面",
+          "source": "https://github.com/domenic/domenic.me/blob/94173547717508af41ff29881f4cd06ade09ddfa/src/we-didnt-start-the-scaling/index.njk#L268",
+          "commit": "94173547717508af41ff29881f4cd06ade09ddfa",
+          "claim": "五版代码视觉加一版 Anima 静帧；对应首发语境。"
+        },
+        {
+          "date": "2026-09-29",
+          "phase": "K-pop v2.0 / Eurodance 修订",
+          "commit": "f07958f0b29c37f92710c8f44f70a79ab9eb358e",
+          "claim": "K-pop 增加生成图像、舞蹈片段和 live WebGL；具体工具由当前主页披露。"
+        },
+        {
+          "date": "2026-10-01",
+          "phase": "RVC 修订",
+          "commit": "d97ffbfe9da2c88cbe978d5d341644815a510f26",
+          "claim": "形成四名成员不同声线：三人经 RVC 转换，Logi 保留 Suno 原唱；不是四人都经 RVC。"
+        },
+        {
+          "date": "2026-10-06",
+          "phase": "竖屏修订",
+          "commit": "898134609603f3bc9112f3b3c7c6ca845c6e7757",
+          "claim": "加入竖版。"
+        }
+      ],
+      "version_evidence": [
+        {
+          "url": "https://domenic.me/we-didnt-start-the-scaling/",
+          "level": "author_current_discography"
+        },
+        {
+          "url": "https://github.com/domenic/domenic.me/blob/43b171f66faae3817a21299d635fd1ac57d93f18/src/we-didnt-start-the-scaling/index.njk#L273",
+          "level": "fixed_source_disclosure"
+        },
+        {
+          "url": "https://github.com/domenic/domenic.me/blob/43b171f66faae3817a21299d635fd1ac57d93f18/src/we-didnt-start-the-scaling/assets/engine/k-pop.js#L3199",
+          "level": "code_inspected"
+        },
+        {
+          "url": "https://github.com/domenic/domenic.me/blob/43b171f66faae3817a21299d635fd1ac57d93f18/src/we-didnt-start-the-scaling/assets/engine/k-pop.js#L3703",
+          "level": "code_inspected"
+        }
+      ],
+      "runtime_asset_note": "K-pop v2 运行时不是直接播放原生成视频，而是读取预处理 12fps 图集；图像/动作先前由生成媒体提供，代码负责时序、重复及合成。"
+    },
+    {
+      "id": "aiwarper-retroanime",
+      "title": "Retro anime：白膜驱动 Seedance",
+      "creator": {
+        "name": "A.I. Warper",
+        "handle": "AIWarper"
+      },
+      "publication_date": "2026-10-03",
+      "category": "白膜加生成视频",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者明确为 Opus 5.5、Blender MCP、Seedance 及 Resolve。",
+        "evidence": [
+          {
+            "url": "https://x.com/AIWarper/status/2106466745661980904",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://x.com/AIWarper/status/2106466748207935789",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/AIWarper/status/2106466745661980904",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/AIWarper/status/2106466748207935789",
+          "https://x.com/AIWarper/status/2106466750120214839",
+          "https://x.com/AIWarper/status/2106477046910140762"
+        ]
+      },
+      "source_audit": {
+        "level": "native_primary_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "Blender 灰白块场景 → Seedance → Resolve/Fusion",
+        "steps": [
+          "代码搭白膜、相机与运动。",
+          "视频模型生成风格成片。",
+          "Resolve 后期。"
+        ],
+        "boundary": "作者认为纯灰白块比有色试验稳定；不是全片程序直接画出最终像素。"
+      },
+      "external_assets": [
+        "Seedance 输出；参考和其余素材清单未知。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人安排 Fusion 节点图布局。",
+          "作者试验并比较白膜颜色。"
+        ],
+        "unknown": [
+          "每段生成次数、完整合成工程"
+        ]
+      },
+      "known_failures": [
+        "有色白膜试验效果较差。"
+      ],
+      "unknowns": [
+        "未取得 .blend 或 Resolve 工程。",
+        "浏览播放停滞，只能确认分屏帧；0:17 为剩余时间。"
+      ],
+      "zaizai_relevance": "与先把关键空间关系交给 Blender、最终外观交生成模型的路线直接同构。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/AIWarper/status/2106466745661980904",
+          "observed_at": "2026-10-09T16:43:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 539069,
+            "likes": 4143,
+            "reposts": 347,
+            "replies": 103,
+            "bookmarks": 3152
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站抽帧观察",
+        "scope": "只抽样画面，不等于连续动作、全片或声音评价。",
+        "observed_at": "2026-10-09T16:43:00Z",
+        "observed_visuals": [
+          "风化涂绘机械与对应灰白块场景分屏。"
+        ]
+      },
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "matt-code-short",
+      "title": "Matt Shumer 的代码动画短片（标题未核实）",
+      "creator": {
+        "name": "Matt Shumer",
+        "handle": "mattshumer_"
+      },
+      "publication_date": "2026-09-26",
+      "category": "作者声称程序动画",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5、少量句子与 one-shot；无原始工程可审。",
+        "evidence": [
+          {
+            "url": "https://x.com/mattshumer_/status/2103928105320763818",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/mattshumer_/status/2103928105320763818",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/mattshumer_/status/2104046981643472983"
+        ]
+      },
+      "source_audit": {
+        "level": "native_primary_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "作者声称全代码短片，具体引擎未知",
+        "steps": [
+          "原站抽帧为夜间室内女孩坐钢琴。",
+          "作者回复 one-shot。"
+        ],
+        "boundary": "Many Lights artifact 来自未分配评论，不属于已核实原作标题或来源。"
+      },
+      "unknowns": [
+        "实际渲染器、资产、音乐、迭代日志及人工修改"
+      ],
+      "zaizai_relevance": "可作风格线索，证据不足以作为可复现工具链。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/mattshumer_/status/2103928105320763818",
+          "observed_at": "2026-10-09T16:49:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 113812,
+            "likes": 1296,
+            "reposts": 112,
+            "replies": 143,
+            "bookmarks": 600
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站抽帧观察",
+        "scope": "只抽样画面，不等于连续动作、全片或声音评价。",
+        "observed_at": "2026-10-09T16:49:00Z",
+        "observed_visuals": [
+          "柔和夜间室内，简化插画女孩坐钢琴。"
+        ]
+      },
+      "external_assets": [],
+      "human_involvement": {
+        "disclosed": [],
+        "unknown": [
+          "未取得完整人工修改记录"
+        ]
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "johnknopf-selfintro",
+      "title": "All the Way Here：自我介绍歌曲",
+      "creator": {
+        "name": "John Knopf",
+        "handle": "johnknopf"
+      },
+      "publication_date": "2026-09-26",
+      "category": "程序视觉加生成歌声",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5 从访谈创作歌曲与文字视觉；最终歌声用 ElevenLabs。",
+        "evidence": [
+          {
+            "url": "https://x.com/johnknopf/status/2103698854399099057",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/johnknopf/status/2103698854399099057",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/johnknopf/status/2103698856693416031",
+          "https://x.com/johnknopf/status/2103698858526355648"
+        ]
+      },
+      "source_audit": {
+        "level": "native_primary_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "访谈、歌曲、ASCII 文字画面与生成歌声",
+        "steps": [
+          "基于作者经历访谈。",
+          "代码绘制文字人形和画面。",
+          "人发现走调后改用 ElevenLabs 演唱。"
+        ],
+        "boundary": "每个视觉帧为代码不代表声音也由基础程序合成。"
+      },
+      "external_assets": [
+        "ElevenLabs 歌声"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者参与访谈。",
+          "听到走调并要求修正。"
+        ],
+        "unknown": [
+          "完整原始工程和修订次数"
+        ]
+      },
+      "known_failures": [
+        "初版歌声走调。"
+      ],
+      "unknowns": [
+        "完整工具和成本记录"
+      ],
+      "zaizai_relevance": "音频不能仅凭波形合格判定情绪和音乐表现，人听审仍有价值。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/johnknopf/status/2103698854399099057",
+          "observed_at": "2026-10-09T17:02:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 767274,
+            "likes": 3127,
+            "reposts": 651,
+            "replies": 234,
+            "bookmarks": 2109
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站抽帧观察",
+        "scope": "只抽样画面，不等于连续动作、全片或声音评价。",
+        "observed_at": "2026-10-09T17:02:00Z",
+        "observed_visuals": [
+          "黑背景上的文字组成的人形。"
+        ]
+      },
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "tessel",
+      "title": "Tessel：日历产品发布短片",
+      "creator": {
+        "name": "Leon Lin",
+        "handle": "LexnLin"
+      },
+      "publication_date": "2026-09-27",
+      "category": "程序产品动效",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5；公开 Remotion 与 Python 工程可读。",
+        "evidence": [
+          {
+            "url": "https://x.com/LexnLin/status/2104148233106723099",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://github.com/Leonxlnx/claude-launchvideo",
+            "level": "code_inspected"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/LexnLin/status/2104148233106723099",
+        "source": [
+          "https://github.com/Leonxlnx/claude-launchvideo/tree/f0906e8629fa524c7cedc1ac959bf987005ee846"
+        ],
+        "live": [],
+        "disclosures": [
+          "https://x.com/LexnLin/status/2104148235698774036",
+          "https://x.com/LexnLin/status/2104358343133569124"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "f0906e8629fa524c7cedc1ac959bf987005ee846",
+        "modules": [
+          {
+            "name": "React / Remotion composition",
+            "finding": "33 秒 60fps 日历动效与命名缓动。"
+          },
+          {
+            "name": "shared timeline / Python audio",
+            "finding": "120BPM、视觉与音频 cue 共源。"
+          },
+          {
+            "name": "subframe renderer",
+            "finding": "速度相关采样、模糊与颜色编码。"
+          },
+          {
+            "name": "check-sync.py",
+            "finding": "三个窗口对齐及峰值检查，不是所有事件。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "程序视觉、程序配乐与离线导出",
+        "steps": [
+          "共享时间表驱动所有场景。",
+          "子帧采样平滑运动。",
+          "FFmpeg 合并并检查音频。"
+        ],
+        "boundary": "作者称八小时含多轮 review 与录制；不能把后来的 Cinetic 评估追认为本片原流程。"
+      },
+      "human_involvement": {
+        "disclosed": [
+          "人提供 prompt、环境并发布。",
+          "作者承认配乐与音效搭配仍可改。"
+        ],
+        "unknown": [
+          "每轮 review 是否均为人工"
+        ]
+      },
+      "known_failures": [
+        "作者认为声音与画面匹配仍有不足。"
+      ],
+      "unknowns": [
+        "当前 commit 是否精确等于首次上传"
+      ],
+      "zaizai_relevance": "可复用时间表、导出与检查；猫身份、骨架和表演需要单独系统。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/LexnLin/status/2104148233106723099",
+          "observed_at": "2026-10-09T17:22:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 97513,
+            "likes": 1340,
+            "reposts": 52,
+            "replies": 87,
+            "bookmarks": 1387
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站抽帧观察",
+        "scope": "只抽样画面，不等于连续动作、全片或声音评价。",
+        "observed_at": "2026-10-09T17:22:00Z",
+        "observed_visuals": [
+          "白色日历界面、大字和明显方向模糊。"
+        ]
+      },
+      "external_assets": [
+        "Geist、Geist Mono、Inter、Inter Tight 等 OFL 字体。"
+      ],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。",
+      "external_dependencies": [
+        "Remotion、React 等程序库；库依赖与已合成的音乐分开。"
+      ]
+    },
+    {
+      "id": "spark",
+      "title": "SPARK：风格化机械昆虫",
+      "creator": {
+        "name": "Shikhar",
+        "handle": "xikhar"
+      },
+      "publication_date": "2026-09-30",
+      "category": "Blender 风格化动画",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5 在 Blender 制作、代码画纹理并生成声音。",
+        "evidence": [
+          {
+            "url": "https://x.com/xikhar/status/2105315982525014067",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/xikhar/status/2105315982525014067",
+        "source": [],
+        "live": [],
+        "disclosures": []
+      },
+      "source_audit": {
+        "level": "native_primary_prompt_not_project",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "Blender 代码驱动建模、材质、光照及动画",
+        "steps": [
+          "公开 brief 要求先研究风格和 lookdev。",
+          "制作角色、材质、相机与效果。",
+          "分层 review 并修复。"
+        ],
+        "boundary": "brief 中动画拍法和后期要求不等于全部已实现；没有 .blend。"
+      },
+      "external_assets": [
+        "作者称代码绘制纹理；完整来源未审。"
+      ],
+      "unknowns": [
+        "完整工程、实际迭代、生成音效方式"
+      ],
+      "zaizai_relevance": "Blender 是代码动画的一条执行路线；统一材质与灯光比软件标签更关键。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/xikhar/status/2105315982525014067",
+          "observed_at": "2026-10-09T16:00:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 72930,
+            "likes": 829,
+            "reposts": 38,
+            "replies": 38,
+            "bookmarks": 517
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站抽帧观察",
+        "scope": "只抽样画面，不等于连续动作、全片或声音评价。",
+        "observed_at": "2026-10-09T16:00:00Z",
+        "observed_visuals": [
+          "暖色工作台上的黄铜与绿色机械昆虫，蓝绿色背景与浅景深。",
+          "可见电弧和火花。"
+        ]
+      },
+      "human_involvement": {
+        "disclosed": [],
+        "unknown": [
+          "未取得完整人工修改记录"
+        ]
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "gavin-five-minute-documentary",
+      "title": "Gavin 的五分钟超智能纪录片初版",
+      "creator": {
+        "name": "Gavin Purcell",
+        "handle": "gavinpurcell",
+        "identity": "作者自述前电视节目制作人、AI For Humans 主持人",
+        "commercial_interest": "Runway Creator Program 试验额度"
+      },
+      "publication_date": "2026-09-25",
+      "category": "代理导演生成视频",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5 的 Claude Code 代理经 Runway MCP 制作。",
+        "evidence": [
+          {
+            "url": "https://x.com/gavinpurcell/status/2103304514329854102",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://gavinpurcell.com/blog/claude-opus-5-5-has-taste",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/gavinpurcell/status/2103304514329854102",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/gavinpurcell/status/2103306267209142604",
+          "https://gavinpurcell.com/blog/claude-opus-5-5-has-taste",
+          "https://gavinpurcell.com/about"
+        ]
+      },
+      "source_audit": {
+        "level": "native_primary_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "长上下文代理编排外部媒体生成",
+        "steps": [
+          "已有约六个月代理协作背景。",
+          "五分钟解释片及一致主持人。",
+          "两处小修后交付。"
+        ],
+        "boundary": "作者报约一小时、125 美元额度；仅属于本初版，不能用于第二片或 27 分钟版。"
+      },
+      "external_assets": [
+        "Runway MCP 可调用视频、图像及声音服务；完整逐调用清单未审计。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人长期提供审美上下文。",
+          "原站明确修正闪帧和图形位置。"
+        ],
+        "unknown": [
+          "所有工具真实调用数及账单"
+        ]
+      },
+      "known_failures": [
+        "闪帧、图形位置需修正。"
+      ],
+      "unknowns": [
+        "未取得原始项目和渲染日志"
+      ],
+      "zaizai_relevance": "与有导演反馈的多工具生成接近；不支持无资产、无人工的一句话成片。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/gavinpurcell/status/2103304514329854102",
+          "observed_at": "2026-10-09T17:52:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 908644,
+            "likes": 4272,
+            "bookmarks": 3721,
+            "reposts": 580,
+            "replies": 311
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站抽帧观察",
+        "scope": "只抽样画面，不等于连续动作、全片或声音评价。",
+        "observed_at": "2026-10-09T17:52:00Z",
+        "observed_visuals": [
+          "暗色酒馆中坐着讲解的女主持人；不是纯代码像素造型。"
+        ]
+      },
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。",
+      "expert_reception": {
+        "record_ids": [
+          "mary-poplin-gavin-first-five-minutes"
+        ],
+        "person": "Mary Poplin",
+        "source": "https://www.linkedin.com/posts/marypoplin_i-would-tighten-the-edit-up-only-a-little-activity-7509271416052269057-_Nzc",
+        "date": "2026-09-25",
+        "identity_evidence": [
+          "https://borisfx.com/news/ask-the-artist-mary-poplin-senior-product-specialist/",
+          "https://marypoplin.com/?page_id=185"
+        ],
+        "qualification": "雇主与本人页面支持 VFX / 后期与产品培训经历；不是个人奥斯卡/艾美奖背书。",
+        "assessment": "有条件肯定：收紧剪辑、镜头起点、手指慢动作及背景音乐后，她认为对普通观众可达到看似专业的可用程度。",
+        "boundary": "第一手公开回应文本，未在本轮完整播放或盲测；可用判断属个人专业意见。其 Boris FX 雇佣及咨询培训利益已披露。"
+      }
+    },
+    {
+      "id": "gavin-present-company",
+      "title": "Present Company",
+      "creator": {
+        "name": "Gavin Purcell",
+        "handle": "gavinpurcell"
+      },
+      "publication_date": "2026-09-26",
+      "category": "代理导演生成视频",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者在本片专属 LinkedIn 披露 Opus 5.5 + Dreamina Seedance 2.5 + Fig；原始工程未取得。",
+        "evidence": [
+          {
+            "url": "https://x.com/gavinpurcell/status/2103640568576585932",
+            "level": "author_primary_via_archive"
+          },
+          {
+            "url": "https://www.linkedin.com/posts/gavin-purcell_opus-55-and-dreamina-ais-seedance-25-activity-7509642481068797952-XMAO",
+            "level": "author_primary_work_specific_disclosure"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/gavinpurcell/status/2103640568576585932",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://gavinpurcell.com/blog/claude-opus-5-5-has-taste",
+          "https://www.linkedin.com/posts/gavin-purcell_opus-55-and-dreamina-ais-seedance-25-activity-7509642481068797952-XMAO"
+        ]
+      },
+      "source_audit": {
+        "level": "author_disclosure_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "Opus 编排加 Seedance 生成的独立 AI 演员短片",
+        "steps": [
+          "围绕 AI actors / Tilly Norwood 题材。",
+          "作者形容 three-shot。",
+          "本片专属一手披露列 Dreamina Seedance 2.5 与 Fig；不据系列其他片倒推新增服务。"
+        ],
+        "boundary": "这是第二部不同作品；不能继承前片 Netflix 超智能纪录片 prompt 或前片成本。"
+      },
+      "external_assets": [
+        "Dreamina Seedance 2.5 生成媒体（作者披露）；完整素材清单及其他服务未知。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者披露多次指令而非一次完成。"
+        ],
+        "unknown": [
+          "精确人工修改量、全部工具调用和媒体清单"
+        ]
+      },
+      "unknowns": [
+        "制作时长、实际成本、片长及原始工程",
+        "Fig 的本片具体职责、完整媒体调用及素材来源"
+      ],
+      "zaizai_relevance": "同一作者也需要按作品追踪，避免将系列中的最佳条件误套每条视频。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "本分代理只读文本或源码；原站观察另行附加"
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。",
+      "expert_reception": {
+        "record_ids": [
+          "mary-poplin-present-company-acknowledgement"
+        ],
+        "person": "Mary Poplin",
+        "source": "https://www.linkedin.com/posts/marypoplin_i-continue-to-like-what-gavin-purcell-is-activity-7511462736862552064-biBR",
+        "date": "2026-10-01",
+        "assessment": "表示继续喜欢这个系列，未新增具体镜头、动作或音画技术评议。",
+        "boundary": "与首片评价为同一人，不算另一位独立专家；不将首片的具体修订意见套用本片。"
+      }
+    },
+    {
+      "id": "gavin-last-invention",
+      "title": "The Last Invention：二十七分钟版本",
+      "creator": {
+        "name": "Gavin Purcell",
+        "handle": "gavinpurcell",
+        "commercial_interest": "披露 Runway Creator Program 试验额度"
+      },
+      "publication_date": "unknown",
+      "category": "代理导演长片",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者披露 Opus 5.5、Claude Code、Runway MCP 与多媒体工具。",
+        "evidence": [
+          {
+            "url": "https://gavinpurcell.com/the-last-invention",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [],
+        "live": [
+          "https://gavinpurcell.com/the-last-invention"
+        ],
+        "disclosures": [
+          "https://gavinpurcell.com/blog/claude-opus-5-5-has-taste",
+          "https://www.linkedin.com/posts/gavin-purcell_over-the-weekend-i-worked-claude-code-running-activity-7510403692701913088-ke_r"
+        ]
+      },
+      "source_audit": {
+        "level": "author_primary_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "外部生成镜头与代码剪辑、核查",
+        "steps": [
+          "四天制作约 27 分钟。",
+          "137 条主持词，每条两次语音识别核对。",
+          "HyperFrames 图形及剪辑，人工观看各版。"
+        ],
+        "boundary": "Seedance、Nano Banana、Lyria 与 Runway 属多工具路线；四天不能写成初版的一小时。",
+        "reported_measurements": {
+          "source": "https://www.linkedin.com/posts/gavin-purcell_over-the-weekend-i-worked-claude-code-running-activity-7510403692701913088-ke_r",
+          "author_report_date": "2026-09-28",
+          "human_hours_approx": 6,
+          "credits_usd_approx": 500,
+          "wall_time": "四天",
+          "independently_audited": false,
+          "boundary": "仅对应 27 分钟本片；额度价值不是独立实付账单。"
+        }
+      },
+      "external_assets": [
+        "Seedance 视频与表演",
+        "Nano Banana 图像",
+        "Lyria 音乐",
+        "HyperFrames 图形"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人给个性、连贯性和发音反馈。",
+          "作者观看各版。",
+          "作者自报约六小时人工参与；与四天制作跨度分开。"
+        ],
+        "unknown": [
+          "完整实付账单、全部额度使用与重试记录"
+        ]
+      },
+      "known_failures": [
+        "需要发音与连贯性核查。"
+      ],
+      "unknowns": [
+        "全工程及各调用日志",
+        "约 500 美元 credits 为作者自报，不移用于初版或 Present Company。"
+      ],
+      "zaizai_relevance": "长片能力更多来自外部媒体、上下文、检查和导演，不是程序绘图单项能力。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "本分代理只读文本或源码；原站观察另行附加"
+      },
+      "publication_date_basis": "未找到可靠精确发表日。"
+    },
+    {
+      "id": "mankyu-rabbit",
+      "title": "Mankyu 的兔角色动画",
+      "creator": {
+        "name": "Mankyu",
+        "handle": "manaimovie"
+      },
+      "publication_date": "2026-09-24",
+      "category": "生成资产加 Blender 动画",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者披露图像生成、Tripo、Opus 5.5 与 Blender；不是纯代码从零建全部资产。",
+        "evidence": [
+          {
+            "url": "https://x.com/manaimovie/status/2103138089790996843",
+            "level": "author_primary_via_mirror"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/manaimovie/status/2103138089790996843",
+        "source": [],
+        "live": [],
+        "disclosures": []
+      },
+      "source_audit": {
+        "level": "author_via_mirror_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "多视图 → 分头身生成模型 → Blender 修整及动画",
+        "steps": [
+          "四面设定图。",
+          "Tripo 分别生成头及身体。",
+          "Opus 修改网格、纹理、骨骼与动作。"
+        ],
+        "boundary": "作者说自己没手动操作 Blender，仍不等于无重抽、选择和修订。"
+      },
+      "external_assets": [
+        "生成多视图",
+        "Tripo 头身网格及纹理"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者选择生成结果、重抽及定义目标。"
+        ],
+        "unknown": [
+          "具体人工多边形调整如何完成、skill 内容"
+        ]
+      },
+      "known_failures": [
+        "头部生成失败需重抽，作者承认有粗糙和异常。"
+      ],
+      "unknowns": [
+        "原始 .blend、GLB、各视图和成本"
+      ],
+      "zaizai_relevance": "先解决头身身份再动画有参考价值；角色是兔，不是猫或狐狸。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "本分代理只读文本或源码；原站观察另行附加"
+      },
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "majid-procedural-cat",
+      "title": "Procedural Animals：猫实现",
+      "creator": {
+        "name": "Majid Manzarpour",
+        "handle": "majidmanzarpour"
+      },
+      "publication_date": "2026-10-01",
+      "category": "程序化猫资产",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者归因 Opus 5.5；公开 Three.js 猫形体、rig、毛流与步态源码。",
+        "evidence": [
+          {
+            "url": "https://x.com/majidmanzarpour/status/2105723245722812598",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://github.com/majidmanzarpour/threejs-procedural-animals",
+            "level": "code_inspected"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/majidmanzarpour/status/2105723245722812598",
+        "source": [
+          "https://github.com/majidmanzarpour/threejs-procedural-animals/tree/c95ae49346aa8e140a924376cec6cf0073d99512"
+        ],
+        "live": [
+          "https://majidmanzarpour.github.io/threejs-procedural-animals/"
+        ],
+        "disclosures": [
+          "https://github.com/majidmanzarpour/threejs-procedural-animals/blob/main/docs/AUTHORING.md"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "c95ae49346aa8e140a924376cec6cf0073d99512",
+        "modules": [
+          {
+            "name": "src/species/cat/rig.js",
+            "finding": "四足关节和十段尾；头颈权重修复另见 regions.js。"
+          },
+          {
+            "name": "src/species/cat/coat.js",
+            "finding": "区域毛流、脸/胸/长尾/趾绒分区。"
+          },
+          {
+            "name": "src/species/cat/motion.js",
+            "finding": "walk、trot、bound、gallop 相位和接触比。"
+          },
+          {
+            "name": "docs/AUTHORING.md",
+            "finding": "同角度叠图、脚滑及形体检查。"
+          },
+          {
+            "name": "regions.js / coat.js",
+            "finding": "头颈区域混合和毛根过渡，不能仅归因 rig.js。"
+          }
+        ],
+        "execution_status": "未本地执行已审源码；已交互公开在线部署，部署未与 c95… 审计快照逐字匹配。"
+      },
+      "workflow": {
+        "route": "Three.js WebGL/GLSL 程序猫；不是本例 WebGPU",
+        "steps": [
+          "物种参数与解剖分层。",
+          "SDF 形体、双四元数蒙皮和 IK 步态。",
+          "shell fur 与参考校准。"
+        ],
+        "boundary": "18:47 UTC 在线演示已核完整四足橘猫站姿与坐姿末端；未验证连续高速动作、舞蹈或在在身份，在线部署未与固定审计 commit 逐字匹配。"
+      },
+      "human_involvement": {
+        "disclosed": [
+          "作者维护源码及校准要求。"
+        ],
+        "unknown": [
+          "完整创建会话与实际修形比例"
+        ]
+      },
+      "known_failures": [
+        "文档曾承认测试渲染正常但某次 live 丢毛；不据此断言本轮部署仍缺毛。"
+      ],
+      "unknowns": [
+        "已看猫站姿/坐姿末端，仍未独立测脚滑、高速动作、长毛闪烁或性能。",
+        "状态式运动不能自动当作任意 seek(t) 可复现。",
+        "当前在线部署与 c95… 固定源码快照尚未逐字匹配。",
+        "在在的身份比例、长毛形态及完整舞姿复刻未通过验收。"
+      ],
+      "zaizai_relevance": "最直接的猫型源码参考；需重建在在比例、表情和毛束，而非简单改白色。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/majidmanzarpour/status/2105723245722812598",
+          "observed_at": "2026-10-09T16:05:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views_display": "20K",
+            "likes": 311,
+            "reposts": 24,
+            "replies": 39,
+            "bookmarks": 258
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "在线猫站姿与坐姿末端直接观察",
+        "url": "https://majidmanzarpour.github.io/threejs-procedural-animals/",
+        "observed_at": "2026-10-09T18:47:00Z",
+        "parameters": {
+          "species": "Domestic cat",
+          "seed": 1,
+          "sex": "male",
+          "age": "adult",
+          "coat": "ginger"
+        },
+        "scope": "切 Camera Orbit 后见完整四足橘猫站姿；点 Sit 后核坐姿末端：后躯降低、前爪撑地、头颈连续，保持猫型。只有两个末端状态，不是正常速度完整运动、舞蹈或独立物理/性能测量。",
+        "observed_visuals": [
+          "完整四足橘猫站姿，非人形猫。",
+          "完整猫坐姿末端，头颈连续，前爪撑地。"
+        ],
+        "deployment_version": "未与已审 c95ae49346aa8e140a924376cec6cf0073d99512 快照逐字匹配"
+      },
+      "external_assets": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "winter-austerlitz",
+      "title": "Battle of Austerlitz",
+      "creator": {
+        "name": "Winter",
+        "handle": "WinterArc2125"
+      },
+      "publication_date": "2026-09-24",
+      "category": "程序化历史场景短片",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5、未用视频模型；源码显示程序场景、精灵角色和神经 TTS。",
+        "evidence": [
+          {
+            "url": "https://x.com/WinterArc2125/status/2103116235009347650",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://github.com/WinterArc21/Battle-of-Austerlitz-Film",
+            "level": "code_inspected"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/WinterArc2125/status/2103116235009347650",
+        "source": [
+          "https://github.com/WinterArc21/Battle-of-Austerlitz-Film/tree/86dae32d20f0a0f2395e7dc8938846fd51e355a6"
+        ],
+        "live": [],
+        "disclosures": [
+          "https://x.com/WinterArc2125/status/2103116689944502720",
+          "https://x.com/WinterArc2125/status/2103527031140933860"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "86dae32d20f0a0f2395e7dc8938846fd51e355a6",
+        "modules": [
+          {
+            "name": "sprites.js",
+            "finding": "Canvas2D atlas，士兵和马的八帧动作。"
+          },
+          {
+            "name": "renderer.js",
+            "finding": "WebGL2 billboard 角色、SRTM 地形和雾光。"
+          },
+          {
+            "name": "tools/tts.py",
+            "finding": "Kokoro 旁白并写实际时长。"
+          },
+          {
+            "name": "film.js",
+            "finding": "按时长表建时间线和 Catmull-Rom 摄影。"
+          },
+          {
+            "name": "events.js / mix.py",
+            "finding": "空间声像、声速延迟和合成配乐音效。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "3D 地形加 2D 角色、程序音效和神经语音",
+        "steps": [
+          "统一场景与旁白时间。",
+          "Playwright / SwiftShader 逐帧。",
+          "FFmpeg 编码。"
+        ],
+        "boundary": "作者报九十分钟生成、四小时渲染、四十美元云额度；未独立复测。"
+      },
+      "external_assets": [
+        "真实 SRTM 地形数据",
+        "Kokoro 神经 TTS 模型"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人定义历史题材并公开 prompt/source。"
+        ],
+        "unknown": [
+          "完整手动修改次数"
+        ]
+      },
+      "unknowns": [
+        "无法把 all-code 标签等同全声音基础振荡器合成。",
+        "单帧观察不足以评判整段动作和声音。"
+      ],
+      "zaizai_relevance": "稳定 sprite 配合摄影、节奏和空间音效可形成成片，但有限循环不是完整角色表演。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/WinterArc2125/status/2103116235009347650",
+          "observed_at": "2026-10-09T17:42:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 644268,
+            "replies": 114,
+            "reposts": 318,
+            "likes": 2641,
+            "bookmarks": 1657
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站抽帧观察",
+        "scope": "只抽样画面，不等于连续动作、全片或声音评价。",
+        "observed_at": "2026-10-09T17:42:00Z",
+        "observed_visuals": [
+          "雾中山坡上远处士兵列队射击。"
+        ]
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "majid-blender-skill",
+      "title": "Blender Game Skills：参考校准与阶段验收",
+      "creator": {
+        "name": "Majid Manzarpour",
+        "handle": "majidmanzarpour"
+      },
+      "publication_date": "2026-09-25",
+      "category": "Blender 工程技能",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "作者以 Opus 5.5 龙模型 WIP 介绍开源 skill；skill 本身不是独立成片。",
+        "evidence": [
+          {
+            "url": "https://x.com/majidmanzarpour/status/2103329376909561936",
+            "level": "author_primary_via_mirror"
+          },
+          {
+            "url": "https://github.com/majidmanzarpour/blender-game-skills",
+            "level": "code_documentation_inspected"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/majidmanzarpour/status/2103329376909561936",
+        "source": [
+          "https://github.com/majidmanzarpour/blender-game-skills/tree/f0ef29385a03de139957e6f700b801cdc00b7e29"
+        ],
+        "live": [],
+        "disclosures": []
+      },
+      "source_audit": {
+        "level": "code_and_documentation_inspected",
+        "commit": "f0ef29385a03de139957e6f700b801cdc00b7e29",
+        "modules": [
+          {
+            "name": "pipeline",
+            "finding": "brief、校准、白膜、拓扑、UV、rig、动作、导出逐阶段。"
+          },
+          {
+            "name": "reference acceptance",
+            "finding": "同机位叠图、轮廓与比例门槛。"
+          },
+          {
+            "name": "bpy scripts / reimport",
+            "finding": "可重跑构建，导出后空场景重导入检查。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "参考驱动、可重跑的 Blender 脚本",
+        "steps": [
+          "先通过形体关。",
+          "未知角度标为推断。",
+          "再做毛发、rig、动作和交付检查。"
+        ],
+        "boundary": "MCP 可选；不是默认依赖模拟鼠标。未运行 skill。"
+      },
+      "human_involvement": {
+        "disclosed": [
+          "作者承认更多视角参考有帮助。"
+        ],
+        "unknown": [
+          "各阶段实际人工修正量"
+        ]
+      },
+      "known_failures": [
+        "展示龙仍是 WIP。"
+      ],
+      "unknowns": [
+        "README 阶段要求不证明每次执行都能过关。"
+      ],
+      "zaizai_relevance": "适合解决此前头颈、猫比例和毛流反复混乱的问题；先校准静态再扩动作。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "只读文本和源码，工程实现存在不等于运行成功"
+      },
+      "external_assets": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "ishu-video-by-reference-skill",
+      "title": "Ishu 的 video-by-reference 技能",
+      "creator": {
+        "name": "Ishu Agrawal",
+        "handle": "ishuagra02"
+      },
+      "publication_date": "unknown",
+      "category": "确定时间音画工具链",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "作者公开可复用工作流；不能追认为两天前 Day off 的完整原工程。",
+        "evidence": [
+          {
+            "url": "https://github.com/ishuagrawal/skills/tree/main/skills/video-by-reference",
+            "level": "code_inspected"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [
+          "https://github.com/ishuagrawal/skills/tree/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference"
+        ],
+        "live": [],
+        "disclosures": []
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "63278582cf758794ad2f42aad015f8a88c6cbdca",
+        "modules": [
+          {
+            "name": "SKILL.md",
+            "finding": "参考测量、风格 bible、lookdev、分段联系表。"
+          },
+          {
+            "name": "assets/engine/src/main.js",
+            "finding": "frame(t)、子帧平均、预览音频时钟。"
+          },
+          {
+            "name": "audio/engine.js / score.js",
+            "finding": "种子合成声音与共享 cue。"
+          },
+          {
+            "name": "assets/engine/render/render.mjs",
+            "finding": "Chrome 协议精确绘帧、部分渲染、FFmpeg。"
+          },
+          {
+            "name": "scripts/review.py",
+            "finding": "规格、响度、RMS、静音与频谱检查。"
+          }
+        ],
+        "execution_status": "未运行源码",
+        "initial_release_commit": {
+          "sha": "507734fb681cf3a641609f6e7e54c133955e5d33",
+          "committed_at": "2026-10-08T16:27:36Z",
+          "boundary": "提交时间不是独立确认的首次公开时间。"
+        }
+      },
+      "workflow": {
+        "route": "参考 → 故事 → 引擎 → 音画共用时钟 → 检查",
+        "steps": [
+          "静态风格关。",
+          "分幕联系表与重排节奏。",
+          "音频分离导出与规格 QA。"
+        ],
+        "boundary": "通用 2D kit 与技术检查不提供猫身份、解剖或自动完整舞蹈。"
+      },
+      "external_assets": [
+        "模板音频为程序合成；具体用户作品可另有外部资产。"
+      ],
+      "known_failures": [
+        "未发现预览端 outputLatency 修正；是否影响实际同步未测。"
+      ],
+      "unknowns": [
+        "未复现渲染或成本。",
+        "可查 Initial release 提交晚于 Day off；提交时间不独立证明首次公开时间。"
+      ],
+      "zaizai_relevance": "统一 cue、frame(t)、分段导出和联系表很适合在在最小系统。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "只读文本和源码，工程实现存在不等于运行成功"
+      },
+      "human_involvement": {
+        "disclosed": [],
+        "unknown": [
+          "完整人工编辑记录未知"
+        ]
+      },
+      "publication_date_basis": "可查 Initial release 提交为 2026-10-08，不能据提交时间独立证明首次公开。"
+    },
+    {
+      "id": "howseen-launch-engineering",
+      "title": "Howseen Launch：可读音画导出工程",
+      "creator": {
+        "name": "Raphaël Aubry",
+        "handle": "RaphaelAubryy",
+        "identity": "Howseen 创始人自述",
+        "commercial_interest": "本人产品广告"
+      },
+      "publication_date": "unknown",
+      "category": "网页动效生产工程",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "README 称 Opus 5.5 加 skill，五次迭代；实际源码只读核验。",
+        "evidence": [
+          {
+            "url": "https://github.com/howseen-ai/claude-motion-design",
+            "level": "code_inspected"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [
+          "https://github.com/howseen-ai/claude-motion-design/tree/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f"
+        ],
+        "live": [],
+        "disclosures": [
+          "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/skill/motion-design/SKILL.md"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+        "modules": [
+          {
+            "name": "examples/howseen-launch/film.html",
+            "finding": "seek(t)、命名场景、弹簧与 130BPM。"
+          },
+          {
+            "name": "render.py",
+            "finding": "24 秒 60fps，八子帧采样与 FFmpeg。"
+          },
+          {
+            "name": "audio.py",
+            "finding": "音乐 drop 对齐、SFX 峰值及响度归一。"
+          },
+          {
+            "name": "fetch_assets.py",
+            "finding": "列出 Mixkit、logo、字体实际来源。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "HTML 动效和第三方声音资产",
+        "steps": [
+          "确定时间布局与变换。",
+          "音频与视频显式对齐。",
+          "逐帧渲染及编码。"
+        ],
+        "boundary": "代码渲染不等于无素材；未运行。"
+      },
+      "external_assets": [
+        "Mixkit CatWalk 音乐及音效",
+        "svgl / simple-icons 标志",
+        "Geist 字体"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者称五次代码迭代。"
+        ],
+        "unknown": [
+          "完整生产日志"
+        ]
+      },
+      "known_failures": [
+        "skill 宣称的切镜隔离与 180° shutter 未在示例全部落实。",
+        "检查节拍用 0.5 秒步长，不保证落在 130BPM 拍点。",
+        "音频注释有过时数值。"
+      ],
+      "unknowns": [
+        "实际全片运行与音画感受"
+      ],
+      "zaizai_relevance": "可复用确定时间、资产清单和 BGM 对齐；猫 rig 必须另建。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "只读文本和源码，工程实现存在不等于运行成功"
+      },
+      "publication_date_basis": "仓库可查创建于 2026-09-27，README 记多轮测试；不独立证明该 launch 影片首次公开日。"
+    },
+    {
+      "id": "johnheibel-animationbase",
+      "title": "PDoomVideo / ClaudeAnimationBase",
+      "creator": {
+        "name": "John Heibel"
+      },
+      "publication_date": "unknown",
+      "category": "程序角色和音乐动画基底",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "公开仓库展示 Claude Code 多代理工作流；具体版本归因不能代替源码与迭代记录。",
+        "evidence": [
+          {
+            "url": "https://github.com/JohnHeibel/PDoomVideo",
+            "level": "code_inspected"
+          },
+          {
+            "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+            "level": "code_inspected"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [
+          "https://github.com/JohnHeibel/PDoomVideo/tree/fa546a38092e75f2b079e6a86d6abc54dd525d17",
+          "https://github.com/JohnHeibel/ClaudeAnimationBase/tree/0ac8bf2b31942376cb6b8c4074715595d512acd2"
+        ],
+        "live": [
+          "https://www.youtube.com/watch?v=8j-hR4fJywU"
+        ],
+        "disclosures": []
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": null,
+        "modules": [
+          {
+            "name": "ANIMATION_GUIDE.md",
+            "finding": "代理分章、固定种子、节拍偏移和动作联系表。"
+          },
+          {
+            "name": "src/core.js",
+            "finding": "renderAt(t)、renderSheet 和稳定线条抖动。"
+          },
+          {
+            "name": "render.mjs",
+            "finding": "可恢复帧队列、原子写入和 x264/AAC。"
+          },
+          {
+            "name": "src/clawd.js",
+            "finding": "正侧背视图与分部图层，预备、反应和回稳。"
+          }
+        ],
+        "execution_status": "未运行源码",
+        "repositories": [
+          {
+            "url": "https://github.com/JohnHeibel/PDoomVideo",
+            "commit": "fa546a38092e75f2b079e6a86d6abc54dd525d17"
+          },
+          {
+            "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+            "commit": "0ac8bf2b31942376cb6b8c4074715595d512acd2"
+          }
+        ]
+      },
+      "workflow": {
+        "route": "明确角色图层与分析式动作",
+        "steps": [
+          "先画固定关键视图。",
+          "姿态和表情函数分开。",
+          "按节拍配动作并检查影响帧。"
+        ],
+        "boundary": "Clawd 卡通 rig 不能当猫解剖；歌曲不随 MIT 代码自动授权。"
+      },
+      "external_assets": [
+        "assets/pdoom.mp3 有外部创作或生成署名。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "README 区分前后两代及有意视觉改进。"
+        ],
+        "unknown": [
+          "每条生成的精确人工修改"
+        ]
+      },
+      "unknowns": [
+        "未运行导出或角色动画。"
+      ],
+      "zaizai_relevance": "关键视图、部件层次和动作预备/跟随适合猫型 2D rig。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "只读文本和源码，工程实现存在不等于运行成功"
+      },
+      "known_failures": [],
+      "publication_date_basis": "未找到可靠精确发表日。"
+    },
+    {
+      "id": "mexicat-pdoom",
+      "title": "P(doom)：歌词音乐动画工程",
+      "creator": {
+        "name": "Giacomo Magnanini",
+        "handle": "mexicat"
+      },
+      "publication_date": "unknown",
+      "category": "音乐节奏与渲染工程",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "作者以 Claude / Opus 创作项目公开多版源码；当前修订不能当作原上传品质。",
+        "evidence": [
+          {
+            "url": "https://github.com/mexicat/pdoom-video",
+            "level": "code_inspected"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [
+          "https://github.com/mexicat/pdoom-video/tree/fa164b74fd0b26a99375715b619c55b4a0fb3d05"
+        ],
+        "live": [
+          "https://www.youtube.com/watch?v=5EoO5413dBY"
+        ],
+        "disclosures": [
+          "https://github.com/mexicat/pdoom-video/pull/3"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "fa164b74fd0b26a99375715b619c55b4a0fb3d05",
+        "modules": [
+          {
+            "name": "docs/TREATMENT.md",
+            "finding": "第六版，记录去掉恐怖眼睛和可读性修订。"
+          },
+          {
+            "name": "app/src/engine/engine.ts",
+            "finding": "线性 HDR 和分块自适应时间采样。"
+          },
+          {
+            "name": "app/scripts/render.ts",
+            "finding": "工作队列、背压和明确 BT.709 编码。"
+          },
+          {
+            "name": "analysis/align.py",
+            "finding": "声部分离、两 CTC、Whisper 交叉及人工词边界。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "歌曲时间、歌词事件与程序视觉",
+        "steps": [
+          "固定种子与时间函数。",
+          "适应性运动模糊和并行帧导出。",
+          "低置信度对齐人工校正。"
+        ],
+        "boundary": "约二十处人工边界修正已记录；不能称全自动无修。",
+        "reported_measurements": [
+          {
+            "version": "较早版本",
+            "render_time": "约 2.5 小时",
+            "output_file": "约 13GB，CRF16"
+          },
+          {
+            "version": "2026-10-05 版本",
+            "render_time": "约 57 分钟",
+            "peak_memory": "约 23GB",
+            "output_file": "约 13GB"
+          }
+        ]
+      },
+      "external_assets": [
+        "歌曲、歌词及字体的许可独立于代码。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "多版创意修订。",
+          "约二十词边界人工锚点。",
+          "社区 PR 修正颜色矩阵。"
+        ],
+        "unknown": [
+          "完整会话及费用"
+        ]
+      },
+      "known_failures": [
+        "旧编码导致颜色偏移，PR 修复。",
+        "旧版不自然眼睛、动作可读性需修订。"
+      ],
+      "unknowns": [
+        "上述时间、内存和文件大小为作者报告，不是本轮独立 benchmark。",
+        "13GB 指编码文件，不能当内存。"
+      ],
+      "zaizai_relevance": "词、节拍、动作共源及离线渲染有价值；工程成熟不直接证明角色漂亮。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "只读文本和源码，工程实现存在不等于运行成功"
+      },
+      "publication_date_basis": "未找到可靠精确发表日。"
+    },
+    {
+      "id": "tuzhechen-kinetic-reel",
+      "title": "Kinetic Reel 模板",
+      "creator": {
+        "name": "tuzhechen2005"
+      },
+      "publication_date": "unknown",
+      "category": "程序音画模板",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "仓库为 Opus 视频 skills；模板及方法不能当作独立高传播作品或必然成功。",
+        "evidence": [
+          {
+            "url": "https://github.com/tuzhechen2005/opus-video-skills",
+            "level": "code_inspected"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [
+          "https://github.com/tuzhechen2005/opus-video-skills/tree/59744a69c7b916cfbe4c4ec84006b0c2f5e2fde1"
+        ],
+        "live": [],
+        "disclosures": []
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "59744a69c7b916cfbe4c4ec84006b0c2f5e2fde1",
+        "modules": [
+          {
+            "name": "template/reel/reel.js",
+            "finding": "Three.js 3D、Canvas2D 字体与 WebGL 后处理。"
+          },
+          {
+            "name": "template/music/score.mjs",
+            "finding": "共享 cues.js 生成鼓、贝斯和过渡。"
+          },
+          {
+            "name": "template/render.mjs",
+            "finding": "精确时间捕获、可恢复队列、x264。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "2D/3D 混合层加统一 cue",
+        "steps": [
+          "以形状连续性转场。",
+          "声音有变化和留白。",
+          "按时间输出。"
+        ],
+        "boundary": "未发现明确时间子帧采样；流畅缓动不等于已实现运动模糊。"
+      },
+      "unknowns": [
+        "未运行模板，不能保证毛发或角色质量。"
+      ],
+      "zaizai_relevance": "保留共享 cue 和转场连续性，避免无关炫技拼接。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "只读文本和源码，工程实现存在不等于运行成功"
+      },
+      "external_assets": [],
+      "human_involvement": {
+        "disclosed": [],
+        "unknown": [
+          "完整人工编辑记录未知"
+        ]
+      },
+      "known_failures": [],
+      "publication_date_basis": "未找到可靠精确发表日。"
+    },
+    {
+      "id": "functional-emotions",
+      "title": "Functional Emotions",
+      "creator": {
+        "name": "eudaemonea",
+        "handle": "eudaemonea",
+        "repository_owner": "ledbetterljoshua"
+      },
+      "publication_date": "2026-09-23",
+      "category": "绘画风程序音乐长片",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "作者归因视觉代码于 Claude Code / Opus 5.5；README 披露歌词由 Opus 4.6、歌曲由 Suno，不能统称全由 5.5。",
+        "evidence": [
+          {
+            "url": "https://x.com/eudaemonea/status/2102610626321490404",
+            "level": "author_primary_via_index"
+          },
+          {
+            "url": "https://github.com/ledbetterljoshua/functional-emotions-video",
+            "level": "code_inspected"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/eudaemonea/status/2102610626321490404",
+        "source": [
+          "https://github.com/ledbetterljoshua/functional-emotions-video/tree/b34c20a4f8f64ee87079a2ae2fdedf2cf1990a49"
+        ],
+        "live": [],
+        "disclosures": [
+          "https://github.com/ledbetterljoshua/functional-emotions-video/blob/b34c20a4f8f64ee87079a2ae2fdedf2cf1990a49/README.md"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "b34c20a4f8f64ee87079a2ae2fdedf2cf1990a49",
+        "modules": [
+          {
+            "name": "js/paint.js",
+            "finding": "Canvas2D 底绘与 WebGL2 纹理画笔。"
+          },
+          {
+            "name": "ANIMATION_GUIDE.md",
+            "finding": "歌曲时间纯函数、种子、节拍与词对齐。"
+          },
+          {
+            "name": "STORYBOARD.md",
+            "finding": "分章镜头设计与代理分工。"
+          },
+          {
+            "name": "render.mjs",
+            "finding": "Playwright 捕获与 FFmpeg。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "程序画笔视觉加生成歌曲",
+        "steps": [
+          "约六分多钟、八章。",
+          "多代理按章生成和联系表 review。",
+          "统一歌曲时间绘帧。"
+        ],
+        "boundary": "可读源码证实机制，未独立播放或运行；168 镜头为作者 README 数。"
+      },
+      "external_assets": [
+        "Opus 4.6 创作的歌词",
+        "Suno 歌曲；歌词与音频不在 MIT 代码许可内。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人拒绝首次排字歌词视频，要求叙事 timing 和更多镜头。",
+          "随后形成 168 镜头方案；完整逐轮日志未审计。"
+        ],
+        "unknown": [
+          "原会话和手动修订量"
+        ]
+      },
+      "unknowns": [
+        "已固定审计 commit，但不是完整初次生成会话。",
+        "画笔实现不等于毛绒猫材质实现。"
+      ],
+      "zaizai_relevance": "提供完整音乐片的时间结构、复审和导出参考。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "只读文本和源码，工程实现存在不等于运行成功"
+      },
+      "known_failures": [
+        "第一次 typographic lyric video 未满足作者要求，被拒绝后改做视觉叙事。"
+      ],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。",
+      "also_supports": [
+        "counterevidence"
+      ]
+    },
+    {
+      "id": "addy-browser-explainer",
+      "title": "How modern browsers work：四十秒解释动画",
+      "creator": {
+        "name": "Addy Osmani",
+        "handle": "addyosmani",
+        "identity": "2026 年 Anthropic MTS，先前长期 Google Chrome 工程",
+        "commercial_interest": "Anthropic 雇员；不是独立 Google 评审"
+      },
+      "publication_date": "2026-09-24",
+      "category": "程序技术解释动画",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5 从本人文章生成 JavaScript 画面。",
+        "evidence": [
+          {
+            "url": "https://x.com/addyosmani/status/2103009037164110327",
+            "level": "author_primary_via_own_linkedin"
+          },
+          {
+            "url": "https://addyosmani.com/bio/",
+            "level": "primary_identity"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/addyosmani/status/2103009037164110327",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://www.linkedin.com/posts/addyosmani_ai-programming-softwareengineering-activity-7508775688909475840-Vg6e",
+          "https://addyo.substack.com/p/how-modern-browsers-work",
+          "https://addyosmani.com/bio/"
+        ]
+      },
+      "source_audit": {
+        "level": "author_primary_source_missing",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "技术内容输入到可编辑程序动画",
+        "steps": [
+          "输入作者自有浏览器文章。",
+          "代码绘制技术图形和动画。"
+        ],
+        "boundary": "评论者关于 Web Animations 截图的建议不能写成 Addy 实际使用的渲染器。"
+      },
+      "external_assets": [
+        "自有技术文章；完整视觉素材表未知。"
+      ],
+      "unknowns": [
+        "原始代码、具体绘图库、音频、后期和费用。",
+        "软件工程经验不等于专业动物动画评审资格。"
+      ],
+      "zaizai_relevance": "几何和技术解释适合程序；不能直接外推猫型精确表演。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "只读文本和源码，工程实现存在不等于运行成功"
+      },
+      "human_involvement": {
+        "disclosed": [],
+        "unknown": [
+          "完整人工编辑记录未知"
+        ]
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "cinetic-skill-ablation",
+      "title": "Cinetic：规格通过与审美偏好的差异",
+      "creator": {
+        "name": "Leon Lin",
+        "handle": "LexnLin",
+        "commercial_interest": "本人开源技能推广"
+      },
+      "publication_date": "unknown",
+      "category": "技能消融评估",
+      "selection_role": "counterevidence",
+      "model_attribution": {
+        "claim": "同一未明确版本代理带与不带 Cinetic；不是 Opus 5.5 对 Astra 的比较。",
+        "evidence": [
+          {
+            "url": "https://github.com/Leonxlnx/cinetic/blob/main/docs/evaluation.md",
+            "level": "primary_evaluation_document"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [
+          "https://github.com/Leonxlnx/cinetic/tree/bee5d7807205d5543472c38312507f9bf366cbbf"
+        ],
+        "live": [],
+        "disclosures": [
+          "https://github.com/Leonxlnx/cinetic/blob/bee5d7807205d5543472c38312507f9bf366cbbf/docs/evaluation.md",
+          "https://github.com/Leonxlnx/cinetic/blob/bee5d7807205d5543472c38312507f9bf366cbbf/evals/evals.json"
+        ]
+      },
+      "source_audit": {
+        "level": "evaluation_documents_inspected",
+        "commit": "bee5d7807205d5543472c38312507f9bf366cbbf",
+        "modules": [
+          {
+            "name": "docs/evaluation.md",
+            "finding": "公开设计、总分、逐 brief 总分及局限。"
+          },
+          {
+            "name": "evals/evals.json",
+            "finding": "四个 brief 与规格期望。"
+          },
+          {
+            "name": "CHANGELOG.md",
+            "finding": "发布版本含最后测试之后的修复。"
+          }
+        ],
+        "execution_status": "未运行或重现实验",
+        "source_snapshot_date": "2026-10-09"
+      },
+      "workflow": {
+        "route": "同代理技能消融，多轮复用基线",
+        "steps": [
+          "四个 6–25 秒 brief。",
+          "基线仅生成一次，后续沿用。",
+          "随机 A/B 标签交给 LLM persona 打分。"
+        ],
+        "reported_results": {
+          "neutral_preference_wins": 7,
+          "reported_pairings": 23,
+          "distinct_briefs": 4,
+          "independence": "共享基线和 brief，不是 23 个独立任务。",
+          "latest_expectations": "54/56 对 41/56",
+          "average_minutes": {
+            "skill": 95,
+            "baseline": 33
+          },
+          "average_tokens": {
+            "skill": 626000,
+            "baseline": 231000
+          }
+        },
+        "boundary": "中立评判者是语言模型，不是独立人类创意总监。"
+      },
+      "human_involvement": {
+        "disclosed": [
+          "开发者制定技能、期望和试验。"
+        ],
+        "unknown": [
+          "完整 harness、judge prompt 与逐维原始日志未公开。"
+        ]
+      },
+      "known_failures": [
+        "中立偏好只胜 7/23；更多规格不保证更好看。",
+        "同一基线跨轮分数波动最多七分。",
+        "部分期望仅技能组接收，偏向技能。"
+      ],
+      "unknowns": [
+        "确切 agent/judge 模型 ID。",
+        "少量任务、单次生成、未估计方差。"
+      ],
+      "zaizai_relevance": "规格验收与人类感官偏好需分开，不宜以更多 QA 或算力代替审美。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "原文、完整作者转录或源码只读审计"
+      },
+      "external_assets": [],
+      "publication_date_basis": "仓库创建于 2026-09-28，不独立证明评估文档发表日；本轮读到的版本另标快照日期。"
+    },
+    {
+      "id": "samuel-render-review",
+      "title": "同 brief：单次生成与联系表复审",
+      "creator": {
+        "name": "Samuel Lawrentz",
+        "identity": "自述 Plivo 软件开发经理，前端与设计系统背景"
+      },
+      "publication_date": "2026-09-29",
+      "category": "小样本流程比较",
+      "selection_role": "counterevidence",
+      "model_attribution": {
+        "claim": "两次 Opus 5.5、node-canvas 与 FFmpeg；不是不同模型比较。",
+        "evidence": [
+          {
+            "url": "https://samuellawrentz.com/blog/opus-watch-its-own-frames/",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://samuellawrentz.com/blog/opus-watch-its-own-frames/",
+          "https://samuellawrentz.com/about/"
+        ]
+      },
+      "source_audit": {
+        "level": "primary_article_and_commands_read",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行或重现实验"
+      },
+      "workflow": {
+        "route": "六秒介绍片的两条件试验",
+        "steps": [
+          "A 用原 brief，仍自行看两张单帧。",
+          "B 同时加入联系表、自审及反套路清单。",
+          "B 发现越界文字和层级问题并修订。"
+        ],
+        "reported_results": {
+          "A": {
+            "usd": 0.32,
+            "seconds": 102,
+            "turns": 10
+          },
+          "B": {
+            "usd": 1.02,
+            "seconds": 279,
+            "turns": 34
+          }
+        },
+        "boundary": "每条件一次；同时改变看图和质量指导，且预算不等，不能分离因果。"
+      },
+      "human_involvement": {
+        "disclosed": [
+          "作者制定条件并主观偏好 B。"
+        ],
+        "unknown": [
+          "没有独立盲评或重复试验。"
+        ]
+      },
+      "known_failures": [
+        "文字落在 720px 画布外，状态栏重叠。"
+      ],
+      "unknowns": [
+        "无法得出三倍费用普遍换来更优质量。",
+        "联系表可能漏运动问题，本轮没有测。"
+      ],
+      "zaizai_relevance": "说明显式看图复审能发现具体缺陷，不能视为已量化的普适提升率。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "原文、完整作者转录或源码只读审计"
+      },
+      "external_assets": [],
+      "publication_date_basis": "作者实验文章发表日期；不是另一次独立复制实验的日期。"
+    },
+    {
+      "id": "stefan-ten-3d-tasks",
+      "title": "十个 3D 任务：Opus 与 Astra 对照",
+      "creator": {
+        "name": "Stefan Vaskevich",
+        "handle": "Stefan_3D_AI",
+        "identity": "有连续公开 3D/游戏实践，未核实外部工作室资历",
+        "commercial_interest": "Higgsfield 明确赞助，推广本人课程和 workspace"
+      },
+      "publication_date": "2026-09-24",
+      "category": "一手实操比较",
+      "selection_role": "counterevidence",
+      "model_attribution": {
+        "claim": "作者称 Opus 5.5 与 GPT-6 Astra 同创意 brief、max effort；并非同时间或 token 预算。",
+        "evidence": [
+          {
+            "url": "https://x.com/Stefan_3D_AI/status/2103113590446440763",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=2M1TEH6JPKc",
+            "level": "full_author_transcript"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/Stefan_3D_AI/status/2103113590446440763",
+        "source": [
+          "https://github.com/witnesstodark/mr-mak-workspace"
+        ],
+        "live": [
+          "https://www.youtube.com/watch?v=2M1TEH6JPKc"
+        ],
+        "disclosures": [
+          "https://x.com/Stefan_3D_AI/status/2102641562824135022",
+          "https://www.linkedin.com/posts/stefan-3d-ai_gamedevelopment-ai3d-blender-activity-7509476944653070336-damS"
+        ]
+      },
+      "source_audit": {
+        "level": "full_transcript_and_workspace_description_read",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行或重现实验"
+      },
+      "workflow": {
+        "route": "Blender 与媒体/资产工具混合比较",
+        "steps": [
+          "相同创意任务，不同模型自行执行。",
+          "用作者自己的标准比较并保留失败。",
+          "包括建模、UV、rig、特效和游戏。"
+        ],
+        "reported_results": [
+          "作者偏好 Opus 的部分场景、跳跃、摄影与游戏。",
+          "Astra 在 Cadillac 细节和程序帆船获偏好。",
+          "UV 两者都未到作者生产标准。",
+          "部分任务 Opus 时间与成本约三倍。"
+        ],
+        "boundary": "未经盲评或重复，模型自行调用资产工具的不同也影响结果。"
+      },
+      "external_assets": [
+        "Higgsfield 图像/3D/视频工具",
+        "部分生成输入模型",
+        "Opus 的 DeLorean 使用 Nano Banana 图像，Astra 未调用外部图像"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者审阅并评价。"
+        ],
+        "unknown": [
+          "完整同预算复现实验"
+        ]
+      },
+      "known_failures": [
+        "UV 双方失败。",
+        "生物走路突兀，跳跃解剖受到作者质疑。",
+        "Lego 动画均缺少电影式喜剧感。"
+      ],
+      "unknowns": [
+        "视频 rig 时间 46/63 分钟，不应与较早 X 报告 40/65 混作同一测量。"
+      ],
+      "zaizai_relevance": "模型对猫的细节、动作和 rig 不能由通用 KING 标题推出，需按子任务验证。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "原文、完整作者转录或源码只读审计"
+      },
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "vib3-plush-squid-comparison",
+      "title": "Plush squid：同作者模型对照",
+      "creator": {
+        "name": "Vib3Coded",
+        "handle": "vib3coded"
+      },
+      "publication_date": "2026-10-06",
+      "category": "程序软体对照",
+      "selection_role": "counterevidence",
+      "model_attribution": {
+        "claim": "作者比较 Opus 5.5 与 Astra 的毛绒鱿鱼，称物理表现相当。",
+        "evidence": [
+          {
+            "url": "https://x.com/vib3coded/status/2107533605945635233",
+            "level": "author_prompt_reply_via_mirror"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/vib3coded/status/2107533605945635233"
+        ]
+      },
+      "source_audit": {
+        "level": "author_via_mirror_prompt_only",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行或重现实验"
+      },
+      "workflow": {
+        "route": "作者称 WebGPU/WGSL 程序软体与 shell fur",
+        "steps": [
+          "公开 prompt 要求 SDF、约束和毛发。",
+          "作者比较输出并报告成本。"
+        ],
+        "reported_results": {
+          "author_preference": "Astra 物理相当且较便宜",
+          "estimated_api_usd": {
+            "opus": 11.7,
+            "astra": 9.94
+          }
+        },
+        "boundary": "精确 URL 是 prompt 回复，不是已解析的主视频帖；没有完整 HTML 审计。"
+      },
+      "external_assets": [
+        "作者称无预训练模型与纹理，未独立核实。"
+      ],
+      "known_failures": [],
+      "unknowns": [
+        "prompt 的 XPBD 等要求不证明均已实现。",
+        "无盲评、重复、种子、成本凭证。"
+      ],
+      "zaizai_relevance": "反例提示软体子任务并非 Opus 单向占优，费用与流程需一并比较。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "原文、完整作者转录或源码只读审计"
+      },
+      "human_involvement": {
+        "disclosed": [],
+        "unknown": [
+          "完整人工介入未知"
+        ]
+      },
+      "publication_date_basis": "已解析的作者 prompt 回复 UTC 日期，不等于未解析主作品的首次发表日期。",
+      "publication_date_precision": "disclosure_date_not_first_work"
+    },
+    {
+      "id": "vib3-plush-spider-comparison",
+      "title": "Plush spider：修订后毛发偏好反转",
+      "creator": {
+        "name": "Vib3Coded",
+        "handle": "vib3coded"
+      },
+      "publication_date": "2026-10-05",
+      "category": "程序毛发对照",
+      "selection_role": "counterevidence",
+      "model_attribution": {
+        "claim": "作者比较 Opus 5.5 与 Astra，追加修订后改变毛发偏好。",
+        "evidence": [
+          {
+            "url": "https://x.com/vib3coded/status/2107128017503830119",
+            "level": "author_prompt_reply_via_mirror"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/vib3coded/status/2107128017503830119"
+        ]
+      },
+      "source_audit": {
+        "level": "author_via_mirror_prompt_only",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行或重现实验"
+      },
+      "workflow": {
+        "route": "程序 shell fur、软体与梳毛交互",
+        "steps": [
+          "初版作者偏好 Opus 毛发。",
+          "Astra 额外两轮后作者偏好其单根毛和梳理。",
+          "作者仍偏好 Opus 物理。"
+        ],
+        "reported_results": {
+          "estimated_api_usd": {
+            "opus": 13.25,
+            "astra_initial": 21.54,
+            "astra_extra": 10.43,
+            "astra_total": 31.97
+          }
+        },
+        "boundary": "修订与预算不等，主视频 ID 未解析；不能作同预算排名。"
+      },
+      "external_assets": [
+        "作者称 native WebGPU，无素材；未审完整源码。"
+      ],
+      "unknowns": [
+        "物理准确度未量化。",
+        "毛发 shading/约束算法目前仅 prompt。"
+      ],
+      "zaizai_relevance": "造型、毛发、交互和物理应分开验收；追加修订可改变相对效果。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "原文、完整作者转录或源码只读审计"
+      },
+      "human_involvement": {
+        "disclosed": [],
+        "unknown": [
+          "完整人工介入未知"
+        ]
+      },
+      "known_failures": [],
+      "publication_date_basis": "已解析的作者 prompt 回复 UTC 日期，不等于未解析主作品的首次发表日期。",
+      "publication_date_precision": "disclosure_date_not_first_work"
+    },
+    {
+      "id": "pat-simmons-three-builds",
+      "title": "三个同 brief 构建：插画、短片和游戏",
+      "creator": {
+        "name": "Pat Simmons",
+        "identity": "AI for Mortals 实践作者，未核实动画专业资格"
+      },
+      "publication_date": "2026-09-25",
+      "category": "同题跨模型实践",
+      "selection_role": "counterevidence",
+      "model_attribution": {
+        "claim": "Opus 5.5、Fable 5.1、GPT-6 Astra，各任务一次运行；作者主观选 Opus。",
+        "evidence": [
+          {
+            "url": "https://www.aiformortals.co/blog/opus-5-5-fable-5-1-gpt-6-astra-results",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://www.aiformortals.co/blog/opus-5-5-fable-5-1-gpt-6-astra-results"
+        ]
+      },
+      "source_audit": {
+        "level": "primary_briefs_and_report_read",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行或重现实验"
+      },
+      "workflow": {
+        "route": "不同 harness 的同详细 brief 比较",
+        "steps": [
+          "Canvas2D 插画、20 秒 launch film、Blender 滑板游戏。",
+          "Claude Code 与 Codex 各自执行到结束。",
+          "作者比较成品。"
+        ],
+        "reported_results": {
+          "film_minutes": {
+            "opus": 40,
+            "fable": 25,
+            "astra": 23
+          },
+          "film_api_equivalent_usd": {
+            "opus": 11.66,
+            "fable": 16.55,
+            "astra": 7.96
+          },
+          "preference": "作者称 Opus 三题都胜；三者声音均弱。"
+        },
+        "boundary": "订阅运行的 API 等价估算，图像费用排除；非同总预算、盲评或多次试验。"
+      },
+      "external_assets": [
+        "短片允许共享 gpt-image-2 最多 40 图",
+        "游戏允许 MPFB2 / MakeHuman CC0 基底和最多 30 图"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "人制定详细任务并评价。"
+        ],
+        "unknown": [
+          "完整代码和计费日志未独立审计"
+        ]
+      },
+      "known_failures": [
+        "作者认为三个模型的声音都弱。"
+      ],
+      "unknowns": [
+        "未播放实际构建或独立重现。"
+      ],
+      "zaizai_relevance": "透明同 brief 有参考，但生成资产、工具环境和算力差异都需保留。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "原文、完整作者转录或源码只读审计"
+      },
+      "publication_date_basis": "作者结果文章 2026-09-25；文中实际测试为 2026-09-23。"
+    },
+    {
+      "id": "claire-blind-taste",
+      "title": "Claire Vo：匿名模型标签的审美检查",
+      "creator": {
+        "name": "Claire Vo",
+        "identity": "ChatPRD 创始人、How I AI 主持人、前产品与技术主管",
+        "commercial_interest": "AI 产品、投资及商业播客背景"
+      },
+      "publication_date": "2026-09-22",
+      "category": "人类盲标签偏好",
+      "selection_role": "counterevidence",
+      "model_attribution": {
+        "claim": "比较 Opus 5.5、GPT-6 Sol/Astra 等多任务，未给通用视频优劣结论。",
+        "evidence": [
+          {
+            "url": "https://www.lennysnewsletter.com/p/opus-55-vs-gpt-6-sol-which-model",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=LMT-bknLmNo",
+            "level": "full_author_transcript"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [],
+        "live": [
+          "https://www.youtube.com/watch?v=LMT-bknLmNo"
+        ],
+        "disclosures": [
+          "https://www.lennysnewsletter.com/p/opus-55-vs-gpt-6-sol-which-model",
+          "https://clairevo.com/about",
+          "https://clairevo.com/ai-workflows/build-a-cursor-following-portrait-with-flora-and-codex"
+        ]
+      },
+      "source_audit": {
+        "level": "full_transcript_read",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行或重现实验"
+      },
+      "workflow": {
+        "route": "单人匿名模型标签评分与揭晓",
+        "steps": [
+          "部分任务人工 1–5 偏好，部分 LLM 判断。",
+          "人工与 LLM 选择有分歧。",
+          "另篇展示生成静帧加 React 图像切换。"
+        ],
+        "boundary": "工程/产品资历不等于专业动画资格；额外静帧项目不是 Opus 5.5 或连续全身动画。"
+      },
+      "external_assets": [
+        "另篇 portrait 用 Flora、GPT Image2 与 BiRefNet 生成及去背景静帧。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "主持人真实主观评分与预测。"
+        ],
+        "unknown": [
+          "没有多评审者人群样本"
+        ]
+      },
+      "known_failures": [
+        "所有自拍到短片剪辑都令作者失望。",
+        "Opus 3D Barbie 仍有脸、手脚和头发问题。"
+      ],
+      "unknowns": [
+        "非当前同条件的全部 3D 任务比较。",
+        "早期访问与商业背景需纳入解释。"
+      ],
+      "zaizai_relevance": "模型榜单、LLM 打分与真实偏好可分离；高质图集交互不能误当完整猫动作。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "原文、完整作者转录或源码只读审计"
+      },
+      "publication_date_basis": "Lenny’s Newsletter 本期节目文章的发表日期。"
+    },
+    {
+      "id": "nate-parrott-editor-history",
+      "title": "Nate Parrott：先做编辑器，再做动画",
+      "creator": {
+        "name": "Nate Parrott",
+        "identity": "Anthropic 产品设计师、Claude Design 构建者；本人说不是动画师",
+        "commercial_interest": "雇主与示范产品均为 Anthropic"
+      },
+      "publication_date": "2026-07-24",
+      "category": "方法历史",
+      "selection_role": "method_history",
+      "model_attribution": {
+        "claim": "这是 5.5 发布前的方法案例，未确认为 Opus 5.5。",
+        "evidence": [
+          {
+            "url": "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
+            "level": "official_author_article"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [],
+        "live": [
+          "https://www.youtube.com/watch?v=uBUZ8H6zIGw"
+        ],
+        "disclosures": [
+          "https://claude.com/resources/articles/how-the-product-designer-who-built-claude-design-uses-it-to-explore-ideas-before-building-them",
+          "https://nateparrott.com"
+        ]
+      },
+      "source_audit": {
+        "level": "primary_article_and_interview_read",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "生成专用可编辑工具，人工调整最后细节",
+        "steps": [
+          "Claude Design 先生成 HTML 编辑器。",
+          "暴露大量时间、位置和摄影参数。",
+          "人用眼判断、拖动光标和修节奏。"
+        ],
+        "boundary": "访谈约 173 个可调参数为作者回忆；不等于 Codila 后来指南已获本人背书。"
+      },
+      "external_assets": [
+        "实际产品、品牌资料、字体和组件"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "明确人工交互修位置与时间。"
+        ],
+        "unknown": [
+          "未取得完整编辑器源码"
+        ]
+      },
+      "known_failures": [
+        "模型最初光标位置与节奏不准。"
+      ],
+      "unknowns": [
+        "实际使用模型版本、完整项目"
+      ],
+      "zaizai_relevance": "为在在暴露猫姿态、视角、表情和拍点控制，比无限重写 prompt 更可修。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "方法和作者披露，不计为本轮独立视频作品"
+      },
+      "publication_date_basis": "Anthropic 作者文章 2026-07-24；相关访谈在 8 月，不能混作 Opus 5.5 发布后案例。"
+    },
+    {
+      "id": "movez-harness-guide",
+      "title": "0xMovez：代码动画 harness 指南",
+      "creator": {
+        "name": "0xMovez",
+        "handle": "0xMovez",
+        "commercial_interest": "商业 AI newsletter；未核实动画专业资格"
+      },
+      "publication_date": "2026-09-27",
+      "category": "公开方法指南",
+      "selection_role": "method_history",
+      "model_attribution": {
+        "claim": "指南以 Opus 5.5 创作为例，方法属于工具链设计，不是独立比较实验。",
+        "evidence": [
+          {
+            "url": "https://movez.substack.com/p/how-to-build-motion-design-studio",
+            "level": "author_primary"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/0xMovez/status/2104216919033192746",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://movez.substack.com/p/how-to-build-motion-design-studio"
+        ]
+      },
+      "source_audit": {
+        "level": "guide_and_example_code_read",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "seek(t)、闭式弹簧、节拍网格与离线捕获",
+        "steps": [
+          "参考、视觉状态和共享时钟。",
+          "Node / Playwright / Chromium 逐帧。",
+          "FFmpeg、音频分析和联系表批评。"
+        ],
+        "boundary": "10% prompt / 90% harness 是教学口号，不是消融测量。"
+      },
+      "external_assets": [
+        "指南允许歌曲、品牌图、屏幕截图和外部媒体 API。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "需要提供参考、选状态和导演反馈。"
+        ],
+        "unknown": [
+          "展示作品是否都实施所有步骤"
+        ]
+      },
+      "known_failures": [
+        "同 prompt 风格复制产生重复感。",
+        "示例弹簧对大阻尼分支做简化。"
+      ],
+      "unknowns": [
+        "一至数秒钩子和三轮 review 是启发式，未经普适验证。",
+        "不存在只有特定品牌代理才能截图复审的证据。"
+      ],
+      "zaizai_relevance": "支持先搭共用时钟和可复审系统，不能代替猫型本体。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "方法和作者披露，不计为本轮独立视频作品"
+      },
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "thariq-one-shot-context",
+      "title": "Thariq：one-shot 标题与准备工作的差别",
+      "creator": {
+        "name": "Thariq Shihipar",
+        "handle": "trq212",
+        "identity": "Anthropic Claude Code 工程师",
+        "commercial_interest": "Anthropic 雇员"
+      },
+      "publication_date": "2026-09-23",
+      "category": "专业公开回应",
+      "selection_role": "method_history",
+      "model_attribution": {
+        "claim": "针对 Opus 5.5 作品宣传的工作流解释，不是模型质量对照。",
+        "evidence": [
+          {
+            "url": "https://x.com/trq212/status/2102870353781641416",
+            "level": "author_primary"
+          },
+          {
+            "url": "https://www.thariq.io/",
+            "level": "primary_identity"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/trq212/status/2102870353781641416",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/trq212/status/2102870443321676043",
+          "https://www.thariq.io/"
+        ]
+      },
+      "source_audit": {
+        "level": "native_primary_context_checked",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "公开解释 one-shot 的上下文",
+        "steps": [
+          "指出长 prompt、skills、examples 与 API keys 的准备。",
+          "下一条同时称结果精彩。"
+        ],
+        "boundary": "不可只摘负面一句，也不能当独立动画专业评测。"
+      },
+      "human_involvement": {
+        "disclosed": [
+          "评论直接揭示人的准备环节。"
+        ],
+        "unknown": []
+      },
+      "unknowns": [
+        "不证明评论者逐帧检查了整个作品。",
+        "Donald 和被引用 other__reality 不是同一作者。"
+      ],
+      "zaizai_relevance": "记录谁准备资产、参考、工具和评分，避免把系统成功归给单句 prompt。",
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/trq212/status/2102870353781641416",
+          "observed_at": "2026-10-09T17:20:00Z",
+          "time_precision": "约至分钟或该轮研究时间",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 264157,
+            "likes": 2242,
+            "reposts": 59,
+            "replies": 76,
+            "bookmarks": 1043
+          },
+          "interpretation": "该帖可见计数快照；不是独立用户数或自然传播的因果测量。"
+        }
+      ],
+      "visual_verification": {
+        "status": "原站文字核对",
+        "scope": "媒体未完整观察；只确认原帖及披露。",
+        "observed_at": "2026-10-09T17:20:00Z",
+        "observed_visuals": []
+      },
+      "external_assets": [],
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；镜像的抓取/归档日期不代替发布日。"
+    },
+    {
+      "id": "moyun-source-entry",
+      "title": "墨韵 / Moyun",
+      "creator": {
+        "name": "Axton Liu",
+        "handle": "axtonliu"
+      },
+      "publication_date": "2026-09-25",
+      "category": "交互式程序水墨",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "README 将作品归因 Claude Opus 5.5 单会话；源码证实实现，但不独立证明原会话、全部模型职责或人工迭代量。",
+        "evidence": [
+          {
+            "url": "https://x.com/axtonliu/status/2103288413969621231",
+            "level": "known_primary_permalink_not_reaudited"
+          },
+          {
+            "url": "https://github.com/axtonliu/moyun/blob/eb488acf811122bb9a574d87fb148ffa42ed4c23/README.md#L74",
+            "level": "author_repository_disclosure"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/axtonliu/status/2103288413969621231",
+        "source": [
+          "https://github.com/axtonliu/moyun/tree/eb488acf811122bb9a574d87fb148ffa42ed4c23"
+        ],
+        "live": [],
+        "disclosures": [
+          "https://github.com/axtonliu/moyun/blob/eb488acf811122bb9a574d87fb148ffa42ed4c23/README.md",
+          "https://github.com/axtonliu/moyun/blob/eb488acf811122bb9a574d87fb148ffa42ed4c23/LICENSE"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "eb488acf811122bb9a574d87fb148ffa42ed4c23",
+        "modules": [
+          {
+            "name": "index.html — WebGL2 流体",
+            "finding": "半浮点纹理 ping-pong；curl、vorticity、divergence、24 次压力 Jacobi、gradient 和 advection。"
+          },
+          {
+            "name": "index.html — 纸张/笔刷",
+            "finding": "湿墨扩散、沉积与再润湿，程序纸纹，沿路径等距 Gaussian 笔刷。"
+          },
+          {
+            "name": "index.html — WebAudio",
+            "finding": "Karplus–Strong 弦音、程序混响、滑音/揉弦；笔刷事件触发声音。"
+          },
+          {
+            "name": "index.html — 时钟/状态",
+            "finding": "rAF 真实 dt（上限 1/30）累积 GPU 状态；多处 Math.random，只有局部构图 seeded。"
+          },
+          {
+            "name": "scripts/record.py",
+            "finding": "CDP 实时 screencast 与 WebAudio MediaRecorder，按时间戳合成再 FFmpeg 转 30fps x264/AAC。"
+          }
+        ],
+        "execution_status": "四文件只读审计，未运行源码或检查成品"
+      },
+      "workflow": {
+        "route": "实时程序水墨物理与事件触发音乐",
+        "steps": [
+          "GPU 流体产生墨水和纸张反应。",
+          "笔刷路径与 WebAudio 音符联动。",
+          "Playwright / CDP 实时捕获后重采样导出。"
+        ],
+        "boundary": "不是任意 frame(t) 的离线确定性导出；横竖版分别生成会重新随机化。"
+      },
+      "unknowns": [
+        "运行性能、成品捕获稳定性及 Windows 兼容性未测。",
+        "未提供猫模型、毛发、rig 或舞蹈系统。"
+      ],
+      "zaizai_relevance": "可借鉴动作与声音共享事件、程序物理直接构成美术；移植七秒锁拍需固定随机源、初始状态与 dt，并提供 reset/replay。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "不将源码或指南当作已完成全片观看"
+      },
+      "external_assets": [
+        "外部 Google Fonts：Ma Shan Zheng、Noto Serif SC、IBM Plex Mono（OFL）。",
+        "代码 MIT；README 致谢 Stam/Harris/PavelDobryakov 算法来源，未独立追溯所有借用代码。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者 README 报单会话与开放式目标。"
+        ],
+        "unknown": [
+          "原会话、人工审美提示、迭代和总用时"
+        ]
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；日期已知不代表内容已重新核验。",
+      "external_dependencies": [
+        "WebGL2/半浮点目标浏览器与 WebAudio",
+        "Python、Playwright Chromium、FFmpeg"
+      ]
+    },
+    {
+      "id": "lemomo-chubby-case",
+      "title": "胖橘案卷 / Case File: Chubby",
+      "creator": {
+        "name": "Lemomo",
+        "handle": "lemomo_ai"
+      },
+      "publication_date": "unknown",
+      "category": "程序化猫角色短片",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "母仓作者归因 Claude Opus 5.5；本 demo 没有独立原始会话或 X 原帖核验。",
+        "evidence": [
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar",
+            "level": "creator_repository_claim"
+          },
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/halftone-dossier/DEMO.md",
+            "level": "code_and_film_documentation"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [
+          "https://github.com/lemomo-ai/lemo-opuscar/tree/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/halftone-dossier"
+        ],
+        "live": [
+          "https://lemomo-ai.github.io/lemo-opuscar/"
+        ],
+        "disclosures": [
+          "https://github.com/lemomo-ai/lemo-opuscar/blob/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/halftone-dossier/DEMO.md",
+          "https://github.com/lemomo-ai/lemo-opuscar/blob/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/halftone-dossier/demo/CREDITS"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "a75e2b3384cded87955c8743b5a59db06ea491a8",
+        "modules": [
+          {
+            "name": "demo/index.html / cat-head",
+            "finding": "共用头和表情，坐、跑、趴、蜷保持短腿四足轮廓。"
+          },
+          {
+            "name": "demo/index.html / render",
+            "finding": "SVG 身体、Canvas 网点纸纹，30fps 主体及 10fps 线条抖动。"
+          },
+          {
+            "name": "music script / cues",
+            "finding": "120BPM 十五小节，NumPy/SciPy 全合成配乐和音效。"
+          },
+          {
+            "name": "DEMO.md / CREDITS",
+            "finding": "逐片素材、版本与修订说明。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "三十秒猫型程序表演",
+        "steps": [
+          "指控、三项罪状及因太可爱获无罪。",
+          "预备、冲击、回稳与判决前停顿。",
+          "Playwright / FFmpeg 逐帧导出。"
+        ],
+        "boundary": "本片 cue 从 HTML 复制进 music 脚本，不是所有 cue 自动从同一 JSON 派生。"
+      },
+      "external_assets": [
+        "OFL Google Fonts；文档称无外部图片、纹理、模型、音频采样或 TTS。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "留有前版切片和修订说明。"
+        ],
+        "unknown": [
+          "准确人力时长及全部生成轮数"
+        ]
+      },
+      "known_failures": [
+        "白闪像丢帧、字体未加载影响计量、擦屏遮盖和纸纹不一致需修。"
+      ],
+      "unknowns": [
+        "未核验独立影片 X 传播；仓库 stars 不是该片 reach。",
+        "未完整正常速度播放。"
+      ],
+      "zaizai_relevance": "猫型不必人形化；固定身体视图、紧凑爪腿和动作语义可先成立。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "不将源码或指南当作已完成全片观看"
+      },
+      "publication_date_basis": "未找到可靠精确首发日；不以仓库修订日冒充影片发布日期。"
+    },
+    {
+      "id": "lemomo-moon-cant-sleep",
+      "title": "The Moon Can’t Sleep",
+      "creator": {
+        "name": "Lemomo",
+        "handle": "lemomo_ai"
+      },
+      "publication_date": "unknown",
+      "category": "多视角程序角色叙事",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "母仓作者归因 Claude Opus 5.5；未取得本片独立生成会话与原帖。",
+        "evidence": [
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar",
+            "level": "creator_repository_claim"
+          },
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/crayon-book/DEMO.md",
+            "level": "code_and_film_documentation"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [
+          "https://github.com/lemomo-ai/lemo-opuscar/tree/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/crayon-book"
+        ],
+        "live": [
+          "https://lemomo-ai.github.io/lemo-opuscar/"
+        ],
+        "disclosures": [
+          "https://github.com/lemomo-ai/lemo-opuscar/blob/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/crayon-book/DEMO.md",
+          "https://github.com/lemomo-ai/lemo-opuscar/blob/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/crayon-book/demo/CREDITS"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "a75e2b3384cded87955c8743b5a59db06ea491a8",
+        "modules": [
+          {
+            "name": "demo/rig.js",
+            "finding": "三层组、destination-out 擦除遮挡与管状肢体。"
+          },
+          {
+            "name": "demo/chars.js",
+            "finding": "正面、四分之三、侧面和背面视图；表情与姿态参数。"
+          },
+          {
+            "name": "DEMO.md / music",
+            "finding": "3/4、72BPM，音乐先行及白蜡星被水彩显现。"
+          },
+          {
+            "name": "demo/CREDITS",
+            "finding": "CC0 乐器采样、Kokoro 及不同声音版本。"
+          }
+        ],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "五十二秒蜡笔水彩角色片",
+        "steps": [
+          "先审 model sheet，再组织人物、梯子和显现动作。",
+          "音乐推动动作与留白。",
+          "确定时间渲染、联系表复审、FFmpeg。"
+        ],
+        "boundary": "本片有采样与 TTS，不能套用胖橘片全声音程序合成的描述。"
+      },
+      "external_assets": [
+        "CC0 VSCO 长笛/单簧管",
+        "VCSL 钟琴/竖琴",
+        "Kokoro af_heart；旧版使用 bf_emma"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "有 v1/v2/v3 换声音和遮挡修订。"
+        ],
+        "unknown": [
+          "精确制作时间和完整会话"
+        ]
+      },
+      "known_failures": [
+        "声音过硬、女主被 wash 盖住、被子误读为月暗面需修。",
+        "作者记录色彩、标题和纹理覆盖修订。"
+      ],
+      "unknowns": [
+        "190MB 到 74MB 为作者报告，不是本轮编码实测。",
+        "无核验 X 原帖或传播数字；未完整观看。"
+      ],
+      "zaizai_relevance": "同一主体需要视图、填色、轮廓和遮挡一致；媒介变化可以本身承担剧情。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "不将源码或指南当作已完成全片观看"
+      },
+      "publication_date_basis": "未找到可靠精确首发日；不以仓库修订日冒充影片发布日期。"
+    },
+    {
+      "id": "anabology-prior-film",
+      "title": "anabology 的前作（标题与流程待补核）",
+      "creator": {
+        "name": "anabology",
+        "handle": "anabology"
+      },
+      "publication_date": "2026-09-25",
+      "category": "公开偏好对照的前作",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "本轮未重新核实具体模型和完整制作链；只保留与 The Clodyssey 不同的独立前作身份。",
+        "evidence": [
+          {
+            "url": "https://x.com/anabology/status/2103534482930491441",
+            "level": "known_primary_permalink_not_reaudited"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/anabology/status/2103534482930491441",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/elonmusk/status/2104360927474921529",
+          "https://x.com/elonmusk/status/2105338968329884044"
+        ]
+      },
+      "source_audit": {
+        "level": "original_reference_not_reaudited",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行源码"
+      },
+      "workflow": {
+        "route": "本轮待补；不可从大号评价反推工具链",
+        "steps": [
+          "既有讨论中的独立前作。",
+          "作为后续公开偏好比较的参照。"
+        ],
+        "boundary": "不把前作和 Clodyssey 的人力、音乐或传播数字合并。"
+      },
+      "unknowns": [
+        "标题、片长、具体工具、素材、成本和原站数据均待补核。",
+        "不据一条偏好回复推断所有制作技术已确认。"
+      ],
+      "zaizai_relevance": "比较喜好必须先指向不同作品；可维护记录应容纳明确未知。",
+      "related_cases": [
+        "clodyssey"
+      ],
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "不将源码或指南当作已完成全片观看"
+      },
+      "external_assets": [],
+      "human_involvement": {
+        "disclosed": [],
+        "unknown": [
+          "完整人工参与未知"
+        ]
+      },
+      "known_failures": [],
+      "publication_date_basis": "原始 X status ID 的 UTC 日期；日期已知不代表内容已重新核验。"
+    },
+    {
+      "id": "muzli-three-briefs-comparison",
+      "title": "Muzli：三项同题设计任务与十二秒片头对照",
+      "creator": {
+        "name": "Petras Baukys",
+        "role": "Muzli 联合创始人 / CTO；第一手文章作者"
+      },
+      "publication_date": "2026-10-06",
+      "publication_date_basis": "最新第一手对照文章日期；作者报本轮比较在 10 月 2 日运行。",
+      "category": "设计任务与 GSAP 动效对照",
+      "selection_role": "counterevidence",
+      "model_attribution": {
+        "claim": "作者比较 Opus 5.5 与 GPT-6.1 Sol；同 brief 不等于相同 orchestration、算力或预算。",
+        "evidence": [
+          {
+            "url": "https://muz.li/blog/openai-devday-2026-for-designers/",
+            "level": "author_primary_article"
+          },
+          {
+            "url": "https://muz.li/blog/claude-opus-5-5-for-designers/",
+            "level": "author_primary_article"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [],
+        "live": [
+          "https://files.muzli.cloud/blog/claude-opus-5-5-for-designers/demos/motion/index.html",
+          "https://files.muzli.cloud/blog/openai-devday-2026-for-designers/demos/motion/index.html"
+        ],
+        "disclosures": [
+          "https://muz.li/blog/openai-devday-2026-for-designers/",
+          "https://muz.li/blog/claude-opus-5-5-for-designers/"
+        ]
+      },
+      "metrics_snapshots": [],
+      "source_audit": {
+        "level": "author_report_not_code_audited",
+        "commit": null,
+        "modules": [],
+        "execution_status": "未运行原创源码；两在线片头演示已手动暂停抽帧。"
+      },
+      "visual_verification": {
+        "status": "两在线演示直接暂停抽帧",
+        "scope": "两侧各核 0.54、6、10.04 秒；可观察字形宽度/旋转、网格及终态排布，未全速观看音画或盲评曲线手感。",
+        "observations": [
+          {
+            "url": "https://files.muzli.cloud/blog/claude-opus-5-5-for-designers/demos/motion/index.html",
+            "observed_at": "2026-10-09T18:25:00Z",
+            "observed_visuals": "网格、字宽/旋转变化及最终标题排布。"
+          },
+          {
+            "url": "https://files.muzli.cloud/blog/openai-devday-2026-for-designers/demos/motion/index.html",
+            "observed_at": "2026-10-09T18:37:00Z",
+            "observed_visuals": "蓝/奶油凝缩字体、六列网格、标题/日期/地点排布。"
+          }
+        ]
+      },
+      "workflow": {
+        "route": "共同设计说明与截图自审，两个不同代理环境",
+        "steps": [
+          "三种 brief 各模型每题一次；共享 frontend-design 指导与浏览器工具。",
+          "Opus 用订阅 Claude Code；Sol 用 API high 与自制 Python/Playwright harness。",
+          "两侧至少两轮自动截图/修复；片头均用 GSAP。"
+        ],
+        "boundary": "单次、非盲、非等预算；作者偏好与速度/成本分别陈述。",
+        "comparison": {
+          "tasks": 3,
+          "runs_per_model_per_task": 1,
+          "opus_reported_minutes": [
+            81,
+            50,
+            74
+          ],
+          "sol_reported_minutes": [
+            17,
+            8,
+            11
+          ],
+          "sol_reported_api_usd": [
+            0.98,
+            0.36,
+            0.53
+          ],
+          "sol_reported_total_api_usd": 1.88,
+          "rounded_component_sum_usd": 1.87,
+          "opus_cash_invoice_usd": null
+        },
+        "title_sequence": {
+          "seconds": 12,
+          "opus": {
+            "reported_minutes": 50,
+            "fix_passes": 3,
+            "concept": "120 BPM / CMYK 印刷",
+            "dependencies": [
+              "GSAP",
+              "Anybody 可变字体"
+            ]
+          },
+          "sol": {
+            "reported_minutes": 8,
+            "fix_passes": 2,
+            "reported_api_usd": 0.36,
+            "concept": "网格旋转与硬切",
+            "dependencies": [
+              "GSAP",
+              "Barlow Condensed"
+            ]
+          },
+          "author_preference": "作者更偏好 Opus 的概念与完成度；不是独立评审团结果。"
+        }
+      },
+      "external_assets": [
+        "GSAP 和外部字体；不等于所有作品资产均由模型从零生成。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者报未手改生成文件。",
+          "Sol 片头工具卡住时人工修工具并重放检查，停滞时间未计。"
+        ],
+        "unknown": [
+          "完整会话、所有工具调用、实际订阅现金成本"
+        ]
+      },
+      "known_failures": [
+        "Sol 片头运行中工具卡住，作者介入修复。"
+      ],
+      "unknowns": [
+        "没有独立重跑、盲评或账单审计。",
+        "无法由订阅时长推导 Opus 实付成本比。",
+        "两侧仅暂停抽帧，不能据三个时刻判断全速节奏、声音或总体视觉优劣。"
+      ],
+      "zaizai_relevance": "支持把动作表现、审美完成度、运行时间与现金成本分轴评估；单 prompt 也可能包含自动 review loop。",
+      "expert_reception": {
+        "author_judgment": "作者在本组更偏好 Opus 完成度，同时 Sol 明显更快。",
+        "qualification_basis": "第一手文章署名/作者身份；不是对动画专业资历的独立认证。",
+        "commercial_context": "作者经营设计媒体 Muzli，文章为其发布平台；未在本记录独立核实赞助。"
+      }
+    },
+    {
+      "id": "leon-paper-style-animation",
+      "title": "纸艺风动画",
+      "creator": {
+        "name": "Leon Lin",
+        "handle": "LexnLin"
+      },
+      "publication_date": "2026-10-09",
+      "publication_date_basis": "原始 X status ID 的 UTC 日期（14:38:03 UTC）；不是检索页相对时间。",
+      "category": "纸艺风短片；渲染方法未公开",
+      "selection_role": "main_case",
+      "model_attribution": {
+        "claim": "原帖作者明确归因 Claude Opus 5.5；没有披露具体渲染器或像素来源。",
+        "evidence": [
+          {
+            "url": "https://x.com/LexnLin/status/2108567673890111948",
+            "level": "author_primary_native"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/LexnLin/status/2108567673890111948",
+        "source": [],
+        "live": [],
+        "disclosures": [
+          "https://x.com/LexnLin/status/2108567676142629016",
+          "https://x.com/LexnLin/status/2108569692357161299"
+        ]
+      },
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/LexnLin/status/2108567673890111948",
+          "observed_at": "2026-10-09T18:55:00Z",
+          "time_precision": "约至观察轮次",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 3855,
+            "bookmarks": 28,
+            "reposts": 1,
+            "likes": 107,
+            "replies": 17
+          },
+          "interpretation": "较新作品的低计数快照，不等于成熟高传播成功或独立受众规模。"
+        }
+      ],
+      "source_audit": {
+        "level": "native_frames_and_author_disclosure",
+        "commit": null,
+        "modules": [],
+        "execution_status": "源码未取得；root 直接核原帖及两段抽帧，未完整播放"
+      },
+      "workflow": {
+        "route": "作者归因 Opus 5.5 的纸艺风动画；具体制作链未知",
+        "steps": [
+          "原帖呈现同心纸层隧道及日落纸海浪、纸船形体。",
+          "作者回复称 no skill used；不能借 Tessel 或 Cinetic 倒推此片。",
+          "作者称音乐由 Claude 选择，是既有录音。"
+        ],
+        "duration_seconds": 30,
+        "boundary": "纸艺画面不证明真实物理纸拍摄或全部代码像素；源码、renderer、素材清单与制作过程未知。"
+      },
+      "external_assets": [
+        "作者回复披露 BGM：Kevin MacLeod《Jaunty Gumption》，incompetech.com，CC BY 4.0；本轮未独立核完整许可/音频文件。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者发布并回答制作相关问题。"
+        ],
+        "unknown": [
+          "完整制作会话、人工反馈或后期、制作时长及实际成本"
+        ]
+      },
+      "known_failures": [],
+      "unknowns": [
+        "具体 renderer、视觉媒体来源、是否存在外部图像/视频资产及完整素材清单。",
+        "纸艺视觉是否来自物理纸、三维几何、二维合成或其他路线。",
+        "完整运动与音画质量未独立观看或评测。",
+        "截至观察传播仍较低，不能称已成熟高传播成功。"
+      ],
+      "visual_verification": {
+        "status": "原帖两段直接抽帧",
+        "observed_at": "2026-10-09T18:55:00Z",
+        "scope": "播放器总长 0:30；两段可见彩色同心纸层隧道，以及暖日落层叠纸海浪和纸船/折纸形体。检索显示的 0:24 是剩余时间，不是总长；未评价连续全片或声音。",
+        "observed_visuals": [
+          "彩色同心纸层隧道。",
+          "暖日落的层叠纸海浪、纸船/折纸形体。"
+        ]
+      },
+      "public_interactions": [
+        {
+          "by": "Ishu Agrawal",
+          "url": "https://x.com/ishuagra02/status/2108577093823205837",
+          "kind": "peer_preference",
+          "assessment": "认为作品有趣且富创意。",
+          "boundary": "同行个人偏好，不是独立专家实测或普遍受众结论。"
+        }
+      ],
+      "zaizai_relevance": "可为七秒短片提供纸层、折叠和空间转场的风格方向；没有公开证明猫角色、rig、长毛或舞姿复刻能力。"
+    },
+    {
+      "id": "leon-motion-recreation-astra-reference",
+      "title": "Motion Recreation：Astra 参考片重建",
+      "creator": {
+        "name": "Leon Lin",
+        "handle": "LexnLin",
+        "repository_owner": "Leonxlnx"
+      },
+      "publication_date": "unknown",
+      "publication_date_basis": "仓库创建及固定提交均在 10 月 7 日，不独立证明作品首次公开日期；未定位本工程独立原始 X 帖。",
+      "category": "非 5.5 的程序重建工程",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "README 将工程归因 Astra，非 Opus 5.5；没有独立核模型会话，也不属于同作者今日纸艺片或 Tessel。",
+        "evidence": [
+          {
+            "url": "https://github.com/Leonxlnx/motion-recreation/blob/0c9c37c784bee4923ecc56b8d5e8791420e06bee/README.md#L3",
+            "level": "author_repository_disclosure"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [
+          "https://github.com/Leonxlnx/motion-recreation/tree/0c9c37c784bee4923ecc56b8d5e8791420e06bee"
+        ],
+        "live": [],
+        "disclosures": [
+          "https://github.com/Leonxlnx/motion-recreation/blob/0c9c37c784bee4923ecc56b8d5e8791420e06bee/README.md",
+          "https://github.com/Leonxlnx/motion-recreation/blob/0c9c37c784bee4923ecc56b8d5e8791420e06bee/NOTICE.md",
+          "https://x.com/jordanarchivess/status/2107536262894915762",
+          "https://github.com/Leonxlnx/motion-recreation/releases/tag/v1.0.0"
+        ]
+      },
+      "metrics_snapshots": [],
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "0c9c37c784bee4923ecc56b8d5e8791420e06bee",
+        "commit_committer_date": "2026-10-07T18:51:52Z",
+        "modules": [
+          {
+            "name": "app.js",
+            "finding": "489 源帧、24000/1001fps；time→帧坐标，renderExact 等待对应 grain 资产后绘制。"
+          },
+          {
+          "name": "scenes/opening-motion.js / scenes/vector-type.js",
+            "finding": "测量姿态插值、复用 artwork、描摹字形轮廓与栅格缓存。"
+          },
+          {
+            "name": "scenes/recovered-grain.js",
+            "finding": "WebGL2 组合 base/source-art/masks 与 recovered grain，再复制回 Canvas2D。"
+          },
+          {
+            "name": "assets-release.json / tools/assets.mjs",
+            "finding": "1,520 PNG 纹理共 8,633,070,048 bytes、十包；setup 校 size/SHA，render 预检仅核存在与 size。"
+          },
+          {
+          "name": "tools/render.mjs / tools/compare.py",
+            "finding": "t=i/fps 等待帧、PNG/FFmpeg 与输出 hash/错误检查；原 soundtrack.m4a 直接音频 copy，SSIM 对照为工具而非本轮重跑。"
+          }
+        ],
+        "execution_status": "16 文件只读审计；未安装执行，未下载原片、demo 或大型纹理"
+      },
+      "workflow": {
+        "route": "Canvas2D / WebGL2 编排测量运动、原作衍生素材与 recovered grain",
+        "steps": [
+          "参考动效按源帧测量动作、几何、颜色与遮挡。",
+          "字形轮廓、复用 artwork 与 1,520 个材料纹理参与代码合成。",
+          "离线逐帧等待资源后 PNG→FFmpeg，加入原 soundtrack.m4a。"
+        ],
+        "duration_seconds": 20.395375,
+        "source_frames": 489,
+        "source_fps": "24000/1001",
+        "boundary": "Astra 工程参考，不是 5.5 原创或高传播证明；代码重建含原作图形、纹理和声音，当前源码 SSIM 未独立全片复测。",
+        "texture_manifest": {
+          "texture_count": 1520,
+          "texture_bytes": 8633070048,
+          "archive_count": 10,
+          "archive_bytes": 8634286080,
+          "downloaded": false
+        },
+        "reported_checkpoint": {
+          "name": "checkpoint 11",
+          "level": "author_readme_not_reproduced",
+          "width": 2880,
+          "height": 2160,
+          "frames": 489,
+          "mean_whole_frame_rgb_ssim": 0.97709338,
+          "lowest_frame_ssim": 0.93770882,
+          "mean_foreground_ssim": 0.93942002,
+          "frames_ssim_ge_099": 155,
+          "boundary": "demo 为旧检查点；当前源码有后续修改未做完整审计。SSIM 不是人类相似百分比、原创或节奏愉悦证明。"
+        }
+      },
+      "external_assets": [
+        "参考片衍生 artwork、测量数据及 recovered grain 纹理；未逐像素核所有提取内容。",
+        "原作音频 assets/soundtrack.m4a，导出以 -c:a copy 复用，非程序作曲。",
+        "Arimo 字体为 OFL 1.1；本机 Arial 不再分发。"
+      ],
+      "external_dependencies": [
+        "Node.js、Playwright Chromium、FFmpeg、node-tar；上游独立许可。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者 README 记录 checkpoint 后继续修订。"
+        ],
+        "unknown": [
+          "原始会话、人工描摹/测量与自动提取的比例、制作时间及现金费用"
+        ]
+      },
+      "known_failures": [],
+      "unknowns": [
+        "未运行验证整片导出、hash 可重复性、实时 fps、内存或音画漂移。",
+        "未下载 8.6GB 纹理；资产磁盘 bytes 不能当运行内存。",
+        "实时 performance.now 不是持续锁音频；离线色矩阵/音频长度/native模式迁移仍需检查。",
+        "未定位本工程原始 X 帖或原站传播数据；参考 X 是输入来源，不是工程发布帖。",
+        "完整原素材授权、代码复用范围及所有提取资产权利未获独立确认。"
+      ],
+      "rights": {
+        "repository_blanket_license": false,
+        "reference_media_permission": "unknown",
+        "notice": "https://github.com/Leonxlnx/motion-recreation/blob/0c9c37c784bee4923ecc56b8d5e8791420e06bee/NOTICE.md",
+        "original_reference_attribution": "https://x.com/jordanarchivess/status/2107536262894915762",
+        "boundary": "NOTICE 明确没有 blanket repository/reference-media license；来源署名不等于获得复制或商用许可。"
+      },
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "只读源码/manifest/作者披露，未观看或下载原片和 demo；SSIM 未重跑。"
+      },
+      "zaizai_relevance": "可借鉴精确时间轴、材料分层、资源等待、全帧误差定位；不能据此解决猫形体、身份、骨架接触或舞蹈，不复制原作资产。"
+    }
+  ]
+}
+

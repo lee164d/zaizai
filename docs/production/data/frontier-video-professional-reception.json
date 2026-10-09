@@ -1,0 +1,753 @@
+{
+  "schema_version": "0.1",
+  "updated_at": "2026-10-09T19:03:14Z",
+  "scope": "2026-09-24至10-09公开可定位的Opus5.5视频／动效专业回应与第一手自测；同类反例可用于判断边界，不冒充全部是高传播主案例的评价。",
+  "method": {
+    "primary_sources": "作者或评论者公开原帖、本人或团队过程文章；身份另查本人职业页、机构或雇主资料。",
+    "native_vs_extracted": "X两条回应与Mary对Gavin五分钟初版的公开转发按本轮原站可见页面核验；其余主源多为公开网页文本提取。文本提取可定位来源，不等于本轮独立播放或认证评论者账号。",
+    "comment_attribution": "评论区文本常有姓名、日期和原帖URL，但无单独评论链接；明确保留该限制。Mary另有独立原始转发和本人链接的职业账号。",
+    "interpretation": "职业人士意见、商业自测、技术人员评价与身份未明的观众意见分别分类。作者履历本身不算第三方背书，同一人两次回应不算两位专家。",
+    "reproduction": "没有运行陌生仓库、登录受限资料或独立重制这些测试。没有复制完整评论、提示词或原始检索日志。"
+  },
+  "limitations": [
+    "目的、独特性、交付质量、预算和技术可运行是不同维度，正负评价不能互相替代。",
+    "这些是经过发布和索引筛选的案例，不能推算总体成功率、行业共识或模型全面优劣。",
+    "评论中的可用、专业或普通观众认不出AI是评价或猜测，不是盲测；自报时间、预算与错误数量没有独立审计。",
+    "影视、动效、设计／UX、媒体分析、产品技术背景分开；商业利益与厂商关系未核实的部分保留未知。",
+    "没有找到Winter、Plush Frog、SPARK、shneural、Tessel更多符合身份与主源要求的具体独立影视专业评价；只说明本轮检索证据缺口。"
+  ],
+  "conclusions_zh": [
+    "找到一条比名人泛泛赞赏更强的具体专业评价：Mary Poplin 在9月25日对 Gavin 首个5分钟片提出收紧剪辑、镜头起点、手指慢动作和背景音乐的修订，认为修改后对多数普通观众可达到看似专业的可用程度。其VFX/后期身份可由 Boris FX 与自己的职业主页交叉确认；这是有条件的判断，不是盲测或行业共识。",
+    "尚未为 Winter、Plush Frog、SPARK、shneural、Tessel 找到更多同时满足专业身份可核、评价具体、主源可定位的独立影视/动画专家评论；这是本轮检索覆盖缺口，不是证明无人评价。",
+    "Gavin 的三部片必须分开：Paul Ricci、Mark Bao、Peter Albrecht 主要对应首个5分钟片，Mary后来的继续喜欢对应 Present Company，Rob Gabel 的媒体分析长评对应27分钟片。人物身份和评价具体程度不同，不能合并成专业影视圈一致认可。",
+    "同类 showreel 的职业评论显示分歧：Haik、Todor、Rob 质疑目的、模板化与定价；Marcello 肯定组装与声音处理加速，同时明确前期创意和后期精修仍耗时。",
+    "Pixel8、Muzli、Kurt 等第一手自测支持执行效率提升，同时披露多轮自动检查、品牌参考、人工反馈、角色与声音失败；它们是有商业利益的案例报告，不足以证明一条提示稳定替代所有专业制作，也不否认代码渲染或多工具代理已完成实际成片。"
+  ],
+  "entries": [
+    {
+      "id": "haik-avanian-leon-showreel",
+      "person": "Haik Avanian",
+      "category": "third_party_professional_substantive_reaction",
+      "reaction_date": "2026-09-28",
+      "primary_source": "https://www.linkedin.com/posts/leonabboud_i-saw-people-on-x-saying-opus-55-could-do-activity-7510307547288014848-e8wN",
+      "target": {
+        "author": "Leon Abboud",
+        "work": "One-prompt 15-second motion-designer resume showreel",
+        "relation_to_main_cases": "Same shneural-derived generic showreel prompt family, a different actual work. Not a review of Winter, Plush Frog or Tessel."
+      },
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "SVA official faculty lists Haikoo Studio founder/designer and former/current Big Human design director; his own Jan2025 post describes a 3D/animation reel.",
+        "identity_scope": "Design and animation practitioner/educator; do not inflate into a universal film-industry spokesperson.",
+        "identity_sources": [
+          "https://sva.edu/faculty/haik-avanian",
+          "https://www.linkedin.com/posts/haikavanian_my-new-animation-reel-is-out-every-decade-activity-7282756183734513666-qozr"
+        ],
+        "assessment_type": "对他人作品的公开回应",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。",
+        "individual_comment_link": "未取得独立评论链接；主源是含姓名和日期的原帖评论区文本。"
+      },
+      "assessment_zh": "他质疑该片只是缺乏沟通目的的动画素材式拼接，技术能堆出运动不等于表达了有意义的东西。",
+      "stance": "negative_on_purpose_and_originality",
+      "interests": "Runs a design studio, so has a commercial stake in creative production. No Anthropic sponsorship/employment identified in the checked primary pages; absence of disclosure is not proof none exists.",
+      "limitations": [
+        "主源为公开LinkedIn原帖的评论区文本提取；本次没有原站浏览器复核或独立完整播放。",
+        "提取内容给出评论者姓名与日期，但没有单独评论链接或该评论绑定的个人档案链接。",
+        "职业身份按另一个本人或机构页面交叉检查，姓名对应不等于账号认证。",
+        "这是具体情境下的专业意见，不能作为盲测、控制实验或模型普遍表现的证明。"
+      ]
+    },
+    {
+      "id": "todor-hlebarov-leon-and-adrian",
+      "person": "Todor Hlebarov",
+      "category": "third_party_professional_substantive_reaction",
+      "reaction_date": "2026-09-29",
+      "primary_source": "https://www.linkedin.com/posts/leonabboud_i-saw-people-on-x-saying-opus-55-could-do-activity-7510307547288014848-e8wN",
+      "target": {
+        "author": "Leon Abboud",
+        "work": "15秒求职showreel",
+        "not_target": [
+          "shneural原片",
+          "Winter",
+          "Plush Frog",
+          "Tessel"
+        ]
+      },
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Own portfolio identifies Motion Designer and Cosmonavt co-founder; studio bio describes Cinematic Animation graduate, six-plus years in motion/animation and After Effects instruction.",
+        "identity_scope": "Motion-design practice, client delivery and animation teaching.",
+        "identity_sources": [
+          "https://todorhlebarov.com/",
+          "https://cosmonavt.studio/todors-bio",
+          "https://cosmonavt.studio/about"
+        ],
+        "assessment_type": "对他人作品的公开回应",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。",
+        "individual_comment_link": "未取得独立评论链接；主源是含姓名和日期的原帖评论区文本。"
+      },
+      "assessment_zh": "他追问 Leon 的8千至1万美元对标价格从何而来、除了单句提示词外何处构成优秀动效，以及使用AI做品牌设计通常要迭代多少次。这是质疑评价口径和价格主张，而非否认代码能生成该片。",
+      "stance": "qualified_challenge_to_quality_and_pricing",
+      "interests": "Co-founder of a commercial brand/motion studio. No vendor relationship established; has normal professional economic interests.",
+      "limitations": [
+        "主源为公开LinkedIn原帖的评论区文本提取；本次没有原站浏览器复核或独立完整播放。",
+        "提取内容给出评论者姓名与日期，但没有单独评论链接或该评论绑定的个人档案链接。",
+        "职业身份按另一个本人或机构页面交叉检查，姓名对应不等于账号认证。",
+        "这是具体情境下的专业意见，不能作为盲测、控制实验或模型普遍表现的证明。",
+        "Comment begins 'As a brand designer'; do not confuse the wording with his separate verified motion-designer identity or his sister/co-founder Ivena's brand-design role.",
+        "The $8–10K figure belongs to Leon's claim; no actual competing quote or procurement record obtained."
+      ],
+      "secondary_reaction": {
+        "date": "2026-09-29",
+        "url": "https://www.linkedin.com/posts/adrian-kul_designed-in-figma-animated-in-opus-55-activity-7510314942689050626-knSr",
+        "substance_zh": "在另一个 Figma→Opus 徽章动效帖下问成品能否事后编辑；这是交付能力问题，未取得作者答复，不能当作成品不可编辑的证据。"
+      }
+    },
+    {
+      "id": "rob-birnie-leon-showreel",
+      "person": "Rob Birnie",
+      "category": "third_party_professional_substantive_reaction",
+      "reaction_date": "2026-09-29",
+      "primary_source": "https://www.linkedin.com/posts/leonabboud_i-saw-people-on-x-saying-opus-55-could-do-activity-7510307547288014848-e8wN",
+      "target": {
+        "author": "Leon Abboud",
+        "work": "15秒求职showreel",
+        "not_target": [
+          "shneural原片",
+          "Winter",
+          "Plush Frog",
+          "Tessel"
+        ]
+      },
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Own Made by DBM page says business launched in2015 producing animation/video and postproduction for B2B/internal communications.",
+        "identity_scope": "Commercial animation and video production. Earlier fifteen years in radio are not fifteen years of animation.",
+        "identity_sources": [
+          "https://madebydbm.com/who-i-am/"
+        ],
+        "assessment_type": "对他人作品的公开回应",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。",
+        "individual_comment_link": "未取得独立评论链接；主源是含姓名和日期的原帖评论区文本。"
+      },
+      "assessment_zh": "他认为这条 showreel 的视觉选择过于陈套，像快速翻看免费的 After Effects 模板；批评指向设计语言和辨识度。",
+      "stance": "negative_on_generic_visual_language",
+      "interests": "Owns a commercial animation/video service; economic stake in production market. No specific paid AI/vendor relationship found.",
+      "limitations": [
+        "主源为公开LinkedIn原帖的评论区文本提取；本次没有原站浏览器复核或独立完整播放。",
+        "提取内容给出评论者姓名与日期，但没有单独评论链接或该评论绑定的个人档案链接。",
+        "职业身份按另一个本人或机构页面交叉检查，姓名对应不等于账号认证。",
+        "这是具体情境下的专业意见，不能作为盲测、控制实验或模型普遍表现的证明。"
+      ]
+    },
+    {
+      "id": "marcello-amora-nicolau-showreel",
+      "person": "Marcello Amora",
+      "category": "third_party_professional_substantive_workflow_reaction",
+      "reaction_date": "2026-09-30",
+      "primary_source": "https://www.linkedin.com/posts/nicolauattallah_this-is-getting-nuts-i-decided-to-test-activity-7510655886017830912-NtnZ",
+      "target": {
+        "author": "Nicolau Attallah",
+        "work": "notforyou.lab showreel",
+        "relation_to_main_cases": "A related code-assisted motion/showreel workflow, not Donald/Gavin/Winter itself."
+      },
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Own Flying Eye Studio about page names him founder/director and describes directing film, motion and CGI; own LinkedIn gives current Creative Director and Motion Designer role.",
+        "identity_scope": "Advertising film, motion, 3D and postproduction; professional identity supported without relying on unverified award counts.",
+        "identity_sources": [
+          "https://www.flyingeye.studio/about",
+          "https://linkedin.com/in/marcelloamora"
+        ],
+        "assessment_type": "对他人作品的公开回应",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。",
+        "individual_comment_link": "未取得独立评论链接；主源是含姓名和日期的原帖评论区文本。"
+      },
+      "assessment_zh": "他报告已经用 Opus5.5 与 Fable 辅助 AE／Premiere 工程组装、素材检查分类、降噪和人声处理；接 DaVinci、Artlist、Higgsfield、ElevenLabs 可扩大制作能力，但连接器增加成本。初剪、声音和 comps 组织大幅加速，耗时的两端仍是前期创意与选素材、后期精修。",
+      "stance": "positive_on_production_acceleration_with_explicit_human_work",
+      "interests": "Commercial studio offers AI-assisted production; both enthusiastic adoption and human finishing align with its business. No independent vendor sponsorship established.",
+      "limitations": [
+        "主源为公开LinkedIn原帖的评论区文本提取；本次没有原站浏览器复核或独立完整播放。",
+        "提取内容给出评论者姓名与日期，但没有单独评论链接或该评论绑定的个人档案链接。",
+        "职业身份按另一个本人或机构页面交叉检查，姓名对应不等于账号认证。",
+        "这是具体情境下的专业意见，不能作为盲测、控制实验或模型普遍表现的证明。",
+        "His list describes his own practice, not verified tools actually used by Nicolau's specific showreel.",
+        "No timing log, cost invoice, source project or independently watched complete production session obtained.",
+        "No claim that he has evaluated faithful cat anatomy or dance retargeting."
+      ]
+    },
+    {
+      "id": "pixel8-two-commercial-briefs",
+      "person": "Prakhar Mehta / Pixel8 Production",
+      "category": "professional_team_firsthand_self_test_not_third_party_film_endorsement",
+      "reaction_date": "2026-09-30",
+      "primary_source": "https://www.pixel8production.com/blog/opus-5-5-motion-graphics",
+      "target": null,
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Agency's own article and about page identify B2B video editing/motion-graphics production business and founder.",
+        "identity_scope": "自述职业背景或本人实践；不等于独立专家认证。",
+        "identity_sources": [
+          "https://www.pixel8production.com/blog/opus-5-5-motion-graphics",
+          "https://www.pixel8production.com/about"
+        ],
+        "assessment_type": "第一手制作自测",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。"
+      },
+      "assessment_zh": "团队称两片最终均可用，但都经过多轮修改。具体修订涉及字体、裁切、真实产品操作、转场风格和节奏；有风格参考的项目更快得到合意结果。支持‘执行成本下降而品牌判断、验收仍有价值’。",
+      "stance": "balanced_positive_first_draft_negative_one_shot_brand_guarantee",
+      "interests": "The article explicitly sells Pixel8 editing/motion services and white-label plans. It was drafted with Opus5.5 assistance; notes/verdict are claimed human team's. Treat as commercial firsthand evidence, not neutral controlled evaluation.",
+      "limitations": [
+        "Two briefs differ in duration, purpose and reference inputs; cannot causally isolate reference effect.",
+        "Frame.io raw review logs and original first cuts not independently obtained.",
+        "Reported timings and notes not reproduced.",
+        "Rhetoric that the model cannot invent direction/watch feel is stronger than two tests warrant; do not adopt as universal impossibility.",
+        "Article's borrowed stories, views, costs and attribution of trend origin are secondary and not accepted here as primary facts."
+      ],
+      "reported_test": {
+        "notchverse": {
+          "duration_seconds": 61,
+          "reference_provided": false,
+          "versions_reported": 3,
+          "review_notes_first_cut": 22,
+          "review_notes_second_cut": 17,
+          "review_and_fixes_time": "Couple of hours, author report"
+        },
+        "pixel8_promo": {
+          "duration_seconds": 20,
+          "reference_provided": true,
+          "reference_style": "Black/white halftone, bold grotesk + italic serif",
+          "versions_reported": 5,
+          "relative_time": "Reported less review time than Notchverse despite more versions"
+        },
+        "notes_count_boundary": "39 is the sum of first two Notchverse cuts, not39 separate failures across two independent films. Approximate category subtotals do not exactly sum39; do not manufacture exact proportions.",
+        "notes_categories": [
+          "Typography/readability",
+          "Layout/framing",
+          "Showing real product actions rather than feature lists",
+          "Transition style coherence",
+          "Pacing and unmotivated movement"
+        ]
+      }
+    },
+    {
+      "id": "muzli-three-design-briefs",
+      "person": "Petras Baukys / Muzli",
+      "category": "professional_design_publisher_firsthand_self_test",
+      "reaction_date": "2026-09-28",
+      "primary_source": "https://muz.li/blog/claude-opus-5-5-for-designers/",
+      "target": null,
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Author's own Muzli profile identifies co-founder and CTO; publisher is design-inspiration/curation platform with UX/development focus.",
+        "identity_scope": "Design/UX and technical prototyping, not established character-animation specialist.",
+        "identity_sources": [
+          "https://me.muz.li/peter",
+          "https://muz.li/blog/claude-opus-5-5-for-designers/"
+        ],
+        "assessment_type": "第一手制作自测",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。"
+      },
+      "assessment_zh": "作者赞赏视觉概念、字体轴与可拖拽时间轴的执行，但过程包含内部多轮截图修复，且明确将全速曲线和手感留给真人判断。",
+      "stance": "positive_with_scoped_perceptual_limit",
+      "interests": "Publisher promotes its inspiration/design platform and nominations; no paid Anthropic relationship established. Do not call commercially unaffiliated.",
+      "limitations": [
+        "One user prompt is not one rendering or zero review iterations.",
+        "Agent's self-reported perceptual limitation in these runs is not a theorem about all models.",
+        "No independent repeated, blind, equal-budget test; no proof of precise animal performance.",
+        "General model-product claims elsewhere in article are outside this audit."
+      ],
+      "reported_test": {
+        "environment": "Claude Code with frontend-design skill, screenshot-capable browser, standing instruction at least two self-review passes; fresh sessions, one user brief each.",
+        "offset_title": {
+          "duration_seconds": 12,
+          "bpm": 120,
+          "engine": "One GSAP timeline",
+          "font_method": "Anybody variable width axis redraws rather than scales letters",
+          "automated_review_rounds": 3,
+          "reported_issue": "Dates remained on screen at loop reset",
+          "reported_limit": "Agent admitted unable to judge full-speed curve feel"
+        },
+        "other_tasks": [
+          "Lenn sea-salt website: ~80min, four automatic review rounds, real-phone/old-hardware limits.",
+          "Hummock music interaction: two self-review rounds, spring numbers do not substitute for human feel."
+        ]
+      }
+    },
+    {
+      "id": "alex-barashkov-toolcraft",
+      "person": "Alex Barashkov / Pixel Point",
+      "category": "professional_design_software_firsthand_self_test",
+      "reaction_date": "2026-09-26",
+      "primary_source": "https://www.linkedin.com/posts/barashkov-alex_tried-opus-55-for-motion-design-conclusion-activity-7509621815980470272-HII_",
+      "target": null,
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Own Pixel Point article identifies CEO/software engineer and introduces its Toolcraft creative-tool starter with motion/keyframe/verification controls.",
+        "identity_scope": "Design-technology/agency practice; not independently established feature-film animator.",
+        "identity_sources": [
+          "https://pixelpoint.io/blog/how-to-craft-personal-design-tools-with-toolcraft/",
+          "https://toolcraft.sh/"
+        ],
+        "assessment_type": "第一手制作自测",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。"
+      },
+      "assessment_zh": "给模型完整 Toolcraft 组件与应用源码后，三个提示得到可反应的快速宣传概念；认可用于过夜探索再挑选精修，但报告设计小错仍需品味发现，并说他这次音效还要自己处理。",
+      "stance": "positive_prototyping_qualified_final_design",
+      "interests": "Tests/promotes his own agency's Toolcraft product; firsthand self-test, not third-party endorsement.",
+      "limitations": [
+        "His SFX remark is his experience, not proof code cannot synthesize sound; shneural and other inspected sources demonstrate such synthesis.",
+        "Three prompts plus existing full codebase cannot be recast as no-assets one-shot.",
+        "No session logs, source of this exact promo, matched baseline or independent aesthetic score."
+      ]
+    },
+    {
+      "id": "jason-c-coffnature",
+      "person": "Jason C. / Crenature Design",
+      "category": "professional_motion_director_firsthand_self_test",
+      "reaction_date": "2026-09-30",
+      "primary_source": "https://www.linkedin.com/posts/jason-c-34b80b56_motiondesign-claude-anthropic-activity-7510938342222454785-Nlar",
+      "target": null,
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Own public LinkedIn identifies Design Director/GenAI Art Director/Motion Design & VFX, current Crenature roles and prior Turner/HBO design work.",
+        "identity_scope": "Self-published professional role and history, no employer-side corroboration in this round.",
+        "identity_sources": [
+          "https://www.linkedin.com/in/jason-c-34b80b56"
+        ],
+        "assessment_type": "第一手制作自测",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。"
+      },
+      "assessment_zh": "给泰国咖啡品牌 Coffnature 的logo与动效参考后，他报告代码做出种子→豆→烘焙曲线→杯→logo叶子的10秒片及横竖版和声音；几轮人类意见后满意，特别表扬模型修正‘几何居中但视觉重心偏12px’的问题，再把过程打包成 skill。",
+      "stance": "positive_on_response_to_direction_not_zero_iteration",
+      "interests": "Commercial creative practitioner promotes own practice and reusable workflow. No vendor sponsorship verified.",
+      "limitations": [
+        "Own trial, not review of existing high-propagation main case.",
+        "Exact12px and production claims author-reported; not source/measurement independently reproduced.",
+        "Author says10seconds; one commenter says12seconds. Use author report with boundary, not infer duration from comment.",
+        "No native X virality evidence or full video visual assessment."
+      ]
+    },
+    {
+      "id": "nicolau-notforyou-showreel",
+      "person": "Nicolau Attallah",
+      "category": "professional_creative_director_author_process_context",
+      "reaction_date": "2026-09-29",
+      "primary_source": "https://www.linkedin.com/posts/nicolauattallah_this-is-getting-nuts-i-decided-to-test-activity-7510655886017830912-NtnZ",
+      "target": null,
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Own portfolio Creative Art & Design; own LinkedIn current Superside Creative Director.",
+        "identity_scope": "自述职业背景或本人实践；不等于独立专家认证。",
+        "identity_sources": [
+          "https://nicoattallah.com/",
+          "https://linkedin.com/in/nicolauattallah"
+        ],
+        "assessment_type": "作者制作过程自述",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。"
+      },
+      "assessment_zh": "作者称30分钟得到完整 showreel，但列明先定视觉语言、写并精修脚本、反复问澄清问题、提供 footage／字体／音乐／资产文件夹。因此‘一键切竖版’不等于零素材、零沟通或所有最终像素均代码绘制。",
+      "stance": null,
+      "interests": "Creative director and AI creator promoting own lab/practice; author is not third-party reviewer.",
+      "limitations": [
+        "Do not import tools listed by Marcello commenter into Nicolau's exact workflow.",
+        "30minutes self-report, preparation time/attempt count not measured.",
+        "Complete output source/render engine not disclosed in read primary post."
+      ]
+    },
+    {
+      "id": "paul-ricci-gavin",
+      "person": "Paul Ricci",
+      "category": "third_party_tv_professional_acknowledgement_not_substantive_craft_review",
+      "reaction_date": "2026-09-25",
+      "primary_source": "https://www.linkedin.com/posts/paulcricci_blown-away-by-this-gavin-purcell-wild-activity-7509235807375974400-VE9H",
+      "target": {
+        "work": "Gavin's first five-minute superintelligence documentary",
+        "x_original": "https://x.com/gavinpurcell/status/2103304514329854102",
+        "not_target": [
+          "Present Company",
+          "27min The Last Invention"
+        ]
+      },
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Own profile describes advisory work, IP/brand and prior Viacom/Paramount/BuzzFeed Studios.",
+        "identity_scope": "TV/media business/production history; precise role history not independently employer-verified here.",
+        "identity_sources": [
+          "https://www.linkedin.com/in/paulcricci"
+        ],
+        "assessment_type": "对他人作品的公开回应",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。"
+      },
+      "assessment_zh": "他公开转发并表达强烈惊讶，另问 tokens 与账单。能证明一位有电视业背景的人确实注意到该片，无法据此推导出他认可其剪辑、表演或动作达到专业标准。",
+      "stance": "positive_but_non_substantive",
+      "interests": "Media/IP advisor. Connection or collaboration with Gavin/vendor not established; do not assume independence or friendship.",
+      "limitations": [
+        "No detailed technical/craft assessment.",
+        "Reaction metadata from extraction is LinkedIn reactions, not X views.",
+        "Not a substitute for additional expert consensus."
+      ]
+    },
+    {
+      "id": "mark-bao-gavin",
+      "person": "Mark Bao",
+      "category": "third_party_product_technology_reaction_not_verified_film_expert",
+      "reaction_date": "2026-09-25",
+      "primary_source": "https://x.com/markbao/status/2103396043908124869",
+      "target": {
+        "work": "Gavin首个五分钟超智能纪录短片",
+        "original_post": "https://x.com/gavinpurcell/status/2103304514329854102",
+        "not_target": [
+          "Present Company",
+          "27分钟The Last Invention"
+        ]
+      },
+      "evidence_status": {
+        "primary_material": "native_x_observed",
+        "professional_identity": "Own about: Goody CTO/co-founder, design/engineering/product, Columbia computer science.",
+        "identity_scope": "Product/technology, no film/animation professional credential established.",
+        "identity_sources": [
+          "https://markbao.com/about"
+        ],
+        "assessment_type": "对他人作品的公开回应",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。",
+        "native_snapshot": {
+          "observed_at": "2026-10-09T17:59:00Z",
+          "views": 120,
+          "likes": 2
+        }
+      },
+      "assessment_zh": "赞赏视觉品味、叙事、俏皮话、服务器机房结尾与猩猩段落。是具体观众评价，但不应改称影视专家背书。",
+      "stance": null,
+      "interests": "Technology/product business interests; no specific relationship established.",
+      "limitations": [
+        "Do not equate biography in another field with animation expertise.",
+        "Small reply reach is not the original film's audience.",
+        "Root native text controls over secondary quoted shorthand."
+      ],
+      "date_basis": "X status ID 的UTC日期；不是后续观察日期。"
+    },
+    {
+      "id": "peter-albrecht-gavin",
+      "person": "Peter Albrecht / @TheAlbrechtCorp",
+      "category": "third_party_qualified_reaction_identity_unresolved",
+      "reaction_date": "2026-09-25",
+      "primary_source": "https://x.com/TheAlbrechtCorp/status/2103376767125717300",
+      "target": {
+        "work": "Gavin首个五分钟超智能纪录短片",
+        "original_post": "https://x.com/gavinpurcell/status/2103304514329854102",
+        "not_target": [
+          "Present Company",
+          "27分钟The Last Invention"
+        ]
+      },
+      "evidence_status": {
+        "primary_material": "native_x_observed",
+        "professional_identity": "Professional film/animation identity not verified; search matches for similarly named economist/company were not adopted.",
+        "identity_scope": "Unclassified commenter.",
+        "identity_sources": [],
+        "assessment_type": "对他人作品的公开回应",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。",
+        "native_snapshot": {
+          "observed_at": "2026-10-09T18:03:00Z",
+          "views": 187,
+          "likes": 2
+        }
+      },
+      "assessment_zh": "他认可技术结果，同时指出可辨识的AI痕迹在叙事组织、旁白cadence和过度统一的电影式视觉语言。并非具体抱怨剪辑太快。",
+      "stance": null,
+      "interests": "Unknown.",
+      "limitations": [
+        "Do not call verified filmmaker/animator.",
+        "Do not merge with unrelated same-name companies or academics.",
+        "Do not replace narration cadence with editing pace."
+      ],
+      "date_basis": "X status ID 的UTC日期；不是后续观察日期。"
+    },
+    {
+      "id": "charlie-hills-process",
+      "person": "Charlie Hills",
+      "category": "marketing_ai_practitioner_process_context_not_verified_animator",
+      "reaction_date": null,
+      "primary_source": "https://charliehills.substack.com/p/opus-55-motion-graphics",
+      "target": null,
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Author's newsletter, not motion/film professional credentials established here.",
+        "identity_scope": "自述职业背景或本人实践；不等于独立专家认证。",
+        "identity_sources": [
+          "https://charliehills.substack.com/p/opus-55-motion-graphics"
+        ],
+        "assessment_type": "从业者方法文章",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。"
+      },
+      "assessment_zh": "作者自己的16种动效说明明确说需要准确状态、好参考与多轮修正，不是一个提示完成全部。",
+      "stance": null,
+      "interests": "Newsletter/subscription and practical prompt resources.",
+      "limitations": [
+        "Only public page read; rest of effects gated by subscription, not accessed.",
+        "No unique publication date confirmed from fetched public text.",
+        "Not an expert endorsement of high-propagation case."
+      ]
+    },
+    {
+      "id": "samuel-lawrentz-confounded-two-run-test",
+      "person": "Samuel Lawrentz",
+      "category": "engineering_firsthand_test_not_animation_expert_reception",
+      "reaction_date": "2026-09-29",
+      "primary_source": "https://samuellawrentz.com/blog/opus-watch-its-own-frames/",
+      "target": null,
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "未核实为电影、动画或动效专业人士。",
+        "identity_scope": "自述职业背景或本人实践；不等于独立专家认证。",
+        "identity_sources": [],
+        "assessment_type": "第一手制作自测",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。"
+      },
+      "assessment_zh": "增加看接触表与批判修复指令后，作者报告从通用暗色渐变字卡改成更有概念的Vim式intro，并修掉屏外命令、层级与穿帮。他自己承认同时改变了审看循环和审美检查表，两个运行不能分离各自效果。",
+      "stance": null,
+      "interests": "Author personal engineering blog, attention/brand interests; not vendor impartiality verified.",
+      "limitations": [
+        "One result each, different total instructions/time/cost, not controlled causal proof.",
+        "No professional animation identity established.",
+        "Contact sheets at2fps can catch layout/story states; cannot establish full-speed timing, subframe motion or audio quality.",
+        "Cost/time are author reports, not independently reproduced."
+      ],
+      "reported_test": {
+        "brief": "6sec1280x72030fps dev-blog intro; node-canvas pure function of time +FFmpeg; claude-p no skills installed.",
+        "run_a": {
+          "usd_reported": 0.32,
+          "seconds_reported": 102,
+          "turns_reported": 10
+        },
+        "run_b": {
+          "usd_reported": 1.02,
+          "seconds_reported": 279,
+          "turns_reported": 34
+        },
+        "additional_input": "At least2 render-contact-sheet-critique-repair passes plus an explicit list of clichés and errors to avoid."
+      }
+    },
+    {
+      "id": "curtis-wiens-drew-showreel",
+      "person": "Curtis Wiens",
+      "category": "third_party_design_reaction_lower_identity_evidence",
+      "reaction_date": "2026-09-29",
+      "primary_source": "https://www.linkedin.com/posts/drewbrucker_traditional-motion-design-just-got-stuffed-activity-7510360886302339073-TbpB",
+      "target": null,
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Own cwiens.com page title identifies senior creative designer; primary LinkedIn prior post says used Three.js/GSAP. Detailed professional history was not fully corroborated in this round.",
+        "identity_scope": "Graphic/creative design rather than proven film/character-animation expert.",
+        "identity_sources": [
+          "https://www.cwiens.com/",
+          "https://www.linkedin.com/posts/cwiens_tried-gemini-as-a-code-assistant-created-activity-7401069231913492480-BFQs"
+        ],
+        "assessment_type": "对他人作品的公开回应",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。",
+        "individual_comment_link": "未取得独立评论链接；主源是含姓名和日期的原帖评论区文本。"
+      },
+      "assessment_zh": "在 Drew 的客户端showreel下提出音乐选择和多处文字溢出问题，同时承认AI执行本身令人印象深刻；指出职业替代口号与成片细节之间有落差。",
+      "stance": "qualified_negative_specific_layout_and_audio_claims",
+      "interests": "Commercial creative-design practice. No vendor relationship verified.",
+      "limitations": [
+        "主源为公开LinkedIn原帖的评论区文本提取；本次没有原站浏览器复核或独立完整播放。",
+        "提取内容给出评论者姓名与日期，但没有单独评论链接或该评论绑定的个人档案链接。",
+        "职业身份按另一个本人或机构页面交叉检查，姓名对应不等于账号认证。",
+        "这是具体情境下的专业意见，不能作为盲测、控制实验或模型普遍表现的证明。",
+        "This subagent has not played the clip to independently confirm the alleged overflowing text or music judgment.",
+        "Do not use as proof that all code sound is poor or that Drew's work is pure video-model generation.",
+        "Lower priority than verified motion studio/institution cases."
+      ]
+    },
+    {
+      "id": "mary-poplin-gavin-first-five-minutes",
+      "person": "Mary Poplin",
+      "category": "third_party_vfx_postproduction_professional_substantive_reaction",
+      "reaction_date": "2026-09-25",
+      "primary_source": "https://www.linkedin.com/posts/marypoplin_i-would-tighten-the-edit-up-only-a-little-activity-7509271416052269057-_Nzc",
+      "target": {
+        "work": "Gavin's first five-minute superintelligence documentary",
+        "x_original": "https://x.com/gavinpurcell/status/2103304514329854102",
+        "not_target": [
+          "Present Company",
+          "27min The Last Invention"
+        ]
+      },
+      "evidence_status": {
+        "primary_material": "native_public_page_observed_by_root",
+        "native_observation": {
+          "observed_at": "2026-10-09T18:38:00Z",
+          "time_precision": "约至分钟",
+          "scope": "无需登录的公开转发全文与引用对象；确认指向Gavin五分钟初版。",
+          "playback": "视频无法播放；未作全片视觉或声音评价。",
+          "comments": "评论需要登录，本次未读取。"
+        },
+        "professional_identity": "Employer Boris FX's dated2019 interview names her senior product specialist and documents rotopaint/compositing/matte-painting and studio training work. Her current own about/contact page gives senior product specialist role, VFX/post experience and links the exact LinkedIn profile /in/marypoplin.",
+        "identity_scope": "Actual VFX/compositing and professional postproduction/tool-training experience. Do not upgrade team technical-award history into an individual Oscar/Emmy claim.",
+        "identity_sources": [
+          "https://borisfx.com/news/ask-the-artist-mary-poplin-senior-product-specialist/",
+          "https://marypoplin.com/?page_id=2",
+          "https://marypoplin.com/?page_id=185",
+          "https://www.linkedin.com/in/marypoplin"
+        ],
+        "assessment_type": "对他人作品的公开回应",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。",
+        "identity_profile_binding": "本人contact页链接到linkedin.com/in/marypoplin；雇主访谈与本人职业页交叉确认。"
+      },
+      "assessment_zh": "她认为经过少量人工收紧剪辑、截掉镜头慢起、加快一个具有AI慢动作感的手指片段、调整背景音乐后，这份内容对多数普通观众可达到看似专业的可用程度；数分钟内容的预算对许多频道有吸引力。这是具体而有条件的专业肯定，指出时间与声音上的残留问题。",
+      "stance": "qualified_positive_with_specific_editorial_and_audio_fixes",
+      "interests": "Boris FX employee/product specialist plus freelance, consulting and training interests. No Anthropic employment or paid endorsement established. Her commercial context should be disclosed; do not call wholly disinterested.",
+      "limitations": [
+        "Exact standalone primary reaction permalink and date available via Exa full text. Direct web read cache miss; this subagent did not native-browser verify or independently watch the complete film.",
+        "The associated parent comment asks whether tokens cost about$250; that is a question, not verified cost. Her budget assessment is qualitative, not an invoice audit.",
+        "For most laypersons is her judgment, not a blinded audience test or proof all professionals cannot distinguish it.",
+        "Only the first five-minute film receives the specific edit/music critique; do not transfer to later films.",
+        "No statement that faithful cat anatomy, motion retargeting or all long-form animation is solved."
+      ],
+      "related_comment_parent": "https://www.linkedin.com/posts/gavin-purcell_im-still-not-sure-people-are-fully-getting-activity-7509119093237735424-IrKn"
+    },
+    {
+      "id": "mary-poplin-present-company-acknowledgement",
+      "person": "Mary Poplin",
+      "category": "third_party_vfx_professional_acknowledgement_not_separate_craft_review",
+      "reaction_date": "2026-10-01",
+      "primary_source": "https://www.linkedin.com/posts/marypoplin_i-continue-to-like-what-gavin-purcell-is-activity-7511462736862552064-biBR",
+      "target": {
+        "work": "Present Company / synthetic beings and unreliable narrators",
+        "author_post": "https://www.linkedin.com/posts/gavin-purcell_opus-55-and-dreamina-ais-seedance-25-activity-7509642481068797952-XMAO",
+        "author_post_date": "2026-09-26",
+        "not_target": [
+          "First five-minute documentary",
+          "27min The Last Invention"
+        ]
+      },
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Same separately checked identity as mary-poplin-gavin-first-five-minutes.",
+        "identity_scope": "自述职业背景或本人实践；不等于独立专家认证。",
+        "identity_sources": [
+          "https://borisfx.com/news/ask-the-artist-mary-poplin-senior-product-specialist/",
+          "https://marypoplin.com/?page_id=185"
+        ],
+        "assessment_type": "对他人作品的公开回应",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。"
+      },
+      "assessment_zh": "她表示继续喜欢 Gavin 做的系列，并在原帖留言喜欢这个系列；没有新增具体动作、镜头或音画技术评价。",
+      "stance": "positive_non_substantive",
+      "interests": "Same Boris FX/postproduction commercial interests; no vendor sponsorship established.",
+      "limitations": [
+        "Keep separate from the detailed9/25 critique.",
+        "A repeated acknowledgement from the same person is not a second independent expert.",
+        "LinkedIn reactions here are not X views."
+      ],
+      "independence": "与mary-poplin-gavin-first-five-minutes为同一人，不计作另一位独立专家。"
+    },
+    {
+      "id": "rob-gabel-gavin-27-minute-documentary",
+      "person": "Rob Gabel",
+      "category": "third_party_digital_media_analytics_professional_substantive_reaction_not_animation_expert",
+      "reaction_date": "2026-09-29",
+      "primary_source": "https://www.linkedin.com/posts/gavin-purcell_over-the-weekend-i-worked-claude-code-running-activity-7510403692701913088-ke_r",
+      "target": {
+        "work": "27min The Last Invention",
+        "author_post_date": "2026-09-28",
+        "not_target": [
+          "Gavin first five-minute documentary",
+          "Present Company"
+        ]
+      },
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Tubular Labs primary company pages in2020 identify Rob Gabel as founder and CEO discussing digital-video audiences. Current Spotter role was not verified in this audit.",
+        "identity_scope": "Digital video/media analytics and creator business, not established as a film animator or VFX practitioner. Identity evidence is dated2020.",
+        "identity_sources": [
+          "https://tubularlabs.com/blog/tubular-covid-19-update/",
+          "https://tubularlabs.com/events/covid_19-confidence-in-the-age-of-uncertainty-episode-1/"
+        ],
+        "assessment_type": "对他人作品的公开回应",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。",
+        "individual_comment_link": "未取得独立评论链接；主源是含姓名和日期的原帖评论区文本。"
+      },
+      "assessment_zh": "长评具体肯定剪辑、写作、镜头和开场悬念，类比 Johnny Harris；同时指出真实人物经历、个人挣扎和专家采访的真实性无法凭空由AI提供。他猜测普通观众可能认不出AI，属于猜测而非测试。",
+      "stance": "positive_about_editorial_execution_with_authenticity_boundary",
+      "interests": "Media analytics/creator economy commercial background. Current business affiliations and relation to Gavin not established.",
+      "limitations": [
+        "Parent public LinkedIn full text exposes name/date/comment, no unique comment permalink.",
+        "Do not cite casual-viewer indistinguishability as measured evidence.",
+        "$500 and roughly6 human hours are Gavin's own primary-post estimates, not independently audited costs/timing.",
+        "No claim of detailed animal anatomy or dance performance assessment."
+      ]
+    },
+    {
+      "id": "kurt-loy-six-worlds-one-brief",
+      "person": "Kurt Loy / Original Copy Studio",
+      "category": "commercial_creative_studio_firsthand_self_test_not_independent_third_party_endorsement",
+      "reaction_date": "2026-09-24",
+      "primary_source": "https://originalcopy.studio/resources/frameworks/claude-code-animation-one-brief.html",
+      "target": {
+        "work": "Six Worlds, One Brief",
+        "duration_seconds": 413,
+        "frames_reported": 12390,
+        "render_fps": 30,
+        "exact_original_x_post": null
+      },
+      "evidence_status": {
+        "primary_material": "public_primary_text_extracted",
+        "professional_identity": "Studio about page names cofounder Creative&AI Lead; own site describes marketing, storytelling, product innovation and XR work.",
+        "identity_scope": "Commercial creative studio first-person production experiment; not a third party reviewing another creator.",
+        "identity_sources": [
+          "https://originalcopy.studio/about.html",
+          "https://kurt.computer/"
+        ],
+        "assessment_type": "第一手制作自测",
+        "independent_playback_review": "本次未独立完整观看其评价对象；评论和自测不替代全片验收。"
+      },
+      "assessment_zh": "这份自测支持纯代码可以组织多风格连续成片，也直接反映角色比例、轮廓辨识、遮挡、路径、三维可见性、语音时间戳与跨镜声音的问题。最初一句brief后仍有阶段审批和自动多轮返工，最终人工负责声音和节奏。",
+      "stance": "positive_on_execution_with_documented_failures_and_human_quality_control",
+      "interests": "Studio article promotes AI creative services; counts and process are author self-report. No independent source project/session/invoice audit recovered.",
+      "limitations": [
+        "Not a high-native-X-data case; no precise original X post or engagement recovered.",
+        "Headline entirelycode excludes cloned narration and stage approvals disclosed in body.",
+        "Article's model cannot hear/watch phrasing overgeneralizes its still-frame-only checking setup; record a run/harness limitation, not universal permanent capability limit.",
+        "The claim conventional editors cannot reflow an edit is broad promotional comparison; not adopted as established fact.",
+        "No independent playback audit in this task."
+      ],
+      "reported_test": {
+        "model_claim": "Opus5.5 in Claude Code, author attribution",
+        "visual_pipeline": [
+          "HTML",
+          "Canvas",
+          "SVG",
+          "Three.js",
+          "HyperFrames fixed-time capture"
+        ],
+        "motion": "Position/rotation/colour functions of time; cartoon uses anticipation, squash/stretch and damped follow-through.",
+        "audio": "Procedurally synthesised music and SFX claimed; human narration via author's ElevenLabs voice clone is external.",
+        "human_role": "Initial brief, approval at each stage, logging, final sound/pacing fixes.",
+        "reported_issues": {
+          "total": 52,
+          "agent_caught": 47,
+          "human_caught": 5,
+          "independent_raw_log": false
+        },
+        "first_draft_failures": [
+          "19pixel character too small",
+          "Walk path through trees caused8seconds of leaves",
+          "Speed lines looked like stilts",
+          "Kawaii restyling lost character likeness",
+          "Paper arm passed behind head",
+          "3D crash then10seconds of black rocket against black sky",
+          "Closing fade6seconds late after ASR hallucinated thank-you in silence",
+          "Empty chapter lead-ins",
+          "Music bleeding across cuts"
+        ]
+      }
+    }
+  ],
+  "maintenance": {
+    "deduplication": "按人物、被评价作品、反应原帖和日期去重；原帖与评论分开，作者自测与第三方意见分开。",
+    "update_rule": "新增原始回应、身份主源、独立复现或明确纠错时更新；不以更多泛泛赞赏增加专家数量。"
+  }
+}
