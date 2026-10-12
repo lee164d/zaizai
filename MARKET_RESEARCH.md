@@ -4,6 +4,10 @@
 
 本文件是市场调查方法的唯一权威入口。[STATUS.md](STATUS.md)记录当前阶段与下一动作，[研究依据](docs/research/MARKET_RESEARCH_BASIS.md)保存来源、具体例证及边界，[观察工作台](docs/research/explorer/README.md)展示可追溯快照。工作台、代码、采集笔记与提案不构成另一套方法规范。
 
+
+
+本次工作风格校准的独立记录见[小红书第一次前台浏览表（2026-10-12）](docs/research/xhs-first-browse-2026-10-12/README.md)，包含逐帖链接、实际阅读范围、评论语境及分镜概念测试；不并入固定面板或趋势结论。
+
 [AGENTS.md](AGENTS.md)决定角色与真实性；[BUSINESS_MODEL.md](BUSINESS_MODEL.md)决定商业路线及制作资格；[视频工作流](docs/production/VIDEO_WORKFLOW.md)决定技术与样片验收。市场研究不改写这些契约。
 
 ## 研究问题与结论上限

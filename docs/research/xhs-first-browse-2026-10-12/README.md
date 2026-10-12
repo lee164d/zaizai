@@ -1,0 +1,91 @@
+# 小红书第一次前台浏览｜工作风格与情绪表达记录
+
+观察日：2026-10-12。由个性化首页顺屏、用户指向、有限主页核对和评论展开形成；是工作风格校准记录，不是平台排行榜。
+
+共 **48 条观察快照、47 项去重记录**；其中 45 项有帖子ID，2 项缺原生ID。
+
+[研究方法](../../../MARKET_RESEARCH.md) · [完整事实与链接（JSON）](observations.json) · [上班尴尬：从评论到分镜](work-awkward-storyboard.md)
+
+本页由 `tools/generate_xhs_first_browse.py` 生成。只改JSON中的案例事实后重建；运行 `python tools/generate_xhs_first_browse.py --check` 检查一致性。
+
+## 阅读范围与边界
+
+- 同一帖子多次记录合并展示，原快照全部保留；蛋糕帖的简记与详细记按已核相同作品合并。
+- 只有ID的早期记录生成标准链接，明确标记为由ID构造，未重新核验可访问；不捏造xsec_token或作者主页。
+- 观察日为2026-10-12；无逐条时刻的早期记录保持null，批次时间不能替代逐条观察时间。
+- 标题、简介、作者声明、直接画面、评论和研究者推测分开保存在快照原字段；未看的部分不得补推。
+- 计数为当时页面显示值，约数保留；没有曝光分母、历史曲线和可比对照，不能声称初升或因果效果。
+- 公开自填女性、内容呈现与评论者实际人口属性不同；未核资格不推断。
+- 记录点赞收藏动作是用户授权的工作参考整理，会改变后续推荐；不视为独立市场反馈。
+- 不存整页DOM、私人地址或可识别的敏感健康叙述；相关分支仅保存必要的非识别性概括。
+- 编写分镜是用户指定的有限概念测试，未拍摄、未发布、未取得目标受众验收。
+
+## 观察表
+
+“原链接”保存实际观察到的完整访问参数；“标准链接”仅由已核ID构造，未重新验活。早期缺失链接或逐条时间如实保留，不补造。表内长字段仅作摘记，JSON保存各次原记录与上下文。
+
+| 编号／帖子 | 作者／已记录主页 | 页面计数或核对说明 | 已看内容与范围 | 评论反馈摘记 | 解释与边界 | 动作 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 建议收藏！Claude Opus 5.5做视频有多离谱 [标准链接·未复核](https://www.xiaohongshu.com/explore/6ac7537d000000000a026183) | Egguy | 未记录 | 二手开源项目清单，无已核验成品表现。可作后续源码线索。 | 未记录 | 未记录 | read_only |
+| 02 老吴大赏 [标准链接·未复核](https://www.xiaohongshu.com/explore/6ab4e093000000000a023ad0) | 小王快去画画 | red heart + yellow star, counts3758/753 | 9种花色简化猫，同一拱背侧头姿态。评论主要讨论授权与商品传播。 | 未记录 | 少线条仍靠身体轮廓表达警惕/嘴硬，可作猫姿态参考，不支持爆款因果判断。 | liked_and_saved |
+| 03 3小时氛围速涂-雪山 [标准链接·未复核](https://www.xiaohongshu.com/explore/6aca428700000000180188fb) | 宝林本迟 | 3473/580，红心黄星 | 已看3张图及评论；原照/插画对照和4步过程。作者说明固有色→色调统一→色调差异；评论提到和谐色调、情绪氛围。 | 未记录 | 以大形/明暗/有限色调形成质感，适合低复杂度创作路线的制作参考。 | liked_and_saved |
+| 04 致敬抽象派大哥 [标准链接·未复核](https://www.xiaohongshu.com/explore/6aba73b9000000001802a49d) | 中年大叔在墨尔本 | 前台计数1863/196 | 转载截图称父亲用吸管给母亲拍成月亮；可见评论有人拍自家猫成血月，另有人接白月光、可爱好甜。故事源头未核验。 | 未记录 | 日常道具形成可见小意外与亲密/幽默，评论出现参与改写，作为事件参考。 | liked_and_saved |
+| 05 我要让所有女生都学会健身 [标准链接·未复核](https://www.xiaohongshu.com/explore/6aaa882a000000001001e299) | 团子大王 | 未记录 | 正文具体描述在器械前发呆、偷偷搜教程；评论问独自怎么去健身房与求教程汇总。仅观察表达，不验证健康建议。 | 未记录 | 降低入门不安/搜索负担，属于信息服务价值，尚非直接短视频作品参考。 | read_only |
+| 06 奶家人躲猫猫大赛-深山城堡篇 （链接缺失） | 奶史 | 未记录 | 看到开场约1分钟，4分04秒总长；角色介绍与藏匿游戏，作者声明含AI并标注updream制作。评论主要角色偏爱、搭档及禁选。 | 未记录 | 可参考观众带着问题看环境，但依赖角色设定，非直接日常情绪对标；未推断实际工具链。 | read_only |
+| 07 在达西庄园想哭 [标准链接·未复核](https://www.xiaohongshu.com/explore/6ac6630d0000000018013aee) | 水嘟嘟 | 前台红心黄星；收藏2546，点赞显示1.2万 | 正文赞美庄园景色与奢华；前排评论换位调侃傲慢与偏见角色，也有反对霸总化/财富化消解原作的留言。只看首图及评论，未遍历12张全部。 | 未记录 | 熟悉故事+具体场景引发观众自发改写；存在相反解读，不能统一归为浪漫沉浸。 | liked_and_saved |
+| 08 街头按摩遇见了crush （链接缺失） | 小猫咪呀(接好运） | 未记录 | 57秒综艺切片；观察多个播放时点。前排评论以按摩风险、明星外貌为主，非标题暗示的crush窘迫。 | 未记录 | 标题处境不等于真实评论响应；初筛假设未获支持。 | read_only |
+| 09 魔卡少女咪 [标准链接·未复核](https://www.xiaohongshu.com/explore/6ac4b2d7000000001203f71e) | 不吃鱼 | 275/47，红心黄星 | 21秒上下对照视频，多时点观看；保留猫圆肚、粗尾、短腿，颈部不清；画面标Higgsfield Genjutsu，未核实完整流程。评论回应猫体型可爱，也指出多转一圈。 | 未记录 | 未记录 | liked_and_saved |
+| 10 三蹦子宣传片，把豪车广告的底裤扒了 [标准链接·未复核](https://www.xiaohongshu.com/explore/6acb82f7000000001a0223ae) | 创意灵感库 | 未记录 | 2分15秒广告戏仿，多时点观察；荒野、冷暖色、侧脸背影、一本正经文案处理普通三轮车。评论继续造品牌名、广告词。 | 未记录 | 把普通对象认真制作成高级广告的反差；观众能续写规则。非目标受众人口统计证据。 | liked_and_saved |
+| 11 老吴握手🤝 [标准链接·未复核](https://www.xiaohongshu.com/explore/6ac8c78d0000000014038b5b) | 很困的白米饭 | 未记录 | 6秒；两猫对立站起前爪接触、有人走近后结束。评论接世纪会吴/握手协议，也有人推测爪卡住；时长评价分歧。 | 未记录 | 首帧异常姿态、极短事件和截断结尾；不将拟人标题视为真实友好行为。 | liked_and_saved |
+| 12 米米分身术！ [标准链接·未复核](https://www.xiaohongshu.com/explore/6abca470000000001500bba1) | 西米 | 红心黄星，1.7万/6606 | 30秒齐舞；重播并检查开场、12秒腾空、20秒双角色近景和末段群像；短肢体、厚实身体、半眯眼、暖色毛发、接地阴影。评论说贱贱萌萌、杨柳腰/水桶腰、年会被抓表演，求整首跟跳。 | 未记录 | 体型与表情反差；短肢体依靠全身倾斜和跳步完成可读舞姿；近景与群像切换。未核实软件或AI流程。 | liked_and_saved |
+| 13 不开玩笑今天的荻花洲有一万人 [标准链接·未复核](https://www.xiaohongshu.com/explore/6acb5dac0000000018014fc9) | real-lqyyy | 红心黄星，39/10 | 完整5张LIVE照片的静态画面；厦门滨水夕阳、巨型侧头少女装置、人群拍照。评论晒自己照片、避开人流时段、落日、到此一游。 | 未记录 | 角色姿态、尺度和现实人群形成空间关系；标题人数未经统计，不推断全体情绪或热点初升。 | liked_and_saved |
+| 14 今天吃芋圆烧仙草 [标准链接·未复核](https://www.xiaohongshu.com/explore/6abbb01d0000000015009009) | 慕小奕 | 未记录 | 65秒，观察切巨大芋头、烹饪、端甜品等多时点，含AI声明。前爪拟人握细工具；评论多次提猫砂铲、猫劳动和芋头尺寸。未充分核实被指猫砂铲的准确镜头。 | 未记录 | 对照米米：制作细节多但本轮观察中角色神态与关系不够鲜明；不作为新增主参考。 | read_only |
+| 15 5秒见证一张神图的诞生 [标准链接·未复核](https://www.xiaohongshu.com/explore/6ac0d1010000000014003115) | 尼脑子瓦特啦 | 红心黄星；10万+/1万（显示取整） | 播放器总时长约4秒，人物绿色服饰与小果子同色，步伐、头发、掉落果子制造动势；正文氛围摄影标签。评论以袋子质量、水果种类和掉落为梗。 | 未记录 | 少元素、统一色调、可读动态瞬间；不能把互动归因于单一氛围情绪。 | liked_and_saved |
+| 16 三个人蹬着白天鹅脚踏船逃命 [标准链接·未复核](https://www.xiaohongshu.com/explore/6ac615ff0000000014033007) | 贰毛 | 未记录 | 4分58秒连续动画，观察数分钟及多个场景；旧城、人物、天鹅船同一线条配色体系，近景表演与大环境远景对照。作者含AI声明，并回复用AI做，片尾后续观察补充工具列表。评论赞质感和追后续，也有台词冗余批评。 | 未记录 | 线条配色、空间层次参考；题材和长剧情与在在日常方向距离大，不直接改路线。 | liked_and_saved |
+| 17 爱看的团播出现了！ [标准链接·未复核](https://www.xiaohongshu.com/explore/6abce1a90000000018014f94) | Yrabbcon | 未记录 | 桃花笑猫齐舞；页面可能含AI标记。五只不同身材猫，舞台文字和粉色布景；12条评论显示，关注杨柳腰、瘦黑猫、大小号差异。 | 未记录 | 与米米同舞曲标签的对照；评论共同抓腰身反差，但视觉重点不同。无法据不同互动量判断成败原因。 | read_only |
+| 18 欢迎来到乱七八糟但很好看的地方🌞🌛 [原链接](https://www.xiaohongshu.com/explore/6abc6a90000000001a025a85) | 小又创意💡 | {"likes":"4.3万","saves":"8459","comments":"408"} | 首帧正常人物和平底锅对照巨型煎蛋；31秒片段含多种超现实材质环境。作者声明AI生成。仅观察若干画面，未确认生成工具。 | ["有人喜欢裙子与复古色彩","有人联想到空无一人且不死的世界","有人觉得被包裹、天空也假","有观众联想到发烧时的梦"] | 尺度反常清晰、质感鲜明；情绪有分歧，不作为普遍治愈证据。 | liked-and-saved |
+| 19 小猫吃笔记本给我卖萌是吧 [原链接](https://www.xiaohongshu.com/explore/6ab0f0920000000033035892) | 厚如 | {"likes":"1.2万","saves":"531","comments":"373"} | 照片中幼猫嘴贴笔记本电脑侧边；近景遮挡、眼神与胡须清晰。未确认拍摄加工过程。 | ["首个可见评论以原图加催回消息式威胁字幕，1285赞；回复类似图片107赞","真的好喜欢看小猫，刷到就得停下来看两眼hhh，251赞","未知全貌不予置评，谁知道电脑是不是小猫买的，61赞"] | 可爱猫体+认真神态+轻微破坏/阻拦，观众可用来表达轻度人际情绪；仅图片参考。 | liked-and-saved |
+| 20 工作之余看到一组很神经的图 [原链接](https://www.xiaohongshu.com/explore/6ac8a3f8000000001203c860) | 佳佳不吃姜. | {"likes":"9585","saves":"2397","comments":"548"} | 16张全部逐张观察。同一白底开心果通过开合程度、果仁有无、数量及相对位置配情绪文字。正文标注原作者火星移民指南；未核原作。 | ["有人将前7张理解为周一至周日，145赞","有人展示多年使用的类似头像，191赞（不能确定指本组全部）","有人提到喜欢开心坏了、和你一起最开心","有购买开心果的自述，未核实交易"] | 以少量状态变化映射情绪及人际关系；文字依赖强，转动画需重新验证视觉独立可读性。 | liked-and-saved |
+| 21 国庆节后上班的你belike [原链接](https://www.xiaohongshu.com/explore/6ac7ad5c000000001a02a354) | 大明湖畔的小夏夏 | 未记录 | 18张全部观察，游戏角色的工作及生活表情图；前台封面误看成视频，详情为图集。 | ["野人先生试吃我真的绷不住了，687赞，对应图18","复工加班、缺少自己时间的长评论，71赞，回复15赞","有观众质疑软广，未验证商业关系"] | 低粉账号异常高赞成立；解压情绪部分适配，整体程序员和游戏文化较重，不作为优选。 | read-only-partial-emotional-fit |
+| 22 谁懂睡醒看到这一幕有多神圣哈哈哈哈哈哈哈 [标准链接·未复核](https://www.xiaohongshu.com/explore/6acb6aaa000000001303cae2) | 初六不出溜 | 未记录 | 首页1472赞；猫似在天花板附近。两次打开详情后退回首页，未核空间原因、评论或主页，不点赞收藏。 | 未记录 | 未记录 | pending-detail-unavailable |
+| 23 你问我为什么喜欢猫咪 [原链接](https://www.xiaohongshu.com/explore/6ab12a3b0000000033035873) | 思鱼鱼🐟 | {"likes":"10万+","saves":4965,"comments":1145} | 约9秒，灰猫双爪落入石坎缺口；与选编视频同一猫及场景。来源帖09-21，未见拍摄原文件。 | ["祖祖辈辈都这样停手，都凹了，09-22，2.1万赞","猫咪停手位，8598赞","我的咪咪也喜欢趴在这里，939赞","多位观众发布类似卡位图片"] | 猫体自然不需拟人改造；爪子与缺口刚好适配提供可爱和奇妙感，观众持续赋予停猫位、代代传承等拟人意义。符合情绪偏好；不是刚发布初升。 | liked-and-saved |
+| 24 美少咪战士，变身！ [标准链接·未复核](https://www.xiaohongshu.com/explore/6ab276c10000000034001065) | 姜姜橘 | 未记录 | 末段长腿人形化与在在猫型约束不符；节奏评论有分歧 | 未记录 | 末段长腿人形化与在在猫型约束不符；节奏评论有分歧 | skip |
+| 25 最最最好的朋友 [标准链接·未复核](https://www.xiaohongshu.com/explore/6acb218d0000000014003d55) | 蒲公英的约定 | {"likes":"1.9万","collectionsBefore":1946,"comments":929,"followers":4833} | 双猫贴行与白狗后方旁观形成亲密/局外人双重解读；低粉但已有多篇高赞，不定性素人突然爆量 | [["就蒜挤进去也是橘外人",4188],["不管是什么物种的黄毛都爱勾肩搭背",1979],["三个人的友谊太拥挤",571]] | 双猫贴行与白狗后方旁观形成亲密/局外人双重解读；低粉但已有多篇高赞，不定性素人突然爆量 | liked_saved |
+| 26 看猫咪轻轻倒下…… [标准链接·未复核](https://www.xiaohongshu.com/explore/6aca48da0000000018039b80) | Momo | {"likesDetail":1901,"likesProfile":1915,"collectionsBefore":82,"comments":73,"followers":20} | 未记录；范围：看清静帧与评论；Live倒下动作未成功连续观察，不归因具体运动质量；单篇显著突出，不视作全平台趋势 | [["咪想倒就倒了不需要任何理由",107],["哈哈哈咪怎么突然倒下了",97],["感觉这个动图怪怪的 倒下去的时候",1]] | 未记录；边界：看清静帧与评论；Live倒下动作未成功连续观察，不归因具体运动质量；单篇显著突出，不视作全平台趋势 | liked_saved |
+| 27 异常世界录-005《静止者》 [标准链接·未复核](https://www.xiaohongshu.com/explore/6a9128490000000020030dce) | Flicker2045 | {"likes":"10万+","collections":"3.5万","comments":4065} | ["平涂线稿与纹理统一","静止设定使有限动作成为故事的一部分","城市制度层层扩展再落到亲情","观看开场/医院/姿势课/拥抱/结尾并回看静帧；非逐帧审计，未验证音轨细节"] | [["千寻竹：重新解释妹妹接蛋糕、弟弟愿望并补写两个老人结局",26000],["补写结局的追加评论",9341],["非常有内容，以前上海制片厂动画片的感觉",17000]] | 统一美术与角色资产、旁白分镜预演、少量生成运动、代码控制时间线及合成；原作者具体工具未核实 | liked_saved |
+| 28 认识了一位草原上的朋友，这是他的家 [标准链接·未复核](https://www.xiaohongshu.com/explore/6ab8e483000000001303e295) | 西北 art | {"likes":"2.4万","collectionsBefore":3263,"comments":511,"followers":"3.1万"} | ["书桌/灯/厨房/植物标本/衣服等与生活活动相关","日常具体对话与比喻，而非泛泛治愈标签","评论同时有向往与防虫/快递/劳动负担的现实提问"]；范围：11张图片全部观察；Live动态未逐一验证；首批评论已读 | 作者用树木、赶海、松针酒、共同的书连接陌生人；观众联想草原上的小木屋 | 未记录 | liked_saved |
+| 29 一起去旅行吧～ [原链接](https://www.xiaohongshu.com/explore/6acaef35000000001203c565?xsec_token=AB0x_ULqcNcbF3oRehPKMYF5VFd6HcsW5RMUL4WNtTxow=&xsec_source=pc_feed) | 猫猫 | {"likes":198,"saves":30,"comments":22} | 实拍登机廊桥叠加三只二维角色，以纵深、前后距离、行李和回头动作表达同行；单图，无动作判断。 | ["乌师傅果然是最潮的","小兔子难得还带了行李","有钱仔三小只","去哪里旅行呀？"] | 未记录；边界：未核对作者粉丝，非爆文或初升证明；既有IP熟悉度是重要条件。 | liked-and-saved-verified |
+| 30 贵是贵了点，但吃着不烧心！ [原链接](https://www.xiaohongshu.com/explore/6ac8bf17000000001a030749?xsec_token=ABJDwhF-FRHB_9NQSrNFTCkZYh-wfGCZE0a7eG5B1LeAA=&xsec_source=pc_feed) | 咪dou大王 | {"likesDisplay":"2万","saves":7477,"comments":349} | AI标注的3分02秒猫咪面馆叙事；观察到切肉、煮面、顾客询价18、给工人上面片段。猫体型大体保持，但握筷爪部有拟人化。 | ["不烧心到底什么意思（无恶意）","连猫咪都知道了做生意要凭良心","下次带上我家毛孩子吧"] | 未记录；边界：未核对粉丝和原创；作者性别未知，按用户新要求不纳入女性创作者候选，未点赞收藏。 | read-only |
+| 31 江浙沪这几天上下班路上都是这种状态吧 [原链接](https://www.xiaohongshu.com/explore/6acb413b000000001a03292b) | 再睡亿分钟😪 | {"likesDetail":3041,"likesProfile":3063,"saves":235,"comments":759,"followers":47} | 桂花树下骑车，夸张鼻孔漫画表达嗅觉愉悦。评论“上班都开心了”286赞，“换成哈罗单车…想要个图发朋友圈”；也有不喜欢气味者。 | 未记录 | 未记录；边界：作者性别无公开确认，不纳入女性候选；图片原创未知；Live动作未核对；评论医疗说法未验证，未采纳。 | read-only |
+| 32 我的小狸花一定爱惨我了吧… [原链接](https://www.xiaohongshu.com/explore/6aa8949a000000002900fb63?xsec_token=ABoqx16ubZ0JXDTCgxBwD52U-Sbc7SVCh9a3e2UkWcQD4=&xsec_source=pc_feed) | 抡大锤的咪 | {"likes":1773,"saves":101,"comments":106} | 近景床上，猫由靠近女主人到闭眼贴脸，亲密由主动空间接近表达。 | ["按照猫界社交规则，这个时候你应该给他舔毛了","我来回访了，你给他舔毛了没有？","狸花猫这么亲人吗？我养的是啥"] | 未记录；边界：9月15日旧帖；相对该账号近作非异常爆文，作为动作/关系参考，不称初升。只可靠观察开始和结尾画面，未逐帧分析。 | liked-and-saved-verified |
+| 33 世界上最可爱的蛋糕～ [原链接](https://www.xiaohongshu.com/explore/6ac9cf3d000000000100952b?xsec_token=ABnOuisa3uicqWP0f3OB3sIUbDOsj_F5ipGQJo7vbeJiE=&xsec_source=pc_feed) | 你要这么想我也没办法 | {"likes":873,"saves":196,"comments":8} | 奶蛋既有梗和角色依恋延伸到现实生日蛋糕；评论表现为想拥有、询价、问店与@朋友；跨帖认梗和复刻证据另存；范围：页面共8条，阅读到7条根评论和1条作者回复；不是8个独立评论者 | ["宝宝，可以问一下多少钱嘛","宝宝能问下有其他角度的图吗","求问哪家订的多少米呀","怎么这么萌","啊啊啊啊，啊啊啊啊啊我想要这个","@朋友","甜品商家表示也可以做"] | 未记录 | liked and saved |
+| 34 自家角色第一次跑宣传，有点不熟练 [原链接](https://www.xiaohongshu.com/explore/6ac0f2f7000000001c00ca63?xsec_token=ABjnHToQaOrc5-8Ohr9YR1QObdipLV3-TNUnd8N38QGNk=&xsec_source=pc_feed) | 舞舞舞！ | {"likesLabel":"5.7万","savesLabel":"1万","comments":1708} | 26秒短片，女孩与白色动物靠近镜头宣传，字幕这个姐姐是一个新人动画博主、球球关注 | 未记录 | 未记录；边界：未逐帧完整理解；评论未加载、作者性别未核实，未点赞收藏，不纳入女性账号样本 | 未记录 |
+| 35 自己画的猫猫狗狗情侣手机屏保 [原链接](https://www.xiaohongshu.com/explore/6acb0e95000000000a025433?xsec_token=AB47cuXqUZW5s_SAkJx_6F6fd01LO886VhpHiFNZJqxXU=&xsec_source=pc_feed) | 云止 | {"likes":890,"saves":353,"comments":230} | 两幅粗笔触猫狗探出车窗图，Freedom/Love；前10条根评论8条求原图，作者引导私信/关注领取 | 未记录 | 未记录；边界：不能将领取资源互动视作情侣情绪的独立强证据；作者性别未核实，未纳入女性样本、未点赞收藏 | 未记录 |
+| 36 从此世界上多了一个伤心的女生#拼豆 [原链接](https://www.xiaohongshu.com/explore/6abb2f87000000001a027903?xsec_token=ABbiaOCMYFgYPqpAMtXZR3scP9a7fsnU1B2qiun5uet_Y=&xsec_source=pc_feed) | [零碎小雨](https://www.xiaohongshu.com/user/profile/6a59e12a000000000e03e000?xsec_token=ABHSwvSXtzzscUsy2O-x_YT4q4vber4INdaL4wCNXb6fg=&xsec_source=pc_user) | {"likes":369,"saves":28,"comments":112} | 未记录 | [{"text":"感觉板子上的懒羊羊比屏幕里哭的更伤心","likes":310},{"text":"反耳呢，哭的更伤心了","likes":159},{"text":"给对象拼的拼了一下午全撒了","likes":12},{"text":"我要乱七八糟的哭"}] | 现实手作失败恰好强化原图哭泣表情；投入损失与幽默重读叠加，评论继续创造表达；边界：只读首批约10根评论及部分回复；非全站爆量或初主升证据，无法由照片确认实际散落过程 | liked_saved |
+| 37 闺女给自己剪了个发 [原链接](https://www.xiaohongshu.com/explore/6ac748c3000000001a02213b?xsec_token=AB6yAGi8zkfrKJ2xpM-wnvXf0N3Ft2J8hKopBOB7-cxms=&xsec_source=pc_feed) | 美莱AI生活 | {"likesLabel":"1.6万","saves":958,"comments":336} | 开场女孩抓住前额发束，剪刀接近，末画面站在梳妆台前 | 未记录 | 未记录；边界：评论未加载、重播失败，未完整观察剪切结果，性别未知，未点赞收藏 | 未记录 |
+| 38 今天做杨枝甘露，好喝，毛豆难得的没捣乱 [原链接](https://www.xiaohongshu.com/explore/6aac7b400000000012027648?xsec_token=ABiC6GTCpSaItj6oKwr8BBj2nQI4E57FNVrhO8S-v5_hE=&xsec_source=pc_user) | 毛阿豆喵 | {"likes":2117,"saves":256,"comments":52} | 49.97秒，截取观察到运水果木车、锅前倒料；背景橘猫跳绳偏人形。未逐帧完整观看 | [{"text":"好治愈阿～治愈上午的班 下午又要开工了","likes":7},{"text":"给本咪来一杯"},{"text":"好像一家三口"},{"text":"看得我都想做一杯了，估计明天睡醒就不爱动弹了","likes":12}] | 未记录；边界：单条明确上班反馈不代表全部观众；9月18日旧帖不能证明近期主升；未验证具体生成工具；猫比例不作为在在标杆 | liked_saved |
+| 39 左滑帮我开窑！ [原链接](https://www.xiaohongshu.com/explore/6aafce75000000002602114e?xsec_token=ABpARTQfmj3nSwfV8R4Zz7OiwopmzUZ-die5Hjnch7Mq8=&xsec_source=pc_feed) | 呼呼麻花 | {"likes":4993,"saves":500,"comments":156} | 素胚上淡蓝小鱼盘经烧制后蓝色更深、釉面透亮；评论含自己的陶艺作品和跨载体联想 | [{"text":"喜欢第一张的颜色，喜欢第二张的清透感","likes":10},{"text":"不会画画的去景德镇可以拥有这样的盘子吗","likes":3},{"text":"有点像这杯酒的感觉 名字就叫不养鱼","likes":79},{"text":"不知道最后会是什么样","likes":42}] | 未记录；边界：性别未核实，不加入已确认女性样本；旧帖，不代表当前增速；未点赞收藏 | 未记录 |
+| 40 选择奶蛋还是奶鼠？ [原链接](https://www.xiaohongshu.com/explore/6ab4d831000000001403b289) | 奶史 | {"likes":6784,"saves":1395,"comments":366} | 未记录 | [{"text":"有蛋先选蛋，无蛋就选蛙","likes":1126},{"text":"奶蛋我保准你是天使","likes":457},{"text":"根本没有这种生物","likes":113}] | 未记录；边界：作者性别未确认，只作为梗语与角色好感的背景证据；视频未完整观看；未点赞收藏 | 未记录 |
+| 41 奶蛋 红糖糍粑（嚼嚼嚼 [原链接](https://www.xiaohongshu.com/explore/6ac614380000000018039c14?xsec_token=ABouD4AwEzN4DQLcFtA9NGkUDPmtON38SfXu-eGbmIb2s=&xsec_source=pc_search&source=web_search_result_notes) | 李西西 | {"likes":6839,"saves":1058,"comments":882} | 未记录 | [{"text":"为啥我做成这样了","likes":78,"evidence":"晒制作成品图"},{"text":"世界上根本没有这种奶蛋","likes":60},{"text":"又多了一段核心记忆","likes":6},{"text":"奶家人来支持了，如此萌","likes":9},{"text":"当我意识到这不是ai","likes":1},{"text":"煮熟之后成高坚果了…（详见JSON） | 未记录；边界：读取约20条根评论和部分回复，不代表全部882条；只观察到实物食物制作画面，未确认完整工具流 | 未记录 |
+| 42 秋天吃🍁奶蛋甜品 不烧心❗️❗️ [原链接](https://www.xiaohongshu.com/explore/6acb6264000000001a02b898?xsec_token=ABt1MsGUtQEVxFa8uaLN51_EHDKvMUR2TNggpt5Nyi2rA=&xsec_source=pc_user) | 李西西 | {"likes":4143,"saves":484,"comments":595} | 未记录 | [{"text":"根本没有这个甜品！","likes":207},{"text":"宁只怕","likes":11},{"text":"有点萌，希望是爆珠或者芋圆那种口感"},{"text":"我要吃"},{"text":"雷霆奶蛋","likes":19}] | 未记录 | 未记录 |
+| 43 不到啊，祖祖辈辈都这么停手的🤣🤣 [原链接](https://www.xiaohongshu.com/explore/6aca229d000000001500965b?xsec_token=AB0x_ULqcNcbF3oRehPKMYFw29nw0MozciAL792p0ZE60=&xsec_source=pc_feed) | Miss君来了 | {"likes":"10万+","saves":2698,"comments":524} | 未记录；范围：首批10根评论及首条展开回复；非全部524条 | [{"root":"得是用了多少年的停猫场","rootLikes":"1.8万","replies":[{"text":"有没有可能，那个是门中间卡门的那个槽呢","likes":4089},{"text":"一句门槛槽剥夺了多少小猫的努力","likes":3861},{"text":"我不信！就是小猫咪祖祖辈辈一代接一代放手压出来的","likes":754}]},{"root":"小猫拿巴…（详见JSON） | 观众在事实纠正后仍继续维护可爱想象，共同命名、偏爱和接梗本身形成亲近体验。；边界：同源转载与原帖不算独立作品；无法据评论判断年龄性别或趋势增速。 | 未对转载点赞；此前已点赞收藏来源帖 |
+| 44 奶龙毁了我的约会 [原链接](https://www.xiaohongshu.com/explore/6acba71e000000001803abc8?xsec_token=AB47cuXqUZW5s_SAkJx_6F6c83D1ijqIVZiQIsnIMFdWQ=&xsec_source=pc_feed) | [派派](https://www.xiaohongshu.com/user/profile/5b462b8e6b58b7057723d23a?channel_type=explore_feed&parent_page_channel_type=web_profile_board&xsec_token=ABicahTUzYgX7ypjsn_Adm9fT0kilkc2F3m2GJBr_9S7k=&xsec_source=pc_user) | {"likes":"3.5万","saves":1779,"comments":2254} | 未记录；范围：7张静态画面全部观察；Live运动未逐个核实；前10根评论及求婚评论展开回复 | [{"root":"你们画的还蛮像的，可以获得称号奶娲","rootLikes":"1.8万","replies":[]},{"root":"提笔成奶吗好羡慕啊","rootLikes":3032,"replies":[{"text":"想出提笔成奶的也是需要请高人了","likes":1371}]},{"root":"派老师我要是对面我现在已经筹划跟你求婚了","rootLikes":3574,…（详见JSON） | 熟悉IP和认真造词引起共同玩耍；明确回复支持能一起抽象的关系兼容性，而非约会失败。；边界：关系经过只来自作者自述；不能代表目标女性总体，未核粉丝和近期基线；不是初主升证明。 | read-only |
+| 45 少女的烦恼😣 [原链接](https://www.xiaohongshu.com/explore/6ac4ffdb000000001c00e6f6?xsec_token=ABTkUON53UZNlaH3a_Mtwezimmgl4VloQp3XAeDsw_Ed0=&xsec_source=pc_feed) | [七月于橙](https://www.xiaohongshu.com/user/profile/6602b4b9000000000b030907?channel_type=web_note_detail_r10&parent_page_channel_type=web_profile_board&xsec_token=AB63R-XHQdfbI13ZxECrNcEUsjcggF3iNUZY8Zc_gL-dw=&xsec_source=pc_user) | {"likes":2570,"saves":1197,"comments":85} | 少女近景托腮，银白头发、蓝眼、粉颊、深蓝背景与单个暖橙星芒；纸面彩铅笔触。不是可辨识的具体烦恼事件。；范围：首图已看；10图未全部读取；可见前11根评论含作者置顶、乱码评论和图片评论，未将其当全部85条。 | [{"root":"有没有短发，一刀切短发应该也很好看","replies":[{"text":"我收藏过一张这个","likes":8}]},{"root":"第一张有没有对应男生的呀 可以情头","replies":[]},{"root":"好可爱，谢谢主包，礼貌拿图","replies":[]},{"root":"好米好米","replies":[]}] | 可能通过可认领的理想自我形象与柔软审美直接提供情绪价值；求发型变体、情侣头像及拿图是具体使用意愿。；边界：评论未直接证明深层身份心理或目标年龄；整体图集互动不能全部归因首图；头像资源用途是收藏的替代解释；原创标签不等于制作过程已核。 | read-only; image generation test requested |
+| 46 今日份meme丨0930 [原链接](https://www.xiaohongshu.com/explore/6abc56aa000000001802d974?xsec_token=ABWryiiOILM-7x_WxsPJp4hnFwoXGtInJJKUpi4KDldSo=&xsec_source=pc_feed) | meme收藏家 | {"likes":"5404","saves":"789","comments":"34"} | 首图上半为双人椅广告，下半为柴犬独坐、另一座位放零食饮料、面向壁炉的拼图。；范围：第1/10图放大；可见评论约10根及部分回复；其余9图未读 | [{"text":"第一个是真想要","likes_display":"赞","context":"根评论"},{"text":"下半张图的用法心动了","likes_display":"赞","context":"同一评论者自回复"}] | 亲密关系用途转为独处享受；改用法产生满足与幽默。；边界：作者性别未核对；合集互动不能归因首图；转载来源未核对；不是近期增长证据。 | 只读 |
+| 47 每天上班都感觉好尴尬 [原链接](https://www.xiaohongshu.com/explore/6ac9fd5000000000180160b6?xsec_token=ABnOuisa3uicqWP0f3OB3sIT2YkEx7K2UgIhIrlqowcRQ=&xsec_source=pc_feed) | momo | {"likes":"1.3万","saves":"2506","comments":"2976"} | 纯文字卡片标题概括上班尴尬；正文包括领导对话、同事玩笑、食堂半熟人相遇、坐工位。作者置顶回应称同类回复减轻孤独。；范围：正文完整；约30条根评论及其默认回复；主动展开6条回复链的首批追加回复（建群、电梯回避、走廊偶遇、上班人设、群体融入、权威关系），不是完整2976条；按当前默认展示顺序，排序规则未核。 | [{"id":"W01","level":"author_pinned","quote":"看到这么多人和我一样感觉没那么孤独了","likes_display":"2109","context":"同条置顶还猜测大家是否都假装松弛；猜测不作事实。"},{"id":"W02","level":"reply_to_group_proposal","quote":"马上在群里也尴尬","likes_d…（详见JSON） | [{"emotion":"关系分寸不确定","basis":["W04","W05","W08","W09"],"need_inferred":"不失礼也不必持续表演；选择安静或暂缓的空间。"},{"emotion":"维持合群形象的疲惫","basis":["W06","W11"],"need_inferred":"可以卸下工作人设，有不必回应的时刻。"},{"emotion":"以为只有自己别…（详见JSON） | liked_and_saved |
+
+## 少女插画溯源
+
+Google Lens未找到精确匹配；最初艺术家未确认；按用户指示停止继续溯源并返回首页。
+
+| 已核查链接 | 观察 | 结论层级 |
+| --- | --- | --- |
+| [来源](https://www.instagram.com/p/Ddbw5IvE02C/) | 蓝底金发圆脸少女抱黑猫；文案为Eternal Art 72色彩铅导购；未见原作者署名与作画过程。 | visually_similar_distributor_not_verified_artist |
+| [来源](https://www.reddit.com/r/CreditToTheArtist/comments/1lvj0p3/who_is_the_original_artist/) | 讨论另一张长颈成年金发女性插画，不能用于本图归属或AI判断。 | excluded_different_image |
+| [来源](https://www.kyotomm.jp/HP2016/english/event/exh/kyotomagic2012eng.html) | 中原淳一、高桥真琴与少女抒情画的历史参考，不证明当前图作者。 | style_history_only |
+
+Google Lens的相似图片、导购文案与风格史来源，都不能证明这张图片由谁最先创作。
+
+## 后续复访
+
+按原链接回访并追加快照，不覆盖旧计数。优先补缺失链接、具体评论语境、同作者对照和同源关系；是否扩大研究由当次问题决定。本记录不自动创建监控任务。
