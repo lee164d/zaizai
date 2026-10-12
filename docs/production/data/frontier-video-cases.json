@@ -1,9 +1,9 @@
 {
   "schema_version": "0.1.0",
-  "updated_at": "2026-10-09T19:07:45Z",
+  "updated_at": "2026-10-12T02:10:00Z",
   "scope": {
     "title": "Opus 5.5 视觉作品与制作流程证据库",
-    "primary_window": "2026-09-25 至 2026-10-09",
+    "primary_window": "2026-09-25 至 2026-10-12",
     "exceptions": "保留发布期高证据案例及 7–8 月方法历史，逐项标注日期。",
     "unit": "不同作品、工程参考、独立支持实验或方法材料；记录数不等于独立已观看视频数。",
     "selection_role_definitions": {
@@ -13,10 +13,10 @@
       "method_history": "方法先例或专业回应；不混算模型作品。"
     },
     "comparison_goal": "理解角色、音画节奏、素材与工具链；不据这些选择样本断言当前最强模型。",
-    "record_count": 46,
+    "record_count": 47,
     "role_counts": {
       "main_case": 23,
-      "engineering_reference": 12,
+      "engineering_reference": 13,
       "counterevidence": 8,
       "method_history": 3
     },
@@ -24,15 +24,15 @@
   },
   "method": {
     "collection": "多轮检索只用于找线索，再回作者原帖、第一手文章、仓库和实际代码核对。",
-    "native_metrics": "仅使用 root-native-observations.json 的原站可见计数，保留观察时间；镜像与聚合站的互动数不冒充原站。",
+    "native_metrics": "原站可见计数逐项保存观察时间及 provenance；历史批次见 root-native-observations.json，维护增量见各条 metrics_snapshots；镜像计数不冒充原站。",
     "source_audit": "静态读取，不执行陌生源码；commit 有值时为审计快照，null 表示未固定。",
     "visual_review": "只报告已记录抽帧或 artifact 观察；未连续观看的片段不评价完整动作或音频。",
     "attribution": "作者声明、prompt 要求、源码实现、实际 API 调用和推断分开。",
     "deduplication": "同一原始 X status ID 只设一条主记录；源码、披露和相关互动可跨记录引用，不算新作品。",
     "privacy": "只发布公开作者和作品资料；不含登录信息、私人文件路径、用户账号数据或完整 prompt/原文。",
     "source_distribution": {
-      "static_code_cases": 18,
-      "native_metrics_cases": 17,
+      "static_code_cases": 19,
+      "native_metrics_cases": 18,
       "note": "两组有重叠，不相加；源码组含一份有署名的原片副本，不含执行成功保证。"
     },
     "empty_lists": "空列表表示未记录已确认项目，不保证零外部字体、程序库、媒体或人工介入；未核实部分见 unknowns。"
@@ -2223,7 +2223,7 @@
         "name": "Ishu Agrawal",
         "handle": "ishuagra02"
       },
-      "publication_date": "unknown",
+      "publication_date": "2026-10-08",
       "category": "确定时间音画工具链",
       "selection_role": "engineering_reference",
       "model_attribution": {
@@ -2232,11 +2232,15 @@
           {
             "url": "https://github.com/ishuagrawal/skills/tree/main/skills/video-by-reference",
             "level": "code_inspected"
+          },
+          {
+            "url": "https://x.com/ishuagra02/status/2108250410221781009",
+            "level": "author_primary_native"
           }
         ]
       },
       "urls": {
-        "original_post": null,
+        "original_post": "https://x.com/ishuagra02/status/2108250410221781009",
         "source": [
           "https://github.com/ishuagrawal/skills/tree/63278582cf758794ad2f42aad015f8a88c6cbdca/skills/video-by-reference"
         ],
@@ -2273,7 +2277,8 @@
           "sha": "507734fb681cf3a641609f6e7e54c133955e5d33",
           "committed_at": "2026-10-08T16:27:36Z",
           "boundary": "提交时间不是独立确认的首次公开时间。"
-        }
+        },
+        "publication_post_checked_at": "2026-10-12T02:13:00Z"
       },
       "workflow": {
         "route": "参考 → 故事 → 引擎 → 音画共用时钟 → 检查",
@@ -2292,7 +2297,7 @@
       ],
       "unknowns": [
         "未复现渲染或成本。",
-        "可查 Initial release 提交晚于 Day off；提交时间不独立证明首次公开时间。"
+        "仓库提交日期与发布帖日期可核；均不证明这是 Oct6 Day off 原片的完整工程。"
       ],
       "zaizai_relevance": "统一 cue、frame(t)、分段导出和联系表很适合在在最小系统。",
       "metrics_snapshots": [],
@@ -2306,7 +2311,7 @@
           "完整人工编辑记录未知"
         ]
       },
-      "publication_date_basis": "可查 Initial release 提交为 2026-10-08，不能据提交时间独立证明首次公开。"
+      "publication_date_basis": "本项作者发布帖 status ID 对应 2026-10-08T17:37:21.852Z；原站本地显示 Oct9 01:37。它是技能发布帖日期，不证明仓库最早公开日。"
     },
     {
       "id": "howseen-launch-engineering",
@@ -4282,7 +4287,7 @@
             "finding": "489 源帧、24000/1001fps；time→帧坐标，renderExact 等待对应 grain 资产后绘制。"
           },
           {
-          "name": "scenes/opening-motion.js / scenes/vector-type.js",
+            "name": "scenes/opening-motion.js / scenes/vector-type.js",
             "finding": "测量姿态插值、复用 artwork、描摹字形轮廓与栅格缓存。"
           },
           {
@@ -4294,7 +4299,7 @@
             "finding": "1,520 PNG 纹理共 8,633,070,048 bytes、十包；setup 校 size/SHA，render 预检仅核存在与 size。"
           },
           {
-          "name": "tools/render.mjs / tools/compare.py",
+            "name": "tools/render.mjs / tools/compare.py",
             "finding": "t=i/fps 等待帧、PNG/FFmpeg 与输出 hash/错误检查；原 soundtrack.m4a 直接音频 copy，SSIM 对照为工具而非本轮重跑。"
           }
         ],
@@ -4367,7 +4372,229 @@
         "scope": "只读源码/manifest/作者披露，未观看或下载原片和 demo；SSIM 未重跑。"
       },
       "zaizai_relevance": "可借鉴精确时间轴、材料分层、资源等待、全帧误差定位；不能据此解决猫形体、身份、骨架接触或舞蹈，不复制原作资产。"
+    },
+    {
+      "id": "anatomy-mechanism-and-audit",
+      "title": "Anatomy：机制驱动的 SVG／WebGL 动效与失效核查",
+      "creator": {
+        "name": "Ryan（R）",
+        "handle": "wheresryan22"
+      },
+      "publication_date": "2026-10-10",
+      "publication_date_basis": "作者原帖 status ID 对应 2026-10-10T15:51:48.990Z；不是仓库首次公开日期或本轮源码快照日期。",
+      "category": "交互机械图解；代码动效与工程核查参考",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "原作者原帖和仓库归因 Claude／Claude Code，具体模型版本未确认。Movez 后续称 Opus 5.5＋该技能，不足以证明原作者全部实例使用同一模型。",
+        "evidence": [
+          {
+            "url": "https://x.com/wheresryan22/status/2108948624004526516",
+            "level": "author_primary_native"
+          },
+          {
+            "url": "https://x.com/0xMovez/status/2109334686488990093",
+            "level": "third_party_claim_not_original_model_proof"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": "https://x.com/wheresryan22/status/2108948624004526516",
+        "source": [
+          "https://github.com/wheresryan22/anatomy/tree/689dcf966e63d92be10a5d593c6e19e10acd4422"
+        ],
+        "live": [
+          "https://skills.wheresryan.sh/anatomy"
+        ],
+        "disclosures": [
+          "https://x.com/wheresryan22/status/2108948627041530062",
+          "https://x.com/wheresryan22/status/2108948630011056355",
+          "https://skills.wheresryan.sh/anatomy/how-i-built-it"
+        ]
+      },
+      "metrics_snapshots": [
+        {
+          "platform": "X",
+          "url": "https://x.com/wheresryan22/status/2108948624004526516",
+          "observed_at": "2026-10-12T02:06:00Z",
+          "time_precision": "约至本轮原站读取分钟",
+          "provenance": "root_native_visible_page",
+          "values": {
+            "views": 1123975,
+            "likes": 11419,
+            "reposts": 1280,
+            "replies": 295,
+            "bookmarks": 17016
+          },
+          "interpretation": "原站计数快照；不是独立观众、付费需求、专业认证或模型成功率。"
+        }
+      ],
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+        "observed_at": "2026-10-12T02:10:00Z",
+        "commit_date": "2026-10-12T01:05:11Z",
+        "source_snapshot_type": "author_repository_post_publication_snapshot",
+        "modules": [
+          {
+            "name": "examples/dial-indicator/build.mjs",
+            "finding": "实际实例按 dt 推进目标跟随、探针与读数，静态几何预建。",
+            "evidence": {
+              "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/examples/dial-indicator/build.mjs#L193",
+              "repository": "wheresryan22/anatomy",
+              "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+              "path": "examples/dial-indicator/build.mjs",
+              "lines": [
+                193,
+                238
+              ]
+            }
+          },
+          {
+            "name": "kit/gl.mjs",
+            "finding": "统一相机参数、预乘 alpha 的 WebGL 层，以及 burst／settle。",
+            "evidence": [
+              {
+                "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/kit/gl.mjs#L52",
+                "repository": "wheresryan22/anatomy",
+                "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+                "path": "kit/gl.mjs",
+                "lines": [
+                  52,
+                  65
+                ]
+              },
+              {
+                "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/kit/gl.mjs#L164",
+                "repository": "wheresryan22/anatomy",
+                "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+                "path": "kit/gl.mjs",
+                "lines": [
+                  164,
+                  183
+                ]
+              }
+            ]
+          },
+          {
+            "name": "references/motion.md",
+            "finding": "指南要求运动与检测共用弹簧状态，检查错峰动作中途反向的遮挡与间隙。历史修复结果是作者记录，未独立重跑。",
+            "evidence": {
+              "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/references/motion.md#L108",
+              "repository": "wheresryan22/anatomy",
+              "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+              "path": "references/motion.md",
+              "lines": [
+                108,
+                132
+              ]
+            }
+          },
+          {
+            "name": "kit/audit.mjs / scripts/audit-clearance-envelope.test.mjs",
+            "finding": "Oct12 提交把宽阶段过滤包络扩展到配置间隙，新增实际间隙8、要求10等回归用例。",
+            "evidence": [
+              {
+                "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/kit/audit.mjs#L884",
+                "repository": "wheresryan22/anatomy",
+                "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+                "path": "kit/audit.mjs",
+                "lines": [
+                  884,
+                  960
+                ]
+              },
+              {
+                "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/scripts/audit-clearance-envelope.test.mjs#L1",
+                "repository": "wheresryan22/anatomy",
+                "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+                "path": "scripts/audit-clearance-envelope.test.mjs",
+                "lines": [
+                  1,
+                  37
+                ]
+              }
+            ]
+          },
+          {
+            "name": "scripts/drive.mjs",
+            "finding": "未知动作、求值异常、导航错误、缺少显式目标和 until 超时会抛错；不等于所有检查路径都可靠。",
+            "evidence": [
+              {
+                "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/scripts/drive.mjs#L105",
+                "repository": "wheresryan22/anatomy",
+                "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+                "path": "scripts/drive.mjs",
+                "lines": [
+                  105,
+                  110
+                ]
+              },
+              {
+                "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/scripts/drive.mjs#L152",
+                "repository": "wheresryan22/anatomy",
+                "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+                "path": "scripts/drive.mjs",
+                "lines": [
+                  152,
+                  177
+                ]
+              },
+              {
+                "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/scripts/drive.mjs#L234",
+                "repository": "wheresryan22/anatomy",
+                "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+                "path": "scripts/drive.mjs",
+                "lines": [
+                  234,
+                  244
+                ]
+              }
+            ]
+          }
+        ],
+        "execution_status": "未安装、未运行第三方工程或测试；仅原站与静态源码审查。"
+      },
+      "workflow": {
+        "route": "机制与零件关系 → 预建 SVG／必要的 WebGL 层 → 共用状态的连续运动 → 遮挡、间隙与失败传播检查",
+        "steps": [
+          "作者制作说明称先定义行为与零件，再构建画面，把观看中发现的问题沉淀成规则。",
+          "实际 dial-indicator 源码以同一个 tick(dt) 驱动位置、探针与显示；GL 层共享投影。",
+          "本轮 Oct12 快照含社区修复，不能追认为 Oct10 视频当时已具备。"
+        ],
+        "boundary": "机械图解工程，未证明有机猫体、长毛、绑头发或舞蹈复刻；Claude 声明不能升级为已确认 Opus 5.5。数值检查和高互动量不构成审美或市场胜率。"
+      },
+      "external_assets": [
+        "已审范围主要为程序 SVG／WebGL 与本仓库工具；原帖宣传视频完整素材、声音和剪辑清单未核。"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "作者制作说明称观看结果、指出错误并转成规则。",
+          "当前提交合并社区修复，不能归于一次模型输出。"
+        ],
+        "unknown": [
+          "完整提示词、所有运行日志、原帖精确工程版本和模型调用。"
+        ]
+      },
+      "known_failures": [
+        "运动指南记录中途反向产生穿透或错误遮挡；仅验起止姿态不足。修复历史为作者报告。",
+        "Oct12 差异显示旧宽阶段过滤未始终覆盖配置的安全间隙；本轮只读取修复及回归测试。",
+        "浏览器 driver 的异常、缺目标或超时处理说明：有截图或完成日志不等于检验成功。"
+      ],
+      "unknowns": [
+        "精确基础模型版本未知。",
+        "原帖视频、当前演示站与固定提交是否相同版本未知。",
+        "测试未执行，不宣称零缺陷、物理准确或无穿透。",
+        "机械规则迁移到猫 rig、皮肤与毛发未验证。"
+      ],
+      "visual_verification": {
+        "status": "本轮原帖单帧；非完整播放验收",
+        "observed_at": "2026-10-12T02:07:00Z",
+        "scope": "可见演示输入命令的画面；结论主要来自源码与作者说明，不评价整段运动或声音。"
+      },
+      "rights": {
+        "boundary": "工程 MIT，保留通知；不自动覆盖宣传片或以后加入的第三方媒体。"
+      },
+      "zaizai_relevance": "可借用共用状态、分层遮挡、中间帧及反向边界采样、检测器回归和错误退出纪律；不是现成猫资产或视频导演。"
     }
   ]
 }
-

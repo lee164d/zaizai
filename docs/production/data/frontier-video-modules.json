@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1.0",
-  "updated_at": "2026-10-09T18:25:00Z",
-  "scope": "Tessel、Howseen、Ishu 三个公开代码工具链的可复用模块；只读源码和依赖/许可记录，不安装或运行。",
+  "updated_at": "2026-10-12T02:10:00Z",
+  "scope": "Tessel、Howseen、Ishu 与 Anatomy 四组公开工具链的模块；静态核查，不安装或运行。Anatomy 的精确模型版本未核。",
   "provenance_policy": [
     "源码存在只证明该快照实现了某机制，不证明已成功导出或原片使用了完全相同版本。",
     "作者对模型、迭代次数、耗时和费用的描述单独归为 author_report。",
@@ -779,6 +779,205 @@
         "锐利关键视图+动画接触表+带/不带模糊视频。",
         "非零FFmpeg退出被捕获；ffprobe核验成功才标完成。",
         "角色身份、肢体数量、爪长、头颈连接和尾根逐项人工视觉通过。"
+      ],
+      "execution_status": "not_installed_not_executed"
+    },
+    {
+      "id": "anatomy-state-occlusion-audit",
+      "repository": "wheresryan22/anatomy",
+      "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+      "observed_at": "2026-10-12T02:10:00Z",
+      "source_snapshot_type": "author_repository_post_publication_snapshot",
+      "license": {
+        "code": "MIT, copyright 2026 Ryan；保留许可与署名通知。",
+        "evidence": [
+          {
+            "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/LICENSE#L1",
+            "repository": "wheresryan22/anatomy",
+            "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+            "path": "LICENSE",
+            "lines": [
+              1,
+              21
+            ]
+          }
+        ],
+        "boundary": "不自动覆盖宣传片或第三方媒体。"
+      },
+      "dependencies": {
+        "documented": [
+          "Node 20.10+（核心使用内置模块）",
+          "Chrome／Chromium（浏览器检查）",
+          "React 18+（仅 React 输出）"
+        ],
+        "evidence": {
+          "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/README.md#L285",
+          "repository": "wheresryan22/anatomy",
+          "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+          "path": "README.md",
+          "lines": [
+            285,
+            302
+          ]
+        },
+        "boundary": "依赖与性能为文档口径，本轮未安装、运行或测速。"
+      },
+      "actual_mechanism": [
+        {
+          "claim": "实例使用 dt 与指数跟随，同状态驱动位置、探针和读数。",
+          "level": "code_inspected",
+          "evidence": {
+            "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/examples/dial-indicator/build.mjs#L193",
+            "repository": "wheresryan22/anatomy",
+            "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+            "path": "examples/dial-indicator/build.mjs",
+            "lines": [
+              193,
+              238
+            ]
+          }
+        },
+        {
+          "claim": "GL 层共享投影参数，用预乘 alpha 组合；settle／burst 控制平滑与事件包络。",
+          "level": "code_inspected",
+          "evidence": [
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/kit/gl.mjs#L52",
+              "repository": "wheresryan22/anatomy",
+              "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+              "path": "kit/gl.mjs",
+              "lines": [
+                52,
+                65
+              ]
+            },
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/kit/gl.mjs#L164",
+              "repository": "wheresryan22/anatomy",
+              "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+              "path": "kit/gl.mjs",
+              "lines": [
+                164,
+                183
+              ]
+            }
+          ]
+        },
+        {
+          "claim": "指南要求动态遮挡与间隙检查重演实际弹簧，覆盖错峰边界的中途反向；指南不等同独立复现。",
+          "level": "code_documentation_inspected",
+          "evidence": {
+            "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/references/motion.md#L108",
+            "repository": "wheresryan22/anatomy",
+            "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+            "path": "references/motion.md",
+            "lines": [
+              108,
+              132
+            ]
+          }
+        }
+      ],
+      "inputs": [
+        "零件、支撑和连接关系",
+        "相机、几何与共用状态",
+        "动作顺序、间隙阈值、待检姿态与交互序列"
+      ],
+      "outputs": [
+        "SVG／WebGL 交互页面",
+        "局部截图和联系表",
+        "间隙／遮挡与浏览器检查结果"
+      ],
+      "gaps_and_failure_modes": [
+        {
+          "finding": "Oct12 修正宽阶段过滤包络：用户配置的安全间隙必须进入粗筛，否则细筛会漏掉未入候选的对象。",
+          "evidence": [
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/kit/audit.mjs#L884",
+              "repository": "wheresryan22/anatomy",
+              "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+              "path": "kit/audit.mjs",
+              "lines": [
+                884,
+                960
+              ]
+            },
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/scripts/audit-clearance-envelope.test.mjs#L1",
+              "repository": "wheresryan22/anatomy",
+              "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+              "path": "scripts/audit-clearance-envelope.test.mjs",
+              "lines": [
+                1,
+                37
+              ]
+            }
+          ],
+          "action": "保留已知违规、正常、阈值变化和姿态变化的检测器回归；本轮未执行测试。"
+        },
+        {
+          "finding": "driver 抛出求值异常、导航失败、显式目标缺失和 until 超时。",
+          "evidence": [
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/scripts/drive.mjs#L152",
+              "repository": "wheresryan22/anatomy",
+              "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+              "path": "scripts/drive.mjs",
+              "lines": [
+                152,
+                177
+              ]
+            },
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/scripts/drive.mjs#L234",
+              "repository": "wheresryan22/anatomy",
+              "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+              "path": "scripts/drive.mjs",
+              "lines": [
+                234,
+                244
+              ]
+            }
+          ],
+          "action": "让失败阻止交付；逐项核清覆盖范围，不以截图存在为成功依据。"
+        },
+        {
+          "finding": "README 限定机械用途且3D为 beta；性能声明不是猫角色实测。",
+          "evidence": {
+            "url": "https://github.com/wheresryan22/anatomy/blob/689dcf966e63d92be10a5d593c6e19e10acd4422/README.md#L294",
+            "repository": "wheresryan22/anatomy",
+            "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+            "path": "README.md",
+            "lines": [
+              294,
+              302
+            ]
+          },
+          "action": "只借用合适模块，不把机械检查等同动物表演自然。"
+        }
+      ],
+      "zaizai_transfer": {
+        "reuse_now": [
+          "同状态驱动主体与附属物",
+          "遮挡／接触的中间帧与反向边界检查",
+          "检测器回归及失败传播"
+        ],
+        "required_changes": [
+          "另建并验收猫身份、比例、rig、毛发和接触。",
+          "接已有确定时间捕获与音频框架；实时 dt 不直接等价任意 seek(t)。",
+          "有限采样之外仍需锐利关键姿态和正常速度观察。"
+        ],
+        "not_supported": [
+          "原片由已确认 Opus 5.5 一次生成。",
+          "本轮已运行且证明零穿透或60fps。",
+          "可直接获得定稿在在或更强情绪价值。"
+        ]
+      },
+      "minimum_acceptance": [
+        "主体与附属物由同一源状态驱动。",
+        "已知正常、违规、阈值边界及中途反向均有检查。",
+        "检查错误阻止交付，人工看过关键过渡帧。",
+        "角色和市场验收仍遵守原项目标准。"
       ],
       "execution_status": "not_installed_not_executed"
     }
