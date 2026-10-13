@@ -1,0 +1,51 @@
+[
+  {
+    "sequence": 35,
+    "title": "世界上根本没这么大的答辩",
+    "author": "橘n",
+    "url": "https://www.xiaohongshu.com/explore/6abbfac1000000001400368f?xsec_token=ABbiaOCMYFgYPqpAMtXZR3sWO78yN61v8cNIbq-IufKdM=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13 05:58 UTC (minute approximate)",
+    "published_display": "编辑于09-30 山东",
+    "metrics": {
+      "likes_display": "8.7万",
+      "saves_display": "6029",
+      "comments_display": "8004"
+    },
+    "visual_scope": "2张图全部看。第一张拼图为大型猫科动物使用室内猫砂盆、人与小奶牛猫；第二张小猫前爪搭人腿抬头。作者声明含AI生成内容。",
+    "comment_scope": "默认10根、预载回复及真假支线新增5条。",
+    "comments_observed": [
+      {
+        "quote": "PUMA上厕所也用猫砂吗",
+        "likes_display": "4.4万"
+      },
+      {
+        "paraphrase": "替猫解释有巨型动物用了自己的厕所",
+        "likes_display": "4.3万"
+      },
+      {
+        "paraphrase": "以猫身体尺寸不可能产生如此体量来替猫辩解",
+        "likes_display": "2.8万"
+      },
+      {
+        "quote": "猫猫的表情笑死我了",
+        "likes_display": "4202"
+      },
+      {
+        "quote": "这到底是ai的还是真的，我要笑死了",
+        "likes_display": "576",
+        "reply": "有人指出手不正常（1250赞）；提问者说太失望了（129赞）。另一人推测只是AI修复原监控（312赞），提问者追问是否真事、那可以继续笑了（66赞）。该修复说法未经核实。"
+      }
+    ],
+    "interpretation": "猫体态+被冤枉的关系让观众代言；真实性亦影响部分观众继续投入。先前仅看顶层得出的AI仍被接受需被楼中楼限定。",
+    "limitations": [
+      "含AI是页面作者标注；具体生成或修复流程未核实",
+      "评论推测不可当作原始监控证据",
+      "总互动不证明目标女性受众，也不是初升增长证据"
+    ],
+    "zaizai_adaptation_hypothesis": "可提取保持猫体态而被观众读成急于解释的关系；不照搬排泄题材。虚构动画应让情境自洽，不借伪纪实误导来获得真实性乐趣。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    }
+  }
+]

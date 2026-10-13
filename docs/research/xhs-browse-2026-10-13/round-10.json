@@ -1,0 +1,48 @@
+[
+  {
+    "sequence": 17,
+    "title": "谁家的橘子味小蛋糕啊",
+    "author": "蕉太狼",
+    "url": "https://www.xiaohongshu.com/explore/6ab8d9760000000014038ed2?xsec_token=AB2uqJexPRVn3-XnvDsnozCBcXIx3SRXeyKK_nPRdKj2g=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13 05:05:52 UTC",
+    "metrics": {
+      "likes_display": "773",
+      "saves_display": "293",
+      "comments_display": "21"
+    },
+    "published_display": "编辑于09-27 上海",
+    "visual_scope": "2张均读：近摄橘黄半透明立体娃头、吹泡泡装饰与整手搭配；小蛋糕为比喻，实物是美甲。",
+    "comment_scope": "默认10根及预载作者回复",
+    "comments_observed": [
+      {
+        "excerpt": "怎么买呀？",
+        "likes_display": "1",
+        "reply": "暂时还没有穿戴甲，宝子"
+      },
+      {
+        "excerpt": "图案是贴的吗？",
+        "reply": "食指转印，无名指画的"
+      },
+      {
+        "excerpt": "另一只手是啥样的",
+        "reply": "另一只手调换一下位置"
+      },
+      {
+        "excerpt": "有穿戴甲吗"
+      },
+      {
+        "excerpt": "太可爱了"
+      }
+    ],
+    "interpretation": "微小精致物的吸引力与制作、购买、整套搭配问题共存；不能仅归为无功利疗愈。称小蛋糕是对配色质感的亲昵包装。",
+    "limitations": [
+      "不是爆款认证，未核账号基线",
+      "商业服务语境，不能把购买问题视为纯情绪证据"
+    ],
+    "zaizai_adaptation_hypothesis": "微缩物的可辨识材料和比例可以是视觉增量；不能只画复杂装饰而失去一眼识别。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    }
+  }
+]

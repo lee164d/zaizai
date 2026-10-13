@@ -1,0 +1,53 @@
+[
+  {
+    "sequence": 38,
+    "title": "关于鸡的减肥问题",
+    "author": "海海的迷子",
+    "url": "https://www.xiaohongshu.com/explore/6acc4c790000000012035787?xsec_token=ABjNyp2kuXVFslsxkb19VGktXTyVadvjL_MexkkyAIxC4=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13 06:08 UTC (minute approximate)",
+    "published_display": "编辑于5小时前 广东；当前帖评论昨天",
+    "metrics": {
+      "likes_display": "1.7万",
+      "saves_display": "1235",
+      "comments_display": "867"
+    },
+    "visual_scope": "全部7图：选编另一个养鸡帖及其评论截图。原帖截图标题芦丁鸡怎么减肥、胖的不生蛋，白色圆鸟；其后将鸟说成蛋、鸡圆巧合、先有鸡先有蛋等文字梗。截图源作者小小诺诺诺。🧡，未打开原站独立核实。",
+    "comment_scope": "当前选编帖默认10根与预载回复；图中原帖评论单独标为截图转述。",
+    "comments_observed": [
+      {
+        "source": "选编截图，未原站核实",
+        "paraphrase": "把鸡养回蛋了；蛋怎么减肥你养的鸡呢；鸡圆巧合"
+      },
+      {
+        "source": "当前帖评论",
+        "paraphrase": "转述后续一天三顿与此前24小时进食的反差",
+        "likes_display": "6625",
+        "reply": "有回复称这种鸡正常就持续进食",
+        "reply_likes_display": "3615"
+      },
+      {
+        "source": "当前帖评论",
+        "paraphrase": "一时想不起正常外形并去搜索对照",
+        "likes_display": "1787"
+      },
+      {
+        "source": "当前帖评论",
+        "quote": "我们瘦着呢",
+        "likes_display": "1783",
+        "reply": "这个角度更圆更像蛋",
+        "reply_likes_display": "1273"
+      }
+    ],
+    "interpretation": "作品与评论的选编本身成为内容；圆形视觉特征被统一重命名为蛋，让观众在同一规则下接龙。也出现饲养知识纠正，不应把调侃当护理建议。",
+    "limitations": [
+      "原帖截图点赞属于图片记载，不是本轮原站计数，不合并为独立传播证据",
+      "未核实动物体重健康或饲养建议",
+      "不能因互动量认定女性目标人群或当前初升"
+    ],
+    "zaizai_adaptation_hypothesis": "可研究自然猫姿态形成一个清晰形状、观众参与命名的模式；不鼓励过度喂养，不把圆可爱直接推成需改变角色体型。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    }
+  }
+]

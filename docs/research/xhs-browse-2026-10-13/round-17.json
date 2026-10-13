@@ -1,0 +1,108 @@
+[
+  {
+    "author": "一棵树^",
+    "observed_at": "2026-10-13 05:31:50 UTC",
+    "comment_scope": "默认10根及预载回复；未额外展开。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    },
+    "sequence": 25,
+    "title": "本来是想剪齐肩发",
+    "url": "https://www.xiaohongshu.com/explore/6accee79000000001b01dc54?xsec_token=ABjNyp2kuXVFslsxkb19VGkiPm1sVQWnoUOOQrLl5FoP8=&xsec_source=pc_feed",
+    "published_display": "昨天22:28 湖南",
+    "metrics": {
+      "likes_display": "2339",
+      "saves_display": "685",
+      "comments_display": "378",
+      "profile_note_likes": "2343"
+    },
+    "visual_scope": "2张LIVE静态画面逐张看，普通室内镜子自拍、眼镜短发、浅蓝衬衣。未完整播放LIVE动态。",
+    "author_profile": {
+      "url": "https://www.xiaohongshu.com/user/profile/6150871f00000000020187d1",
+      "followers_display": "1341",
+      "likes_and_saves_display": "9497",
+      "bio": "成为一棵树",
+      "recent_other_like_counts": [
+        99,
+        43,
+        21,
+        3,
+        284,
+        16,
+        19,
+        12,
+        11
+      ],
+      "scope": "首屏画面3条已看；其余计数来自主页当前已加载文本"
+    },
+    "comments_observed": [
+      {
+        "excerpt": "wuli颂华啊",
+        "likes_display": "87"
+      },
+      {
+        "excerpt": "干干净净的，妹妹给人一种衣服自带肥皂香味的清新感！",
+        "likes_display": "27",
+        "kind": "reply"
+      },
+      {
+        "paraphrase": "多位读者询问包包、衣服、眼镜；作者置顶眼镜不推荐且衣服已下架"
+      },
+      {
+        "paraphrase": "有人用偏胖版名人形容，楼中回复指出她并不胖",
+        "reply_likes_display": "16"
+      }
+    ],
+    "interpretation": "标题预设剪发长度改变，实际评论侧重人物干净清新气质、影视角色联想与同款询问。观众所消费的价值可能不同于作者记录事件的字面主题。",
+    "limitations": [
+      "目前低粉不代表发布时低粉或从未爆过",
+      "单屏评论不证明目标用户全体",
+      "旧帖同类高赞使本次不能直接归因于新趋势"
+    ],
+    "zaizai_adaptation_hypothesis": "女主日常外观可通过干净材质、松弛神态和生活物件建立亲近感；不可硬套成剪发受挫剧情。"
+  },
+  {
+    "author": "一棵树^",
+    "observed_at": "2026-10-13 05:31:50 UTC",
+    "comment_scope": "默认10根及预载回复；未额外展开。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    },
+    "sequence": 26,
+    "title": "短发感觉梦回高中",
+    "url": "https://www.xiaohongshu.com/explore/687f9baa000000001c032c49?xsec_token=ABFjv5grWOpj3nKhdqtQXQZtEPQOktWb3BYyiyeEX7EzQ=&xsec_source=pc_user",
+    "published_display": "2025-07-22",
+    "metrics": {
+      "likes_display": "2331",
+      "saves_display": "413",
+      "comments_display": "133"
+    },
+    "visual_scope": "3张逐张看，短发戴眼镜的商店、家中镜子自拍；部分LIVE仅静态画面。",
+    "comments_observed": [
+      {
+        "excerpt": "当我剪完短发我幻想中的自己",
+        "likes_display": "9"
+      },
+      {
+        "excerpt": "核心出装：脸",
+        "likes_display": "18"
+      },
+      {
+        "excerpt": "妹妹爆了",
+        "reply": "突如其来的流量让人不知所措"
+      },
+      {
+        "paraphrase": "询问衣物、发夹、染发和短发是否热；有人表示自己剪成朵拉，作者回复打薄及每天拉直"
+      }
+    ],
+    "interpretation": "同一作者旧短发帖也有相近赞量，存在重复的人物气质吸引；‘幻想中的自己’比泛泛‘好看’更直接提示自我投射，但只是一条评论证据。",
+    "limitations": [
+      "旧帖用于同作者对照，不是近期趋势",
+      "曝光时长、分发环境和素材均不同，不能作因果实验",
+      "作者自述爆发并不提供增长曲线"
+    ],
+    "zaizai_adaptation_hypothesis": "人物外观和自我想象之间的差距是候选情绪方向，需找到可视觉化的具体动作后才适配在在。"
+  }
+]

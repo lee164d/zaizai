@@ -1,0 +1,24 @@
+[
+  {
+    "sequence": 4,
+    "title": "咋这么好吃我好兴奋呀",
+    "author": "我好懵逼啊",
+    "url": "https://www.xiaohongshu.com/explore/6acca5e9000000000a026b9f?xsec_token=ABjNyp2kuXVFslsxkb19VGkg5rAzT3DNvB2hEqT9PXLFw=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13T04:28:00Z",
+    "metrics": {
+      "likes_display": "403",
+      "saves_display": "85",
+      "comments_display": "175"
+    },
+    "content_observation": "单张封面哈基米4.0香晕了，正文及标签转向AI角色扮演。未核实模型身份或能力。",
+    "comments_observed": [
+      "哪里可以吃",
+      "假的但好吃呀",
+      "回来告诉我好不好吃",
+      "这个我不太了解欸宝宝"
+    ],
+    "interpretation": "进食隐喻用于角色互动体验评价，亲昵称呼用于圈内互助；仅记用语，不能据此断言女性受众构成。",
+    "engagement": "none",
+    "scope": "default roots and preloaded replies; no profile verification"
+  }
+]

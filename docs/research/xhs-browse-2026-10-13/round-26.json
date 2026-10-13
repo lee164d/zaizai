@@ -1,0 +1,53 @@
+[
+  {
+    "sequence": 36,
+    "title": "在命令啥...",
+    "author": "多毛鬼才",
+    "url": "https://www.xiaohongshu.com/explore/6ab77b04000000001500e118?xsec_token=ABmQm0nzRi2eq5CLIDC70eNfeH5Lf2ZXUcC-xFrfyXeZo=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13 06:01 UTC (minute approximate)",
+    "published_display": "09-26 浙江",
+    "metrics": {
+      "likes_display": "2万",
+      "saves_display": "879",
+      "comments_display": "2483"
+    },
+    "visual_scope": "9张全部看：封面及已经打码的聊天截图。先请求种子并承诺运费，后出现整盆要求、转款、催促、指挥打包、你留几个吃。未保存聊天中的个人信息。",
+    "comment_scope": "默认10根及预载回复，无额外展开。",
+    "comments_observed": [
+      {
+        "quote": "那十分钟到底咋了…",
+        "likes_display": "1.2万",
+        "reply": "感觉被夺舍了",
+        "reply_likes_display": "1.9万"
+      },
+      {
+        "paraphrase": "把整盆辣椒给我扩展到猫、奶奶、作者也一起过来的荒诞索取接龙",
+        "likes_display": "2.1万",
+        "reply_likes_display": "6106"
+      },
+      {
+        "paraphrase": "逐句引用不用问快递员、现在是下午、我要整盆等句子，表达被命令的恐惧和不适",
+        "likes_display": "7444"
+      },
+      {
+        "quote": "《你留几个辣椒吃》",
+        "likes_display": "3582"
+      },
+      {
+        "paraphrase": "有评论及作者置顶猜测对方想倒卖；另有评论争论50元是购买还是运费，均不可据此确定真实动机。"
+      }
+    ],
+    "interpretation": "小资源背后是关系被单方重定义：好意变成可被指挥的服务。参与既有边界不适，也有将命令升级为荒诞接龙的幽默。",
+    "limitations": [
+      "公开截图不能独立核实整件事，不能诊断或推断对方身份",
+      "金钱出现不应略去；封面整盆送给我的概括需与正文区分",
+      "评论中性别与倒卖推断不等于事实",
+      "非当前增长时间序列"
+    ],
+    "zaizai_adaptation_hypothesis": "可继续观察主动分享一点小东西后，对方理所当然扩大索取的单一视觉关系；不用复制争吵和复杂交易。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    }
+  }
+]

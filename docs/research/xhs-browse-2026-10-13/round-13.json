@@ -1,0 +1,80 @@
+[
+  {
+    "sequence": 20,
+    "title": "oc脑洞",
+    "author": "可生食鱈魚",
+    "url": "https://www.xiaohongshu.com/explore/6ac7834900000000180042cb?xsec_token=AB6yAGi8zkfrKJ2xpM-wnvXS9w_O0DE0bkJjKLy2RMrmE=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13 05:15:51 UTC",
+    "published_display": "4天前 上海",
+    "metrics": {
+      "likes_display": "7.7万",
+      "saves_display": "6570",
+      "comments_display": "1023"
+    },
+    "visual_scope": "全部5张：极简巫师啃饼干魔杖，辣味/薄荷对应火/冰，巧克力泥潭，草莓巧克力放冰箱后围着吃；原角色与设定不作为复用素材。",
+    "comment_scope": "默认10根及预载回复，展开置顶说明、过期魔杖两线程各5回复。",
+    "comments_observed": [
+      {
+        "paraphrase": "以为中国巫师啃的是筷子",
+        "likes_display": "2.7万"
+      },
+      {
+        "excerpt": "那魔法棒会过期吗",
+        "likes_display": "2936",
+        "reply": "说不定有意外的霉菌威力",
+        "reply_likes_display": "5406"
+      },
+      {
+        "excerpt": "哇还有附魔系统",
+        "likes_display": "261",
+        "kind": "reply"
+      },
+      {
+        "excerpt": "百奇和百力滋应该请你做广告策划的",
+        "likes_display": "8395"
+      },
+      {
+        "paraphrase": "观众提醒这是作者自己的OC设定，可标明不能参考或不是素材",
+        "likes_display": "194",
+        "kind": "reply"
+      }
+    ],
+    "interpretation": "简单图形承载清楚且可延展的规则，观众以现实食品经验扩写幻想；高互动不是单靠画面精细度。",
+    "limitations": [
+      "原作的热度原因不能由评论因果确认",
+      "基于语言和世界规则，不能直接证明7秒无字猫版",
+      "不是授权素材，记录评论提醒不等于法律结论"
+    ],
+    "zaizai_adaptation_hypothesis": "学习让观众迅速理解一个可继续玩的规则，不复用具体OC及饼干法杖设定。",
+    "actions": {
+      "liked": true,
+      "saved": true,
+      "verified_saves_display": "6571",
+      "proof": "20-wizard-rules-saved.png"
+    },
+    "author_profile": {
+      "url": "https://www.xiaohongshu.com/user/profile/670a9718000000001d030717",
+      "followers_display": "1.8万",
+      "likes_saves_display": "30.4万",
+      "bio": "灰色小人是我oc简化版，请不要当作素材参考照搬，感谢理解",
+      "labels": [
+        "绘画博主",
+        "画师"
+      ],
+      "scope": "主页首屏截图已看；同主页文本可见多个OC系列计数",
+      "other_visible_list_counts": [
+        2421,
+        9068,
+        500,
+        6428,
+        3125,
+        8126,
+        266,
+        574,
+        445,
+        7348
+      ],
+      "limitations": "有持续系列与基础互动，不能称素人新号偶然爆；发布年龄与曝光不受控，非严格异常统计。"
+    }
+  }
+]

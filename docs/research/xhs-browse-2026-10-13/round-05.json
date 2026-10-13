@@ -1,0 +1,97 @@
+[
+  {
+    "sequence": 10,
+    "title": "很难描述巴黎全民阅读的氛围给我的感受",
+    "author": "Corneliah",
+    "url": "https://www.xiaohongshu.com/explore/6ac603d1000000001403a6a7?xsec_token=ABj4IsKkCU8lCW23-tK-XLXJmcFFZkHQf_--dq1Pdk9JM=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13T04:46:00Z",
+    "published_display": "编辑于3天前广东；多条评论5天前",
+    "metrics": {
+      "likes_display": "1.3万",
+      "saves_display": "2768",
+      "comments_display": "1256"
+    },
+    "visual_scope": "全部14张静态图已看：公园、地铁、图书馆、书店；未播放LIVE。不是对法国人口行为的代表性统计。",
+    "comment_scope": "读默认10根及随展开加载的后续10根，另展开临时生活、媒介鄙视链两线程各5条回复。",
+    "comments_observed": [
+      {
+        "excerpt": "下一秒就要干活就要被打断的临时生活中",
+        "likes_display": "1664"
+      },
+      {
+        "excerpt": "工作和生活没有界限",
+        "likes_display": "575",
+        "kind": "reply"
+      },
+      {
+        "paraphrase": "怕公共场合读书被别人觉得装",
+        "likes_display": "660"
+      },
+      {
+        "paraphrase": "反对文化精英主义和媒介鄙视链，不应因阅读而认为比短视频用户优越",
+        "likes_display": "405"
+      },
+      {
+        "paraphrase": "喜欢纸质书翻动与触摸感",
+        "likes_display": "2",
+        "kind": "reply"
+      }
+    ],
+    "interpretation": "自主时间、免于评判和感官喜好并存，不能把笼统松弛感当唯一需求；评论的跨国概括未核实。",
+    "adaptation_hypothesis": "可以探索安心完成自己的小活动；不必复制巴黎或书本外壳。",
+    "profile": {
+      "url": "https://www.xiaohongshu.com/user/profile/5a4c5b42e8ac2b434639c6e4",
+      "followers_display": "444",
+      "total_likes_saves_display": "3.1万",
+      "bio": "intj, socially awkward",
+      "first10_other_likes": [
+        25,
+        417,
+        14,
+        24,
+        16,
+        18,
+        114,
+        28,
+        13
+      ],
+      "scope": "首10项公开主页数据，封面只前一屏直接看；当前低粉高互动，不知发布前粉丝和传播来源。",
+      "gender": "unverified"
+    },
+    "engagement": "liked_and_saved_verified",
+    "after_saves_display": "2769",
+    "proof": "10-reading-saved.png"
+  },
+  {
+    "sequence": 11,
+    "title": "在尼斯，住进富人区的山顶小屋",
+    "author": "Corneliah",
+    "url": "https://www.xiaohongshu.com/explore/6ac4c63c000000001303e07e?xsec_token=ABq69LZoFxsRZ9Wda7cUiLYJnfGJhnGEzKVilJBHPvV1U=&xsec_source=pc_user",
+    "observed_at": "2026-10-13T04:47:10Z",
+    "observation_time_precision": "upper bound from write-time clock; reading immediately before",
+    "published_display": "编辑于6天前 广东",
+    "entry_reason": "同作者相邻旅行帖小范围对照",
+    "metrics": {
+      "likes_display": "417",
+      "saves_display": "207",
+      "comments_display": "24"
+    },
+    "visual_scope": "仅第一张室内客厅图；17张未全看。正文和默认10根评论已读。",
+    "comments_observed": [
+      {
+        "quote": "我也喜欢旅游的时候去超市买点吃的",
+        "likes_display": "8"
+      },
+      {
+        "excerpt": "有机会去做假尼斯人的时候用",
+        "likes_display": "1"
+      },
+      {
+        "paraphrase": "两条询问公寓价格",
+        "likes_display": null
+      }
+    ],
+    "interpretation": "同样慢生活旅行主题，评论更偏实践询问、代入当地日常和未来旅行收藏；两帖年龄/曝光未控制，不能因果解释流量差。",
+    "engagement": "none"
+  }
+]

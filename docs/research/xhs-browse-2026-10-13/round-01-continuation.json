@@ -1,0 +1,81 @@
+[
+  {
+    "id": "6aca3a40000000001303d3e4",
+    "observed_at": "2026-10-13T04:16:00Z",
+    "title": "魁北克的高空滑索才是枫叶国的高级玩法🍁",
+    "author": "智游行指南",
+    "url": "https://www.xiaohongshu.com/explore/6aca3a40000000001303d3e4?xsec_token=AB0x_ULqcNcbF3oRehPKMYF-pLVm93UJrt1lYxHeoWqsY=&xsec_source=pc_feed",
+    "source": "personalized_homefeed",
+    "post_age_display": "1天前",
+    "metrics_before": {
+      "likes": "4.7万",
+      "saves": "1万",
+      "comments": "1386"
+    },
+    "visual": "首屏为滑索第一人称与红枫林；详情看到一名悬挂滑行者穿过秋色树冠；播放器停00:11/00:16且加载符号，未完整观看。",
+    "comments_scope": "详情显示1386评论，但评论内容空白，滚动后仍不可读；无评论证据，不当作零评论。",
+    "comments": [],
+    "interpretation": "画面存在身体飞行与秋景的感官吸引，但不能凭美景判断观众是治愈、刺激或旅行决策需求。",
+    "alternative": "商业旅行指南式正文含具体路线、价格和季节，信息用途可能重要；所列事实未外部核对。",
+    "adaptation_hypothesis": null,
+    "liked": false,
+    "saved": false,
+    "audience_identity": "unverified",
+    "creator_scale": "unverified",
+    "evidence_status": "partial_playback_and_comments_unavailable"
+  },
+  {
+    "id": "6acc887a000000001801b0b7",
+    "observed_at": "2026-10-13 04:21:27 UTC",
+    "title": "儿子说做了大粪炖水果",
+    "author": "滑板兔",
+    "url": "https://www.xiaohongshu.com/explore/6acc887a000000001801b0b7?xsec_token=ABjNyp2kuXVFslsxkb19VGkqyYpQyG6kwHhJWM4e82a8Q=&xsec_source=pc_feed",
+    "source": "personalized_homefeed",
+    "post_age_display": "昨天15:12",
+    "metrics_before": {
+      "likes": "1.1万",
+      "saves": "500",
+      "comments": "818"
+    },
+    "visual": "三张图完整读完：前两张用母子问答建立料理名误听，最后直接呈现游戏截图的“大份炖水果”，无另加笑点解释。",
+    "comments_scope": "10个默认根评论及预载回复，展开对最后一图评价楼中楼5条。刷新一次后评论从空白恢复。",
+    "comments": [
+      {
+        "text": "没有一句废话，就是幽默",
+        "likes": "3560",
+        "note": "摘录自对最后一张图的评价"
+      },
+      {
+        "text": "没有废话，就是理解",
+        "likes": "1086",
+        "note": "作者沿用评论句式回应，摘录"
+      },
+      {
+        "text": "可惜不能配个音效",
+        "likes": "52",
+        "note": "后续用拟声指向塞尔达音效"
+      },
+      {
+        "text": "本质上还是自由度太高让大人们产生了多余的期待吧",
+        "likes": "4556"
+      },
+      {
+        "text": "这个时候显示出儿化音的重要性了",
+        "likes": "2092"
+      },
+      {
+        "text": "大粪儿炖水果儿",
+        "likes": "2143",
+        "level": 2
+      }
+    ],
+    "interpretation": "部分观众明确奖赏揭晓时停止解释；评论又以句式模仿、反建议和自家类似误会延展。读者还主动想象匹配的游戏音效。",
+    "alternative": "强依赖文字、谐音和游戏熟悉度；不能用于证明无文案更好，也不是目标女性人口统计样本。",
+    "adaptation_hypothesis": "可借鉴信息铺垫后给一个准确揭晓，随即结束；不宜直接把文字谐音搬成无字幕猫动画。",
+    "liked": true,
+    "saved": true,
+    "proof": "03-fruit-wordplay-saved.png",
+    "audience_identity": "unverified",
+    "creator_scale": "unverified"
+  }
+]

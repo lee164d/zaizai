@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "description": "访问不完整与仅封面候选，不并入38条详情观察记录；38中仍分别标注视觉或评论未全读取的范围。",
+  "failures": [
+    {
+      "title": "买房子千万别买前面有小广场的",
+      "author": "smile",
+      "feed_likes": "1.7万",
+      "result": "详情网络失败，未核实评论"
+    },
+    {
+      "title": "背着LV被请吃大学旁边的火锅鸡……",
+      "author": "羽衣甘蓝",
+      "feed_likes": "1.3万",
+      "result": "详情网络失败"
+    },
+    {
+      "title": "奶龙尸块好香好肥美",
+      "author": "懒羊羊",
+      "feed_likes": "2712",
+      "result": "详情网络失败"
+    },
+    {
+      "title": "左滑帮我变蓝紫渐变",
+      "author": "52赫兹",
+      "feed_likes": "878",
+      "result": "详情网络失败"
+    },
+    {
+      "title": "猫儿这个不识字",
+      "author": "叽里咕噜",
+      "feed_likes": "1298",
+      "result": "详情网络失败，仅封面湿油漆标识附近猫"
+    },
+    {
+      "title": "响沙湾一只流浪小猫",
+      "author": "墨起云烟",
+      "feed_likes": "1671",
+      "url": "https://www.xiaohongshu.com/explore/6ac64d07000000001803b24f?xsec_token=ABj4IsKkCU8lCW23-tK-XLXPcYHE2fIDVpSpwsJjgeBaY=&xsec_source=pc_feed",
+      "result": "详情网络失败；大环境与小猫仅封面假设"
+    }
+  ],
+  "partial_comments": [
+    {
+      "sequence": 2,
+      "reason": "评论未能读取"
+    },
+    {
+      "sequence": 12,
+      "reason": "评论两次访问仍未能读取；计数变化各次保存"
+    }
+  ],
+  "feed_notes": "本轮发生过一次首页重载，之后推荐序列变化；未记录每一屏数量，不报告总刷屏数。"
+}

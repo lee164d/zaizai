@@ -1,0 +1,111 @@
+[
+  {
+    "sequence": 5,
+    "title": "用脚趾头想出来的机位吗？？？",
+    "author": "momo",
+    "url": "https://www.xiaohongshu.com/explore/6accf56c000000000a025e91?xsec_token=ABjNyp2kuXVFslsxkb19VGkghmx6oeI2uU2R43_9Lm2Tc=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13T04:31:00Z",
+    "metrics": {
+      "likes_display": "9944",
+      "saves_display": "120",
+      "comments_display": "563"
+    },
+    "visual_scope": "原图未加载；正文及默认10根评论可读，未判断镜头实际内容或拍摄者意图。",
+    "comments_observed": [
+      {
+        "quote": "我当时真的觉得很不好，但是又害怕说出来扫兴，真是一个评论没发",
+        "likes_display": null
+      },
+      {
+        "quote": "我还以为只有我看着不舒服",
+        "likes_display": "430",
+        "excerpt": true
+      }
+    ],
+    "interpretation": "部分评论表达此前不适被确认及表达顾虑。其余是体育转播争议，不延伸成创作选题。",
+    "engagement": "none"
+  },
+  {
+    "sequence": 6,
+    "title": "千万不要一时冲动买了暹罗猫",
+    "author": "画个圈圈",
+    "url": "https://www.xiaohongshu.com/explore/6abcdf2f000000001c01d8bb?xsec_token=ABWryiiOILM-7x_WxsPJp4htPQjMyijeZO4aTCLEFk7tg=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13T04:33:00Z",
+    "metrics": {
+      "likes_display": "3684",
+      "saves_display": "631",
+      "comments_display": "29"
+    },
+    "content_observation": "第一张为从头顶俯视仰卧膝上的暹罗猫，四肢收拢、双色整齐。正文为含产品名的养猫清单；具体养护断言未核实。",
+    "comments_observed": [
+      {
+        "quote": "收藏了 以后做好准备接人生第一只咪",
+        "likes_display": "71"
+      },
+      {
+        "quote": "封面这只咪长得好像玩具啊",
+        "likes_display": "1"
+      },
+      {
+        "quote": "好想偷这图",
+        "likes_display": null
+      }
+    ],
+    "interpretation": "同帖可同时承担可爱欣赏与实用准备；不能将所有收藏和回复算作相同情绪响应。",
+    "engagement": "none"
+  },
+  {
+    "sequence": 7,
+    "title": "命运的推背感",
+    "author": "XoXo",
+    "url": "https://www.xiaohongshu.com/explore/6abe2596000000001500368a?xsec_token=ABhecCtCqnd94F-lp49VnDpeZ1r2EXt8mH8etZ5fGJ6YE=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13T04:35:00Z",
+    "published_display": "10-01 河北",
+    "metrics": {
+      "likes_display": "5.6万",
+      "saves_display": "8539",
+      "comments_display": "6008"
+    },
+    "content_observation": "一张文字卡：作者称弟弟突然坚持在雪夜送外卖，随后救了快冻死的人；故事未核实。",
+    "comment_scope": "默认10根评论及预载回复，另展开做好事未获回报线程5条回复。",
+    "comments_observed": [
+      {
+        "quote": "有时候看人群，就像在看一团团缘分。",
+        "likes_display": "414"
+      },
+      {
+        "paraphrase": "有人讲自己长期归还失物却没被同样对待，仍选择做好事",
+        "likes_display": "5191"
+      },
+      {
+        "quote": "你是好人！！",
+        "likes_display": "84",
+        "kind": "reply"
+      },
+      {
+        "quote": "你很棒棒，祝你天天开心",
+        "likes_display": "57",
+        "kind": "reply"
+      }
+    ],
+    "interpretation": "评论将偶然故事用于善意意义感、相互祝福和自我价值肯定；不能把故事或福报的因果说法当成事实。",
+    "profile": {
+      "url": "https://www.xiaohongshu.com/user/profile/5e32719100000000010081c7",
+      "followers_display": "425",
+      "total_likes_saves_display": "6.7万",
+      "adjacent_available_likes": [
+        16,
+        2,
+        4,
+        1,
+        3,
+        22
+      ],
+      "scope": "首两屏8篇含本篇；一篇赞数未显示。当前低粉单篇显著高互动，不知发布前粉丝、投放或原创来源。",
+      "gender": "unverified"
+    },
+    "engagement": "liked_and_saved_verified",
+    "after_saves_display": "8540",
+    "proof": "07-fate-saved.png"
+  }
+]

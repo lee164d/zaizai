@@ -1,0 +1,49 @@
+[
+  {
+    "sequence": 32,
+    "title": "比漂亮更迷人的是有自己的生活",
+    "author": "Tracy老钱日常",
+    "url": "https://www.xiaohongshu.com/explore/6ac4f8f100000000180281f2?xsec_token=ABTkUON53UZNlaH3a_MtweznEX0jS9dnmUa8kk0jPfI9o=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13 05:46:12 UTC",
+    "published_display": "6天前 泰国",
+    "metrics": {
+      "likes_display": "7254",
+      "saves_display": "1774",
+      "comments_display": "31"
+    },
+    "visual_scope": "36秒视频；观察到林间持猎枪、14秒餐桌、后段乡间室内坐姿等离散画面，未逐帧完整观察；未独立辨识BGM。",
+    "comment_scope": "默认10根及预载回复，无额外展开。",
+    "source_claim": "作者注明ins：k.mezentseva，本轮没有跨站核验该来源或授权。",
+    "comments_observed": [
+      {
+        "excerpt": "好舒服的状态",
+        "likes_display": "4"
+      },
+      {
+        "excerpt": "有自己的生活 超级棒的"
+      },
+      {
+        "excerpt": "好古典的猎装和骑装，特别喜欢粗毛呢",
+        "likes_display": "1"
+      },
+      {
+        "excerpt": "一直想买这样的靴子"
+      },
+      {
+        "paraphrase": "其他评论赞外形、问BGM、描述松弛人生"
+      }
+    ],
+    "interpretation": "有少量评论支持舒适和自主生活的感受，同时存在服饰审美、购买愿望与人物外形反馈。环境、衣服和活动一致性的视觉表达可参考，不能归结为单一情绪。",
+    "limitations": [
+      "仅31评论，已读样本小且多为短评",
+      "生活状态和财富真实性未核验",
+      "不把旧钱标签视为真实阶层",
+      "最初封面误认器物，正文与画面已纠正为猎枪"
+    ],
+    "zaizai_adaptation_hypothesis": "在在与女主的舒适场景需让衣着、手边物件和正在进行的动作互相支持，不能只靠微笑或奢华陈设。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    }
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "sequence": 15,
+    "title": "猫看了蝴蝶很久",
+    "author": "Felinema",
+    "url": "https://www.xiaohongshu.com/explore/6accaba1000000000200fa36?xsec_token=ABjNyp2kuXVFslsxkb19VGkqo4cd3mVmjTTb1FSBRhmU8=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13T05:03:00Z",
+    "observation_time_precision": "approximate minute",
+    "published_display": "昨天17:42 上海",
+    "metrics": {
+      "feed_likes_display": "1036",
+      "likes_display": "1055",
+      "saves_display": "199",
+      "comments_display": "28"
+    },
+    "visual_scope": "全部5张图：猫与蝴蝶的剪影、窗光、暖黄冷灰、颗粒质感；仅猫影的站坐卧与注视变化。作者主页AIGC自述，不视为真实摄影。",
+    "comment_scope": "默认10根及预载作者回复",
+    "comments_observed": [
+      {
+        "excerpt": "好漂亮，可以拿一张当壁纸吗",
+        "likes_display": "赞"
+      },
+      {
+        "excerpt": "你好，可以礼貌拿图吗",
+        "likes_display": "赞"
+      },
+      {
+        "excerpt": "真好看，礼貌拿图，谢谢老师",
+        "likes_display": "赞"
+      },
+      {
+        "excerpt": "艺术成分很高@",
+        "likes_display": "2"
+      }
+    ],
+    "interpretation": "多位评论者明确请求留图/壁纸；美感与日常留存是可见需求，未见足够证据指向特定压力疗愈。",
+    "limitations": [
+      "同作者样本不算跨账号独立验证",
+      "无法由评论认证人群画像",
+      "互动快照不是初主升"
+    ],
+    "author_profile": {
+      "url": "https://www.xiaohongshu.com/user/profile/686bd267000000001d0151d9",
+      "followers_display": "944",
+      "likes_saves_display": "2.1万",
+      "bio": "Cat Dreamer｜🎞️AIGC；猫猫影像记录员",
+      "scope": "主页首屏视觉已核；其余标题与计数来自已加载主页文本，未将其计为逐屏视觉浏览",
+      "other_counts_observed": [
+        3662,
+        7574,
+        157,
+        61,
+        1470,
+        265,
+        33,
+        82,
+        161
+      ],
+      "identity_limit": "未核性别、是否原创及每张制作工具；不能由低粉断定素人或新号"
+    },
+    "zaizai_adaptation_hypothesis": "可用在在猫影、一个小目标与一束光构建注意力关系，无需人形动作或复杂剧情。",
+    "actions": {
+      "liked": true,
+      "saved": true,
+      "verified_likes_display": "1056",
+      "verified_saves_display": "200",
+      "proof": "15-cat-shadow-saved.png"
+    }
+  },
+  {
+    "sequence": 16,
+    "title": "树影在晃猫在发呆",
+    "author": "Felinema",
+    "url": "https://www.xiaohongshu.com/explore/6ab4fc6e000000001801abd1?xsec_token=ABbQXFl6S-QtgJzr_MRXrl37MHp28kagBl6QZuKHwCEB8=&xsec_source=pc_user",
+    "observed_at": "2026-10-13T05:04:38Z",
+    "observation_time_precision": "approximate minute",
+    "published_display": "09-24 上海",
+    "metrics": {
+      "likes_display": "7574",
+      "saves_display": "1339",
+      "comments_display": "190"
+    },
+    "visual_scope": "全部5图：树上黑猫、窗边白猫、树间三花、墙头趴卧狸花、墙头橘猫；素墙日照与树叶影统一。",
+    "comment_scope": "默认10根与预载回复；截图核到读者上传的水彩重画照片。",
+    "comments_observed": [
+      {
+        "excerpt": "这种色调和质感是怎么调的？用的什么软件呀？求教程。",
+        "likes_display": "1",
+        "reply": "AI 主页有写",
+        "reply_likes_display": "4"
+      },
+      {
+        "excerpt": "照片拍的好美，忍不住画了水彩",
+        "likes_display": "32",
+        "visual_verified": "评论附水彩绘画与颜料图片"
+      },
+      {
+        "excerpt": "图四神情和我家的那个一模一样",
+        "likes_display": "赞"
+      },
+      {
+        "excerpt": "可以画吗？姐妹",
+        "likes_display": "赞",
+        "reply": "可以的～"
+      }
+    ],
+    "interpretation": "审美留存之外，出现绘画再创作与自家猫识别；普通猫态和讲究光影可共存。不靠人类化演技。",
+    "limitations": [
+      "AIGC为主页作者自述，具体工具工程不明",
+      "个别评论误认为摄影，不能因此推断全体知情接受AI",
+      "旧帖且置顶，曝光与年龄不受控",
+      "同作者两帖非跨账号独立证据"
+    ],
+    "author_profile": {
+      "url": "https://www.xiaohongshu.com/user/profile/686bd267000000001d0151d9",
+      "followers_display": "944",
+      "likes_saves_display": "2.1万",
+      "bio": "Cat Dreamer｜🎞️AIGC；猫猫影像记录员",
+      "scope": "主页首屏视觉已核；其余标题与计数来自已加载主页文本，未将其计为逐屏视觉浏览",
+      "other_counts_observed": [
+        3662,
+        7574,
+        157,
+        61,
+        1470,
+        265,
+        33,
+        82,
+        161
+      ],
+      "identity_limit": "未核性别、是否原创及每张制作工具；不能由低粉断定素人或新号"
+    },
+    "zaizai_adaptation_hypothesis": "优先把光影、留白、耳眼姿态和身体承重做清楚，再决定是否需要剧情。",
+    "actions": {
+      "liked": true,
+      "saved": true,
+      "verified_likes_display": "7575",
+      "verified_saves_display": "1340",
+      "proof": "16-tree-shadow-saved.png"
+    }
+  }
+]

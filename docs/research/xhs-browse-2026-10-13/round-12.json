@@ -1,0 +1,54 @@
+[
+  {
+    "sequence": 19,
+    "title": "分我一口会怎样？非逼着我求你吗🙏",
+    "author": "Joey chow",
+    "url": "https://www.xiaohongshu.com/explore/6accbd3500000000180293db?xsec_token=ABjNyp2kuXVFslsxkb19VGktG-iYmA54Vz6pceskM9rpI=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13 05:12:58 UTC",
+    "published_display": "昨天18:57 浙江",
+    "metrics": {
+      "feed_likes_display": "586",
+      "likes_display": "589",
+      "saves_display": "91",
+      "comments_display": "53"
+    },
+    "visual_scope": "45秒视频已播放至结尾；直接视觉采样初始、11秒、24秒、结尾，非逐帧完整核验。猫在桌边抬前爪、看向人和筷子，头随食物位置变动；未独立核音频或真实性。",
+    "comment_scope": "默认10根及预载回复",
+    "comments_observed": [
+      {
+        "excerpt": "孩子好讲礼貌啊！一味拜拜都不知道上手抢！"
+      },
+      {
+        "excerpt": "这猫这么客气，我家的直接上桌了",
+        "likes_display": "1"
+      },
+      {
+        "excerpt": "给孩子馋的 哈哈哈",
+        "likes_display": "8"
+      },
+      {
+        "excerpt": "到了没给"
+      },
+      {
+        "excerpt": "吧唧嘴吵死了",
+        "likes_display": "11"
+      },
+      {
+        "excerpt": "Ai吗",
+        "likes_display": "2",
+        "reply": "自从有了ai，看什么都是ai"
+      }
+    ],
+    "interpretation": "读者把猫的克制与求食动作解释成人类礼貌，也出现对不给回报、吃饭声音的不满；相同萌点可分化为可爱或不舒服。",
+    "limitations": [
+      "不能由个别疑问认证AI或真实拍摄",
+      "动物饮食建议未核，本轮不转述为指导",
+      "中等互动非爆款认证，账号基线未核"
+    ],
+    "zaizai_adaptation_hypothesis": "先用短前爪与眼神方向表达意图；对期待的拖延时间与结尾兑现做测试，避免把可爱变成持续亏待的观感。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    }
+  }
+]

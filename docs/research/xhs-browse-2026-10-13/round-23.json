@@ -1,0 +1,61 @@
+[
+  {
+    "sequence": 33,
+    "title": "乡里八卦",
+    "author": "灰_404BDGREY",
+    "url": "https://www.xiaohongshu.com/explore/6accaf3a000000001803b253?xsec_token=ABjNyp2kuXVFslsxkb19VGkhY8ANhm3vs9_fxhO_xOREA=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13 05:50:58 UTC",
+    "published_display": "昨天17:58 重庆",
+    "metrics": {
+      "likes_display": "1550",
+      "saves_display": "56",
+      "comments_display": "165",
+      "after_action": {
+        "likes_display": "1551",
+        "saves_display": "57"
+      }
+    },
+    "visual_scope": "6页全部查看；1为小角色与水面倒影大环境插画；2~6漫画文字经图片查看器放大读，涉及工作烦恼、牛奶、礼物、人物关系与旁人推理。",
+    "comment_scope": "默认10根及预载回复，展开长评线程4条。",
+    "comments_observed": [
+      {
+        "paraphrase": "老读者识别与过去幼年送别构图呼应，作者确认长久友情",
+        "likes_display": "9"
+      },
+      {
+        "paraphrase": "长评将漫画幸福关系和作者展示的生活相联系，自己也感到幸福，并主动表达若作者介意可删",
+        "likes_display": "28",
+        "reply": "作者回应现实和漫画都在努力过好日子",
+        "reply_likes_display": "6"
+      },
+      {
+        "excerpt": "好干净的好通透的水面 老大好厉害ww"
+      },
+      {
+        "paraphrase": "角色像身边的人；对照其他作品人物过于遥远"
+      },
+      {
+        "paraphrase": "忙碌一天后期待更新，将新篇细节和前作被帮助的经历相联",
+        "likes_display": "5"
+      },
+      {
+        "excerpt": "能被老师回复太幸福了",
+        "likes_display": "1",
+        "kind": "reply"
+      }
+    ],
+    "interpretation": "审美入口、连载角色熟悉感、互相关照的剧情和作者回复共同出现。评论提供关系积累后小细节可引起情绪的证据，不能把反应只归因首图或单次故事。",
+    "limitations": [
+      "原作人形兽角色，体态不符合在在保持猫形的要求",
+      "前作仅见读者提及未逐一核验",
+      "不从评论推断现实作者关系或受众人口属性",
+      "互动不是新角色短片胜率证据"
+    ],
+    "zaizai_adaptation_hypothesis": "可学习具体体贴动作及反复出现的性格建立；当前七秒陌生观众测试需另行保证处境独立可读。",
+    "actions": {
+      "liked": true,
+      "saved": true,
+      "proof": "33-comic-community-saved.png"
+    }
+  }
+]
