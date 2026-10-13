@@ -1,0 +1,43 @@
+[
+  {
+    "sequence": 13,
+    "title": "拍照前一天晚上我就这样在家里紧急排练",
+    "author": "兔子小笨蛋",
+    "url": "https://www.xiaohongshu.com/explore/6acda042000000001500d752?xsec_token=AB-472IuXoCIeTyPthjuPjK1LCqeS1iFiE_SSGI2wa5x8=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13T18:13:00Z",
+    "observation_time_precision": "minute approximate",
+    "entry_source": "推荐顺屏",
+    "published_display": "昨天 11:06 重庆",
+    "metrics": {
+      "likes_display": "347",
+      "saves_display": "45",
+      "comments_display": "12"
+    },
+    "visual_scope": "两张LIVE静态画面均读取，室内穿小恶魔装手持道具摆姿，未完整观看LIVE运动或声音。",
+    "comment_scope": "默认前10根；共12评论显示值，不声称全读。",
+    "comments_observed": [
+      {
+        "paraphrase": "多条称赞外形、身材和穿搭；另有对画面黑处发问，未判断其指向原因"
+      },
+      {
+        "paraphrase": "作者说排练后发现小恶魔角戴反",
+        "likes_display": "1"
+      },
+      {
+        "paraphrase": "还有熟人问近况与图片/表情评论"
+      }
+    ],
+    "interpretation": "标题使人联想到拍照排练焦虑，但默认回应主要是外形欣赏，只有作者补充发现戴反。不能据此确认观众被准备阶段的小尴尬击中。",
+    "limitations": [
+      "未核作者规模或评论者身份，不凭昵称断言男性或女性受众",
+      "低累计点赞不能判定内容失败或爆款",
+      "角戴反为作者自述，未独立验证",
+      "LIVE仅静态采样"
+    ],
+    "zaizai_adaptation_hypothesis": "不升级为优先微处境；需另找评论确实回应排练或小失误的作品作对照。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    }
+  }
+]

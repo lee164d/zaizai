@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "audit_type": "primary_observer_self_audit_not_independent_review",
+  "source_record_count": 13,
+  "unique_post_count": 13,
+  "checks": [
+    "原帖ID去重；完整访问链接保留；计数均保留显示形式，不从万级数推精确值",
+    "支持、替代解释和弱证据并存；不把单条高赞算传播或趋势",
+    "第8帖是梦女选编，第11帖标签为双人舞，未补成普通真实情侣经历",
+    "第9帖各界面计数分别保留，不构造短期增长曲线；当前主页粉丝不替代发布时规模",
+    "第4帖收藏失败，文件名虽含saved，actions.saved为false；未重试或计成功",
+    "第11帖评论成功读取，视频未播放成功，未把缓冲时间算完整观看",
+    "第12帖置顶补充图片未读；不把个人认知自述或评论健康标签当临床事实",
+    "生成器保持事实只来自round数组，归纳只来自synthesis；--check检查输出与来源一致"
+  ],
+  "verified_actions": {"liked_sequences": [2], "saved_sequences": [2, 9, 12], "save_failed_sequences": [4]},
+  "link_check_scope": "13个作品链接由本轮实际打开的页面取得，离线复核URL语法、原帖ID、唯一性和本地凭证。未另行批量重访全部外链，不保证未来有效；公开访问参数可能失效。",
+  "method_boundary": "此为工作风格校准的独立探索记录。MARKET_RESEARCH.md仍是方法唯一权威入口；不改固定面板、角色母本、市场验收或商业标准。",
+  "remaining_gaps": ["视频和LIVE实际读取范围不齐", "缺同作者正常基线", "缺受众人口核实", "缺近期增幅与独立传播链", "没有无文案在在版的效果验证"]
+}

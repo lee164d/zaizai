@@ -1,0 +1,41 @@
+[
+  {
+    "sequence": 3,
+    "title": "这开头也太爽了吧",
+    "author": "豆花汤",
+    "url": "https://www.xiaohongshu.com/explore/6accfd36000000000100be8b?xsec_token=ABjNyp2kuXVFslsxkb19VGkoGC1i9rMZ1v-8YW35WkrQA=&xsec_source=pc_feed",
+    "observed_at": "2026-10-13T17:22:00Z",
+    "observation_time_precision": "minute approximate",
+    "published_display": "1天前 重庆",
+    "metrics": {
+      "likes_display": "5130",
+      "saves_display": "251",
+      "comments_display": "427"
+    },
+    "visual_scope": "13秒舞蹈视频。封面双人白服踢腿身体高低差；点击播放开头单人站姿，后续只作离散帧观察，不声称逐帧动作或BGM已核。",
+    "comment_scope": "默认10根及预载回复，未额外展开。",
+    "comments_observed": [
+      {
+        "quote": "好爽，得劲",
+        "likes_display": "199"
+      },
+      {
+        "paraphrase": "多条评论主要讨论演出者家庭相关争议，具体指控未独立核实、不复述为事实"
+      },
+      {
+        "paraphrase": "另有外形联想及粉丝选择的讨论"
+      }
+    ],
+    "interpretation": "标题与部分评论支持感官愉悦，但默认窗口大部分反馈对象是外部人物争议；累计互动不可全归因舞蹈开头。",
+    "limitations": [
+      "对争议不作事实认定",
+      "未核音频、编舞来源、初升趋势或受众构成",
+      "不能以封面强动态直接推成日常情绪事件"
+    ],
+    "zaizai_adaptation_hypothesis": "仅保留动作清晰与高低姿态关系的参考；不提高本轮微处境榜的需求证据等级。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    }
+  }
+]

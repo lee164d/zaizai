@@ -1,0 +1,68 @@
+[
+  {
+    "sequence": 11,
+    "title": "如果在十八 我没能送你花～",
+    "author": "藤短短",
+    "url": "https://www.xiaohongshu.com/explore/6ac63d02000000000a025642?xsec_token=ABj4IsKkCU8lCW23-tK-XLXGayl9MPu5CInL_sLJUkghU=&xsec_source=pc_cfeed",
+    "observed_at": "2026-10-13T18:09:00Z",
+    "observation_time_precision": "minute approximate; 评论成功读取时间，封面在此前浏览",
+    "entry_source": "返回推荐栏目后顺屏",
+    "published_display": "编辑于 4天前 河南；默认评论含6天前，编辑时间不作首发时间",
+    "metrics": {
+      "likes_display": "10万+",
+      "saves_display": "4.7万",
+      "comments_display": "2422"
+    },
+    "visual_scope": "封面夜间路灯下双人送花场景。详情视频缓冲黑屏，未读取完整动作、时长与声音；标签明确双人舞、转场、藤短短编舞。",
+    "comment_scope": "默认10根及预载回复；展开卡点评论的5条新增回复，主要@朋友及简短赞叹。",
+    "comments_observed": [
+      {
+        "paraphrase": "认可熟悉作者的艺术气息",
+        "likes_display": "6.4万"
+      },
+      {
+        "paraphrase": "联想旧时小镇艺术家或小说里的古怪伴侣",
+        "likes_display": "3.3万"
+      },
+      {
+        "paraphrase": "关系像知己，续回复说共鸣者成为爱人",
+        "likes_display": "8528；续3170"
+      },
+      {
+        "paraphrase": "直接称赞动作编排和卡点，看得爽",
+        "likes_display": "1.4万"
+      },
+      {
+        "paraphrase": "联想到共同回忆青春与往后回看，随后请求翻拍并注明原创",
+        "likes_display": "2967；请求100"
+      },
+      {
+        "paraphrase": "认为双人动作热烈、合拍又克制，有小心珍重和意犹未尽感",
+        "likes_display": "177；续24"
+      },
+      {
+        "paraphrase": "说这是期望的爱情及生活状态",
+        "likes_display": "642；续160"
+      },
+      {
+        "paraphrase": "还有询问身高、拍摄方法的评论，不能全部算情绪共鸣"
+      },
+      {
+        "paraphrase": "展开卡点楼新增5回复，多数@朋友，部分只表情；没有新增技术解释"
+      }
+    ],
+    "interpretation": "评论同时奖励节奏编排和关系氛围，支持节奏可承载情绪关系，而非只能炫技；但没有读到视频本体，不能解释是哪几个动作造成这种反应。熟悉作者与外形亦是替代因素。",
+    "limitations": [
+      "只有默认评论，不推断总体受众和性别年龄",
+      "单条累计高赞不能证明当前初主升或翻拍已传播",
+      "有人请求翻拍只是意向，不当作已实施或已获许可",
+      "没有看到源码和制作过程，不归因AI或工具",
+      "评论中的知己/情侣是观众投射，不认定实际关系"
+    ],
+    "zaizai_adaptation_hypothesis": "先复看完整作品，再测试两只猫用清晰的互相回应动作承载节奏；本轮不直接照搬送花或推断可以无损迁移。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    }
+  }
+]

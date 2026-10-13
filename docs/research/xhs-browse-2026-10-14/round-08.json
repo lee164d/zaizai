@@ -1,0 +1,36 @@
+[
+  {
+    "sequence": 8,
+    "title": "和crush的第一次约会竟然……（安乾镐）",
+    "author": "淡淡的",
+    "url": "https://www.xiaohongshu.com/explore/6acce8860000000018005569?xsec_token=ABjNyp2kuXVFslsxkb19VGkuYzeDyfVuZDZ3Ke2YaemJk=&xsec_source=pc_cfeed",
+    "observed_at": "2026-10-13T17:44:00Z",
+    "observation_time_precision": "minute approximate",
+    "entry_source": "情感栏目",
+    "published_display": "1天前 广东",
+    "metrics": {
+      "likes_display": "646",
+      "saves_display": "104",
+      "comments_display": "3"
+    },
+    "visual_scope": "1分08秒选编视频，直接看了封面人物低头及害羞靠近/暗自偷笑字幕、16秒塔楼画面与片尾人物近景。播放器到结尾，不等于逐帧看完；未独立核音频。正文含人物名和梦女标签。",
+    "comment_scope": "全部可见评论共3条（含1根下作者回复），仅1条可读文字，其余为图片/表情未辨内容。",
+    "comments_observed": [
+      {
+        "quote": "双向呀",
+        "likes_display": "赞"
+      }
+    ],
+    "interpretation": "观众双向的读法指向被回应的靠近；第一眼以为普通约会，正文标签提示梦女选编，不能当素人真实关系事件。",
+    "limitations": [
+      "评论证据仅一条文字，不能推广需求强度",
+      "人物身份与原始片段来源未外部核实",
+      "既有人物兴趣、字幕解释与镜头亲近同时贡献，不能全归于微动作"
+    ],
+    "zaizai_adaptation_hypothesis": "可另找双方自然回应的普通场合证据，再测试注意与回应；不把粉丝情境直接转为在在陌生观众吸引力。",
+    "actions": {
+      "liked": false,
+      "saved": false
+    }
+  }
+]

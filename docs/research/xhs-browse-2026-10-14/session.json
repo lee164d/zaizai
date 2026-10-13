@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "title": "小红书第三轮有效观察 · 2026-10-14",
+  "started_at": "2026-10-13T17:13:39Z",
+  "planned_end_at": "2026-10-13T18:13:39Z",
+  "timezone": "Asia/Shanghai",
+  "status": "completed",
+  "method": "从个性化推荐流接续顺屏，按工作相关性选详情，核正文/可见画面与默认前10根评论，少量楼中楼展开；中途改进情感栏目再回推荐，切换及失败另记。旧机会榜只作假设，不定向搜其词。",
+  "constraints": [
+    "评论者身份与作者规模未核时不推断目标群体",
+    "同时保留支持、反例、新方向与访问失败",
+    "累计互动不当近期增速",
+    "不将翻拍/转载计作独立源",
+    "本轮从图片和评论确实恢复时开始计时；此前故障不计有效观察"
+  ],
+  "round_files": [
+    "round-01.json",
+    "round-02.json",
+    "round-03.json",
+    "round-04.json",
+    "round-05.json",
+    "round-06.json",
+    "round-07.json",
+    "round-08.json",
+    "round-09.json",
+    "round-10.json",
+    "round-11.json",
+    "round-12.json",
+    "round-13.json"
+  ],
+  "observations": [],
+  "ended_at": "2026-10-13T18:13:44Z",
+  "elapsed_window_seconds": 3605,
+  "valid_detail_records": 13,
+  "unique_posts": 13,
+  "timing_scope": "实际观察窗口60分05秒，包含缓冲、记录、核对和栏目切换；不声称连续成功观看60分钟。此前两轮故障恢复不计本窗口。",
+  "final_browser_state": "返回个性化推荐首页并保留；没有生成或发布作品。"
+}

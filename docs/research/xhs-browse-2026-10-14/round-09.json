@@ -1,0 +1,73 @@
+[
+  {
+    "sequence": 9,
+    "title": "你再牛逼能在21岁不哭吗",
+    "author": "白水兔",
+    "url": "https://www.xiaohongshu.com/explore/6ace0ca100000000130193bf?xsec_token=ABKKEatgKSrS7rdDiDJfEGjj0c5guwWQc5UzumTvT-iFg=&xsec_source=pc_cfeed",
+    "observed_at": "2026-10-13T17:48:03Z",
+    "observation_time_precision": "clock immediately before loaded-comment reading; images 2-4 and thread read subsequently",
+    "entry_source": "情感栏目",
+    "published_display": "编辑于昨天22:43 山东",
+    "metrics": {
+      "feed_likes_display": "6605",
+      "likes_display": "6661",
+      "saves_display_before": "638",
+      "saves_display_after": "639",
+      "comments_display": "2122"
+    },
+    "visual_scope": "4图全部看：封面称诉说考试岗位焦虑时妈妈问吃饭；聊天截图、长期吃饭关键词记录、母亲明确不要求奖学金挣钱等优秀表现的安慰。正文声明明白母亲爱自己，并请勿否定其他人的不同成长经历。",
+    "comment_scope": "默认10根及预载回复；父母盲目乐观支线新增5条。部分根评论配图未逐一放大，不补造其内容。",
+    "comments_observed": [
+      {
+        "paraphrase": "作者置顶鼓励努力者并提醒好好吃饭",
+        "likes_display": "2003"
+      },
+      {
+        "quote": "我爸妈盲目乐观",
+        "likes_display": "2144",
+        "reply": "《带偏》",
+        "reply_likes_display": "7561"
+      },
+      {
+        "paraphrase": "父母认真替自己安排去向",
+        "likes_display": "826",
+        "reply": "问政山东家庭版",
+        "reply_likes_display": "1023"
+      },
+      {
+        "paraphrase": "新增回复讲百招一时妈妈说你就是那个一",
+        "likes_display": "107"
+      },
+      {
+        "paraphrase": "新增回复称父亲激动得想亲自去考",
+        "likes_display": "550"
+      },
+      {
+        "paraphrase": "另有父母替自己安排与个人已选工作方向冲突的叙述"
+      }
+    ],
+    "interpretation": "原帖提供被爱而不必先优秀的明确语境；评论也出现家长乐观、安排、压力和玩笑。同一句关心可能在不同家庭关系中被不同读取，不能只保留温暖概括。",
+    "limitations": [
+      "截图中的考试招录判断未核，不转述为政策事实",
+      "聊天真实性及作者年龄没有独立核验",
+      "标题年龄和哭泣句式可复用，不能从本轮两张封面证明新趋势",
+      "feed与详情计数不作可靠增长曲线；发表及编辑时间分开"
+    ],
+    "zaizai_adaptation_hypothesis": "可寻找担心表现时先被照顾眼前饥饿/疲累的微动作；照顾不应暗含催促或替对方规划结果。仍为候选，非已经验证的无字猫版。",
+    "actions": {
+      "liked": false,
+      "saved": true,
+      "proof": "09-mother-save-result.png"
+    },
+    "profile_status": "已核对当前主页首屏",
+    "author_profile": {
+      "url": "https://www.xiaohongshu.com/user/profile/669bb7420000000024023a7e?xsec_token=ABCXeksFpZRktOzmf0MHDtROQNeRa-UvEm-R6n3rBfLEk=&xsec_source=pc_user",
+      "followers_display": "72",
+      "likes_and_saves_display": "2.9万",
+      "visible_notes": 1,
+      "visible_post_likes_display": "6687",
+      "scope": "公开主页只见这一篇；收藏锁定不可见，不读取",
+      "limitations": "无其他公开作品可比较；发布时粉丝、隐藏/删除内容、传播来源未知；头像不作性别年龄证据"
+    }
+  }
+]
