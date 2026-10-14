@@ -1,0 +1,47 @@
+{
+  "sequence": 11,
+  "query_sequence": 10,
+  "title": "坏消息：消息发错给领导了。好消息：",
+  "author": "馨宁",
+  "url": "https://www.xiaohongshu.com/explore/6a8fe738000000000402997c?xsec_token=ABbGYFtA7Bxj8HUch5tYgM6gdykhRMmGVtAO6vGpvzx48=&xsec_source=pc_feed",
+  "observed_at": "2026-10-13T19:00:41.020Z",
+  "published_display": "08-27",
+  "metrics": {
+    "likes": "3553",
+    "saves": "668",
+    "comments": "31"
+  },
+  "visual_scope": "2张图只看第1张聊天截图，正文全读；误发对领导咳嗽的轻慢评价并已读，正文转向钉钉AI回复功能。",
+  "comment_scope": "10根默认评论及预载回复。",
+  "comments_observed": [
+    {
+      "paraphrase": "建议把后句接成赞扬领导昨夜加班，参与补救",
+      "likes": "1376/140",
+      "position": "1/3"
+    },
+    {
+      "paraphrase": "有人称AI情商高、讨论产品",
+      "likes": "285/8/3",
+      "position": "2/7/8"
+    },
+    {
+      "paraphrase": "认为回复都刻意，或领导性格比措辞更决定结果",
+      "likes": "13/9",
+      "position": "5/6"
+    },
+    {
+      "paraphrase": "把领导也在求助回复作为双向笑点",
+      "likes": "13",
+      "position": "4的回复"
+    }
+  ],
+  "interpretation": "原本寻找意外宽容，实际读到产品功能植入和补救方案征集；不能把好消息标题当成对方已宽容。",
+  "convergence": "未收敛意外宽容；保留消息已读后如何补救的候选，但高度依赖文字、对在在无字片不直接适配。",
+  "limitations": [
+    "疑似推广结构；未核合作或真实性",
+    "第2张未读",
+    "旧帖累计计数",
+    "不能以评论背书真实事件"
+  ],
+  "actions": "无点赞收藏"
+}

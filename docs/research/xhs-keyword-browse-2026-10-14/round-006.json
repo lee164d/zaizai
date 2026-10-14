@@ -1,0 +1,25 @@
+{
+  "sequence": 6,
+  "query_sequence": 6,
+  "title": "按自己的想法来就是扫兴吗",
+  "author": "番茄鸡蛋面",
+  "url": "https://www.xiaohongshu.com/explore/67a0ea13000000001800a554?xsec_token=ABQf219fHOwkCg6ZWTNf1UFBAqbE0VTAoRSS94RrW3x5k=&xsec_source=pc_feed",
+  "observed_at": "2026-10-13T18:45:07.628Z",
+  "published_display": "2025-02-04",
+  "metrics": {
+    "likes": "352",
+    "saves": "139",
+    "comments": "118"
+  },
+  "visual_scope": "完整读短正文；原图未加载。",
+  "comment_scope": "评论计数118，但页面显示荒地，未读到任何评论；不能当成0评论。",
+  "comments_observed": [],
+  "interpretation": "作者报告推掉社交后被指责，并困惑平台同时鼓励不扫兴与不讨好。只能作为作者的边界压力自述。",
+  "convergence": "概念层：拒绝参与不等于否定对方。缺具体场景与评论，不能收敛成在在微事件。",
+  "limitations": [
+    "旧帖",
+    "评论加载失败",
+    "作者身份未核"
+  ],
+  "actions": "无点赞收藏"
+}

@@ -1,0 +1,37 @@
+{
+  "sequence": 7,
+  "query_sequence": 8,
+  "title": "人，要学会200%的夸奖自己🍊",
+  "author": "栗子西米粥",
+  "url": "https://www.xiaohongshu.com/explore/6a7940800000000022033d38?xsec_token=ABpXT-MeRjrmE_BgOoIl8mJAbNvII1OtCPdyiZVk6BhC8=&xsec_source=pc_feed",
+  "observed_at": "2026-10-13T18:49:49.521Z",
+  "published_display": "08-10",
+  "metrics": {
+    "likes_search": "5.5万",
+    "likes_detail": "5.6万",
+    "saves": "8075",
+    "comments": "546"
+  },
+  "visual_scope": "9张图只看封面；完整读正文的实习生自夸与零食奖赏叙事，明确产品植入。",
+  "comment_scope": "默认10根及预载回复，另展开自夸被接住的分歧楼，读取新增5条回复；未展开更多。",
+  "comments_observed": [
+    {
+      "paraphrase": "最高已见3762赞用活了二十多年也值得夸作夸张接梗；另有519赞将自夸延伸至荒诞自嘲。"
+    },
+    {
+      "paraphrase": "3621赞评论强调看见自己的生活，并在720赞自回复中把认真评论也算作值得夸。"
+    },
+    {
+      "paraphrase": "393赞根评论担心自夸引起反感，楼中有人说夸张赞美让别人笑，也有人说同事觉得虚假和捧杀。"
+    }
+  ],
+  "interpretation": "可见低门槛肯定、荒诞夸夸接力，也有过度夸奖令人不适的明确边界。",
+  "convergence": "微处境候选：终于做完一件通常不算成绩的小事，获得恰到好处的承认。具体无字动作仍需测试，不能直接照搬夸张台词。",
+  "limitations": [
+    "作者故事未经独立核实",
+    "商业植入及插画可贡献互动",
+    "旧帖无近期增量",
+    "评论者情绪不等于人口属性"
+  ],
+  "actions": "无点赞收藏"
+}

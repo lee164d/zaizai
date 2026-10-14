@@ -1,0 +1,52 @@
+{
+  "sequence": 1,
+  "query_sequence": 2,
+  "title": "人在尴尬的时候总是会假装很忙",
+  "author": "沐言开心酱",
+  "url": "https://www.xiaohongshu.com/explore/6a5ad8de000000000301e2e1?xsec_token=ABT-Mzhi5KRtePya9Pz55wEV4G_CDqcLrzlh2RJQ0uxms=&xsec_source=pc_search",
+  "observed_at": "2026-10-13T18:32:49.587Z",
+  "published_display": "07-18",
+  "metrics": {
+    "likes_detail": "10万+",
+    "likes_search": "21.6万",
+    "saves": "6924",
+    "comments": "674"
+  },
+  "visual_scope": "18秒视频，仅观察到旋转门出口和结束帧，未逐帧完整看完；未听声音。",
+  "comment_scope": "初始加载9条根评论及预载回复，未展开全部回复。",
+  "comments_observed": [
+    {
+      "text": "哪位美声老师在笑",
+      "likes": "4535"
+    },
+    {
+      "text": "妈呀徐可这笑声",
+      "likes": "8567"
+    },
+    {
+      "text": "后面的小姐姐好贴心 还接了她一下",
+      "likes": "111"
+    },
+    {
+      "text": "沐言这身儿好好看啊 想整一套一米六版",
+      "likes": "303"
+    },
+    {
+      "text": "哈哈哈哈哈哈哈哈哈哈尴尬的时候真的会很忙",
+      "likes": "赞"
+    },
+    {
+      "text": "我已经三次以为他都要出来了，结果全是玻璃",
+      "likes": "赞"
+    }
+  ],
+  "interpretation": "评论聚焦笑声、人物识别、穿搭；尴尬掩饰动作有直接呼应但不占已读前排主导。",
+  "convergence": "弱候选：公共入口出糗后假装忙。未核清撞门动作全程，不能直接搬成剧情。",
+  "limitations": [
+    "旧帖；无增长时间序列",
+    "作者粉丝量未核",
+    "评论不代表全部观众",
+    "标题内核与互动归因分开"
+  ],
+  "actions": "无点赞收藏"
+}

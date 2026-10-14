@@ -1,0 +1,32 @@
+{
+  "sequence": 2,
+  "query_sequence": 2,
+  "title": "根本没有这么尴尬的犯困方式",
+  "author": "给你一角",
+  "url": "https://www.xiaohongshu.com/explore/6ac854a00000000015006069?xsec_token=ABAO0PW3NckB6tDfPBlGFK4Y0EtUp8bgktt3ZSlnoXLaw=&xsec_source=pc_feed",
+  "observed_at": "2026-10-13T18:34:33.360Z",
+  "published_display": "4天前",
+  "metrics": {
+    "likes": "4.1万",
+    "saves": "7461",
+    "comments": "444"
+  },
+  "visual_scope": "17秒演绎视频，只观察到课堂被叫醒帧，未完整观看。页面标注虚构演绎。",
+  "comment_scope": "初始10条根评论及预载回复；未继续展开。",
+  "comments_observed": [
+    {
+      "paraphrase": "多条把话题引向夸张校园出糗经历；有回复质疑故事真实性或指出行为伤害。"
+    },
+    {
+      "paraphrase": "存在与作品无关的自动助手召唤及抢首评套话。"
+    }
+  ],
+  "interpretation": "近期高赞但读到的互动偏猎奇/出丑接龙，和当前希望观察的细腻日常情绪不匹配。",
+  "convergence": "排除本帖；不能由高赞和“内容过于真实”标签直接判定适合在在。",
+  "limitations": [
+    "只采样画面",
+    "评论身份与叙事真实性未核",
+    "没有增长序列"
+  ],
+  "actions": "无点赞收藏"
+}

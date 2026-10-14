@@ -1,0 +1,42 @@
+{
+  "sequence": 12,
+  "query_sequence": 14,
+  "title": "如何享受独处，而不是忍受孤独",
+  "author": "Leah的小日记",
+  "url": "https://www.xiaohongshu.com/explore/6ac7340b0000000019025800?xsec_token=ABhDbt5gD0c50XOPTGFD8PDsEO81zRXN1yXU3s1z-PROE=&xsec_source=pc_feed",
+  "observed_at": "2026-10-14T01:30:43.997Z",
+  "published_display": "4天前",
+  "metrics": {
+    "likes": "1718",
+    "saves": "622",
+    "comments": "134"
+  },
+  "visual_scope": "7分37秒口播，只采样开头画面和字幕，未看完整观点；正文仅补出国tips与标签。",
+  "comment_scope": "10根默认评论及预载回复，未展开。",
+  "comments_observed": [
+    {
+      "paraphrase": "独自待着更充实，但有时怀疑是否该融入大群体，回复也认可独处能力",
+      "likes": "赞/1",
+      "position": 2
+    },
+    {
+      "paraphrase": "认为自动化服务与少寒暄适合内向者，同时自称外向而不适应",
+      "likes": "1",
+      "position": 4
+    },
+    {
+      "paraphrase": "其余已读回应多围绕英语学习、外貌、背心品牌、出国生活和作者近况",
+      "likes": null,
+      "position": "1/3/5/6/8/9/10"
+    }
+  ],
+  "interpretation": "有独处自主的直接回应，但未读窗口主要问题多元，不能把帖子计数当作独处需求强度。",
+  "convergence": "概念层，缺一个被多方明确认领的动作；不进入微剧情候选。",
+  "limitations": [
+    "口播未完整观看",
+    "没有核评论者人口属性",
+    "定向搜索导致同词聚集",
+    "无增长证据"
+  ],
+  "actions": "无点赞收藏"
+}
