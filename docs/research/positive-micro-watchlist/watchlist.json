@@ -1,0 +1,1058 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1",
+  "id": "zaizai-positive-micro-watchlist",
+  "title": "正向微处境 · 女性账号回访名单",
+  "compiledAt": "2026-10-18T13:53:17Z",
+  "scope": "从四轮已读作品和评论选出的目的性试用名单，以小红书为主，Instagram日韩作对照。不是全市场排行榜，也不是事先冻结的独立验证样本。",
+  "methodAuthority": "https://github.com/lee164d/zaizai/blob/main/MARKET_RESEARCH.md",
+  "evidenceBoundary": [
+    "本次整理没有新增原站观察；粉丝和互动均保留原轮次的快照时间，不称实时数据。",
+    "主页女性标识、妻子/母亲自述只是公开身份依据；不等于实名认证，更不代表评论者或全体观众的年龄、性别、城市已经核实。",
+    "主要入口是下一轮的资源优先级，不能解释为已证明稳定供给、适合7秒无字短片或正在初主升。",
+    "评论摘要取自实际已读的默认窗口，保留分歧；作者、合作出镜者与同行互动不冒充独立普通受众。",
+    "原帖日期保留页面显示；旧帖累计热度不与新帖直接比较。进入账号时的粉丝数，不等于作品发布时的粉丝数。"
+  ],
+  "sources": [
+    {
+      "id": "positive-micro-koc-20261017",
+      "title": "1000—1万粉女性创作者：正向增量微处境观察",
+      "startedAt": "2026-10-16T17:53:52Z",
+      "finishedAt": "2026-10-17T04:23:30Z",
+      "sha256": "6a1912c4a59f018e5c119bded1a7ffda0a12a4e3687c6e8a01dbcf2590a067b6",
+      "localPath": "outputs/positive-micro-koc-20261017/evidence.json"
+    },
+    {
+      "id": "female-kol-micro-opportunities-20261017",
+      "title": "1万—10万粉女性创作者：小红书与日韩Instagram微处境观察",
+      "startedAt": "2026-10-16T16:52:12Z",
+      "finishedAt": "2026-10-16 17:51:27 UTC",
+      "sha256": "c908c0a7a8a15f2c06761a37c0b1514f4460844f95a4e62d3de52bf48b4116f0",
+      "localPath": "outputs/female-kol-micro-opportunities-20261017/evidence.json"
+    },
+    {
+      "id": "positive-micro-large-kol-20261018",
+      "title": "女性10万—100万粉正向微处境观察",
+      "startedAt": "2026-10-18T04:32:38Z",
+      "finishedAt": "2026-10-18T05:32:42Z",
+      "sha256": "854b4568becde24c2aaf90ddcd0542412e544b1c84b5f13d09560975740c293e",
+      "localPath": "outputs/positive-micro-large-kol-20261018/evidence.json"
+    },
+    {
+      "id": "positive-micro-mid-kol-retest-20261018",
+      "title": "1万—10万粉女性账号：统一标准正向增量复测",
+      "startedAt": "2026-10-18T12:17:41Z",
+      "finishedAt": "2026-10-18T13:17:38Z",
+      "sha256": "ec2be6e3138e3fcbcaa761822f56599f5a698692c47f55ac411bc2a09313607b",
+      "localPath": "outputs/positive-micro-mid-kol-retest-20261018/evidence.json"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "xhs-5ffb1da7000000000100bc69",
+      "name": "开心小鱼",
+      "platform": "小红书",
+      "countryContext": "中国",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5ffb1da7000000000100bc69",
+      "sourceAccountRefs": [
+        {
+          "round": "positive-micro-mid-kol-retest-20261018",
+          "accountId": "M01"
+        }
+      ],
+      "followers": 43000,
+      "followersDisplay": "43,000",
+      "followerSnapshotAt": "2026-10-18T13:17:38Z",
+      "followerTimePrecision": "所属轮次结束时间上界；账号逐条时刻未单列",
+      "band": "1W～10W",
+      "genderEvidence": "主页可见女性图标、27岁",
+      "identityBoundary": "按公开自述或平台标注入选；未实名核验运营者身份。",
+      "role": "主要入口",
+      "status": "试用保留",
+      "oneSentence": "把玩具的一次小动作变成可在办公室复现的共同玩心，吸引愿意分享玩法的萌物爱好者。",
+      "audienceEvidence": "受众倾向由作品与已读评论推断，不是平台人口统计画像。",
+      "whyRetain": "有近期近10秒作品，而且评论从泛泛可爱走到了交作业与周一回办公室尝试；可用来观察很小的快乐怎样被接住。",
+      "repeatEvidence": "两轮看到不同玩具表达；目前只有YOYO这条提供较直接的正向复现反馈，持续供给仍待验证。",
+      "limits": [
+        "YOYO作品复查385赞，不称爆款；购买/IP/玩法需求混在一起。",
+        "邻居送水果6.83秒作品虽短，但67赞、仅1条评论，不能借标题认定被照顾需求。",
+        "上轮工作量7秒是负担被看见，只支持表达能力，不作为正向供给次数。"
+      ],
+      "nextCheck": "近期玩具小互动是否持续出现具体复现、@朋友一起玩、生活场景回接；并对比只有购买问答的作品。",
+      "demoteIf": "后续线索始终依赖同一IP商品、仅询价或宣传，未再出现具体体验回应。",
+      "evidence": [
+        {
+          "id": "positive-micro-mid-kol-retest-20261018::M01-B",
+          "sourceRound": "positive-micro-mid-kol-retest-20261018",
+          "sourceCaseId": "M01-B",
+          "title": "YOYO还能这样玩 有点过于暧昧了",
+          "url": "https://www.xiaohongshu.com/explore/6ad1d0e00000000018017715?xsec_token=ABHrEnlCngvviMdYbCbvUXFVD5X2ppvlQpa7jx63Aq_RA=&xsec_source=pc_user",
+          "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad1d0e00000000018017715",
+          "publishedDisplay": "2天前",
+          "observedAt": "2026-10-18T12:20:09Z–2026-10-18T12:22:32Z",
+          "timeNote": "原案例记录时点",
+          "format": "9.90 秒",
+          "metrics": {
+            "likes": 378,
+            "saves": 96,
+            "comments": 46,
+            "reposts": null
+          },
+          "laterSnapshot": {
+            "observedAt": "2026-10-18 13:08:17 UTC",
+            "likes": 385,
+            "saves": 99,
+            "commentTotal": 46,
+            "note": "第二次累计值，不能用两次短间隔快照判初主升"
+          },
+          "reading": "前20条一级评论、共6条默认回复、展开复现者线程新增2条；二次复查不重复计作品",
+          "observationSummary": "给独自转圈的玩具接上同伴，共同旋转。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "有人晒复现，作者回应情侣装；另有视频回复表示真的可以。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "朋友互相提醒来交作业，回复周一回办公室就玩；也有人把动作理解成抢气球。"
+            }
+          ],
+          "commentLinks": [],
+          "whatItSupports": "支持小玩心和可复现性，不证明普适恋爱情绪。"
+        },
+        {
+          "id": "positive-micro-mid-kol-retest-20261018::M01-A",
+          "sourceRound": "positive-micro-mid-kol-retest-20261018",
+          "sourceCaseId": "M01-A",
+          "title": "当邻居给我送水果 我刚好不在家时：",
+          "url": "https://www.xiaohongshu.com/explore/6ad439550000000029012cfe?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZjkUBPF_a_1POhnBjw1ybo0=&xsec_source=pc_user",
+          "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad439550000000029012cfe",
+          "publishedDisplay": "9小时前",
+          "observedAt": "2026-10-18T12:20:09Z–2026-10-18T12:22:32Z",
+          "timeNote": "原案例记录时点",
+          "format": "6.83 秒",
+          "metrics": {
+            "likes": 67,
+            "saves": 6,
+            "comments": 1,
+            "reposts": null
+          },
+          "laterSnapshot": null,
+          "reading": "1",
+          "observationSummary": "不在家时，门口玩具被摆成接住邻居送来的水果。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "仅读到1条简单评论，缺少明确情绪反馈。"
+            }
+          ],
+          "commentLinks": [],
+          "whatItSupports": "作为同作者未获足够评论支持的对照，不能计作第二条需求验证。"
+        }
+      ],
+      "reviewHistory": [],
+      "addedInVersion": "0.1"
+    },
+    {
+      "id": "xhs-62b2b3a400000000190285ce",
+      "name": "雌鹰少女",
+      "platform": "小红书",
+      "countryContext": "中国",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/62b2b3a400000000190285ce",
+      "sourceAccountRefs": [
+        {
+          "round": "positive-micro-mid-kol-retest-20261018",
+          "accountId": "M19"
+        }
+      ],
+      "followers": 75000,
+      "followersDisplay": "75,000",
+      "followerSnapshotAt": "2026-10-18T13:17:38Z",
+      "followerTimePrecision": "所属轮次结束时间上界；账号逐条时刻未单列",
+      "band": "1W～10W",
+      "genderEvidence": "公开自述女人、Kiki和阿没双人账号",
+      "identityBoundary": "按公开自述或平台标注入选；未实名核验运营者身份。",
+      "role": "主要入口",
+      "status": "试用保留",
+      "oneSentence": "用朋友间的细小礼貌和接话呈现被认真对待，吸引会对照自己关系经历的读者。",
+      "audienceEvidence": "受众倾向由作品与已读评论推断，不是平台人口统计画像。",
+      "whyRetain": "评论把命中点说得具体：被打断后仍有人接回原话题；同时能读到缺失感与互惠分歧，适合发现需求而不只学表演。",
+      "repeatEvidence": "本轮读到社交自觉与全肯定朋友两条；强评论证据主要来自前者的旧高赞合集，尚不能称稳定短片来源。",
+      "limits": [
+        "主证据24.83秒、多个场景；5.1万赞不能归给单一接话细节。",
+        "正向被重视、失落投射、自我夸赞与礼仪规范争论并存。",
+        "不是已验证的无字7秒素材。"
+      ],
+      "nextCheck": "最近非置顶作品中，是否继续有读者点名一个具体回应动作，而不是只认同抽象人设或自我标签。",
+      "demoteIf": "几轮后仍只有这一旧合集提供强线索，新作主要依赖观念说教或多场景归纳。",
+      "evidence": [
+        {
+          "id": "positive-micro-mid-kol-retest-20261018::M19-B",
+          "sourceRound": "positive-micro-mid-kol-retest-20261018",
+          "sourceCaseId": "M19-B",
+          "title": "社交自觉太让人舒服了",
+          "url": "https://www.xiaohongshu.com/user/profile/62b2b3a400000000190285ce/6ab8e392000000001b023e0a?xsec_token=AB5sWeq43NMscGq8MKMqxUt6c5-pq6oWdSPTVTFum8KPg=&xsec_source=pc_user",
+          "canonicalUrl": "https://www.xiaohongshu.com/explore/6ab8e392000000001b023e0a",
+          "publishedDisplay": "09-27",
+          "observedAt": "2026-10-18 12:43:06 UTC",
+          "timeNote": "原案例记录时点",
+          "format": "24.83 秒",
+          "metrics": {
+            "likes": "5.1万",
+            "saves": 6049,
+            "comments": 1186,
+            "reposts": null
+          },
+          "laterSnapshot": {
+            "at": "2026-10-18 13:12 UTC",
+            "likes": "5.1万",
+            "saves": 6049,
+            "commentTotal": 1185,
+            "note": "评论总数相较首读少1，不解释为趋势；第一条评论9106赞；经作者主页打开可读，裸链接报300031。"
+          },
+          "reading": "10；10主评、默认回复；接回话题线程额外5条，失落线程额外5条；重看重复评论不增计",
+          "observationSummary": "合集中呈现摘耳机、借饮料与接回被打断的话题。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "5803赞评论点名被问刚才说到哪里，让她长久喜欢这个朋友；51赞回复补充复述最后一句再追问。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "398赞评论说自己做到了却没有被同样对待；另有2760赞自我肯定，以及认为这是基本礼仪的高赞意见。"
+            }
+          ],
+          "commentLinks": [],
+          "whatItSupports": "支持被认真听见这一可定位需求，不能据合集热度推定其单独短片效果。"
+        },
+        {
+          "id": "positive-micro-mid-kol-retest-20261018::M19-A",
+          "sourceRound": "positive-micro-mid-kol-retest-20261018",
+          "sourceCaseId": "M19-A",
+          "title": "我就是朋友全肯定型人格",
+          "url": "https://www.xiaohongshu.com/explore/6a53593d0000000007024cd9",
+          "canonicalUrl": "https://www.xiaohongshu.com/explore/6a53593d0000000007024cd9",
+          "publishedDisplay": "07-12",
+          "observedAt": "2026-10-18 12:43:06 UTC",
+          "timeNote": "原案例记录时点",
+          "format": "28.31 秒",
+          "metrics": {
+            "likes": 626,
+            "saves": 18,
+            "comments": 22,
+            "reposts": null
+          },
+          "laterSnapshot": null,
+          "reading": "10",
+          "observationSummary": "朋友获得成绩或分享生活时，另一人连续给予肯定。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "19赞表达互相鼓励前进；有读者说闺蜜这样让人有安全感，或自己也有天天夸奖自己的朋友。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "16赞指出所列成就本身确实厉害，不能把作品直接解释成无条件认可。"
+            }
+          ],
+          "commentLinks": [],
+          "whatItSupports": "弱补充：同作者持续涉及支持朋友，但不能当第二个已爆的单点正向样本。"
+        }
+      ],
+      "reviewHistory": [],
+      "addedInVersion": "0.1"
+    },
+    {
+      "id": "ig-yumekomanga",
+      "name": "yumekomanga／あとみ",
+      "platform": "Instagram",
+      "countryContext": "日本",
+      "profileUrl": "https://www.instagram.com/yumekomanga/",
+      "sourceAccountRefs": [
+        {
+          "round": "positive-micro-mid-kol-retest-20261018",
+          "accountId": "M09"
+        }
+      ],
+      "followers": 90000,
+      "followersDisplay": "90,000",
+      "followerSnapshotAt": "2026-10-18T13:17:38Z",
+      "followerTimePrecision": "所属轮次结束时间上界；账号逐条时刻未单列",
+      "band": "1W～10W",
+      "genderEvidence": "已知官方博客女性作者；本轮第一人称祖母/收银员叙事与主页对应，非凭头像判定",
+      "identityBoundary": "主页与官方博客相互对应、女性店员/祖母第一人称叙事支持公开女性身份；较早轮次未见直接性别字段，不称实名认证。读者投稿不等于作者亲历。",
+      "role": "主要入口",
+      "status": "试用保留",
+      "oneSentence": "把读者的超市和日常小插曲画成几页漫画，吸引能识别服务劳动与相互体谅细节的读者。",
+      "audienceEvidence": "受众倾向由作品与已读评论推断，不是平台人口统计画像。",
+      "whyRetain": "跨两轮出现不同单事件，评论围绕怎么体谅具体的人发生讨论，不只赞画得好；适合持续找日常善意的落点。",
+      "repeatEvidence": "两轮有收银券、寻找豆瓣酱等不同作品，已具跨帖线索；但其受众年龄与我们的年轻女性目标并不完全重合。",
+      "limits": [
+        "大量对白和5页铺垫，不能直接视作7秒包装。",
+        "部分内容处于安心减压与正向增量交界。",
+        "券的处理存在合理分歧；不把一种善意手段认作唯一正确答案。"
+      ],
+      "nextCheck": "后续读者投稿是否继续出现一项具体行动和观众自己的相近经历；分别标注有趣、体谅、纯减压。",
+      "demoteIf": "近作变成长篇连载，或评论只靠熟悉作者而没有具体事件回应。",
+      "evidence": [
+        {
+          "id": "positive-micro-mid-kol-retest-20261018::M09-A",
+          "sourceRound": "positive-micro-mid-kol-retest-20261018",
+          "sourceCaseId": "M09-A",
+          "title": "排到实习收银员时，默默收回购物券",
+          "url": "https://www.instagram.com/p/DemD2AvFCz-/",
+          "canonicalUrl": "https://www.instagram.com/p/DemD2AvFCz-/",
+          "publishedDisplay": "1天前",
+          "observedAt": "2026-10-18 12:29:50 UTC",
+          "timeNote": "原案例记录时点",
+          "format": "5 图",
+          "metrics": {
+            "likes": 2840,
+            "saves": null,
+            "comments": null,
+            "reposts": null
+          },
+          "laterSnapshot": {
+            "at": "2026-10-18 13:14 UTC",
+            "likes": 2866,
+            "commentTotal": 19,
+            "reposts": 12,
+            "note": "宽屏页可直接读评论；窄屏全部评论点击及评论路由未展开。第二次读到的重复评论不增计。"
+          },
+          "reading": "15条默认主评，1条展开回复；二次复读不重复计",
+          "observationSummary": "顾客见新人收银员紧张，收回优惠券，打算下次再用。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "43赞理解等新人熟练一点再用券的体谅；35赞读者回忆陪新人处理复杂支付并一起笑。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "高排136赞认为温柔顾客反而适合陪新人练习；27赞回复表示慢慢来，可以拿自己练习。"
+            }
+          ],
+          "commentLinks": [
+            "https://www.instagram.com/p/DemD2AvFCz-/c/18174884827450729/",
+            "https://www.instagram.com/p/DemD2AvFCz-/c/17928923121180438/",
+            "https://www.instagram.com/p/DemD2AvFCz-/c/17912176812509580/",
+            "https://www.instagram.com/p/DemD2AvFCz-/c/17911943682504599/",
+            "https://www.instagram.com/p/DemD2AvFCz-/c/18131401774744040/"
+          ],
+          "whatItSupports": "支持笨拙被耐心对待；减少负担与陪伴练习是不同实现，不混为同一动作。",
+          "commentLinkNote": "原轮次保存的可回访评论入口，不承诺与上方摘要逐条一一对应；其余评论由原帖进入。"
+        },
+        {
+          "id": "female-kol-micro-opportunities-20261017::ig-DegunWvE3vM",
+          "sourceRound": "female-kol-micro-opportunities-20261017",
+          "sourceCaseId": "ig-DegunWvE3vM",
+          "title": "在超市徘徊找不到豆瓣酱",
+          "url": "https://www.instagram.com/yumekomanga/p/DegunWvE3vM/",
+          "canonicalUrl": "https://www.instagram.com/yumekomanga/p/DegunWvE3vM/",
+          "publishedDisplay": "1天前；图像标注2026-10-15",
+          "observedAt": null,
+          "timeNote": "案例无单独首读时间；请以所属轮次窗口定位，不补造精确首读时间",
+          "format": "见观察摘要",
+          "metrics": {
+            "likes": 2246
+          },
+          "laterSnapshot": null,
+          "reading": "完整5页与全部6条已加载主评",
+          "observationSummary": "找不到豆瓣酱，店员不完全熟悉但仍认真帮找，别人加入解决。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "5赞感谢认真帮忙找；8赞指出不是自己部门可能确实不熟悉。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "6赞疑似投稿者补充亲切经历，身份未独立确认；也有读者觉得像闹剧。"
+            }
+          ],
+          "commentLinks": [],
+          "whatItSupports": "跨帖支持能力有限但仍愿意帮忙的日常细节；不是普遍善意共识或初升证据。"
+        }
+      ],
+      "reviewHistory": [],
+      "addedInVersion": "0.1"
+    },
+    {
+      "id": "ig-sosohan.toon00",
+      "name": "소소한 푸념 / sosohan.toon00",
+      "platform": "Instagram",
+      "countryContext": "韩国",
+      "profileUrl": "https://www.instagram.com/sosohan.toon00/",
+      "sourceAccountRefs": [
+        {
+          "round": "positive-micro-mid-kol-retest-20261018",
+          "accountId": "M24"
+        }
+      ],
+      "followers": 67000,
+      "followersDisplay": "67,000",
+      "followerSnapshotAt": "2026-10-18T13:17:38Z",
+      "followerTimePrecision": "所属轮次结束时间上界；账号逐条时刻未单列",
+      "band": "1W～10W",
+      "genderEvidence": "主页妻子与丈夫日常自述，故事第一人称妻子",
+      "identityBoundary": "按公开自述或平台标注入选；未实名核验运营者身份。",
+      "role": "主要入口",
+      "status": "试用保留",
+      "oneSentence": "用夫妻小玩笑和身边动物的细微回应呈现可亲近的日常，吸引愿意对号入座或尝试同样互动的读者。",
+      "audienceEvidence": "受众倾向由作品与已读评论推断，不是平台人口统计画像。",
+      "whyRetain": "既有漫画小关系，也有8.5秒实拍动作；读者会具体指出压耳等待，而不是只有笼统可爱。是内核到精简动作之间较近的入口。",
+      "repeatEvidence": "两轮不同作品：夫妻摸头/电梯、好狗狗测试；有跨帖具体回应，但主题与媒介并不固定。",
+      "limits": [
+        "好狗测试整帖为漫画引子+短视频+漫画回应，并非独立无字8.5秒成片。",
+        "1219赞只是一时点累计值，不称已爆或初主升。",
+        "部分评论为同类漫画作者；动物期待为人类解释，不是心理测量。"
+      ],
+      "nextCheck": "下一批作品中有无观众点名身体细节、表达参与或尝试意向；区分同行捧场和普通体验回应。",
+      "demoteIf": "后续变成长连载或同行互夸，无法持续提取一项可读互动。",
+      "evidence": [
+        {
+          "id": "positive-micro-mid-kol-retest-20261018::M24-A",
+          "sourceRound": "positive-micro-mid-kol-retest-20261018",
+          "sourceCaseId": "M24-A",
+          "title": "착한 강아지 테스트（好狗狗测试）",
+          "url": "https://www.instagram.com/p/DennoxrmZzB/",
+          "canonicalUrl": "https://www.instagram.com/p/DennoxrmZzB/",
+          "publishedDisplay": "页面10小时前；图像alt标2026-10-17，日期显示存在时区差异",
+          "observedAt": "2026-10-18 12:52:18 UTC",
+          "timeNote": "原案例记录时点",
+          "format": "3项轮播：漫画引子+8.5秒实拍+漫画回应",
+          "metrics": {
+            "likes": 1206,
+            "saves": null,
+            "comments": null,
+            "reposts": null
+          },
+          "laterSnapshot": {
+            "observedAt": "2026-10-18 13:16 UTC",
+            "likes": 1219,
+            "commentTotal": 57,
+            "reposts": 5,
+            "note": "结尾回看时累计显示；不据此外推传播速度。"
+          },
+          "reading": "15；首15主评论＋展开2条作者回复；不是全量评论",
+          "observationSummary": "手接近头部时狗先压耳等待，随后翻身露腹；结尾有夸张受攻击字幕。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "17赞评论点名耳朵放下来可爱；作者解释要摸时它会压耳等着，作者回应单列。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "两条1赞评论分别把反应理解为以为抚摸、喜欢被手碰到；另有人尝试在丈夫头上做同样测试。"
+            }
+          ],
+          "commentLinks": [
+            "https://www.instagram.com/p/DennoxrmZzB/c/18357308590170562/",
+            "https://www.instagram.com/p/DennoxrmZzB/c/18101275055542473/",
+            "https://www.instagram.com/p/DennoxrmZzB/c/18130696147692740/",
+            "https://www.instagram.com/p/DennoxrmZzB/c/18107678285616788/"
+          ],
+          "whatItSupports": "支持可见微动作触发亲近与玩笑；不能据此确认动物的真实心理。",
+          "commentLinkNote": "原轮次保存的可回访评论入口，不承诺与上方摘要逐条一一对应；其余评论由原帖进入。"
+        },
+        {
+          "id": "female-kol-micro-opportunities-20261017::ig-DeaWNhUGRUk",
+          "sourceRound": "female-kol-micro-opportunities-20261017",
+          "sourceCaseId": "ig-DeaWNhUGRUk",
+          "title": "夫妻日常：摸头 / 电梯",
+          "url": "https://www.instagram.com/p/DeaWNhUGRUk/",
+          "canonicalUrl": "https://www.instagram.com/p/DeaWNhUGRUk/",
+          "publishedDisplay": "3天前",
+          "observedAt": "2026-10-16 17:02:57 UTC",
+          "timeNote": "原案例记录时点",
+          "format": "见观察摘要",
+          "metrics": {
+            "likes": 1947,
+            "comments": 54
+          },
+          "laterSnapshot": null,
+          "reading": "顺序看4页完整两段：醒来摸头，妻子提醒没洗头，丈夫说没关系却把手擦在她身上；妻子电梯里小幅跳舞，丈夫提醒有监控，妻子停住追问那又怎样；读15条主评，未展开回复，许多明显为同类漫画作者",
+          "observationSummary": "四页包含未洗头时被摸头的小玩笑，以及电梯中起舞被提醒有监控。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "9赞点名发亮的头有趣，23赞说夫妻可爱；另有读者自认丈夫行为和自己相似。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "15条主评中许多是漫画作者，未展开回复；不能当全是普通观众。"
+            }
+          ],
+          "commentLinks": [],
+          "whatItSupports": "说明不同生活细节也能获得具体回应；不是一帖只有一个情绪点。"
+        }
+      ],
+      "reviewHistory": [],
+      "addedInVersion": "0.1"
+    },
+    {
+      "id": "xhs-5a73d4c04eacab64281a27a7",
+      "name": "关二胖儿",
+      "platform": "小红书",
+      "countryContext": "中国",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5a73d4c04eacab64281a27a7",
+      "sourceAccountRefs": [
+        {
+          "round": "positive-micro-mid-kol-retest-20261018",
+          "accountId": "M31"
+        }
+      ],
+      "followers": 46000,
+      "followersDisplay": "46,000",
+      "followerSnapshotAt": "2026-10-18T13:17:38Z",
+      "followerTimePrecision": "所属轮次结束时间上界；账号逐条时刻未单列",
+      "band": "1W～10W",
+      "genderEvidence": "女性图标；宠物账号公开资料，不独立核实名运营者",
+      "identityBoundary": "仅按主页女性图标作为公开资料标注；宠物IP实际运营者未独立核实，单列身份边界，不充作严格已核女性主体。",
+      "role": "猫体表达补充",
+      "status": "试用保留",
+      "oneSentence": "用猫真实可读的靠近、蹭头与身体接触吸引想加入亲近互动的爱猫观众，可补充在在的身体表达参考。",
+      "audienceEvidence": "受众倾向由作品与已读评论推断，不是平台人口统计画像。",
+      "whyRetain": "两条作品的评论具体回应蹭头、贴近和触碰即连接，还把动作延伸成联网玩笑；可参考猫形态本身如何传递关系感。",
+      "repeatEvidence": "同轮两条不同作品，属于重复表达线索；不是跨期稳定供给验证。",
+      "limits": [
+        "13秒及27秒合辑，非单次7秒事件。",
+        "评论有人质疑AI，原素材真实性未核，不当真实动物行为研究。",
+        "猫题材、身体笑点与语言梗影响很大，不作为所有年轻女性需求入口。"
+      ],
+      "nextCheck": "仅观察自然猫体可读的小动作和观众想参与的反应；补核公开运营者信息，不因此扩大到泛萌宠。",
+      "demoteIf": "只剩外形玩梗、素材来路不明，或无法提供比现有案例更具体的动作。",
+      "evidence": [
+        {
+          "id": "positive-micro-mid-kol-retest-20261018::M31-A",
+          "sourceRound": "positive-micro-mid-kol-retest-20261018",
+          "sourceCaseId": "M31-A",
+          "title": "最最最好的朋友",
+          "url": "https://www.xiaohongshu.com/explore/6ac8b26c000000001c00c1e9?xsec_token=ABOlTPWHXPakDw0n8qsJysMDhUCJqRwllfjnBT1_wqgK8=&xsec_source=pc_search",
+          "canonicalUrl": "https://www.xiaohongshu.com/explore/6ac8b26c000000001c00c1e9",
+          "publishedDisplay": "编辑于10-09",
+          "observedAt": "2026-10-18 12:59:48 UTC",
+          "timeNote": "原案例记录时点",
+          "format": "27.07 秒",
+          "metrics": {
+            "likes": "1.4万",
+            "saves": 2028,
+            "comments": 670,
+            "reposts": null
+          },
+          "laterSnapshot": null,
+          "reading": "{\"main\":20,\"expanded\":1,\"defaultReplies\":\"多条\"}；前20条一级评论及默认回复；展开互相觉得可爱线程新增1条",
+          "observationSummary": "多只猫在多个场景蹭头、靠肩、尾巴绕背。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "82赞询问它们是否也觉得彼此毛茸茸可爱；另有评论希望猫来蹭自己。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "也有猫体型玩梗、询问自家猫为什么不让贴，以及一条AI质疑。"
+            }
+          ],
+          "commentLinks": [],
+          "whatItSupports": "支持触觉式亲近与参与意愿的线索，不确认动物心理或影像真实性。"
+        },
+        {
+          "id": "positive-micro-mid-kol-retest-20261018::M31-B",
+          "sourceRound": "positive-micro-mid-kol-retest-20261018",
+          "sourceCaseId": "M31-B",
+          "title": "榫猫合体，蓝牙连接成功✅",
+          "url": "https://www.xiaohongshu.com/explore/6abbbb49000000001500ba95?xsec_token=ABdHpgiKotmtyFtqIZq4q8A9Toxrd4eJ9ySBJn_ftKCnE=&xsec_source=pc_search",
+          "canonicalUrl": "https://www.xiaohongshu.com/explore/6abbbb49000000001500ba95",
+          "publishedDisplay": "编辑于10-08，已有09-29评论，不能认作新发",
+          "observedAt": "2026-10-18 13:00:45 UTC",
+          "timeNote": "原案例记录时点",
+          "format": "12.97 秒",
+          "metrics": {
+            "likes": 5622,
+            "saves": 809,
+            "comments": 290,
+            "reposts": null
+          },
+          "laterSnapshot": null,
+          "reading": "{\"main\":10,\"expanded\":5,\"defaultReplies\":4}",
+          "observationSummary": "猫相遇蹭头，剪辑重复这一动作并加蓝牙符号。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "289赞将橘猫与别的猫相处接成局域网谐音；22赞对照自家三只猫各自玩耍。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "158赞求和睦技巧的线程中，153赞回复提醒不好的时候没有剪出来。"
+            }
+          ],
+          "commentLinks": [],
+          "whatItSupports": "保留动作可读性与评论玩梗，也保留选择性呈现的反证。"
+        }
+      ],
+      "reviewHistory": [],
+      "addedInVersion": "0.1"
+    },
+    {
+      "id": "xhs-6a49f2a6000000000e03d000",
+      "name": "小麦圈圈",
+      "platform": "小红书",
+      "countryContext": "中国",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/6a49f2a6000000000e03d000",
+      "sourceAccountRefs": [
+        {
+          "round": "positive-micro-koc-20261017",
+          "accountId": "xhs-6a49f2a6000000000e03d000"
+        }
+      ],
+      "followers": 4629,
+      "followersDisplay": "4,629",
+      "followerSnapshotAt": "2026-10-17T04:23:30Z",
+      "followerTimePrecision": "所属轮次结束时间上界；账号逐条时刻未单列",
+      "band": "1000～1W",
+      "genderEvidence": "主页公开女性符号",
+      "identityBoundary": "按公开自述或平台标注入选；未实名核验运营者身份。",
+      "role": "低粉试留",
+      "status": "试用保留",
+      "oneSentence": "用现实中的一个微小发现唤起熟悉幻想世界，吸引愿意接童年动画梗、想进入那个小世界的读者。",
+      "audienceEvidence": "受众倾向由作品与已读评论推断，不是平台人口统计画像。",
+      "whyRetain": "8秒、一次推近揭示即可产生明确回应，是小号档中形式与评论落点都清楚的作品；先试留账号，检验是否还会发现类似细节。",
+      "repeatEvidence": "仅一条9月旧强帖成立；主页其他近作虽已初览，但没有同等深读证明持续能力。",
+      "limits": [
+        "10万+赞来自旧帖，不能说明现在初升。",
+        "大量评论依赖海绵宝宝IP；不是普通小岛自然产生同等反应。",
+        "账号改名记录存在，不假定更早历史内容连续。"
+      ],
+      "nextCheck": "不重读置顶爆款，直接看最近非置顶作品是否再次发现一个可见细节，并有观众明确回应发现本身。",
+      "demoteIf": "后续两轮完成阅读后仍只能靠这一旧帖解释价值，移入作品库，停止常规回访。",
+      "evidence": [
+        {
+          "id": "positive-micro-koc-20261017::xhs-6aa54306000000002601fb12",
+          "sourceRound": "positive-micro-koc-20261017",
+          "sourceCaseId": "xhs-6aa54306000000002601fb12",
+          "title": "我好像发现了比奇堡。",
+          "url": "https://www.xiaohongshu.com/explore/6aa54306000000002601fb12?xsec_token=ABLSqGvEQRE0aqI5lIQOiJZ7Hp9xytE6w2JbFKZBRKuvc=&xsec_source=pc_user",
+          "canonicalUrl": "https://www.xiaohongshu.com/explore/6aa54306000000002601fb12",
+          "publishedDisplay": "09-12",
+          "observedAt": "2026-10-16T18:45:13Z",
+          "timeNote": "案例无单独首读时间；请以所属轮次窗口定位，不补造精确首读时间",
+          "format": "8 秒；一次推近揭示（未听核音轨）",
+          "metrics": {
+            "likesDisplay": "10万+",
+            "savesDisplay": "3.4万",
+            "comments": 3192
+          },
+          "laterSnapshot": null,
+          "reading": "8秒视频，观察开头大海与推近海中微小棕榈小岛的关键帧；正文、10主评及默认回复。未分析音轨。",
+          "observationSummary": "普通海面推近到微小棕榈岛状物，字幕使人联想到比奇堡。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "1.9万赞评论接动画开场台词，2739赞接吃汉堡的联想。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "2赞希望住进角色的菠萝房子；其余含动画图与配音接梗。"
+            }
+          ],
+          "commentLinks": [],
+          "whatItSupports": "支持一次揭示加熟悉幻想的正向发现感；IP迁移到在在仍需独立测试。"
+        }
+      ],
+      "reviewHistory": [],
+      "addedInVersion": "0.1"
+    },
+    {
+      "id": "xhs-5d885f260000000001002efa",
+      "name": "桃瑞思",
+      "platform": "小红书",
+      "countryContext": "中国",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5d885f260000000001002efa",
+      "sourceAccountRefs": [
+        {
+          "round": "positive-micro-large-kol-20261018",
+          "accountId": "xhs-5d885f260000000001002efa"
+        }
+      ],
+      "followers": 923000,
+      "followersDisplay": "92.3万",
+      "followerSnapshotAt": "2026-10-18T05:20:55Z",
+      "followerTimePrecision": "账号记录时间",
+      "band": "10W～100W",
+      "genderEvidence": "主页自述‘英年早婚沪上美少女’，时尚/Vlog博主",
+      "identityBoundary": "按公开自述或平台标注入选；未实名核验运营者身份。",
+      "role": "大号表达对照",
+      "status": "试用保留",
+      "oneSentence": "把拍照、赞美等女性社交里的小回报演成短情境，吸引会代入朋友互动的观众，也吸引关注外形与穿搭的人。",
+      "audienceEvidence": "受众倾向由作品与已读评论推断，不是平台人口统计画像。",
+      "whyRetain": "至少两条不同作品中，评论将回报说得具体：朋友拍好照片的感激、放心接住真诚赞美；用于比较成熟表达怎样把小回报放大。",
+      "repeatEvidence": "两条不同旧作支持，不是近期稳定供应已验证；主页大量时尚内容需区分。",
+      "limits": [
+        "11.19秒、17.2秒，仍依赖字幕和真人演绎。",
+        "拍照帖包含合作出镜者置顶、外貌夸赞；不能把全体互动归于被懂得。",
+        "赞美帖有性别二分争议；支持的是语气与动机区别，不是男女必然差异。",
+        "拍照帖已出现访问失败，保留原链接；失败不意味着内容删除。"
+      ],
+      "nextCheck": "新作品有没有不靠角色熟悉度也成立的微小关系回报；评论是否继续指认动作与感受而非只夸外形。",
+      "demoteIf": "同口径几轮均只读到外貌、穿搭、商业或粉丝熟悉感，将两条作品保留为包装库即可。",
+      "evidence": [
+        {
+          "id": "positive-micro-large-kol-20261018::xhs-69e38c480000000022028931",
+          "sourceRound": "positive-micro-large-kol-20261018",
+          "sourceCaseId": "xhs-69e38c480000000022028931",
+          "title": "那个总是给你拍出神图的朋友📸",
+          "url": "https://www.xiaohongshu.com/explore/69e38c480000000022028931?xsec_token=ABKij-AVbEbgsMKfizyoQZJr9rlygSjg_YDcJERk1nHyc=&xsec_source=pc_search&source=web_explore_feed",
+          "canonicalUrl": "https://www.xiaohongshu.com/explore/69e38c480000000022028931",
+          "publishedDisplay": "编辑04-20；评论04-18起",
+          "observedAt": "2026-10-18T05:20:55Z",
+          "timeNote": "原案例记录时点",
+          "format": "11.19 秒",
+          "metrics": {
+            "likes": 60000,
+            "saves": 3015,
+            "comments": 2083,
+            "reposts": null
+          },
+          "laterSnapshot": null,
+          "reading": "10条主评论、默认回复、展开1.8万赞评论下5条新回复；夸张感激、@朋友、外貌赞誉并存，也有人反感评论用语。",
+          "observationSummary": "朋友拍照、一起看手机后出现夸张的开心和亲近回应；画面持续有字幕解释。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "27赞读者说自己和朋友就是这样；1.8万赞用夸张句式回报对方，回复中238赞觉得用语奇怪。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "5034赞置顶来自合作出镜者，不能当独立观众；2296赞等主要关注外形。"
+            }
+          ],
+          "commentLinks": [],
+          "whatItSupports": "支持成果被拍好后的感激；不证明无字幕和去颜值版本成立。"
+        },
+        {
+          "id": "positive-micro-large-kol-20261018::xhs-6ab2409f0000000033025634",
+          "sourceRound": "positive-micro-large-kol-20261018",
+          "sourceCaseId": "xhs-6ab2409f0000000033025634",
+          "title": "男人夸你vs女人夸你",
+          "url": "https://www.xiaohongshu.com/explore/6ab2409f0000000033025634?xsec_token=AB78hCm959wLEpphMPi0OeNkgbjXqau7RNEg4cHm5jJMA=&xsec_source=pc_user",
+          "canonicalUrl": "https://www.xiaohongshu.com/explore/6ab2409f0000000033025634",
+          "publishedDisplay": "编辑09-24；评论09-22起",
+          "observedAt": "2026-10-18T05:20:55Z",
+          "timeNote": "原案例记录时点",
+          "format": "17.20 秒",
+          "metrics": {
+            "likes": 35000,
+            "saves": 3432,
+            "comments": 1893,
+            "reposts": null
+          },
+          "laterSnapshot": null,
+          "reading": "10条主评论及默认回复；注意性别二分争议、读者自述不能验证、外形讨论分流。",
+          "observationSummary": "对不同赞美方式的身体反应作对照。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "68赞自述夸别人后得到亲昵回应，经历未独立验证。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "1009赞讨论纯粹动机与搭讪嫌疑；75赞强调看语气和心态，正常的男性夸奖也会开心接受；5赞提醒不能代表所有人。"
+            }
+          ],
+          "commentLinks": [],
+          "whatItSupports": "支持不必防备地接受真诚欣赏的解释，同时保留反对性别简化的声音。"
+        }
+      ],
+      "reviewHistory": [],
+      "addedInVersion": "0.1"
+    },
+    {
+      "id": "ig-marige333",
+      "name": "まりげ",
+      "platform": "Instagram",
+      "countryContext": "日本",
+      "profileUrl": "https://www.instagram.com/marige333/",
+      "sourceAccountRefs": [
+        {
+          "round": "positive-micro-large-kol-20261018",
+          "accountId": "ig-marige333"
+        }
+      ],
+      "followers": 220000,
+      "followersDisplay": "220,000",
+      "followerSnapshotAt": "2026-10-18T05:13:00Z",
+      "followerTimePrecision": "账号记录时间",
+      "band": "10W～100W",
+      "genderEvidence": "公开作品家庭说明明确‘妻(まりげ) @marige333’；四子母亲",
+      "identityBoundary": "按公开自述或平台标注入选；未实名核验运营者身份。",
+      "role": "大号表达对照",
+      "status": "试用保留",
+      "oneSentence": "把亲子日常里的郑重登场、拥抱和稚拙表达画成短漫画，吸引熟悉家庭角色并愿意参与玩梗的读者。",
+      "audienceEvidence": "受众倾向由作品与已读评论推断，不是平台人口统计画像。",
+      "whyRetain": "四图登场有评论直接点名表情、气势和反复观看；另一篇拥抱又引出想加入的回应，可研究很小的身体怎样承载很认真的关系表达。",
+      "repeatEvidence": "两条不同旧作具体反馈成立；不等于我们的年轻女性目标已验证。",
+      "limits": [
+        "母职、熟悉孩子成长及家庭角色粉丝效应明显。",
+        "四图与六图有对白，不能当纯动作7秒已成立。",
+        "拥抱帖152赞来自已知合作对象，不作为独立普通受众主证据。"
+      ],
+      "nextCheck": "新的少图文中，是否有不依赖育儿背景也能读懂的表情或动作；明确区分家长经验认同与广义亲近需求。",
+      "demoteIf": "近期主要是长育儿故事，具体可迁移细节减少；保留旧作做表达参照。",
+      "evidence": [
+        {
+          "id": "positive-micro-large-kol-20261018::ig-DdqtKZdDzTK",
+          "sourceRound": "positive-micro-large-kol-20261018",
+          "sourceCaseId": "ig-DdqtKZdDzTK",
+          "title": "駆けつけるてんちゃん（赶来帮忙的てんちゃん）",
+          "url": "https://www.instagram.com/marige333/p/DdqtKZdDzTK/",
+          "canonicalUrl": "https://www.instagram.com/marige333/p/DdqtKZdDzTK/",
+          "publishedDisplay": "09-24",
+          "observedAt": "2026-10-18T05:13:00Z",
+          "timeNote": "原案例记录时点",
+          "format": "4 图",
+          "metrics": {
+            "likes": 7641,
+            "saves": null,
+            "comments": 23,
+            "reposts": 15
+          },
+          "laterSnapshot": null,
+          "reading": "15条可见评论；英雄式登场、认真表情、反复观看有具体表达，也有长期看孩子成长的熟悉感。",
+          "observationSummary": "小孩郑重开门赶来，母亲其实在厕所；小身体与英雄气势形成反差。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "54赞把登场解读为我来了可以安心，9赞点名英气开门的脸令人心动。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "6赞自述反复观看；也有长期看孩子成长的熟悉感，作者英雄登场回复不作独立评论。"
+            }
+          ],
+          "commentLinks": [
+            "https://www.instagram.com/p/DdqtKZdDzTK/c/18114315311021492/",
+            "https://www.instagram.com/p/DdqtKZdDzTK/c/17982895011077315/",
+            "https://www.instagram.com/p/DdqtKZdDzTK/c/17911871523526772/"
+          ],
+          "whatItSupports": "支持认真表情与小体型反差可成为记忆点；完整笑点仍依赖后续情境和台词。",
+          "commentLinkNote": "原轮次保存的可回访评论入口，不承诺与上方摘要逐条一一对应；其余评论由原帖进入。"
+        },
+        {
+          "id": "positive-micro-large-kol-20261018::ig-DdTf-amj9I7",
+          "sourceRound": "positive-micro-large-kol-20261018",
+          "sourceCaseId": "ig-DdTf-amj9I7",
+          "title": "求心力がすごいのさ！（吸引力太强了）",
+          "url": "https://www.instagram.com/marige333/p/DdTf-amj9I7/",
+          "canonicalUrl": "https://www.instagram.com/marige333/p/DdTf-amj9I7/",
+          "publishedDisplay": "09-15",
+          "observedAt": "2026-10-18T05:13:00Z",
+          "timeNote": "原案例记录时点",
+          "format": "6 图",
+          "metrics": {
+            "likes": 11000,
+            "saves": null,
+            "comments": 41,
+            "reposts": 20
+          },
+          "laterSnapshot": null,
+          "reading": "15条默认可见评论；多条复用孩子用词，表示想加入拥抱；有合作对象及认证创作者。",
+          "observationSummary": "孩子叫妈妈起床，进入拥抱并奶音抗议挤得太多。",
+          "commentSignals": [
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "23赞说大家一起挤进去，12赞把评论区说成聚集庆典，10赞表示就是想加入。"
+            },
+            {
+              "type": "已读评论的中文概括（非逐字引文）",
+              "summary": "152赞的想加入来自合作对象，排除为独立普通受众证据；多条复用日语奶音词。"
+            }
+          ],
+          "commentLinks": [
+            "https://www.instagram.com/p/DdTf-amj9I7/c/18192743989387251/",
+            "https://www.instagram.com/p/DdTf-amj9I7/c/18147115756566390/"
+          ],
+          "whatItSupports": "支持亲近参与与语言接梗；跨语种、去育儿背景和去文字尚未验证。",
+          "commentLinkNote": "原轮次保存的可回访评论入口，不承诺与上方摘要逐条一一对应；其余评论由原帖进入。"
+        }
+      ],
+      "reviewHistory": [],
+      "addedInVersion": "0.1"
+    }
+  ],
+  "notIncluded": [
+    {
+      "id": "xhs-62f89e43000000001e01c042",
+      "name": "OoChikuoO",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/62f89e43000000001e01c042",
+      "followers": 2300,
+      "reason": "两图强反馈值得留作品，但电竞人物、比赛和队友关系构成关键背景；尚无跨帖证据支持其持续提供本项目广义日常细节。",
+      "reconsiderWhen": "近作在圈内身份以外，也连续出现明确可读的正向小互动。",
+      "works": [
+        {
+          "sourceRound": "positive-micro-koc-20261017",
+          "sourceCaseId": "xhs-6abe5d70000000001802d413",
+          "title": "我对此女长相的印象：",
+          "url": "https://www.xiaohongshu.com/explore/6abe5d70000000001802d413?xsec_token=AB_8db1_g8-mhZVAirnEJfcfrsR9v6SJyQb77R4mUe8_0=&xsec_source=pc_user"
+        }
+      ]
+    },
+    {
+      "id": "xhs-63594a5400000000180294bc",
+      "name": "貌美鱼花花fafa",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/63594a5400000000180294bc",
+      "followers": 1208,
+      "reason": "旧猫倒下作品有身体细节与配音反对意见，保留作表达材料；运营者女性身份未独立核，近期另一片低反馈也未证明持续发现能力。",
+      "reconsiderWhen": "补核公开女性运营者依据，并有新的具体互动及评论。",
+      "works": [
+        {
+          "sourceRound": "positive-micro-koc-20261017",
+          "sourceCaseId": "xhs-6aa14f3f00000000280029a3",
+          "title": "比我爸妈还爱看ai，也就看了几十遍吧！",
+          "url": "https://www.xiaohongshu.com/explore/6aa14f3f00000000280029a3?xsec_token=ABoyo47HTNZ3bmJbYBxXRr1btdNgO8ChKZg4vccy54nT8=&xsec_source=pc_user"
+        },
+        {
+          "sourceRound": "positive-micro-koc-20261017",
+          "sourceCaseId": "xhs-6ad1fc26000000001802f9e1",
+          "title": "喜欢就这样静静地…",
+          "url": "https://www.xiaohongshu.com/explore/6ad1fc26000000001802f9e1"
+        }
+      ]
+    },
+    {
+      "id": "ig-seon_co_kr",
+      "name": "또찡이커플",
+      "profileUrl": "https://www.instagram.com/seon_co_kr/",
+      "followers": 13000,
+      "reason": "脆落叶分享与评论很相关，1.3万也符合中档；但情侣IP不能直接证明运营者为女性，本轮不混入女性主名单。",
+      "reconsiderWhen": "公开创作者身份得到核对后，再按相同近作预算评估。",
+      "works": [
+        {
+          "sourceRound": "positive-micro-koc-20261017",
+          "sourceCaseId": "ig-DeeSXNBO91d",
+          "title": "把最好踩的脆落叶让给你",
+          "url": "https://www.instagram.com/p/DeeSXNBO91d/"
+        }
+      ]
+    },
+    {
+      "id": "M16",
+      "name": "小团圆",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/5d2967050000000011013601",
+      "followers": 18000,
+      "reason": "生日转场与胶片标题相近，但已读评论混有相机、人物关系和审美；尚不足以认定反复提供目标正向细节。",
+      "reconsiderWhen": "新作评论明确指向一个具体小回报，而不是只借标题理解。",
+      "works": [
+        {
+          "sourceRound": "positive-micro-mid-kol-retest-20261018",
+          "sourceCaseId": "M16-A",
+          "title": "当我去户外过生日想到了这个吹蜡烛转场",
+          "url": "https://www.xiaohongshu.com/explore/6a9fcf9c000000000b00fb6c"
+        },
+        {
+          "sourceRound": "positive-micro-mid-kol-retest-20261018",
+          "sourceCaseId": "M16-B",
+          "title": "胶片的滞后性让人拥有两次幸福",
+          "url": "https://www.xiaohongshu.com/explore/6a9d75fa000000000b0370a7"
+        }
+      ]
+    },
+    {
+      "id": "xhs-608bfdcd0000000001001ebb",
+      "name": "小芋圆公主",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/608bfdcd0000000001001ebb",
+      "followers": 3718,
+      "reason": "孩子大眼短片的强反馈主要指向外形和想亲近，不是标题的被需要；喂橘子新作仅3条评论。保留作品，不凭母亲身份补小号名额。",
+      "reconsiderWhen": "有更多新作品把具体互动而非单纯外形作为评论焦点。",
+      "works": [
+        {
+          "sourceRound": "positive-micro-koc-20261017",
+          "sourceCaseId": "xhs-6aa80028000000002603b9e4",
+          "title": "世界上最需要我的人出现了",
+          "url": "https://www.xiaohongshu.com/user/profile/608bfdcd0000000001001ebb/6aa80028000000002603b9e4?xsec_token=AB_gEOdor0xMB2VHW08jRRIpIcQHG_saTPgbMpRj5m6QQ=&xsec_source=pc_user"
+        },
+        {
+          "sourceRound": "positive-micro-koc-20261017",
+          "sourceCaseId": "xhs-6ad1a6940000000015010dd6",
+          "title": "以为自己剥着吃，原来是给妈妈的呢～",
+          "url": "https://www.xiaohongshu.com/explore/6ad1a6940000000015010dd6"
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "name": "小小被被",
+      "profileUrl": "https://www.xiaohongshu.com/user/profile/631f3c8a0000000023039d67",
+      "followers": 91000,
+      "reason": "发型作品主要是工具效果、教程可用性和失败修正；本轮任务是正向单点体验，暂不让实用教程占常规槽位。",
+      "reconsiderWhen": "后续评论出现明确的具体帮助或被认可体验，且能够与技巧需求分开。",
+      "works": [
+        {
+          "sourceRound": "positive-micro-mid-kol-retest-20261018",
+          "sourceCaseId": "M03-A",
+          "title": "10s香蕉夹高马尾教程‼️简单易学✅～yyds",
+          "url": "https://www.xiaohongshu.com/explore/6a5af25a000000000101eae8?xsec_token=ABwBJQvZZYUY6WM8WjrhGRhMZzW-NjRFPiWx02V2mF9dI=&xsec_source=pc_user"
+        }
+      ]
+    }
+  ],
+  "reviewProtocol": {
+    "status": "下一轮建议，尚未执行；本页不会自动回访",
+    "basis": "沿用项目市场调查方法；下面数量仅为本名单下一轮试用参数。",
+    "steps": [
+      "先按固定顺序看主要入口4号，再看补充4号；主页最近一屏完整记录封面、标题和置顶状态，不预先按预想情绪筛走失败项。",
+      "每号按实际页面顺序读前2条可确认的非置顶近作；不足、日期不明、打不开分别记录，不翻旧爆款补位。",
+      "完整看每条选中作品；连续读默认前10条一级评论（不足则到实际末尾），保留作者回复。遇到点名具体动作的评论或相反意见，各最多展开1个线程、记录实际新增条数；不把折叠未读算已读。",
+      "先写评论回应的具体对象，再写我们的情绪解释与替代解释。记录没有命中的作品，跨帖检验同账号是否重复提供可用细节。",
+      "下一轮及再下一轮保留这8个槽位；随后按已记录的新增作品、具体评论、形式边界决定继续、降频或移入作品库。2轮只是试用安排，不是统计阈值。"
+    ],
+    "decisionRules": [
+      "继续：不同近作再次出现可定位的单一细节，读者明确回应这一细节；不要求每次都是高赞。",
+      "降频：实际完成两轮相同阅读后，线索主要仍靠旧帖、审美/IP认同或复杂连载；账号无新作则标低产或未施测，不作负面需求证据。",
+      "暂缓：身份依据不足、作品无法访问或评论没读到。保留槽位及原因，不用成功账号替换补数。",
+      "新增：由后续真实作品与评论支持，给出原帖ID、阅读范围、入选理由；不能只因账号粉丝处于目标档位。"
+    ],
+    "nextRoundOrder": [
+      "xhs-5ffb1da7000000000100bc69",
+      "xhs-62b2b3a400000000190285ce",
+      "ig-yumekomanga",
+      "ig-sosohan.toon00",
+      "xhs-5a73d4c04eacab64281a27a7",
+      "xhs-6a49f2a6000000000e03d000",
+      "xhs-5d885f260000000001002efa",
+      "ig-marige333"
+    ],
+    "recordFields": [
+      "reviewId",
+      "accountId",
+      "startedAt",
+      "endedAt",
+      "profileUrl",
+      "followersDisplay",
+      "genderEvidenceUpdate",
+      "visibleCards",
+      "selectedPostIds",
+      "selectionDeviations",
+      "commentReadScope",
+      "specificResponse",
+      "counterEvidence",
+      "newEvidenceIds",
+      "decision",
+      "reason",
+      "nextCheck"
+    ],
+    "rounds": []
+  },
+  "changeLog": [
+    {
+      "at": "2026-10-18T13:53:17Z",
+      "version": "0.1",
+      "action": "基于已完成的四轮观察建立目的性试用名单；未回写旧轮次或宣称事前抽样。"
+    }
+  ],
+  "summary": {
+    "mainCount": 4,
+    "supplementCount": 4,
+    "total": 8,
+    "logic": "1W～10W的4个主要入口；同档猫体表达1个、1000～1W试留1个、10W～100W表达对照2个。数量由证据决定，不设每档配额。",
+    "judgment": "保留名单是一组需要再验证的发现渠道，不是8个已经持续产出合格正向短片的账号。",
+    "localSourceAudit": "四轮原始JSON只读保留；本文件用匿名评论概括与完整作品链接支持决定，未上传评论者身份、完整主页或截图。"
+  }
+}
