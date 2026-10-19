@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "updated_at": "2026-10-12T02:10:00Z",
+  "updated_at": "2026-10-19T02:08:49Z",
   "scope": "Tessel、Howseen、Ishu 与 Anatomy 四组公开工具链的模块；静态核查，不安装或运行。Anatomy 的精确模型版本未核。",
   "provenance_policy": [
     "源码存在只证明该快照实现了某机制，不证明已成功导出或原片使用了完全相同版本。",
@@ -785,8 +785,8 @@
     {
       "id": "anatomy-state-occlusion-audit",
       "repository": "wheresryan22/anatomy",
-      "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
-      "observed_at": "2026-10-12T02:10:00Z",
+      "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+      "observed_at": "2026-10-19T02:08:49Z",
       "source_snapshot_type": "author_repository_post_publication_snapshot",
       "license": {
         "code": "MIT, copyright 2026 Ryan；保留许可与署名通知。",
@@ -954,13 +954,178 @@
             ]
           },
           "action": "只借用合适模块，不把机械检查等同动物表演自然。"
+        },
+        {
+          "id": "async-condition-and-controller",
+          "finding": "Oct12–15 的 driver 修复区分了“存在 Promise”和“等待条件已满足”：until 对异步条件取实际布尔结果；turn／orbit 缺少可调用的控制器会抛错。旧版 Boolean(Promise) 可直接为真，缺控制器时返回 false 却继续执行，不能把旧版完成日志当作动作已发生。",
+          "evidence": [
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/scripts/drive.mjs#L264",
+              "repository": "wheresryan22/anatomy",
+              "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+              "path": "scripts/drive.mjs",
+              "lines": [
+                264,
+                272
+              ]
+            },
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/scripts/drive.mjs#L290",
+              "repository": "wheresryan22/anatomy",
+              "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+              "path": "scripts/drive.mjs",
+              "lines": [
+                290,
+                305
+              ]
+            },
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/scripts/drive-async-until.test.mjs#L27",
+              "repository": "wheresryan22/anatomy",
+              "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+              "path": "scripts/drive-async-until.test.mjs",
+              "lines": [
+                27,
+                45
+              ]
+            },
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/scripts/drive-turn-controller.test.mjs#L27",
+              "repository": "wheresryan22/anatomy",
+              "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+              "path": "scripts/drive-turn-controller.test.mjs",
+              "lines": [
+                27,
+                48
+              ]
+            }
+          ],
+          "regression": "源码包含异步 false、永不结束、拒绝、延迟成功，以及控制器缺失／有效的对照测试；本轮只读，未执行。",
+          "action": "迁移交互验收时，应证明条件真的完成、控制器真的改变状态；失败必须阻止后续产物。",
+          "fix_commits": [
+            "4522a81c9c7d1fc41a6246e2e1717e561064f465",
+            "e7d99a0eba4959b67e81adf5d8234a802264f801",
+            "6c22cdeda89b46c78c5dc9ad5964a0c284800cf6"
+          ],
+          "observed_at": "2026-10-19T02:08:49Z",
+          "status": "repair_implementation_read_not_executed"
+        },
+        {
+          "id": "clip-final-instant",
+          "finding": "Oct15 的非周期动作采样修复覆盖准确终点且不越界：旧 Math.round 在 0→1、步长0.4 时取到1.2，步长0.3时只到0.9；新代码用 ceil 并将最后一次采样限制到1。周期扫角仍保留不重复末端的独立分支。",
+          "evidence": [
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/kit/turn-audit.mjs#L311",
+              "repository": "wheresryan22/anatomy",
+              "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+              "path": "kit/turn-audit.mjs",
+              "lines": [
+                311,
+                320
+              ]
+            },
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/scripts/turn-audit-samples.test.mjs#L5",
+              "repository": "wheresryan22/anatomy",
+              "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+              "path": "scripts/turn-audit-samples.test.mjs",
+              "lines": [
+                5,
+                25
+              ]
+            }
+          ],
+          "regression": "测试文件覆盖非整帧时长、整帧时长、空片段和周期扫角；未运行。",
+          "action": "接触、退出和循环检查应分别定义终点；没有检查到最后一姿态，不能报告整段动作通过。",
+          "fix_commits": [
+            "78095a187c8bdeae6db3eb0bd95e4e22389eb66a"
+          ],
+          "observed_at": "2026-10-19T02:08:49Z",
+          "status": "repair_implementation_read_not_executed"
+        },
+        {
+          "id": "tube-support-surface",
+          "finding": "Oct15 的支撑检查把管体表面从固定 XY 平面采样改为绕局部切向的截面采样；补充水平、倾斜、端帽接触与间隙等用例，避免姿态变化使支撑判断失真。",
+          "evidence": [
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/kit/audit.mjs#L862",
+              "repository": "wheresryan22/anatomy",
+              "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+              "path": "kit/audit.mjs",
+              "lines": [
+                862,
+                867
+              ]
+            },
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/kit/audit.mjs#L1087",
+              "repository": "wheresryan22/anatomy",
+              "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+              "path": "kit/audit.mjs",
+              "lines": [
+                1087,
+                1090
+              ]
+            },
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/scripts/audit-tube-support.test.mjs#L5",
+              "repository": "wheresryan22/anatomy",
+              "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+              "path": "scripts/audit-tube-support.test.mjs",
+              "lines": [
+                5,
+                41
+              ]
+            }
+          ],
+          "regression": "源码同时写有接触应通过、分离应失败的对照预期；没有独立执行结果，不能扩张为猫掌、皮肤或毛发接触已验证。",
+          "action": "借用其检测器回归思路；碰撞代理的朝向与实际几何一致，仍需角色专用验收。",
+          "fix_commits": [
+            "66236b6a477969d8adf76374a2ba0145a86c0801"
+          ],
+          "observed_at": "2026-10-19T02:08:49Z",
+          "status": "repair_implementation_read_not_executed"
+        },
+        {
+          "id": "current-screenshot-bounds",
+          "finding": "Oct12 合并的截图修复在交互后及每次定时截图前重新测量图形边界，避免对象已经移动／变大但仍裁切旧区域。",
+          "evidence": [
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/scripts/capture.mjs#L239",
+              "repository": "wheresryan22/anatomy",
+              "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+              "path": "scripts/capture.mjs",
+              "lines": [
+                239,
+                255
+              ]
+            },
+            {
+              "url": "https://github.com/wheresryan22/anatomy/blob/1482e8469b0a9e0d8cc18ea2740a01423d29ae80/scripts/capture-current-geometry.test.mjs#L63",
+              "repository": "wheresryan22/anatomy",
+              "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+              "path": "scripts/capture-current-geometry.test.mjs",
+              "lines": [
+                63,
+                77
+              ]
+            }
+          ],
+          "regression": "测试检查截图尺寸、中心颜色和读数，覆盖键盘、悬停、延时移动／缩放及相对局部截图；未运行。",
+          "action": "联系表应先验证拍到了当前对象；不能只确认 PNG 文件存在。",
+          "fix_commits": [
+            "a241abe9fba7ea5f27ef536ce40f6329b05f0875"
+          ],
+          "observed_at": "2026-10-19T02:08:49Z",
+          "status": "repair_implementation_read_not_executed"
         }
       ],
       "zaizai_transfer": {
         "reuse_now": [
           "同状态驱动主体与附属物",
           "遮挡／接触的中间帧与反向边界检查",
-          "检测器回归及失败传播"
+          "检测器回归及失败传播",
+          "对异步等待、缺控制器、非整帧终点、姿态相关支撑和截图边界做正反例检查"
         ],
         "required_changes": [
           "另建并验收猫身份、比例、rig、毛发和接触。",
@@ -970,7 +1135,8 @@
         "not_supported": [
           "原片由已确认 Opus 5.5 一次生成。",
           "本轮已运行且证明零穿透或60fps。",
-          "可直接获得定稿在在或更强情绪价值。"
+          "可直接获得定稿在在或更强情绪价值。",
+          "当前检查器可保证全片零缺陷；Oct19 的修复在 Oct10 原作已全部使用。"
         ]
       },
       "minimum_acceptance": [
@@ -979,7 +1145,14 @@
         "检查错误阻止交付，人工看过关键过渡帧。",
         "角色和市场验收仍遵守原项目标准。"
       ],
-      "execution_status": "not_installed_not_executed"
+      "execution_status": "not_installed_not_executed",
+      "previous_snapshots": [
+        {
+          "commit": "689dcf966e63d92be10a5d593c6e19e10acd4422",
+          "observed_at": "2026-10-12T02:10:00Z"
+        }
+      ],
+      "audit_scope": "本轮增量静态审查驱动器、动作终点采样、管体支撑和截图边界；未重审当前快照全部文件。原有模块证据保留其旧提交。"
     }
   ],
   "common_migration_principle": {
@@ -998,5 +1171,13 @@
       "从README效果宣传推出源码已在当前机器跑通。"
     ]
   },
-  "execution_status": "静态读取，未安装或执行第三方代码"
+  "execution_status": "静态读取，未安装或执行第三方代码",
+  "maintenance": {
+    "last_observed_at": "2026-10-19T02:08:49Z",
+    "changed_module_ids": [
+      "anatomy-state-occlusion-audit"
+    ],
+    "added_module_count": 0,
+    "boundary": "保留基线逐条固定来源；本轮只补读取到的实现差异和回归源码，不执行第三方工程。"
+  }
 }
