@@ -3,9 +3,9 @@
   "title": "品牌标签链到在在关键帧｜2026-10-24",
   "observationWindow": {
     "startedAt": "2026-10-24T07:40:50.058Z",
-    "lastPostObservedAt": "2026-10-24T13:32:22.026Z",
-    "lastActivityAt": "2026-10-24T13:33:34.646Z",
-    "wallClockSpanMinutes": 352.7,
+    "lastPostObservedAt": "2026-10-24T13:41:42.220Z",
+    "lastActivityAt": "2026-10-24T13:42:32.673Z",
+    "wallClockSpanMinutes": 361.7,
     "note": "整段首末记录跨度，含此前阶段、阅读、记录和设计，不是本次2小时连续浏览。"
   },
   "extensions": [
@@ -13,7 +13,11 @@
       "startedAt": "2026-10-24T11:44:19.673Z",
       "plannedMinutes": 120,
       "scope": "继续品牌具体趋势标签链；比较表达形式、情绪细分内核与同号非跟进帖；保留共同活动边界。",
-      "filterUpdate": "标签需有可说明的目标情绪细分关联；非大众熟知品牌只简记参与。六人定律关联弱，终止。"
+      "filterUpdate": "标签需有可说明的目标情绪细分关联；非大众熟知品牌只简记参与。六人定律关联弱，终止。",
+      "status": "本段收束；含原站浏览、证据归并、关键帧测试与归档，不是连续刷屏",
+      "endedAt": "2026-10-24T13:42:32.673Z",
+      "elapsedMinutes": 118.2,
+      "remaining": "后续继续标签链；优先完整生活关系参考，未收敛不强行出图"
     }
   ],
   "scope": "右侧小红书品牌标签链接续宽阅；当前沿大水话题只读品牌跟进；非固定面板或总体趋势估计；用户追加：非大众熟知品牌只记录参与线索，不详读。",
@@ -26,10 +30,10 @@
     "boundaryHandling": "仅有10-14日期不足确认在滚动240小时内，不在主链展开；编辑日期不等于初次发布时间。"
   },
   "counts": {
-    "posts": 80,
+    "posts": 81,
     "profiles": 32,
     "queries": 40,
-    "chains": 28,
+    "chains": 29,
     "descriptiveComparisons": 5,
     "crossBrandPatterns": 9,
     "designLoops": 2,
@@ -2360,6 +2364,32 @@
       "commentFinding": "直接看见3幅求offer图片，文字Offer,plz，邮箱图标存在变体；重复同图不当独立原创表达。未核到观众对庆祝跳跃动作的独立情绪评价。",
       "classification": "与名创同泛GTA／模拟人生表现家族，但不同情绪对象；不以泛TAG确认具体趋势，暂不出图。",
       "next": "保留整体机位／动作关系参考；后续要找到更贴近且评论支持的生活瞬间，再替换在在。"
+    },
+    {
+      "id": "p84",
+      "platform": "小红书",
+      "author": "淘小宝",
+      "title": "宝被做局了！原来是锅宝的火锅局🤤",
+      "url": "https://www.xiaohongshu.com/explore/6ad73f3100000000270370aa?xsec_token=ABpKnkYJs1kgWNR5HTNWpY45FfbnU1-OxJH2AXHLxZo5I=&xsec_source=pc_user",
+      "publishedDisplay": "3天前",
+      "observedAt": "2026-10-24T13:41:42.220Z",
+      "likes": 50,
+      "saves": 20,
+      "commentsCount": 31,
+      "format": "单图联名活动海报；两个IP面向镜头与满桌火锅食材",
+      "tags": [
+        "社交悍匪淘小宝",
+        "抽象只是我的宝护色",
+        "淘小宝",
+        "锅宝大咖好友快乐火锅局",
+        "金冬涮肉季锅圈有名羊",
+        "锅圈火锅季"
+      ],
+      "selectedBecause": "来源标题有完整生活邀约，检验是否比摆拍更有生活关系。",
+      "readScope": "单图、正文、默认可读评论与锅圈／作者一组接话；未核全部31评论。",
+      "commentFinding": "可见锅圈和作者接火锅局；普通回应想吃、在家配齐省事、广东天气未适合，也有求礼物与到场期待。长段赞美不据文风推定真人或营销身份。",
+      "classification": "明确联名共源，非独立品牌发现趋势；有相聚／吃饭的情绪对象，但首图仍海报式站桩，本轮不作为生活动作适配主参考。",
+      "next": "不因有桌有饭就认定生活化；保留实际关系成立的单帧再适配。"
     }
   ],
   "accounts": [
@@ -3416,6 +3446,14 @@
         "p75"
       ],
       "finding": "沿品牌最近作品发现GTA日常形式同名创，但评论情绪对象不同、只有泛TAG，不为第三个关键帧强行收敛。"
+    },
+    {
+      "id": "ch29-daily-topic-not-lived-shot",
+      "path": [
+        "a13",
+        "p84"
+      ],
+      "finding": "从品牌近期题目找生活场景，核后为锅圈联名活动站桩海报，评论有吃饭与天气需求。生活题材不等于生活动作完整，未生成。"
     }
   ],
   "comparisons": [
