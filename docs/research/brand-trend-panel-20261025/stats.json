@@ -1,0 +1,10 @@
+{
+  "target": 100,
+  "completedBrands": 26,
+  "attemptedBrands": 28,
+  "partialBrands": 2,
+  "observedPositions": 275,
+  "pendingPositions": 5,
+  "sourcePosts": 259,
+  "sourcePostsWithMissingCounts": 39
+}
