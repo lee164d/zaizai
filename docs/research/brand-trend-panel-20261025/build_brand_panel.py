@@ -1,4 +1,4 @@
-"""Normalize the local UI log and render a reviewable, explicitly partial brand panel.
+"""Normalize the local UI log and render the scoped 100-brand screening panel.
 
 prepare uses the local raw session. render/--check need only observations.json.
 No browser, network, or credential access. Raw screenshots and user comments stay local.
@@ -248,6 +248,239 @@ def validate(d):
     for p in d["posts"]:
         assert p["url"].startswith('https://www.xiaohongshu.com/'),p["id"]
         assert p["nativeId"]==native_id(p["url"]),p["id"]
+
+
+_normalize_v1, _render_v1, _validate_v1 = normalize, render, validate
+
+
+def normalize(raw):
+    """Keep both actual reading designs; a screened card is never a read detail."""
+    import copy
+    staged=copy.deepcopy(raw)
+    for s in staged['brandSamples']:
+        s['scanComplete']=bool(s.get('screenComplete',s.get('scanComplete')))
+        if s.get('excludeFromTarget'):
+            s['panelStatus']=s.get('panelStatus') or '资格未确认，不纳入100'
+    d=_normalize_v1(staged)
+    original={s['id']:s for s in raw['brandSamples']}
+    for b in d['brands']:
+        s=original[b['id']]
+        b['readingDesign']=s.get('readMode','previous_ten_detail_attempts')
+        b['accountBoundary']=s.get('brandBoundary')
+        b['exclusionReason']=s.get('panelStatus') if b['status']=='supplementary' else None
+        b['selectedDetailAttempted']=s.get('selectedDetailAttempted',0)
+        decisions={x['rank']:x for x in s.get('screenDecisions',[])}
+        for pos in b['positions']:
+            it=(s.get('items') or [{}]*10)[pos['rank']-1]
+            de=decisions.get(pos['rank'],{})
+            if pos['status']=='pending' and s.get('screenComplete'):
+                pos['status']='screen_only'
+                pos.pop('reason',None)
+            pos['cardLikesDisplay']=str(it['cardLikes']) if it.get('cardLikes') is not None else None
+            pos['screenCode']=de.get('screenCode','previous_detail_design')
+            pos['screenReason']=de.get('screenReason')
+            if pos['status']=='screen_only':
+                pos.update(dateDisplay=None,tags=None,metadataBoundary='未点入；日期、实际标签、收藏和评论未核')
+        if not b['annotation'] and s.get('screenDecisions'):
+            count=collections.Counter(x['screenCode'] for x in s['screenDecisions'])
+            b['annotation']={'dominant':f"前台预筛：{count['obvious_own_marketing']}条明确自有营销，{count['public_form_candidate']}条公共形式候选，其余仅卡片待定",
+                             'limit':'这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。'}
+    active_blocks=[x for x in raw.get('accessBlocks',[]) if not x.get('resolvedAt')]
+    d.update(schemaVersion=2,title='小红书100品牌快筛｜结果与发现线索',status='screening_complete' if not active_blocks else 'verification_pending',
+             checkpointAt=raw.get('screeningCompletedAt') or d['checkpointAt'],
+             sampling='目的性消费品牌/服务品牌入口；每号10个非置顶前台位置。同品牌矩阵合并；不同服务品牌可能来自同一经营生态。非概率抽样。',
+             completionDefinition='完成指10个前台位置已筛，不是1000条详情、完整封面或评论已读。',
+             visualBoundary=raw.get('visualBoundary'),familyReviews=raw.get('familyReviews',[]),
+             familyRelations=raw.get('familyRelations',[]),nodeCandidates=raw.get('nodeCandidates',[]),
+             synthesis=raw.get('synthesis',{}),followupAttempts=raw.get('followupAttempts',[]),
+             readDesignChanges=raw.get('steering',[]),checkpoints=raw.get('checkpoints',[]))
+    d['sourceBoundary']=[x for x in d['sourceBoundary'] if '尚未完成' not in x]+[
+        '前33品牌逐条尝试详情/核日期；后67品牌按用户新指示先筛明显营销，只选择公共形式候选点入，两阶段不当统一详情采用率。',
+        '仅卡片营销判断不等于已证明无热点成分，未读标签不是0。',
+        '最新10条不等于最近10天；具体时间线仅用已核日期，并分原站非编辑标记日期、仅编辑日期及边界。',
+        '所选账号含角色号、传播号、旗舰店和购物业务号；一个账号不能代表全品牌矩阵。',
+        '本次品牌复用不等于全站初主升、受众认同、内部选题模型或商业回报已经证实。']
+    return d
+
+
+def stats(d):
+    main=[b for b in d['brands'] if b['status']!='supplementary']
+    old=[b for b in main if b.get('readingDesign')!='cover_title_then_selective_detail']
+    new=[b for b in main if b.get('readingDesign')=='cover_title_then_selective_detail']
+    selected=sum(b.get('selectedDetailAttempted',0) for b in new)
+    return {'target':d['target']['count'],'completedBrands':len({b['brandKey'] for b in main if b['status']=='complete'}),
+            'attemptedBrands':len({b['brandKey'] for b in main}),'partialBrands':sum(b['status']=='partial' for b in main),
+            'screenedPositions':sum(len(b['positions']) for b in main),'accountRecords':len(d['brands']),
+            'excludedOrSupplementaryAccountRecords':len(d['brands'])-len(main),
+            'previousDetailDesignBrands':len(old),'selectiveDesignBrands':len(new),
+            'selectedDetailAttempts':selected,'targetedFollowupAttempts':len(d.get('followupAttempts',[])),
+            'detailOrDatePositionAttempts':len(old)*10+selected+len(d.get('followupAttempts',[])),
+            'detailSourcePositions':sum(bool(p.get('postId')) for b in main for p in b['positions']),
+            'outsideDateOnlyPositions':sum(p['status']=='outside' for b in main for p in b['positions']),
+            'screenOnlyPositions':sum(p['status']=='screen_only' for b in main for p in b['positions']),
+            'observedPositions':sum(p['status']!='screen_only' for b in main for p in b['positions']),
+            'pendingPositions':sum(p['status']=='pending' for b in main for p in b['positions']),
+            'sourcePosts':len(d['posts']),
+            'sourcePostsWithMissingCounts':sum(any(v is None for v in p['countsDisplay'].values()) for p in d['posts']),
+            'sourcePostsWithMissingDates':sum(not p['dateDisplay'] for p in d['posts'])}
+
+
+def family_metrics(d,f):
+    posts={p['id']:p for p in d['posts']}
+    owners={pos['postId']:b['brandKey'] for b in d['brands'] if b['status']!='supplementary'
+            for pos in b['positions'] if pos.get('postId')}
+    by_brand=collections.defaultdict(list)
+    for pid in f['refs']:
+        if pid in owners:
+            by_brand[owners[pid]].append(pid)
+    nonedit={b for b,ids in by_brand.items() if any('编辑于' not in (posts[i]['dateDisplay'] or '') for i in ids)}
+    return {'brands':sorted(by_brand),'brandCount':len(by_brand),'nonEditedDateBrands':len(nonedit),
+            'editedOnlyBrands':len(set(by_brand)-nonedit),'mainRefs':[i for ids in by_brand.values() for i in ids]}
+
+
+def stamp(iso):
+    from datetime import datetime,timedelta,timezone
+    return datetime.fromisoformat(iso.replace('Z','+00:00')).astimezone(timezone(timedelta(hours=8))).strftime('%Y-%m-%d %H:%M')
+
+
+def render(d):
+    # Keep the verbatim tag intersection; semantic grouping is separately reviewed.
+    outputs=_render_v1(d)
+    st=stats(d); posts={p['id']:p for p in d['posts']}; brands={b['id']:b for b in d['brands']}
+    main=[b for b in d['brands'] if b['status']!='supplementary']
+    link=lambda pid:f"[{pid} · {cell(posts[pid]['brand'])}｜{cell(posts[pid]['title'])}]({posts[pid]['url']})"
+    top=d.get('familyReviews',[])[:4]
+    readme=['# 小红书100品牌快筛', '',
+       f"**已完成{st['completedBrands']}个消费品牌／服务品牌、{st['screenedPositions']}个非置顶前台位置。不是1000条详情全部读完。**",'',
+       '[先看复用线索](FAMILIES.md) · [账号入口与100品牌表](BRANDS.md) · [原始标签交集](TAGS.md) · [事实JSON](observations.json)','',
+       '## 最值得保留的结果','',
+       '| 复用线索 | 主面板已见品牌 | 非编辑标记日期／仅编辑日期 | 具体怎样接回品牌 |',
+       '| --- | ---: | ---: | --- |']
+    for f in top:
+        m=family_metrics(d,f)
+        readme.append(f"| [{f['name']}](FAMILIES.md#{f['id']}) | {m['brandCount']} | {m['nonEditedDateBrands']}／{m['editedOnlyBrands']} | {cell(f['summary'])} |")
+    readme += ['', '数字是本次选读中已找到引用的品牌数，不是平台占比、独立经营机构数或趋势增速；四组不互斥。仅编辑日不能证明近10天首次采用。边界、旧帖与补充池另列。','',
+       '## 这轮形成的发现思路','',
+       '1. **先选对具体账号。** 品牌名扩入口；角色／人格传播号、产品主号、旗舰店、业务号承担的任务不同。不要由一个店铺号推断整个品牌。',
+       '2. **先快筛，再核具体形式。** 明确自家营销跳过；具名音乐、动作、画面关系或完整句式才进入候选。实际#与无标签的正文引用同时保留。',
+       '3. **横看多个品牌，再核时间。** 同标签可以不同内容，无共同标签也可能共用结构；同生态、同场联动、同一活动连发分别标注。最新10条会被密集宣发挤掉较早跟进。',
+       '4. **回访候选号，观察新增采用。** 本轮能筛出可复查的商业复用线索；长期谁更早、是否初主升，需要同面板后续新增与更精确日期，不能由这一次排速度冠军。','',
+       '这是观察后的工作建议，未改写[MARKET_RESEARCH.md](../../../MARKET_RESEARCH.md)唯一方法规范；本轮不做在在适配、不生成新作品、不创建自动监控。','',
+       '## 到底看了多少','',
+       f"- {st['previousDetailDesignBrands']}品牌：逐条尝试10条详情或核日期；{st['selectiveDesignBrands']}品牌：按用户新指示，封面／标题先筛，只打开{st['selectedDetailAttempts']}个候选位置，另有{st['targetedFollowupAttempts']}次跨品牌定向补证。",
+       f"- 共{st['detailOrDatePositionAttempts']}次详情／核日期位置尝试。{st['screenOnlyPositions']}个位置只保留前台；日期、实际标签与收藏未核，未填0。",
+       f"- 原帖事实记录{st['sourcePosts']}份，含此前开放发现池，不能直接当主面板近期帖总数。至少一项详情计数缺失{st['sourcePostsWithMissingCounts']}份，日期缺失{st['sourcePostsWithMissingDates']}份。",
+       f"- 另保留{st['excludedOrSupplementaryAccountRecords']}份补充／资格未确认账号，不计入100个。门槛失败、同名个人和搜索失败没有用成功账号覆盖。",
+       f"- 记录跨度：{stamp(d['startedAt'])} 至 {stamp(d['checkpointAt'])}，北京时间，包含等待、验证和间隔，**不是连续有效浏览时长**。",'',
+       d.get('visualBoundary') or '', '',
+       '## 仍不能下什么结论','',
+       '- 不能据此说所有品牌必须追热点，或品牌内部一定用了某个严谨选题模型。内部来源、投放、转化和ROI未取得。',
+       '- 卡片赞数、详情赞藏、抽奖和代言粉丝语境分开。跳过营销详情后，不能再假装有完整“跟进／不跟进”赞藏实验。',
+       '- 本轮评论未系统读取，不能由品牌表达代替目标女性的真实感受或人口构成。',
+       '- 这是目的性入口调查，账号分工和读取方式不同，不能算全站趋势采用率。','',
+       '本目录接续[此前标签链记录](../kol-tag-trends-20261024/README.md)。生成检查：`python build_brand_panel.py render --input observations.json --output . --check`。','']
+    outputs['README.md']='\n'.join(readme)
+
+    fm=['# 复用线索、原帖与时间证据','','这里只说本次可定位的引用。并非全站热榜，分组并非互斥，未证实初主升或同一音频。','']
+    for f in d.get('familyReviews',[]):
+        m=family_metrics(d,f)
+        fm += [f'<a id="{f["id"]}"></a>',f"## {f['name']}",'',f"状态：`{f['status']}`。主面板已见{m['brandCount']}个品牌：{'、'.join(m['brands'])}。",'',f['summary'],'',f"边界：{f['boundary']}",'',
+               '| 来源 | 原站日期展示 | 详情赞／藏／评 | 实际标签 | 阅读／复核范围 |','| --- | --- | --- | --- | --- |']
+        for pid in f['refs']:
+            p=posts[pid]
+            counts='／'.join(cell(p['countsDisplay'].get(k)) for k in ('likes','saves','comments'))
+            fm.append(f"| {link(pid)} | {cell(p['dateDisplay'])} | {counts} | {cell('、'.join('#'+t for t in p['tags'])) or '无可见／未核，见阅读范围'} | {cell(p.get('reviewedScope') or p.get('readScope'))} |")
+        for key,label in [('supplementaryRefs','面板外补证，不移动到最新10条分母'),('boundaryRefs','日期边界，不计上表当前组'),('possibleRefs','疑似，未计此组'),('notEquivalentRefs','不能等同的反例')]:
+            if f.get(key): fm += ['',label+'：'+'；'.join(link(pid) for pid in f[key])+'。']
+        for e in f.get('historicalEvidence',[]):
+            fm += ['',f"历史线索：[{cell(e['title'])}]({e['url']})，{e['dateDisplay']}；{e['readingScope']}。"]
+        fm.append('')
+    fm += ['## 时间解释','','原站未标编辑的日期按界面保留，也有相对天数取整。编辑日期只给编辑证据，不能代首次发布。最新10条不是完整10天历史，最早已见帖也不是品牌首次采用。没有完整事件锚、同窗全覆盖和后续增量，不排获知／决策速度。','']
+    outputs['FAMILIES.md']='\n'.join(fm)
+
+    bm=['# 账号入口与100品牌记录','','## 可继续回访的入口','','以下按本次记录顺序列出，不是速度或商业胜率排名；同生态账号不是独立扩散来源。','',
+        '| 品牌／具体账号 | 为什么保留 | 原帖 |','| --- | --- | --- |']
+    for n in d.get('nodeCandidates',[]):
+        b=brands[n['sampleId']]
+        bm.append(f"| [{b['accountName']}]({b['profileUrl']}) | {cell(n['reason'])} | {'、'.join(link(pid) for pid in n['refs'])} |")
+    bm += ['','## 全部账号','','前台完成与详情读取分开；卡片判断是预筛意见，不是读完后的采用率。','',
+           '| 品牌／账号 | 粉丝展示 | 读取方式 | 本批内容／限制 |','| --- | ---: | --- | --- |']
+    for b in d['brands']:
+        mode=('前台10条，选读'+str(b.get('selectedDetailAttempted',0))+'条') if b['readingDesign']=='cover_title_then_selective_detail' else '10位置逐条详情／核日期'
+        if b['status']=='supplementary': mode='未纳入100：'+cell(b.get('exclusionReason'))
+        text=b['annotation'].get('dominant') or b.get('finding') or '待汇总'
+        if b.get('accountBoundary'): text+='；'+b['accountBoundary']
+        bm.append(f"| [{b['brandKey']} · {b['accountName']}]({b['profileUrl']}) | {cell(b['followersDisplay'])} | {cell(mode)} | {cell(text)} |")
+    bm += ['','## 逐条卡片与详情来源','']
+    for b in d['brands']:
+        bm += [f"<details><summary>{b['id']} · {html.escape(b['brandKey'])} · {html.escape(b['accountName'])}</summary>",'',
+               f"观察/冻结：{b['frozenAt']}。身份：{cell(b.get('identityBoundary'))}；企业标识观察={b.get('companyBadgeObserved')}，未额外核运营法人。",'',
+               '| 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |','| ---: | --- | ---: | --- | --- | --- |']
+        for pos in b['positions']:
+            p=posts.get(pos.get('postId'))
+            if p:
+                title=link(p['id']); date=cell(p['dateDisplay'])+'；详情或局部已读'
+                tags='、'.join('#'+t for t in p['tags']) or '无可见标签／按记录'
+            else:
+                title=f"[{cell(pos.get('title'))}]({pos['url']})" if pos.get('url') else cell(pos.get('title'))
+                date=(cell(pos.get('dateDisplay'))+'；超窗仅核日期') if pos['status']=='outside' else '仅前台；日期/标签/收藏未核'
+                tags='未核'
+            counts='／'.join(cell(p['countsDisplay'].get(k)) for k in ('likes','saves','comments')) if p else '未核'
+            bm.append(f"| {pos['rank']} | {title} | {cell(pos.get('cardLikesDisplay'))} | {counts} | {date} | {cell(tags)} |")
+        bm += ['',f"预筛限制：{cell(b['annotation'].get('limit') or b.get('boundary'))}",'','</details>','']
+    outputs['BRANDS.md']='\n'.join(bm)
+
+    css='body{max-width:1180px;margin:36px auto;padding:0 24px;background:#f7f8fa;color:#24313a;font:15px/1.65 system-ui}h1{font-size:30px}h2{margin-top:34px}a{color:#196294}table{width:100%;border-collapse:collapse;background:white}td,th{padding:10px;border-bottom:1px solid #e5e8eb;text-align:left;vertical-align:top}small{color:#667}details{background:white;padding:12px;margin:10px 0}summary{cursor:pointer;font-weight:650}.metrics,.forms{display:flex;gap:14px;flex-wrap:wrap}.metric,.form{background:white;border:1px solid #e0e4e8;border-radius:12px;padding:16px;flex:1;min-width:150px}.num{font-size:30px;font-weight:750}input,button{font:inherit;padding:8px 12px;border:1px solid #ccc;border-radius:6px}button{cursor:pointer;background:white}.warning{border-left:4px solid #bd8738;padding:12px;background:#fff7e7}.hide{display:none}nav{margin:18px 0}li{padding:4px 0}'
+    page=['<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>100品牌快筛</title><style>'+css+'</style>',
+          '<h1>100品牌快筛：看到了什么</h1><p>品牌／服务品牌合并矩阵计数。观察入口，不是全站榜、速度榜或ROI报告。</p><div class="metrics">',
+          f'<div class="metric"><div class="num">{st["completedBrands"]}</div>品牌入口完成</div><div class="metric"><div class="num">{st["screenedPositions"]}</div>非置顶前台位置</div><div class="metric"><div class="num">{st["previousDetailDesignBrands"]} / {st["selectiveDesignBrands"]}</div>逐条查看 / 快筛选读品牌</div></div>',
+          '<nav><a href="README.md">结果说明</a> · <a href="FAMILIES.md">形式与时间证据</a> · <a href="BRANDS.md">完整原帖索引</a> · <a href="TAGS.md">实际标签</a> · <a href="observations.json">事实JSON</a></nav>',
+          f'<p class="warning">不是1000条详情全部读完。后{st["selectiveDesignBrands"]}个品牌按用户新规则跳过明显自家营销，只打开{st["selectedDetailAttempts"]}个候选位置，另{st["targetedFollowupAttempts"]}次定向补证。未读日期与标签不记0；编辑日不当首发。</p>',
+          '<h2>四条清楚的复用线索</h2><div class="forms">']
+    for f in top:
+        m=family_metrics(d,f)
+        page.append(f'<div class="form"><strong>{html.escape(f["name"])}</strong><div class="num">{m["brandCount"]}</div><small>主面板品牌已见引用 · 非平台占比</small><p>{html.escape(f["summary"])}</p><a href="#family-{f["id"]}">查看原帖与日期</a></div>')
+    page += ['</div><h2>四组原帖</h2><p>按组展开；计数为观察时公开累计值，缺失不填0。编辑日不能当首次跟进日；四组会重叠。</p>']
+    for f in top:
+        page.append(f'<details id="family-{f["id"]}"><summary>{html.escape(f["name"])}</summary><p>{html.escape(f["boundary"])}</p><ol>')
+        for pid in f['refs']:
+            p=posts[pid]; counts=' / '.join(cell(p['countsDisplay'].get(k)) for k in ('likes','saves','comments'))
+            page.append(f'<li><a href="{html.escape(p["url"],quote=True)}">{html.escape(str(p["brand"]))}｜{html.escape(p["title"])}</a><br><small>{html.escape(cell(p["dateDisplay"]))} · 赞/藏/评 {html.escape(counts)} · {html.escape(p.get("reviewedScope") or p.get("readScope") or "范围见事实记录")}</small></li>')
+        page.append('</ol></details>')
+    page += ['<h2>更可用的发现路径</h2><p>先识别账号职能 → 快筛具体公共形式 → 核实际#、正文与日期 → 跨品牌对照 → 固定账号回访新增采用。</p><p>品牌名用于扩大入口，具体角色／人格传播号更适合持续观察。没有增长曲线，先叫“可复查的复用线索”。</p>',
+             '<h2>回访入口</h2><p>按记录顺序，非速度或商业胜率排名：'+ ' · '.join(f'<a href="{html.escape(brands[n["sampleId"]]["profileUrl"],quote=True)}">{html.escape(brands[n["sampleId"]]["accountName"])}</a>' for n in d.get('nodeCandidates',[])) +'</p>',
+             '<h2>100品牌与逐条来源</h2><p><input id="q" placeholder="搜索品牌、标题或标签" aria-label="搜索记录"> <button id="all">全部</button> <button id="signals">仅看有公共形式候选的账号</button></p><div id="records">']
+    for b in d['brands']:
+        selected=b.get('selectedDetailAttempted',0)
+        has_signal=any(n['sampleId']==b['id'] for n in d.get('nodeCandidates',[])) or selected>0
+        search=' '.join([b['brandKey'],b['accountName']]+[(posts.get(p.get('postId'),{}).get('title') or p.get('title') or '') for p in b['positions']]+[' '.join(posts.get(p.get('postId'),{}).get('tags',[])) for p in b['positions']])
+        badge='未纳入100' if b['status']=='supplementary' else ('前台10条 · 选读'+str(selected)) if b['readingDesign']=='cover_title_then_selective_detail' else '逐条详情／核日期'
+        page.append(f'<details class="record" data-search="{html.escape(search.lower(),quote=True)}" data-signal="{int(has_signal)}"><summary>{html.escape(b["brandKey"])} <small>｜{html.escape(b["accountName"])} · {html.escape(str(b.get("followersDisplay") or "未核"))}粉 · {html.escape(badge)}</small></summary><p>{html.escape(b["annotation"].get("dominant") or b.get("finding") or "")}</p><p><a href="{html.escape(b.get("profileUrl") or "#",quote=True)}">原账号</a> <small>{html.escape(b.get("accountBoundary") or b.get("boundary") or "仅代表所选账号及本批读取范围")}</small></p><ol>')
+        for pos in b['positions']:
+            p=posts.get(pos.get('postId')); title=(p.get('title') if p else pos.get('title')) or '未核'; url=p['url'] if p else pos.get('url')
+            label=f'<a href="{html.escape(url,quote=True)}">{html.escape(title)}</a>' if url else html.escape(title)
+            detail=(p.get('dateDisplay') or '日期未核') if p else ('超窗 '+str(pos.get('dateDisplay'))) if pos['status']=='outside' else '仅前台；日期与#未核'
+            counts=' / '.join(cell(p['countsDisplay'].get(k)) for k in ('likes','saves','comments')) if p else '未核'
+            page.append(f'<li>{label} <small>｜卡片赞 {html.escape(cell(pos.get("cardLikesDisplay")))} · 详情赞/藏/评 {html.escape(counts)} · {html.escape(detail)}</small>'+('<br>'+html.escape(' '.join('#'+t for t in p['tags'])) if p else '')+'</li>')
+        page.append('</ol></details>')
+    page += ['</div><p>同生态／业务关联不当独立扩散；本轮未系统读评论，也未取得自然曝光或转化数据。原始截图、完整正文与普通用户资料留本地。</p>',
+             '<script>const q=document.getElementById("q");let signal=false;function apply(){document.querySelectorAll(".record").forEach(e=>e.classList.toggle("hide",!e.dataset.search.includes(q.value.trim().toLowerCase())||(signal&&e.dataset.signal!=="1")))}q.addEventListener("input",apply);document.getElementById("all").onclick=()=>{signal=false;apply()};document.getElementById("signals").onclick=()=>{signal=true;apply()};</script></html>']
+    outputs['index.html']='\n'.join(page)
+    outputs['stats.json']=json.dumps(st,ensure_ascii=False,indent=2)+'\n'
+    return outputs
+
+
+def validate(d):
+    _validate_v1(d)
+    st=stats(d)
+    if d.get('status')=='screening_complete':
+        assert st['completedBrands']==d['target']['count']
+        assert st['screenedPositions']==d['target']['count']*10
+    pids={p['id'] for p in d['posts']}
+    for f in d.get('familyReviews',[]):
+        for key in ['refs','supplementaryRefs','boundaryRefs','possibleRefs','notEquivalentRefs']:
+            assert all(pid in pids for pid in f.get(key,[])),(f['id'],key)
+    assert st['screenedPositions']==st['detailSourcePositions']+st['outsideDateOnlyPositions']+st['screenOnlyPositions']
 
 
 def main():
