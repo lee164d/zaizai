@@ -10,6 +10,7 @@ import html
 import json
 import re
 from pathlib import Path
+from urllib.parse import urljoin
 
 
 def native_id(url):
@@ -265,12 +266,19 @@ def normalize(raw):
     original={s['id']:s for s in raw['brandSamples']}
     for b in d['brands']:
         s=original[b['id']]
+        if b.get('profileUrl'):
+            b['profileUrl']=urljoin('https://www.xiaohongshu.com',b['profileUrl'])
         b['readingDesign']=s.get('readMode','previous_ten_detail_attempts')
         b['accountBoundary']=s.get('brandBoundary')
         b['exclusionReason']=s.get('panelStatus') if b['status']=='supplementary' else None
         b['selectedDetailAttempted']=s.get('selectedDetailAttempted',0)
         decisions={x['rank']:x for x in s.get('screenDecisions',[])}
         for pos in b['positions']:
+            if pos.get('url'):
+                old_href=pos['url']
+                pos['url']=urljoin('https://www.xiaohongshu.com',old_href)
+                if old_href!=pos['url']:
+                    pos['observedHref']=old_href
             it=(s.get('items') or [{}]*10)[pos['rank']-1]
             de=decisions.get(pos['rank'],{})
             if pos['status']=='pending' and s.get('screenComplete'):
@@ -481,6 +489,11 @@ def validate(d):
         for key in ['refs','supplementaryRefs','boundaryRefs','possibleRefs','notEquivalentRefs']:
             assert all(pid in pids for pid in f.get(key,[])),(f['id'],key)
     assert st['screenedPositions']==st['detailSourcePositions']+st['outsideDateOnlyPositions']+st['screenOnlyPositions']
+    for b in d['brands']:
+        assert b['profileUrl'].startswith('https://www.xiaohongshu.com/'),b['id']
+        for pos in b['positions']:
+            if pos.get('url'):
+                assert pos['url'].startswith('https://www.xiaohongshu.com/'),(b['id'],pos['rank'])
 
 
 def main():

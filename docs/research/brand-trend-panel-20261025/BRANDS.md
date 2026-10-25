@@ -827,7 +827,7 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [🎨好的穿搭，从来不是负担](/user/profile/5bd6b177d4c0880001bf7f4e/6ad265340000000015012513?xsec_token=ABafwMDzzk59aTQuHDEZTF2z65IPFZz4inY8mbd-S50Vc=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [🎨好的穿搭，从来不是负担](https://www.xiaohongshu.com/user/profile/5bd6b177d4c0880001bf7f4e/6ad265340000000015012513?xsec_token=ABafwMDzzk59aTQuHDEZTF2z65IPFZz4inY8mbd-S50Vc=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 2 | [p346 · 优衣库UNIQLO｜这件茄克好划算，单穿叠穿都出彩！](https://www.xiaohongshu.com/explore/6adb0fb900000000310245c0?xsec_token=ABOHjHfb6EKElMsFgRs0-rXRXSZ6znWZrg-LcbSyttFfI=&xsec_source=pc_search) | 10 | 10／1／评论 | 1小时前 上海；详情或局部已读 | #优衣库、#优衣库爆款日记、#优衣库穿搭、#优衣库双十一、#双十一、#廓系摇粒绒 |
 | 3 | [p347 · 优衣库UNIQLO｜廓系摇粒绒穿搭灵感🍁跟随文韬一起解锁](https://www.xiaohongshu.com/explore/6adc8453000000002c01732a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOXuePP820XpbU0mLO7n0_q8=&xsec_source=pc_search) | 405 | 405／28／77 | 昨天 19:30 上海；详情或局部已读 | #优衣库、#优衣库新品上市、#优衣库摇粒绒、#廓系摇粒绒、#廓系穿搭、#优衣库双十一、#双十一 |
 | 4 | [p348 · 优衣库UNIQLO｜HEATTECH怎么穿？听听不同职业的他们怎么说](https://www.xiaohongshu.com/explore/6adc83e80000000033021817?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOVLdyM82L2EylEC4Pf4oY9E=&xsec_source=pc_search) | 31 | 31／7／2 | 昨天 18:09 上海；详情或局部已读 | #优衣库、#HEATTECH吸湿发热衣、#HEATTECH穿搭、#穿HEATTECH的100个理由 |
@@ -851,13 +851,13 @@
 | 1 | [p355 · 美团｜团版《NEON》虽迟但到！](https://www.xiaohongshu.com/explore/6ad87b660000000024037a06?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WosTpW6WvrB6JfzlRMWfJzNg=&xsec_source=pc_search) | 2065 | 2065／151／352 | 3天前 北京；详情或局部已读 | #美美周一、#美好生活小帮手、#美美Monday、#A2OLITE、#NEON、#这舞有使不完的NEON劲、#舞蹈、#翻跳 |
 | 2 | [p356 · 美团｜团和你们天下第一好！](https://www.xiaohongshu.com/explore/6ad206f900000000180183f3?xsec_token=ABafwMDzzk59aTQuHDEZTF28Idac66nRofrPEeVNi2lME=&xsec_source=pc_search) | 1188 | 1188／385／127 | 6天前 北京；详情或局部已读 | #美美周一、#美好生活小帮手、#小福团、#美美Monday、#最好的朋友、#好朋友、#萌物、#手绘动画、#原创动画 |
 | 3 | [p357 · 美团｜团私底下是大小水都来的](https://www.xiaohongshu.com/explore/6ad18fc1000000000a01d636?xsec_token=ABHrEnlCngvviMdYbCbvUXFRqSRDSUnIty4RFO09n5_GE=&xsec_source=pc_search) | 1335 | 1335／208／95 | 10-16 北京；详情或局部已读 | #美美周一、#美好生活小帮手、#美美Monday、#大水、#抽象、#梗、#按时喝水、#养生、#大水理论、#矿泉水 |
-| 4 | [时代少年团这波高能变身有点东西！](/user/profile/5c8870140000000011031010/6ad0b6eb000000001a027ba1?xsec_token=ABIZBSQ3AsasJnBjanXdxY4jMIpPehENgKZ24Cjk2fC9g=&xsec_source=pc_user) | 2385 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [时团的生活智慧（plus版！🍿](/user/profile/5c8870140000000011031010/6ad0b6de000000001402f5c1?xsec_token=ABIZBSQ3AsasJnBjanXdxY4j7wcmt7spD4jlV0u37FiWY=&xsec_source=pc_user) | 39 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [美团会员版逛三园，时代少年团请接招！](/user/profile/5c8870140000000011031010/6ad0b633000000001c01c036?xsec_token=ABIZBSQ3AsasJnBjanXdxY4rwp_Nu7xaJ7g4Le6g1SCSk=&xsec_source=pc_user) | 295 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [时代少年团这波高能变身有点东西！](https://www.xiaohongshu.com/user/profile/5c8870140000000011031010/6ad0b6eb000000001a027ba1?xsec_token=ABIZBSQ3AsasJnBjanXdxY4jMIpPehENgKZ24Cjk2fC9g=&xsec_source=pc_user) | 2385 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [时团的生活智慧（plus版！🍿](https://www.xiaohongshu.com/user/profile/5c8870140000000011031010/6ad0b6de000000001402f5c1?xsec_token=ABIZBSQ3AsasJnBjanXdxY4j7wcmt7spD4jlV0u37FiWY=&xsec_source=pc_user) | 39 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [美团会员版逛三园，时代少年团请接招！](https://www.xiaohongshu.com/user/profile/5c8870140000000011031010/6ad0b633000000001c01c036?xsec_token=ABIZBSQ3AsasJnBjanXdxY4rwp_Nu7xaJ7g4Le6g1SCSk=&xsec_source=pc_user) | 295 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 7 | [这只袋鼠不烧心](https://www.xiaohongshu.com/explore/6aca1f1f000000000a01ff9a?xsec_token=ABlMUfWD2WP_ZhwbJA6vmyRDIHSo6BXH-6Ju2hE7sj-S4=&xsec_source=pc_search) | 1450 | 未核 | 10-12 北京；超窗仅核日期 | 未核 |
-| 8 | [团今，你在这奶茶里加了什么？](/user/profile/5c8870140000000011031010/6aca1ea3000000001801591a?xsec_token=ABlMUfWD2WP_ZhwbJA6vmyREFSmhsvStkNvCBugLFiMkg=&xsec_source=pc_user) | 793 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [团今，你在这奶茶里加了什么？](https://www.xiaohongshu.com/user/profile/5c8870140000000011031010/6aca1ea3000000001801591a?xsec_token=ABlMUfWD2WP_ZhwbJA6vmyREFSmhsvStkNvCBugLFiMkg=&xsec_source=pc_user) | 793 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 9 | [一定要超长蛋挞？这个不可以吗](https://www.xiaohongshu.com/explore/6abcd7fc0000000015003a58?xsec_token=ABKekNW-wYLtJDCraCSp-tK1bZL8Q_bN4QyW_ThFlIwBc=&xsec_source=pc_search) | 2975 | 未核 | 10-05 北京；超窗仅核日期 | 未核 |
-| 10 | [当我被国庆叫上号by bike：](/user/profile/5c8870140000000011031010/6abc7e41000000001802bfbc?xsec_token=ABKekNW-wYLtJDCraCSp-tK1oB6EgG_9poj4B0MW1nabI=&xsec_source=pc_user) | 1166 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [当我被国庆叫上号by bike：](https://www.xiaohongshu.com/user/profile/5c8870140000000011031010/6abc7e41000000001802bfbc?xsec_token=ABKekNW-wYLtJDCraCSp-tK1oB6EgG_9poj4B0MW1nabI=&xsec_source=pc_user) | 1166 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -869,16 +869,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [这些地方的蜜粉注意🍒樱桃新品即将上市！](/user/profile/57ff8f9a5e87e72ceb14f30a/6adb1230000000002c01a1bf?xsec_token=ABOHjHfb6EKElMsFgRs0-rXan9h0iq1QF10ZBQEPW5Ixw=&xsec_source=pc_user) | 3030 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [彩云之南，蜜雪相伴！](/user/profile/57ff8f9a5e87e72ceb14f30a/6adb01b0000000002c016790?xsec_token=ABOHjHfb6EKElMsFgRs0-rXXGihns7f0teKBR7UuhQT3M=&xsec_source=pc_user) | 724 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [萌化了！AI百变雪王优秀作品欣赏~](/user/profile/57ff8f9a5e87e72ceb14f30a/6ad9cee9000000002403c137?xsec_token=ABP4PNbYLvxHeE671GGrWoWyN0nDkxnst3eUR9VlYDOJU=&xsec_source=pc_user) | 415 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [喊上你最好的朋友打卡“秋冬九件套”](/user/profile/57ff8f9a5e87e72ceb14f30a/6ad96c43000000002c0102be?xsec_token=ABP4PNbYLvxHeE671GGrWoW_PxJeY3iJAgkYBUYB4bnyY=&xsec_source=pc_user) | 323 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [🏅获奖了！是金奖咖啡豆！](/user/profile/57ff8f9a5e87e72ceb14f30a/6ad812c30000000031026f9a?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Wol8lskOub1_YBmPERCXpyeQ=&xsec_source=pc_user) | 190 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [某地惊现巨型百变雪王杯！](/user/profile/57ff8f9a5e87e72ceb14f30a/6ad7269800000000270344e0?xsec_token=ABpKnkYJs1kgWNR5HTNWpY46eet04ZGWPfeMN0xi7UlJI=&xsec_source=pc_user) | 310 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [这些地方的蜜粉注意🍒樱桃新品即将上市！](https://www.xiaohongshu.com/user/profile/57ff8f9a5e87e72ceb14f30a/6adb1230000000002c01a1bf?xsec_token=ABOHjHfb6EKElMsFgRs0-rXan9h0iq1QF10ZBQEPW5Ixw=&xsec_source=pc_user) | 3030 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [彩云之南，蜜雪相伴！](https://www.xiaohongshu.com/user/profile/57ff8f9a5e87e72ceb14f30a/6adb01b0000000002c016790?xsec_token=ABOHjHfb6EKElMsFgRs0-rXXGihns7f0teKBR7UuhQT3M=&xsec_source=pc_user) | 724 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [萌化了！AI百变雪王优秀作品欣赏~](https://www.xiaohongshu.com/user/profile/57ff8f9a5e87e72ceb14f30a/6ad9cee9000000002403c137?xsec_token=ABP4PNbYLvxHeE671GGrWoWyN0nDkxnst3eUR9VlYDOJU=&xsec_source=pc_user) | 415 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [喊上你最好的朋友打卡“秋冬九件套”](https://www.xiaohongshu.com/user/profile/57ff8f9a5e87e72ceb14f30a/6ad96c43000000002c0102be?xsec_token=ABP4PNbYLvxHeE671GGrWoW_PxJeY3iJAgkYBUYB4bnyY=&xsec_source=pc_user) | 323 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [🏅获奖了！是金奖咖啡豆！](https://www.xiaohongshu.com/user/profile/57ff8f9a5e87e72ceb14f30a/6ad812c30000000031026f9a?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Wol8lskOub1_YBmPERCXpyeQ=&xsec_source=pc_user) | 190 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [某地惊现巨型百变雪王杯！](https://www.xiaohongshu.com/user/profile/57ff8f9a5e87e72ceb14f30a/6ad7269800000000270344e0?xsec_token=ABpKnkYJs1kgWNR5HTNWpY46eet04ZGWPfeMN0xi7UlJI=&xsec_source=pc_user) | 310 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 7 | [p360 · 蜜雪冰城｜雪王说他有的是力气](https://www.xiaohongshu.com/explore/6ad6ff1c000000002701ed50?xsec_token=AB2VMklUc7m7lTuZUSNNfgXWRm095Rupiu-8rGpqaLmXE=&xsec_source=pc_search) | 805 | 805／62／124 | 编辑于 4天前 河南；详情或局部已读 | #抽象、#整活、#蜜雪冰城、#科幻 |
-| 8 | [实力真藏不住啦🌟百变雪王杯优秀作品展示](/user/profile/57ff8f9a5e87e72ceb14f30a/6ad5c978000000002900b35f?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcpwv3BFx_p2fS4JZtthCGEUE=&xsec_source=pc_user) | 535 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [有生之年一定要来一杯！](/user/profile/57ff8f9a5e87e72ceb14f30a/6ad592a7000000000c008ab1?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp4Ll40RwIFUMQ25iIReTV_Q=&xsec_source=pc_user) | 9932 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [点亮雪王光点！开启5亿会员赠礼](/user/profile/57ff8f9a5e87e72ceb14f30a/6ad065e0000000001801131a?xsec_token=ABIZBSQ3AsasJnBjanXdxY4v_PqaBf5grn5cKXe_nZaIE=&xsec_source=pc_user) | 206 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [实力真藏不住啦🌟百变雪王杯优秀作品展示](https://www.xiaohongshu.com/user/profile/57ff8f9a5e87e72ceb14f30a/6ad5c978000000002900b35f?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcpwv3BFx_p2fS4JZtthCGEUE=&xsec_source=pc_user) | 535 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [有生之年一定要来一杯！](https://www.xiaohongshu.com/user/profile/57ff8f9a5e87e72ceb14f30a/6ad592a7000000000c008ab1?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp4Ll40RwIFUMQ25iIReTV_Q=&xsec_source=pc_user) | 9932 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [点亮雪王光点！开启5亿会员赠礼](https://www.xiaohongshu.com/user/profile/57ff8f9a5e87e72ceb14f30a/6ad065e0000000001801131a?xsec_token=ABIZBSQ3AsasJnBjanXdxY4v_PqaBf5grn5cKXe_nZaIE=&xsec_source=pc_user) | 206 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -890,16 +890,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [🐍灵蛇精细眼线液笔，0.01mm精准丝滑](/user/profile/59ae4dfc5e87e72475fb3bf3/6ad6d244000000002803c92d?xsec_token=AB2VMklUc7m7lTuZUSNNfgXbV3wRJnc-lhd-vbInmfy2U=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [🐱野猫蓬蓬染眉膏，一刷绒感柔雾眉](/user/profile/59ae4dfc5e87e72475fb3bf3/6ad6cd2b000000003100bb16?xsec_token=AB2VMklUc7m7lTuZUSNNfgXU_J-OA1gVLnkd7eNQ4d4co=&xsec_source=pc_user) | 15 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [🦊银狐双翼睫毛膏，刷出狐系纤长翘睫](/user/profile/59ae4dfc5e87e72475fb3bf3/6ad0885e00000000010090ae?xsec_token=ABIZBSQ3AsasJnBjanXdxY4gyojfCibTZC4OIMnh3--BM=&xsec_source=pc_user) | 14 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [是小叶!快来和完美日记试新星推官见面吧~](/user/profile/59ae4dfc5e87e72475fb3bf3/6ac8b9a3000000001501095b?xsec_token=ABOlTPWHXPakDw0n8qsJysMHvUsIPCM8srDkZFoCeQ44o=&xsec_source=pc_user) | 39 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [赴一场鹿野之约✨完美日记小鹿限定](/user/profile/59ae4dfc5e87e72475fb3bf3/6ac854bf000000001402c4fa?xsec_token=ABOlTPWHXPakDw0n8qsJysMMoVdqrELsxepUIy91_HLFs=&xsec_source=pc_user) | 52 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [✅请查收，完美日记OFFER机制出炉](/user/profile/59ae4dfc5e87e72475fb3bf3/6abe70640000000018007dae?xsec_token=AB_8db1_g8-mhZVAirnEJfcbv3NGL7bj2uGELHWJUkmK8=&xsec_source=pc_user) | 14 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [粉饼“卷”到冻干工艺？所有女生的OFFER](/user/profile/59ae4dfc5e87e72475fb3bf3/6abe6cd0000000001b021b5f?xsec_token=AB_8db1_g8-mhZVAirnEJfcRXhi6mqMFR7AtqHk745B8k=&xsec_source=pc_user) | 80 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [IFSCC 大会回顾｜妆养科技再登国际学术舞台](/user/profile/59ae4dfc5e87e72475fb3bf3/6abe6eb1000000001c01ef42?xsec_token=AB_8db1_g8-mhZVAirnEJfcYwfmc9qVtBCFscRkFzEIe4=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [张予曦同款｜全新美白防晒素颜霜](/user/profile/59ae4dfc5e87e72475fb3bf3/6abcdadd0000000002012523?xsec_token=ABKekNW-wYLtJDCraCSp-tK3UgiGODchmU1SDT398BwaM=&xsec_source=pc_user) | 56 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [张予曦×小鹿限定｜3 城 4 屏邀你打卡同框](/user/profile/59ae4dfc5e87e72475fb3bf3/6abcd83f0000000018019f0a?xsec_token=ABKekNW-wYLtJDCraCSp-tK4gdutnT6M-j3T1Wg0w1h_M=&xsec_source=pc_user) | 41 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [🐍灵蛇精细眼线液笔，0.01mm精准丝滑](https://www.xiaohongshu.com/user/profile/59ae4dfc5e87e72475fb3bf3/6ad6d244000000002803c92d?xsec_token=AB2VMklUc7m7lTuZUSNNfgXbV3wRJnc-lhd-vbInmfy2U=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [🐱野猫蓬蓬染眉膏，一刷绒感柔雾眉](https://www.xiaohongshu.com/user/profile/59ae4dfc5e87e72475fb3bf3/6ad6cd2b000000003100bb16?xsec_token=AB2VMklUc7m7lTuZUSNNfgXU_J-OA1gVLnkd7eNQ4d4co=&xsec_source=pc_user) | 15 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [🦊银狐双翼睫毛膏，刷出狐系纤长翘睫](https://www.xiaohongshu.com/user/profile/59ae4dfc5e87e72475fb3bf3/6ad0885e00000000010090ae?xsec_token=ABIZBSQ3AsasJnBjanXdxY4gyojfCibTZC4OIMnh3--BM=&xsec_source=pc_user) | 14 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [是小叶!快来和完美日记试新星推官见面吧~](https://www.xiaohongshu.com/user/profile/59ae4dfc5e87e72475fb3bf3/6ac8b9a3000000001501095b?xsec_token=ABOlTPWHXPakDw0n8qsJysMHvUsIPCM8srDkZFoCeQ44o=&xsec_source=pc_user) | 39 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [赴一场鹿野之约✨完美日记小鹿限定](https://www.xiaohongshu.com/user/profile/59ae4dfc5e87e72475fb3bf3/6ac854bf000000001402c4fa?xsec_token=ABOlTPWHXPakDw0n8qsJysMMoVdqrELsxepUIy91_HLFs=&xsec_source=pc_user) | 52 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [✅请查收，完美日记OFFER机制出炉](https://www.xiaohongshu.com/user/profile/59ae4dfc5e87e72475fb3bf3/6abe70640000000018007dae?xsec_token=AB_8db1_g8-mhZVAirnEJfcbv3NGL7bj2uGELHWJUkmK8=&xsec_source=pc_user) | 14 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [粉饼“卷”到冻干工艺？所有女生的OFFER](https://www.xiaohongshu.com/user/profile/59ae4dfc5e87e72475fb3bf3/6abe6cd0000000001b021b5f?xsec_token=AB_8db1_g8-mhZVAirnEJfcRXhi6mqMFR7AtqHk745B8k=&xsec_source=pc_user) | 80 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [IFSCC 大会回顾｜妆养科技再登国际学术舞台](https://www.xiaohongshu.com/user/profile/59ae4dfc5e87e72475fb3bf3/6abe6eb1000000001c01ef42?xsec_token=AB_8db1_g8-mhZVAirnEJfcYwfmc9qVtBCFscRkFzEIe4=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [张予曦同款｜全新美白防晒素颜霜](https://www.xiaohongshu.com/user/profile/59ae4dfc5e87e72475fb3bf3/6abcdadd0000000002012523?xsec_token=ABKekNW-wYLtJDCraCSp-tK3UgiGODchmU1SDT398BwaM=&xsec_source=pc_user) | 56 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [张予曦×小鹿限定｜3 城 4 屏邀你打卡同框](https://www.xiaohongshu.com/user/profile/59ae4dfc5e87e72475fb3bf3/6abcd83f0000000018019f0a?xsec_token=ABKekNW-wYLtJDCraCSp-tK4gdutnT6M-j3T1Wg0w1h_M=&xsec_source=pc_user) | 41 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -911,16 +911,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [成都AG超玩会，明天见！](/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6adcb976000000002c012e98?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOVDymUMG84tHgyzRaJhs75s=&xsec_source=pc_user) | 345 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [成都AG超玩会，明天见！](https://www.xiaohongshu.com/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6adcb976000000002c012e98?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOVDymUMG84tHgyzRaJhs75s=&xsec_source=pc_user) | 345 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 2 | [p361 · 天猫｜本猫哆嗦起来，就连刘萧旭也是绷不住的](https://www.xiaohongshu.com/explore/6ad8b475000000002c01a6ff?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WojA-qxCffRPRtPb4fQ3fIxU=&xsec_source=pc_search) | 1215 | 1215／340／168 | 3天前 浙江；详情或局部已读 | #天猫、#天猫又来整活了、#刘萧旭、#狗熊哆嗦毛、#霸总反差、#天猫官方直播间、#天猫爆款盛典 |
-| 3 | [😼不同地区天猫问你充Token吗](/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6ad88566000000002d006342?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WonWXAHTJ1i3gLBdsmq5UOgM=&xsec_source=pc_user) | 875 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [😼不同地区天猫问你充Token吗](https://www.xiaohongshu.com/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6ad88566000000002d006342?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WonWXAHTJ1i3gLBdsmq5UOgM=&xsec_source=pc_user) | 875 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 4 | [p362 · 天猫｜宿命对视，开始撒Token](https://www.xiaohongshu.com/explore/6ad769a00000000029010f7a?xsec_token=ABpKnkYJs1kgWNR5HTNWpY41wjsI8b__YMRlBlocvPWuc=&xsec_source=pc_search) | 908 | 908／412／36 | 4天前 浙江；详情或局部已读 | #天猫、#天猫又来整活了、#阿喵AI整活、#天猫双十一攻略、#双十一20号正式开卖、#千问办公、#舞池对视、#天猫帮你上岸 |
 | 5 | [p363 · 天猫｜这样曼妙👯怎么不算世舞一呢](https://www.xiaohongshu.com/explore/6ad6ece00000000028026eb4?xsec_token=AB2VMklUc7m7lTuZUSNNfgXRqCQa-25_TPU8nkDnL_JcU=&xsec_source=pc_search) | 1332 | 1332／119／171 | 4天前 浙江；详情或局部已读 | #天猫、#天猫又来整活了、#阿喵AI整活、#Mpop、#neon、#A2OLITE、#天猫舞蹈全肯定、#天猫双十一攻略 |
 | 6 | [p364 · 天猫｜许愿大结果重重降临本纯过日子猫爪心](https://www.xiaohongshu.com/explore/6ad6ec170000000029012963?xsec_token=AB2VMklUc7m7lTuZUSNNfgXQRubF9_PtrtMIrFGTpedxQ=&xsec_source=pc_search) | 292 | 292／51／472 | 编辑于 4天前 浙江；详情或局部已读 | #天猫、#天猫双11、#天猫双十一攻略、#大结果、#纯过日子、#大水理论 |
-| 7 | [和宁泽涛一起！双11这样练拿大结果🏆](/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6ad6234b000000002a00659d?xsec_token=AB2VMklUc7m7lTuZUSNNfgXdjwtGxZs6lr894Y9fe726g=&xsec_source=pc_user) | 559 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [四选一！🐱的双11短剧男主你选谁？](/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6ad5dd9400000000280265cf?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp3MtETA2D2lyatDo-eKU5ZQ=&xsec_source=pc_user) | 5005 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [天猫「罤与猫」礼盒正式上线！](/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6ad5b4db0000000030005428?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpzHBJBljevP19rr4r1YpHR8=&xsec_source=pc_user) | 1496 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [双11一夜暴富？这里的token Duooooooooo](/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6ad59e8d00000000300055e6?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp3IbHzBADaJDF_EKDoWQch8=&xsec_source=pc_user) | 2647 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [和宁泽涛一起！双11这样练拿大结果🏆](https://www.xiaohongshu.com/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6ad6234b000000002a00659d?xsec_token=AB2VMklUc7m7lTuZUSNNfgXdjwtGxZs6lr894Y9fe726g=&xsec_source=pc_user) | 559 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [四选一！🐱的双11短剧男主你选谁？](https://www.xiaohongshu.com/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6ad5dd9400000000280265cf?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp3MtETA2D2lyatDo-eKU5ZQ=&xsec_source=pc_user) | 5005 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [天猫「罤与猫」礼盒正式上线！](https://www.xiaohongshu.com/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6ad5b4db0000000030005428?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpzHBJBljevP19rr4r1YpHR8=&xsec_source=pc_user) | 1496 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [双11一夜暴富？这里的token Duooooooooo](https://www.xiaohongshu.com/user/profile/55fab6f5e4b1cf4f9bbe0f5c/6ad59e8d00000000300055e6?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp3IbHzBADaJDF_EKDoWQch8=&xsec_source=pc_user) | 2647 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -932,16 +932,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [😌你吃豆吗？好利来新品🫘买一送一！请吃10盒](/user/profile/5bcc4e7ebffcf60001e7c7e7/6adab3fd000000002c01c005?xsec_token=ABTIFRujOpmcVoiBN3DNQBhSgOXueqZtTTFQclbIkVbqE=&xsec_source=pc_user) | 728 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [🫘我嘞个「豆」！明日起！限时买一送一！🧀](/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad96e38000000002a01dd2f?xsec_token=ABP4PNbYLvxHeE671GGrWoWylRTvzpfQnez7WrBh_LQG8=&xsec_source=pc_user) | 676 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [hello，hello！Holiland DOU🫘横空出世！](/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad83762000000002c021b42?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WokbU045UJBx__j9mzaP2H1M=&xsec_source=pc_user) | 923 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [🫘「豆」好吃！好利来新品！买一送一！](/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad81cab000000002c0206ab?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoheiLi_FCNsv3SdUuWRfsac=&xsec_source=pc_user) | 580 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [好利来万圣节限定🧽👻见！！鬼！！了！！送海绵擦](/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad1c0b30000000002029f64?xsec_token=ABHrEnlCngvviMdYbCbvUXFap-BYq-odFyttXh6yGur2Q=&xsec_source=pc_user) | 1927 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [😈藏不住了！比奇堡捣蛋鬼来也～](/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad18514000000000200cfcd?xsec_token=ABHrEnlCngvviMdYbCbvUXFU32q7nbpNZY03IPts6uPB0=&xsec_source=pc_user) | 1788 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [👻是谁在比奇堡装神弄鬼？](/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad033a30000000018018877?xsec_token=ABIZBSQ3AsasJnBjanXdxY4m0e2KwSykJaNr5KoOqs-ms=&xsec_source=pc_user) | 750 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [🤤好利来新品面包 发狠了忘情了](/user/profile/5bcc4e7ebffcf60001e7c7e7/6acef329000000001402e20f?xsec_token=AB5vde3dKnnHCqaY2b53H6aC8-8fn0p9jh9zZIZhC_U6g=&xsec_source=pc_user) | 659 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [🥺吃到的时候…似乎有些触动…](/user/profile/5bcc4e7ebffcf60001e7c7e7/6acdee8f000000001b01effd?xsec_token=ABsaDzKuoCuGLYLqqKwfmdap2SH18_y-JRyhzIbUrVQGM=&xsec_source=pc_user) | 443 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [🥖又爱吃巴斯克的，又爱吃法棍的有福了…🤤](/user/profile/5bcc4e7ebffcf60001e7c7e7/6acc40b5000000001a027074?xsec_token=ABnv53kS6xMCN27KNnWIjwmWv5neM-aotDhm5GRo3g8o0=&xsec_source=pc_user) | 504 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [😌你吃豆吗？好利来新品🫘买一送一！请吃10盒](https://www.xiaohongshu.com/user/profile/5bcc4e7ebffcf60001e7c7e7/6adab3fd000000002c01c005?xsec_token=ABTIFRujOpmcVoiBN3DNQBhSgOXueqZtTTFQclbIkVbqE=&xsec_source=pc_user) | 728 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [🫘我嘞个「豆」！明日起！限时买一送一！🧀](https://www.xiaohongshu.com/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad96e38000000002a01dd2f?xsec_token=ABP4PNbYLvxHeE671GGrWoWylRTvzpfQnez7WrBh_LQG8=&xsec_source=pc_user) | 676 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [hello，hello！Holiland DOU🫘横空出世！](https://www.xiaohongshu.com/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad83762000000002c021b42?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WokbU045UJBx__j9mzaP2H1M=&xsec_source=pc_user) | 923 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [🫘「豆」好吃！好利来新品！买一送一！](https://www.xiaohongshu.com/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad81cab000000002c0206ab?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoheiLi_FCNsv3SdUuWRfsac=&xsec_source=pc_user) | 580 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [好利来万圣节限定🧽👻见！！鬼！！了！！送海绵擦](https://www.xiaohongshu.com/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad1c0b30000000002029f64?xsec_token=ABHrEnlCngvviMdYbCbvUXFap-BYq-odFyttXh6yGur2Q=&xsec_source=pc_user) | 1927 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [😈藏不住了！比奇堡捣蛋鬼来也～](https://www.xiaohongshu.com/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad18514000000000200cfcd?xsec_token=ABHrEnlCngvviMdYbCbvUXFU32q7nbpNZY03IPts6uPB0=&xsec_source=pc_user) | 1788 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [👻是谁在比奇堡装神弄鬼？](https://www.xiaohongshu.com/user/profile/5bcc4e7ebffcf60001e7c7e7/6ad033a30000000018018877?xsec_token=ABIZBSQ3AsasJnBjanXdxY4m0e2KwSykJaNr5KoOqs-ms=&xsec_source=pc_user) | 750 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [🤤好利来新品面包 发狠了忘情了](https://www.xiaohongshu.com/user/profile/5bcc4e7ebffcf60001e7c7e7/6acef329000000001402e20f?xsec_token=AB5vde3dKnnHCqaY2b53H6aC8-8fn0p9jh9zZIZhC_U6g=&xsec_source=pc_user) | 659 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [🥺吃到的时候…似乎有些触动…](https://www.xiaohongshu.com/user/profile/5bcc4e7ebffcf60001e7c7e7/6acdee8f000000001b01effd?xsec_token=ABsaDzKuoCuGLYLqqKwfmdap2SH18_y-JRyhzIbUrVQGM=&xsec_source=pc_user) | 443 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [🥖又爱吃巴斯克的，又爱吃法棍的有福了…🤤](https://www.xiaohongshu.com/user/profile/5bcc4e7ebffcf60001e7c7e7/6acc40b5000000001a027074?xsec_token=ABnv53kS6xMCN27KNnWIjwmWv5neM-aotDhm5GRo3g8o0=&xsec_source=pc_user) | 504 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -953,16 +953,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [小黑瓶播客RECAP｜每段故事 我们一同听见](/user/profile/5b9a0af31a43810001f90218/6adaf37900000000330225b8?xsec_token=ABTIFRujOpmcVoiBN3DNQBhcMQ-CUz4zBKLUaF-FaltSA=&xsec_source=pc_user) | 28 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [菁纯长寿科学对谈 EP03丨长寿生活方式](/user/profile/5b9a0af31a43810001f90218/6ad5fac10000000027023888?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp89CUc3f0XkyQosoy4hom2U=&xsec_source=pc_user) | 14 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [菁纯长寿科学对谈 EP02丨定制护肤方案](/user/profile/5b9a0af31a43810001f90218/6ad36d21000000001403b212?xsec_token=ABEpy5U4CWHv0fVYXHUJV7biFZ5K7tEeegCncwHRJ7DNY=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [菁纯长寿科学对谈 EP01丨何为驭时长寿科学](/user/profile/5b9a0af31a43810001f90218/6ad2f3e3000000000a0232bf?xsec_token=ABafwMDzzk59aTQuHDEZTF20r4R08TJibXRHmXAmu9mXw=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [恭喜@郑钦文 中网夺冠！](/user/profile/5b9a0af31a43810001f90218/6acb894a000000000a021c86?xsec_token=ABt1MsGUtQEVxFa8uaLN51_IsPnRTOWrcUzEPtKA2__8o=&xsec_source=pc_user) | 3352 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [决赛见](/user/profile/5b9a0af31a43810001f90218/6acb507300000000140017c5?xsec_token=ABt1MsGUtQEVxFa8uaLN51_BgednfF2ppPuPyZW7K7srE=&xsec_source=pc_user) | 1049 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [兰蔻菁纯丨24小时上海长寿之旅](/user/profile/5b9a0af31a43810001f90218/6acac429000000000a01dc44?xsec_token=ABlMUfWD2WP_ZhwbJA6vmyRMQdJ8IxBXjrxLWDrtna3Tc=&xsec_source=pc_user) | 27 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [对话欧莱雅研发专家，走近驭时长寿科学](/user/profile/5b9a0af31a43810001f90218/6ac9b184000000001b03095c?xsec_token=ABh4tbhavef8bzCjfEpYZ_aHiUJvntl0zmBmHzLuOtGOU=&xsec_source=pc_user) | 44 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [「尽兴」LIVE HOUSE｜广州白鹅潭万象尽兴开场](/user/profile/5b9a0af31a43810001f90218/6abdf5ea00000000140388ec?xsec_token=ABeN2GuOImiFq9d0aIbuDlfaMQjMgij5VYYmJFCNbLFfc=&xsec_source=pc_user) | 80 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [兰蔻超修小黑瓶家族／由眼及面 全脸修护年轻](/user/profile/5b9a0af31a43810001f90218/6aba3a4800000000140017d2?xsec_token=ABS8pZUasPfZ29hQXlEnV1awYQNtIJf2gSuTJsxOmT24c=&xsec_source=pc_user) | 77 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [小黑瓶播客RECAP｜每段故事 我们一同听见](https://www.xiaohongshu.com/user/profile/5b9a0af31a43810001f90218/6adaf37900000000330225b8?xsec_token=ABTIFRujOpmcVoiBN3DNQBhcMQ-CUz4zBKLUaF-FaltSA=&xsec_source=pc_user) | 28 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [菁纯长寿科学对谈 EP03丨长寿生活方式](https://www.xiaohongshu.com/user/profile/5b9a0af31a43810001f90218/6ad5fac10000000027023888?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp89CUc3f0XkyQosoy4hom2U=&xsec_source=pc_user) | 14 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [菁纯长寿科学对谈 EP02丨定制护肤方案](https://www.xiaohongshu.com/user/profile/5b9a0af31a43810001f90218/6ad36d21000000001403b212?xsec_token=ABEpy5U4CWHv0fVYXHUJV7biFZ5K7tEeegCncwHRJ7DNY=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [菁纯长寿科学对谈 EP01丨何为驭时长寿科学](https://www.xiaohongshu.com/user/profile/5b9a0af31a43810001f90218/6ad2f3e3000000000a0232bf?xsec_token=ABafwMDzzk59aTQuHDEZTF20r4R08TJibXRHmXAmu9mXw=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [恭喜@郑钦文 中网夺冠！](https://www.xiaohongshu.com/user/profile/5b9a0af31a43810001f90218/6acb894a000000000a021c86?xsec_token=ABt1MsGUtQEVxFa8uaLN51_IsPnRTOWrcUzEPtKA2__8o=&xsec_source=pc_user) | 3352 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [决赛见](https://www.xiaohongshu.com/user/profile/5b9a0af31a43810001f90218/6acb507300000000140017c5?xsec_token=ABt1MsGUtQEVxFa8uaLN51_BgednfF2ppPuPyZW7K7srE=&xsec_source=pc_user) | 1049 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [兰蔻菁纯丨24小时上海长寿之旅](https://www.xiaohongshu.com/user/profile/5b9a0af31a43810001f90218/6acac429000000000a01dc44?xsec_token=ABlMUfWD2WP_ZhwbJA6vmyRMQdJ8IxBXjrxLWDrtna3Tc=&xsec_source=pc_user) | 27 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [对话欧莱雅研发专家，走近驭时长寿科学](https://www.xiaohongshu.com/user/profile/5b9a0af31a43810001f90218/6ac9b184000000001b03095c?xsec_token=ABh4tbhavef8bzCjfEpYZ_aHiUJvntl0zmBmHzLuOtGOU=&xsec_source=pc_user) | 44 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [「尽兴」LIVE HOUSE｜广州白鹅潭万象尽兴开场](https://www.xiaohongshu.com/user/profile/5b9a0af31a43810001f90218/6abdf5ea00000000140388ec?xsec_token=ABeN2GuOImiFq9d0aIbuDlfaMQjMgij5VYYmJFCNbLFfc=&xsec_source=pc_user) | 80 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [兰蔻超修小黑瓶家族／由眼及面 全脸修护年轻](https://www.xiaohongshu.com/user/profile/5b9a0af31a43810001f90218/6aba3a4800000000140017d2?xsec_token=ABS8pZUasPfZ29hQXlEnV1awYQNtIJf2gSuTJsxOmT24c=&xsec_source=pc_user) | 77 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -974,16 +974,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [JOY GIRLS丨黄油菠萝包](/user/profile/5c6236d7000000001a03aeae/6adb210a0000000025004cbd?xsec_token=ABOHjHfb6EKElMsFgRs0-rXdfNtXWqgBu6I1_zbkGcn9o=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [LEDIN × Kim丨趣味冒险](/user/profile/5c6236d7000000001a03aeae/6ad9995d0000000031036b28?xsec_token=ABP4PNbYLvxHeE671GGrWoWwWJQNmsDKhPnTmd66IAWOY=&xsec_source=pc_user) | 17 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [JOY GIRLS丨格调主角](/user/profile/5c6236d7000000001a03aeae/6ad9991d0000000033032a31?xsec_token=ABP4PNbYLvxHeE671GGrWoW0Dkhhl2K5iJUKF9yWP1Upk=&xsec_source=pc_user) | 24 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [LEDIN × Kim丨暖意弥漫](/user/profile/5c6236d7000000001a03aeae/6ad97dee000000002a028e8f?xsec_token=ABP4PNbYLvxHeE671GGrWoW6Zs2K4W079bp8TQTy9g3_k=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [LEDIN × Kim丨柔软进行时](/user/profile/5c6236d7000000001a03aeae/6ad82e20000000002c023d88?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WojRTLL8AVHnekwyrj0oEHUw=&xsec_source=pc_user) | 30 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [LEDIN丨10月互动宠粉福利🎁](/user/profile/5c6236d7000000001a03aeae/6ad70467000000002a02fe8b?xsec_token=ABpKnkYJs1kgWNR5HTNWpY43LhtF6xcgyxh56KmZ1a2mQ=&xsec_source=pc_user) | 76 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [LEDIN丨蓝调小香](/user/profile/5c6236d7000000001a03aeae/6ad5d5bd000000002601dda0?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpzAH4q_0GHM0JZ8mDLvoAAk=&xsec_source=pc_user) | 37 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [LEDIN × Kim丨绒系新篇](/user/profile/5c6236d7000000001a03aeae/6ad5a1c90000000030005eac?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp0447thqjHrffYpqRdu1p5A=&xsec_source=pc_user) | 31 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [LEDIN出色羽绒大片｜浪漫御寒](/user/profile/5c6236d7000000001a03aeae/6ad19483000000001c02c3d2?xsec_token=ABHrEnlCngvviMdYbCbvUXFad1CNHqBaAsa7YD5AjQqjw=&xsec_source=pc_user) | 35 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [LEDIN爆品档案 丨旷野游牧裤](/user/profile/5c6236d7000000001a03aeae/6ad02b84000000001b01c25b?xsec_token=ABIZBSQ3AsasJnBjanXdxY4q2VA0FOB2y6-yIvhQv3ER8=&xsec_source=pc_user) | 34 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [JOY GIRLS丨黄油菠萝包](https://www.xiaohongshu.com/user/profile/5c6236d7000000001a03aeae/6adb210a0000000025004cbd?xsec_token=ABOHjHfb6EKElMsFgRs0-rXdfNtXWqgBu6I1_zbkGcn9o=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [LEDIN × Kim丨趣味冒险](https://www.xiaohongshu.com/user/profile/5c6236d7000000001a03aeae/6ad9995d0000000031036b28?xsec_token=ABP4PNbYLvxHeE671GGrWoWwWJQNmsDKhPnTmd66IAWOY=&xsec_source=pc_user) | 17 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [JOY GIRLS丨格调主角](https://www.xiaohongshu.com/user/profile/5c6236d7000000001a03aeae/6ad9991d0000000033032a31?xsec_token=ABP4PNbYLvxHeE671GGrWoW0Dkhhl2K5iJUKF9yWP1Upk=&xsec_source=pc_user) | 24 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [LEDIN × Kim丨暖意弥漫](https://www.xiaohongshu.com/user/profile/5c6236d7000000001a03aeae/6ad97dee000000002a028e8f?xsec_token=ABP4PNbYLvxHeE671GGrWoW6Zs2K4W079bp8TQTy9g3_k=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [LEDIN × Kim丨柔软进行时](https://www.xiaohongshu.com/user/profile/5c6236d7000000001a03aeae/6ad82e20000000002c023d88?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WojRTLL8AVHnekwyrj0oEHUw=&xsec_source=pc_user) | 30 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [LEDIN丨10月互动宠粉福利🎁](https://www.xiaohongshu.com/user/profile/5c6236d7000000001a03aeae/6ad70467000000002a02fe8b?xsec_token=ABpKnkYJs1kgWNR5HTNWpY43LhtF6xcgyxh56KmZ1a2mQ=&xsec_source=pc_user) | 76 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [LEDIN丨蓝调小香](https://www.xiaohongshu.com/user/profile/5c6236d7000000001a03aeae/6ad5d5bd000000002601dda0?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpzAH4q_0GHM0JZ8mDLvoAAk=&xsec_source=pc_user) | 37 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [LEDIN × Kim丨绒系新篇](https://www.xiaohongshu.com/user/profile/5c6236d7000000001a03aeae/6ad5a1c90000000030005eac?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp0447thqjHrffYpqRdu1p5A=&xsec_source=pc_user) | 31 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [LEDIN出色羽绒大片｜浪漫御寒](https://www.xiaohongshu.com/user/profile/5c6236d7000000001a03aeae/6ad19483000000001c02c3d2?xsec_token=ABHrEnlCngvviMdYbCbvUXFad1CNHqBaAsa7YD5AjQqjw=&xsec_source=pc_user) | 35 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [LEDIN爆品档案 丨旷野游牧裤](https://www.xiaohongshu.com/user/profile/5c6236d7000000001a03aeae/6ad02b84000000001b01c25b?xsec_token=ABIZBSQ3AsasJnBjanXdxY4q2VA0FOB2y6-yIvhQv3ER8=&xsec_source=pc_user) | 34 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -995,16 +995,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [唱张远新歌，赢亲笔签名照！](/user/profile/5fdc30b80000000001000daa/6ad9b6400000000032020021?xsec_token=ABP4PNbYLvxHeE671GGrWoW0J7u1uplfyxWHN8qyxlshU=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [荣耀时刻✨巅峰制作人累计人数NO.1原来是_](/user/profile/5fdc30b80000000001000daa/6adc1770000000002c010fe1?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOX9-vjZGgRYyZ2NNNv81xo8=&xsec_source=pc_user) | 680 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [🏆英雄联盟S16全球总决赛火热进行中](/user/profile/5fdc30b80000000001000daa/6ad19e56000000001402e5ed?xsec_token=ABHrEnlCngvviMdYbCbvUXFQCxRCKC8elDYHulG7Kzmaw=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [唱张远新歌，赢亲笔签名照！](https://www.xiaohongshu.com/user/profile/5fdc30b80000000001000daa/6ad9b6400000000032020021?xsec_token=ABP4PNbYLvxHeE671GGrWoW0J7u1uplfyxWHN8qyxlshU=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [荣耀时刻✨巅峰制作人累计人数NO.1原来是_](https://www.xiaohongshu.com/user/profile/5fdc30b80000000001000daa/6adc1770000000002c010fe1?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOX9-vjZGgRYyZ2NNNv81xo8=&xsec_source=pc_user) | 680 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [🏆英雄联盟S16全球总决赛火热进行中](https://www.xiaohongshu.com/user/profile/5fdc30b80000000001000daa/6ad19e56000000001402e5ed?xsec_token=ABHrEnlCngvviMdYbCbvUXFQCxRCKC8elDYHulG7Kzmaw=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 4 | [p365 · QQ音乐｜这歌作了「不烧心」❤‍🔥](https://www.xiaohongshu.com/explore/6adb00d6000000002c025da7?xsec_token=ABOHjHfb6EKElMsFgRs0-rXRfomFLyNgium3zuNnRtMBs=&xsec_source=pc_search) | 4 | 4／2／1 | 昨天 11:00 浙江；详情或局部已读 | #搞笑、#抽象、#短剧、#好一个乖乖女、#重生复仇、#不烧心 |
-| 5 | [听《尚公主》OST赢主演亲签](/user/profile/5fdc30b80000000001000daa/6adb1007000000002c03015a?xsec_token=ABOHjHfb6EKElMsFgRs0-rXYhtdVRyu9pIK7sxWoIG50g=&xsec_source=pc_user) | 10 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [你能一眼认出这都谁的属性贴纸不？](/user/profile/5fdc30b80000000001000daa/6ad833a10000000033034a3e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Wom53ISMebsOUm6Bc5-X0HPg=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [蒋敦豪/喻言用歌声珍藏因电影相遇的此刻](/user/profile/5fdc30b80000000001000daa/6adb55d0000000003102633f?xsec_token=ABOHjHfb6EKElMsFgRs0-rXabjO8mt4L2RpBiwMUOoPWI=&xsec_source=pc_user) | 70 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [说不出的话交给张靓颖的歌声，亲签掉落中](/user/profile/5fdc30b80000000001000daa/6ad9c6fe0000000033013cb8?xsec_token=ABP4PNbYLvxHeE671GGrWoW_6BlN8xz_rHabrgVQH0utI=&xsec_source=pc_user) | 182 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [有🎁互动，本周星教练薛凯琪登场](/user/profile/5fdc30b80000000001000daa/6adae4f8000000002a01fae6?xsec_token=ABTIFRujOpmcVoiBN3DNQBhcqD0R-iKylS-xUz1ACCZLo=&xsec_source=pc_user) | 75 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [Stray Kids：如果有机会和STAY共度一日游](/user/profile/5fdc30b80000000001000daa/6adacdb70000000033035bb0?xsec_token=ABTIFRujOpmcVoiBN3DNQBhVmkjOdtxKF9wrJ9R1zF_Bk=&xsec_source=pc_user) | 190 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [听《尚公主》OST赢主演亲签](https://www.xiaohongshu.com/user/profile/5fdc30b80000000001000daa/6adb1007000000002c03015a?xsec_token=ABOHjHfb6EKElMsFgRs0-rXYhtdVRyu9pIK7sxWoIG50g=&xsec_source=pc_user) | 10 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [你能一眼认出这都谁的属性贴纸不？](https://www.xiaohongshu.com/user/profile/5fdc30b80000000001000daa/6ad833a10000000033034a3e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Wom53ISMebsOUm6Bc5-X0HPg=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [蒋敦豪/喻言用歌声珍藏因电影相遇的此刻](https://www.xiaohongshu.com/user/profile/5fdc30b80000000001000daa/6adb55d0000000003102633f?xsec_token=ABOHjHfb6EKElMsFgRs0-rXabjO8mt4L2RpBiwMUOoPWI=&xsec_source=pc_user) | 70 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [说不出的话交给张靓颖的歌声，亲签掉落中](https://www.xiaohongshu.com/user/profile/5fdc30b80000000001000daa/6ad9c6fe0000000033013cb8?xsec_token=ABP4PNbYLvxHeE671GGrWoW_6BlN8xz_rHabrgVQH0utI=&xsec_source=pc_user) | 182 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [有🎁互动，本周星教练薛凯琪登场](https://www.xiaohongshu.com/user/profile/5fdc30b80000000001000daa/6adae4f8000000002a01fae6?xsec_token=ABTIFRujOpmcVoiBN3DNQBhcqD0R-iKylS-xUz1ACCZLo=&xsec_source=pc_user) | 75 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [Stray Kids：如果有机会和STAY共度一日游](https://www.xiaohongshu.com/user/profile/5fdc30b80000000001000daa/6adacdb70000000033035bb0?xsec_token=ABTIFRujOpmcVoiBN3DNQBhVmkjOdtxKF9wrJ9R1zF_Bk=&xsec_source=pc_user) | 190 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1016,16 +1016,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [不管几岁，有姐妹和奶茶就是万岁 🥂](/user/profile/5c88d1a80000000012021d28/6adb3036000000003101c415?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVP4E0R8cqrg7lumvAXY0vc=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [累了就先喝杯甜的🥤](/user/profile/5c88d1a80000000012021d28/6adb2fbf0000000024034756?xsec_token=ABOHjHfb6EKElMsFgRs0-rXeaYKfEFGHZqQ3AWm8QkEcY=&xsec_source=pc_user) | 84 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [现煮小游戏上线丨霜降日，来杯热的🫘](/user/profile/5c88d1a80000000012021d28/6adad306000000002c016774?xsec_token=ABTIFRujOpmcVoiBN3DNQBhSUQRJbh5PTKCCgEZtj6XFY=&xsec_source=pc_user) | 144 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [霜降 ／ CoCo的24节气生活指南](/user/profile/5c88d1a80000000012021d28/6adac412000000003101f10b?xsec_token=ABTIFRujOpmcVoiBN3DNQBhTvCakiNFdl2RIo1w7gnvfQ=&xsec_source=pc_user) | 91 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [不管几岁，有姐妹和奶茶就是万岁 🥂](https://www.xiaohongshu.com/user/profile/5c88d1a80000000012021d28/6adb3036000000003101c415?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVP4E0R8cqrg7lumvAXY0vc=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [累了就先喝杯甜的🥤](https://www.xiaohongshu.com/user/profile/5c88d1a80000000012021d28/6adb2fbf0000000024034756?xsec_token=ABOHjHfb6EKElMsFgRs0-rXeaYKfEFGHZqQ3AWm8QkEcY=&xsec_source=pc_user) | 84 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [现煮小游戏上线丨霜降日，来杯热的🫘](https://www.xiaohongshu.com/user/profile/5c88d1a80000000012021d28/6adad306000000002c016774?xsec_token=ABTIFRujOpmcVoiBN3DNQBhSUQRJbh5PTKCCgEZtj6XFY=&xsec_source=pc_user) | 144 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [霜降 ／ CoCo的24节气生活指南](https://www.xiaohongshu.com/user/profile/5c88d1a80000000012021d28/6adac412000000003101f10b?xsec_token=ABTIFRujOpmcVoiBN3DNQBhTvCakiNFdl2RIo1w7gnvfQ=&xsec_source=pc_user) | 91 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 5 | [p366 · CoCo都可｜红豆不相思，一起过日子](https://www.xiaohongshu.com/explore/6ad7214200000000260330f2?xsec_token=ABpKnkYJs1kgWNR5HTNWpY49nVn-8BpkII8wob5E_zJfU=&xsec_source=pc_search) | 135 | 未核／未核／未核 | 3天前 上海；详情或局部已读 | #coco新品、#coco红豆系列、#coco红豆奶茶、#现煮红豆沙木薯碗、#红豆日子、#coco现煮红豆奶茶、#来点甜头、#纯过日子人、#安慰食物、#coco |
-| 6 | [周三不吃压力，来吃零食](/user/profile/5c88d1a80000000012021d28/6ad6cf36000000002f030cae?xsec_token=AB2VMklUc7m7lTuZUSNNfgXcZ9vzmW1WYNyjuZtjJBOng=&xsec_source=pc_user) | 102 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [喝吗？一键传输～](/user/profile/5c88d1a80000000012021d28/6ad71f8c0000000026032630?xsec_token=ABpKnkYJs1kgWNR5HTNWpY432xhEOT0dAzTCurAR1o0K4=&xsec_source=pc_user) | 184 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [周三不吃压力，来吃零食](https://www.xiaohongshu.com/user/profile/5c88d1a80000000012021d28/6ad6cf36000000002f030cae?xsec_token=AB2VMklUc7m7lTuZUSNNfgXcZ9vzmW1WYNyjuZtjJBOng=&xsec_source=pc_user) | 102 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [喝吗？一键传输～](https://www.xiaohongshu.com/user/profile/5c88d1a80000000012021d28/6ad71f8c0000000026032630?xsec_token=ABpKnkYJs1kgWNR5HTNWpY432xhEOT0dAzTCurAR1o0K4=&xsec_source=pc_user) | 184 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 8 | [p367 · CoCo都可｜这样的红豆喝了不烧心](https://www.xiaohongshu.com/explore/6ad5b6d8000000000c008bb4?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp2WqM8kSEMKMIUC2azNYrsE=&xsec_source=pc_search) | 97 | 97／54／82 | 4天前 上海；详情或局部已读 | #不烧心、#coco现煮红豆、#coco红豆、#coco、#给我一杯coco、#红豆 |
-| 9 | [日子有甜头🫘CoCo红豆系列焕新回归](/user/profile/5c88d1a80000000012021d28/6ad5743a000000000c00fbe6?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpxSzC19sUXNfqE6TlBR_dU4=&xsec_source=pc_user) | 195 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [天一凉，有些味道就回来了](/user/profile/5c88d1a80000000012021d28/6ad56ef2000000002703513c?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp9tumLtyRh05KyUWaBjwXQc=&xsec_source=pc_user) | 191 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [日子有甜头🫘CoCo红豆系列焕新回归](https://www.xiaohongshu.com/user/profile/5c88d1a80000000012021d28/6ad5743a000000000c00fbe6?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpxSzC19sUXNfqE6TlBR_dU4=&xsec_source=pc_user) | 195 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [天一凉，有些味道就回来了](https://www.xiaohongshu.com/user/profile/5c88d1a80000000012021d28/6ad56ef2000000002703513c?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp9tumLtyRh05KyUWaBjwXQc=&xsec_source=pc_user) | 191 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1037,16 +1037,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [SECRET FARM｜农场角色周边解锁](/user/profile/5cf37e8e000000001103c85b/6adac916000000002b01c1b9?xsec_token=ABTIFRujOpmcVoiBN3DNQBhbjpL7N02iBE4Cg0QQ3uxJA=&xsec_source=pc_user) | 947 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [INTO YOU with 朴时宇探索秘密农场](/user/profile/5cf37e8e000000001103c85b/6adac6ae000000002d004474?xsec_token=ABTIFRujOpmcVoiBN3DNQBhS3f6tJtCrA66kKxQstb2uU=&xsec_source=pc_user) | 3079 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [纽扣D2Y征集中奖名单公示🎉](/user/profile/5cf37e8e000000001103c85b/6ad9a2a4000000002c03949e?xsec_token=ABP4PNbYLvxHeE671GGrWoW2WWW0-cBvqHA0Da-Vf7Sdc=&xsec_source=pc_user) | 64 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [周一啥也没干「光」是asmr了](/user/profile/5cf37e8e000000001103c85b/6ad5ed740000000025035a80?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp89MrbiNM-qgd0HsfU_T3DU=&xsec_source=pc_user) | 27 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [丝芙兰玩妆节大师课｜INTO YOU的「五感实验」](/user/profile/5cf37e8e000000001103c85b/6ad1f66d000000001b03163c?xsec_token=ABHrEnlCngvviMdYbCbvUXFYz3zV46cUIDrWs-Jel1dF0=&xsec_source=pc_user) | 18 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [🌟你相信24h都有光吗？](/user/profile/5cf37e8e000000001103c85b/6ad1c437000000001a023c5e?xsec_token=ABHrEnlCngvviMdYbCbvUXFTEZneykoN-pdFE6M7axld4=&xsec_source=pc_user) | 28 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [细腻高遮｜油皮不脱妆底妆公式](/user/profile/5cf37e8e000000001103c85b/6acf30dd000000001301af26?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvVb_ip2PtU8Rfcoh4n1AloU=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [通透柔光｜秋冬0粉感干皮底妆详解](/user/profile/5cf37e8e000000001103c85b/6acf307a000000001a02a1ac?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvTo0txHSKArx9ajyXQ-gMC0=&xsec_source=pc_user) | 11 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [H·A·L·O｜48h持「光」的小光环气垫](/user/profile/5cf37e8e000000001103c85b/6acc80f1000000001802cf4c?xsec_token=ABnv53kS6xMCN27KNnWIjwmVXE7vyh-Key3nPj10WJy8c=&xsec_source=pc_user) | 30 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [INTO YOU小光环｜气垫天花板你赢了](/user/profile/5cf37e8e000000001103c85b/6ac9f593000000001501706b?xsec_token=ABh4tbhavef8bzCjfEpYZ_aOnMfY-dIF8Uxho_DKcGmV4=&xsec_source=pc_user) | 46 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [SECRET FARM｜农场角色周边解锁](https://www.xiaohongshu.com/user/profile/5cf37e8e000000001103c85b/6adac916000000002b01c1b9?xsec_token=ABTIFRujOpmcVoiBN3DNQBhbjpL7N02iBE4Cg0QQ3uxJA=&xsec_source=pc_user) | 947 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [INTO YOU with 朴时宇探索秘密农场](https://www.xiaohongshu.com/user/profile/5cf37e8e000000001103c85b/6adac6ae000000002d004474?xsec_token=ABTIFRujOpmcVoiBN3DNQBhS3f6tJtCrA66kKxQstb2uU=&xsec_source=pc_user) | 3079 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [纽扣D2Y征集中奖名单公示🎉](https://www.xiaohongshu.com/user/profile/5cf37e8e000000001103c85b/6ad9a2a4000000002c03949e?xsec_token=ABP4PNbYLvxHeE671GGrWoW2WWW0-cBvqHA0Da-Vf7Sdc=&xsec_source=pc_user) | 64 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [周一啥也没干「光」是asmr了](https://www.xiaohongshu.com/user/profile/5cf37e8e000000001103c85b/6ad5ed740000000025035a80?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp89MrbiNM-qgd0HsfU_T3DU=&xsec_source=pc_user) | 27 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [丝芙兰玩妆节大师课｜INTO YOU的「五感实验」](https://www.xiaohongshu.com/user/profile/5cf37e8e000000001103c85b/6ad1f66d000000001b03163c?xsec_token=ABHrEnlCngvviMdYbCbvUXFYz3zV46cUIDrWs-Jel1dF0=&xsec_source=pc_user) | 18 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [🌟你相信24h都有光吗？](https://www.xiaohongshu.com/user/profile/5cf37e8e000000001103c85b/6ad1c437000000001a023c5e?xsec_token=ABHrEnlCngvviMdYbCbvUXFTEZneykoN-pdFE6M7axld4=&xsec_source=pc_user) | 28 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [细腻高遮｜油皮不脱妆底妆公式](https://www.xiaohongshu.com/user/profile/5cf37e8e000000001103c85b/6acf30dd000000001301af26?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvVb_ip2PtU8Rfcoh4n1AloU=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [通透柔光｜秋冬0粉感干皮底妆详解](https://www.xiaohongshu.com/user/profile/5cf37e8e000000001103c85b/6acf307a000000001a02a1ac?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvTo0txHSKArx9ajyXQ-gMC0=&xsec_source=pc_user) | 11 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [H·A·L·O｜48h持「光」的小光环气垫](https://www.xiaohongshu.com/user/profile/5cf37e8e000000001103c85b/6acc80f1000000001802cf4c?xsec_token=ABnv53kS6xMCN27KNnWIjwmVXE7vyh-Key3nPj10WJy8c=&xsec_source=pc_user) | 30 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [INTO YOU小光环｜气垫天花板你赢了](https://www.xiaohongshu.com/user/profile/5cf37e8e000000001103c85b/6ac9f593000000001501706b?xsec_token=ABh4tbhavef8bzCjfEpYZ_aOnMfY-dIF8Uxho_DKcGmV4=&xsec_source=pc_user) | 46 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1058,16 +1058,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [一种很星的城市打卡地图：](/user/profile/5c908b6d00000000100287d3/6adb00b500000000310267be?xsec_token=ABOHjHfb6EKElMsFgRs0-rXfF_owrOdWXdoUgstwEz-q8=&xsec_source=pc_user) | 753 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [一种很星的城市打卡地图：](https://www.xiaohongshu.com/user/profile/5c908b6d00000000100287d3/6adb00b500000000310267be?xsec_token=ABOHjHfb6EKElMsFgRs0-rXfF_owrOdWXdoUgstwEz-q8=&xsec_source=pc_user) | 753 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 2 | [p368 · 星巴克｜下午3点我就这样：](https://www.xiaohongshu.com/explore/6adb1cea000000002c01a959?xsec_token=ABOHjHfb6EKElMsFgRs0-rXY-1fzu79_xuLIcCRGUiqBI=&xsec_source=pc_search) | 330 | 未核／未核／未核 | 1天前 上海；详情或局部已读 | #星巴克、#星巴克新品、#星巴克咖啡、#星巴克非咖、#星巴克软酪、#低因咖啡、#哄自己上班、#工作日摄入快乐、#天冷吃点热乎的 |
-| 3 | [⭐️星晋「顶配」现已加入你的菜单](/user/profile/5c908b6d00000000100287d3/6ad9d5c6000000003101c192?xsec_token=ABP4PNbYLvxHeE671GGrWoW-DqfpNpWVjBHfS5KgFZ7Fs=&xsec_source=pc_user) | 130 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [咖啡因对比👉星巴克低因竟然比可乐还低❓](/user/profile/5c908b6d00000000100287d3/6ada0fa2000000002c01a86d?xsec_token=ABTIFRujOpmcVoiBN3DNQBhb4AsJAZM5O9VU3Cf_Tk1U4=&xsec_source=pc_user) | 719 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [❄️霜 降落在☕️🍵上了~](/user/profile/5c908b6d00000000100287d3/6ad9d6460000000031026c6d?xsec_token=ABP4PNbYLvxHeE671GGrWoW4ErfGB19_RCwjHI2wUCm2A=&xsec_source=pc_user) | 281 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [⭐️星晋「顶配」现已加入你的菜单](https://www.xiaohongshu.com/user/profile/5c908b6d00000000100287d3/6ad9d5c6000000003101c192?xsec_token=ABP4PNbYLvxHeE671GGrWoW-DqfpNpWVjBHfS5KgFZ7Fs=&xsec_source=pc_user) | 130 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [咖啡因对比👉星巴克低因竟然比可乐还低❓](https://www.xiaohongshu.com/user/profile/5c908b6d00000000100287d3/6ada0fa2000000002c01a86d?xsec_token=ABTIFRujOpmcVoiBN3DNQBhb4AsJAZM5O9VU3Cf_Tk1U4=&xsec_source=pc_user) | 719 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [❄️霜 降落在☕️🍵上了~](https://www.xiaohongshu.com/user/profile/5c908b6d00000000100287d3/6ad9d6460000000031026c6d?xsec_token=ABP4PNbYLvxHeE671GGrWoW4ErfGB19_RCwjHI2wUCm2A=&xsec_source=pc_user) | 281 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 6 | [p369 · 星巴克｜你是哪种人？☕️👌](https://www.xiaohongshu.com/explore/6ad60b81000000002f030a90?xsec_token=AB2VMklUc7m7lTuZUSNNfgXXF3Z89js4I80eYOO16fdU0=&xsec_source=pc_search) | 1275 | 未核／未核／未核 | 5天前 上海；详情或局部已读 | #星巴克、#星巴克软酪咖啡、#星巴克软酪、#星巴克新品、#星巴克咖啡、#秋日氛围感、#内容过于真实、#世界上有两种人、#梗 |
-| 7 | [最会使用魔法坩锅的人出现了！](/user/profile/5c908b6d00000000100287d3/6ad34453000000001800655f?xsec_token=ABEpy5U4CWHv0fVYXHUJV7blkgNP7I6vhgTSFkgxWoYTc=&xsec_source=pc_user) | 2695 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [秋日chill指南📖 包你开星的！](/user/profile/5c908b6d00000000100287d3/6ad1fc42000000000a023ce5?xsec_token=ABHrEnlCngvviMdYbCbvUXFWg4I7qh5xo6Y2WIlilYNNM=&xsec_source=pc_user) | 277 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [又可以耍起了🤩下午3点星巴克见👋](/user/profile/5c908b6d00000000100287d3/6ad1b923000000000a025600?xsec_token=ABHrEnlCngvviMdYbCbvUXFS3ek_IQLqREthEWaDe9Tt4=&xsec_source=pc_user) | 361 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [会享受的人先喝软酪咖啡☕️](/user/profile/5c908b6d00000000100287d3/6acf79c0000000001303cb09?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvWtLCcPLOtdn_tLVpSU2sUI=&xsec_source=pc_user) | 541 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [最会使用魔法坩锅的人出现了！](https://www.xiaohongshu.com/user/profile/5c908b6d00000000100287d3/6ad34453000000001800655f?xsec_token=ABEpy5U4CWHv0fVYXHUJV7blkgNP7I6vhgTSFkgxWoYTc=&xsec_source=pc_user) | 2695 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [秋日chill指南📖 包你开星的！](https://www.xiaohongshu.com/user/profile/5c908b6d00000000100287d3/6ad1fc42000000000a023ce5?xsec_token=ABHrEnlCngvviMdYbCbvUXFWg4I7qh5xo6Y2WIlilYNNM=&xsec_source=pc_user) | 277 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [又可以耍起了🤩下午3点星巴克见👋](https://www.xiaohongshu.com/user/profile/5c908b6d00000000100287d3/6ad1b923000000000a025600?xsec_token=ABHrEnlCngvviMdYbCbvUXFS3ek_IQLqREthEWaDe9Tt4=&xsec_source=pc_user) | 361 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [会享受的人先喝软酪咖啡☕️](https://www.xiaohongshu.com/user/profile/5c908b6d00000000100287d3/6acf79c0000000001303cb09?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvWtLCcPLOtdn_tLVpSU2sUI=&xsec_source=pc_user) | 541 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1079,16 +1079,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [双11开箱有礼｜晒出你的欧莱雅面膜战绩🎁](/user/profile/59c27d9d51783a6295c39e11/6adb1fbb0000000032023f87?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZ6iCY27UKnT3V20xK-9BlQ=&xsec_source=pc_user) | 64 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [钟楚曦都超爱的欧莱雅玻色因淡纹面膜](/user/profile/59c27d9d51783a6295c39e11/6ad5fdd1000000003100a449?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp4sw1ErrKMb5iySVX5DutyU=&xsec_source=pc_user) | 455 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [欧莱雅【她守护】邀请大学生加入守护联盟](/user/profile/59c27d9d51783a6295c39e11/6ab24c13000000003300b52a?xsec_token=AB78hCm959wLEpphMPi0OeNkJ9eEsfGWjk9P_7K0HVCsQ=&xsec_source=pc_user) | 19 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [【她守护】四周年｜美不受限，欣赏不越界](/user/profile/59c27d9d51783a6295c39e11/6ab24bde00000000350277bc?xsec_token=AB78hCm959wLEpphMPi0OeNuUEc2g_St9Wm644B7HdbFI=&xsec_source=pc_user) | 11 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [陆家嘴咖啡节｜欧莱雅阳光晒场限时营业](/user/profile/59c27d9d51783a6295c39e11/6ad1c37b000000001400111a?xsec_token=ABHrEnlCngvviMdYbCbvUXFeae69JotNTqz0336ojy400=&xsec_source=pc_user) | 70 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [欧莱雅小蜜罐糖人铺 限时启幕](/user/profile/59c27d9d51783a6295c39e11/6ad220e8000000001b02f9da?xsec_token=ABafwMDzzk59aTQuHDEZTF26gJblWz8CF0wqKaGPBvYRM=&xsec_source=pc_user) | 80 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [直击 IFSCC 2026，解锁小金管防晒科技](/user/profile/59c27d9d51783a6295c39e11/6ad1ce800000000018005742?xsec_token=ABHrEnlCngvviMdYbCbvUXFQCbG4O7oWMUf3uj03pmJvM=&xsec_source=pc_user) | 27 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [直击 IFSCC 2026，小蜜罐定义抗老新角度](/user/profile/59c27d9d51783a6295c39e11/6ad1cdee000000000a023089?xsec_token=ABHrEnlCngvviMdYbCbvUXFcTpKmr8uSeaYw0H8FLENL4=&xsec_source=pc_user) | 51 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [直击 IFSCC 2026，见证欧莱雅前沿科技](/user/profile/59c27d9d51783a6295c39e11/6ad18eaf000000000a025c0c?xsec_token=ABHrEnlCngvviMdYbCbvUXFQH_Z-M83a_gQK_Fs78J58Q=&xsec_source=pc_user) | 33 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [巴黎欧莱雅惊喜空降乌镇戏剧节✨](/user/profile/59c27d9d51783a6295c39e11/6ad0d329000000001b031b88?xsec_token=ABIZBSQ3AsasJnBjanXdxY4tQzwMUnKQY40vMcV9TuXqQ=&xsec_source=pc_user) | 127 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [双11开箱有礼｜晒出你的欧莱雅面膜战绩🎁](https://www.xiaohongshu.com/user/profile/59c27d9d51783a6295c39e11/6adb1fbb0000000032023f87?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZ6iCY27UKnT3V20xK-9BlQ=&xsec_source=pc_user) | 64 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [钟楚曦都超爱的欧莱雅玻色因淡纹面膜](https://www.xiaohongshu.com/user/profile/59c27d9d51783a6295c39e11/6ad5fdd1000000003100a449?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp4sw1ErrKMb5iySVX5DutyU=&xsec_source=pc_user) | 455 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [欧莱雅【她守护】邀请大学生加入守护联盟](https://www.xiaohongshu.com/user/profile/59c27d9d51783a6295c39e11/6ab24c13000000003300b52a?xsec_token=AB78hCm959wLEpphMPi0OeNkJ9eEsfGWjk9P_7K0HVCsQ=&xsec_source=pc_user) | 19 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [【她守护】四周年｜美不受限，欣赏不越界](https://www.xiaohongshu.com/user/profile/59c27d9d51783a6295c39e11/6ab24bde00000000350277bc?xsec_token=AB78hCm959wLEpphMPi0OeNuUEc2g_St9Wm644B7HdbFI=&xsec_source=pc_user) | 11 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [陆家嘴咖啡节｜欧莱雅阳光晒场限时营业](https://www.xiaohongshu.com/user/profile/59c27d9d51783a6295c39e11/6ad1c37b000000001400111a?xsec_token=ABHrEnlCngvviMdYbCbvUXFeae69JotNTqz0336ojy400=&xsec_source=pc_user) | 70 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [欧莱雅小蜜罐糖人铺 限时启幕](https://www.xiaohongshu.com/user/profile/59c27d9d51783a6295c39e11/6ad220e8000000001b02f9da?xsec_token=ABafwMDzzk59aTQuHDEZTF26gJblWz8CF0wqKaGPBvYRM=&xsec_source=pc_user) | 80 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [直击 IFSCC 2026，解锁小金管防晒科技](https://www.xiaohongshu.com/user/profile/59c27d9d51783a6295c39e11/6ad1ce800000000018005742?xsec_token=ABHrEnlCngvviMdYbCbvUXFQCbG4O7oWMUf3uj03pmJvM=&xsec_source=pc_user) | 27 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [直击 IFSCC 2026，小蜜罐定义抗老新角度](https://www.xiaohongshu.com/user/profile/59c27d9d51783a6295c39e11/6ad1cdee000000000a023089?xsec_token=ABHrEnlCngvviMdYbCbvUXFcTpKmr8uSeaYw0H8FLENL4=&xsec_source=pc_user) | 51 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [直击 IFSCC 2026，见证欧莱雅前沿科技](https://www.xiaohongshu.com/user/profile/59c27d9d51783a6295c39e11/6ad18eaf000000000a025c0c?xsec_token=ABHrEnlCngvviMdYbCbvUXFQH_Z-M83a_gQK_Fs78J58Q=&xsec_source=pc_user) | 33 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [巴黎欧莱雅惊喜空降乌镇戏剧节✨](https://www.xiaohongshu.com/user/profile/59c27d9d51783a6295c39e11/6ad0d329000000001b031b88?xsec_token=ABIZBSQ3AsasJnBjanXdxY4tQzwMUnKQY40vMcV9TuXqQ=&xsec_source=pc_user) | 127 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1100,16 +1100,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [宋威龙｜冬日通勤范本，来了❄️](/user/profile/5c174d41000000000500c6b0/6adc9dc3000000002c01605a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOVSGqJL6spPNyTl_9N7PidE=&xsec_source=pc_user) | 682 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [别错过！门店藏着宋威龙限定好礼✨](/user/profile/5c174d41000000000500c6b0/6adb42c8000000002a011ff2?xsec_token=ABOHjHfb6EKElMsFgRs0-rXXtuBM0bW9xfuCALN-eo_mA=&xsec_source=pc_user) | 278 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [什么？你说你偶遇宋威龙了吗⁉️](/user/profile/5c174d41000000000500c6b0/6adae39e0000000033029cbc?xsec_token=ABTIFRujOpmcVoiBN3DNQBhZo2xsjFNwdfGeC5yiotJIQ=&xsec_source=pc_user) | 658 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [宋威龙｜时尚大片惊喜掉落✨](/user/profile/5c174d41000000000500c6b0/6ad5b2dd00000000280393c6?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcpw95lrXC_WUCAnTcPTWmcV8=&xsec_source=pc_user) | 796 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [宋威龙表情包，打包放送📦](/user/profile/5c174d41000000000500c6b0/6ad85529000000002a01c46b?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WonnuDb1HmsAQc4yZ1fE6KXQ=&xsec_source=pc_user) | 542 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [跟随宋威龙，一起探索「面包学院」](/user/profile/5c174d41000000000500c6b0/6ad8bacc000000002c03322f?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WouKE2nX11AOcv7ci3BnYwGs=&xsec_source=pc_user) | 939 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [叮！你的宋威龙专属壁纸+1](/user/profile/5c174d41000000000500c6b0/6ad8547d0000000032020b0e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WopKKe1LER4lH7Aw2b0K5Q9o=&xsec_source=pc_user) | 664 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [宋威龙｜冬日新风格，一起来探索！](/user/profile/5c174d41000000000500c6b0/6ad84e80000000002a01f140?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WolAv022m5TE7JD_Ss-raqdA=&xsec_source=pc_user) | 488 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [宋威龙｜城野之间，质感随行](/user/profile/5c174d41000000000500c6b0/6ad5b105000000002601e89a?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp4nH1vhcTocsb3YsIMCVHS4=&xsec_source=pc_user) | 964 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [任务进度■■■ 3/3，圆满完成！](/user/profile/5c174d41000000000500c6b0/6ad5c8900000000027034219?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp6XbuG3lpQfDK4GGZpWHRw8=&xsec_source=pc_user) | 1173 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [宋威龙｜冬日通勤范本，来了❄️](https://www.xiaohongshu.com/user/profile/5c174d41000000000500c6b0/6adc9dc3000000002c01605a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOVSGqJL6spPNyTl_9N7PidE=&xsec_source=pc_user) | 682 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [别错过！门店藏着宋威龙限定好礼✨](https://www.xiaohongshu.com/user/profile/5c174d41000000000500c6b0/6adb42c8000000002a011ff2?xsec_token=ABOHjHfb6EKElMsFgRs0-rXXtuBM0bW9xfuCALN-eo_mA=&xsec_source=pc_user) | 278 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [什么？你说你偶遇宋威龙了吗⁉️](https://www.xiaohongshu.com/user/profile/5c174d41000000000500c6b0/6adae39e0000000033029cbc?xsec_token=ABTIFRujOpmcVoiBN3DNQBhZo2xsjFNwdfGeC5yiotJIQ=&xsec_source=pc_user) | 658 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [宋威龙｜时尚大片惊喜掉落✨](https://www.xiaohongshu.com/user/profile/5c174d41000000000500c6b0/6ad5b2dd00000000280393c6?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcpw95lrXC_WUCAnTcPTWmcV8=&xsec_source=pc_user) | 796 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [宋威龙表情包，打包放送📦](https://www.xiaohongshu.com/user/profile/5c174d41000000000500c6b0/6ad85529000000002a01c46b?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WonnuDb1HmsAQc4yZ1fE6KXQ=&xsec_source=pc_user) | 542 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [跟随宋威龙，一起探索「面包学院」](https://www.xiaohongshu.com/user/profile/5c174d41000000000500c6b0/6ad8bacc000000002c03322f?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WouKE2nX11AOcv7ci3BnYwGs=&xsec_source=pc_user) | 939 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [叮！你的宋威龙专属壁纸+1](https://www.xiaohongshu.com/user/profile/5c174d41000000000500c6b0/6ad8547d0000000032020b0e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WopKKe1LER4lH7Aw2b0K5Q9o=&xsec_source=pc_user) | 664 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [宋威龙｜冬日新风格，一起来探索！](https://www.xiaohongshu.com/user/profile/5c174d41000000000500c6b0/6ad84e80000000002a01f140?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WolAv022m5TE7JD_Ss-raqdA=&xsec_source=pc_user) | 488 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [宋威龙｜城野之间，质感随行](https://www.xiaohongshu.com/user/profile/5c174d41000000000500c6b0/6ad5b105000000002601e89a?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp4nH1vhcTocsb3YsIMCVHS4=&xsec_source=pc_user) | 964 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [任务进度■■■ 3/3，圆满完成！](https://www.xiaohongshu.com/user/profile/5c174d41000000000500c6b0/6ad5c8900000000027034219?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp6XbuG3lpQfDK4GGZpWHRw8=&xsec_source=pc_user) | 1173 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1121,16 +1121,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [199机票次卡凭什么成为新的机票黑马？](/user/profile/697339d1000000002401d94d/6add48c7000000002b00ee3d?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMmsrv3SOR_c-HMYGK-OFTjo=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [对号入座，自己是否适合199机票次卡](/user/profile/697339d1000000002401d94d/6adc9428000000002c00e2ff?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOaWTcjg_AKS14WKQrQyYftM=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [九寨沟彩林季来了，199✈️去打卡绝美秋景](/user/profile/697339d1000000002401d94d/6adc6a14000000002b00d05c?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOT_k2OZR-KjGLnacdmigIUg=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [当机票次卡降价到199时，旅游党的真爱降临了](/user/profile/697339d1000000002401d94d/6adc2514000000002d006c26?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOewoq1jX5y7DTWZB3jLvctE=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [办卡的风吹到了机票届，199机票次卡开了！](/user/profile/697339d1000000002401d94d/6adbec7b0000000032017e42?xsec_token=ABOHjHfb6EKElMsFgRs0-rXWMmmnOBXYlLQqEyQiojTQ4=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [谁懂啊！看到199机票，在工位憋笑到抽搐](/user/profile/697339d1000000002401d94d/6adb653f000000002c03b260?xsec_token=ABOHjHfb6EKElMsFgRs0-rXWEE3dSbkYfr5ftDM6yBbw0=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [打工人的快乐有多便宜？一张199次卡就够了](/user/profile/697339d1000000002401d94d/6adaf127000000002c00d755?xsec_token=ABTIFRujOpmcVoiBN3DNQBhY8IUzLJtK54DRYCrzBTELI=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [低价票那么多，为啥上班族独宠机票次卡？](/user/profile/697339d1000000002401d94d/6adabcec000000002c03b1b5?xsec_token=ABTIFRujOpmcVoiBN3DNQBhZHvAVBPaV1A8JRK0uQr9jg=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [别蹲特价票了，机票次卡才是隐藏外挂😎](/user/profile/697339d1000000002401d94d/6adaa4320000000032014cbc?xsec_token=ABTIFRujOpmcVoiBN3DNQBhfI0omhfL8YoNrK9ZT7aFWY=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [还在买机票踩坑白花冤枉钱？教你一招避开](/user/profile/697339d1000000002401d94d/6ad9ea4c000000002b003494?xsec_token=ABP4PNbYLvxHeE671GGrWoWxBPhsMhD0eXgCjmNMthbMU=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [199机票次卡凭什么成为新的机票黑马？](https://www.xiaohongshu.com/user/profile/697339d1000000002401d94d/6add48c7000000002b00ee3d?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMmsrv3SOR_c-HMYGK-OFTjo=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [对号入座，自己是否适合199机票次卡](https://www.xiaohongshu.com/user/profile/697339d1000000002401d94d/6adc9428000000002c00e2ff?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOaWTcjg_AKS14WKQrQyYftM=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [九寨沟彩林季来了，199✈️去打卡绝美秋景](https://www.xiaohongshu.com/user/profile/697339d1000000002401d94d/6adc6a14000000002b00d05c?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOT_k2OZR-KjGLnacdmigIUg=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [当机票次卡降价到199时，旅游党的真爱降临了](https://www.xiaohongshu.com/user/profile/697339d1000000002401d94d/6adc2514000000002d006c26?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOewoq1jX5y7DTWZB3jLvctE=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [办卡的风吹到了机票届，199机票次卡开了！](https://www.xiaohongshu.com/user/profile/697339d1000000002401d94d/6adbec7b0000000032017e42?xsec_token=ABOHjHfb6EKElMsFgRs0-rXWMmmnOBXYlLQqEyQiojTQ4=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [谁懂啊！看到199机票，在工位憋笑到抽搐](https://www.xiaohongshu.com/user/profile/697339d1000000002401d94d/6adb653f000000002c03b260?xsec_token=ABOHjHfb6EKElMsFgRs0-rXWEE3dSbkYfr5ftDM6yBbw0=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [打工人的快乐有多便宜？一张199次卡就够了](https://www.xiaohongshu.com/user/profile/697339d1000000002401d94d/6adaf127000000002c00d755?xsec_token=ABTIFRujOpmcVoiBN3DNQBhY8IUzLJtK54DRYCrzBTELI=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [低价票那么多，为啥上班族独宠机票次卡？](https://www.xiaohongshu.com/user/profile/697339d1000000002401d94d/6adabcec000000002c03b1b5?xsec_token=ABTIFRujOpmcVoiBN3DNQBhZHvAVBPaV1A8JRK0uQr9jg=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [别蹲特价票了，机票次卡才是隐藏外挂😎](https://www.xiaohongshu.com/user/profile/697339d1000000002401d94d/6adaa4320000000032014cbc?xsec_token=ABTIFRujOpmcVoiBN3DNQBhfI0omhfL8YoNrK9ZT7aFWY=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [还在买机票踩坑白花冤枉钱？教你一招避开](https://www.xiaohongshu.com/user/profile/697339d1000000002401d94d/6ad9ea4c000000002b003494?xsec_token=ABP4PNbYLvxHeE671GGrWoWxBPhsMhD0eXgCjmNMthbMU=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1142,16 +1142,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [WeChat｜白底头像 1点点篇🧋](/user/profile/5ef1abd4000000000101c177/6adcdcc30000000033037117?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOVLJoVD0iTCfi8TAlxNEgJM=&xsec_source=pc_user) | 41 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [一口黏糯软香，感受治愈温柔～](/user/profile/5ef1abd4000000000101c177/6adc38ba0000000024036ffc?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYBOKlsikRnT7hBJzZfXebg=&xsec_source=pc_user) | 45 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [刷到速看！1点点限定权益卡多劵多划算！](/user/profile/5ef1abd4000000000101c177/6adc3769000000003101e609?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOZ-3yNsvdlfJpfrIVkqFIPI=&xsec_source=pc_user) | 20 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [白月光回国了！速接！](/user/profile/5ef1abd4000000000101c177/6adb914f000000002b01e18f?xsec_token=ABOHjHfb6EKElMsFgRs0-rXdgFmPrfQwVCq7VNGj06pzs=&xsec_source=pc_user) | 257 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [✨ 人气金银米麻薯小料同步回归](/user/profile/5ef1abd4000000000101c177/6adabdbd000000002c025623?xsec_token=ABTIFRujOpmcVoiBN3DNQBhYdZa9Uj1bXbxNNNeOcEYPU=&xsec_source=pc_user) | 69 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [耶！收到1点点给我发的惊喜劵了！✨ 🎁](/user/profile/5ef1abd4000000000101c177/6adab823000000002a01f4a7?xsec_token=ABTIFRujOpmcVoiBN3DNQBhQQK7--IzcIPIH7w9Kv8Ib4=&xsec_source=pc_user) | 154 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [被@的人，要请你喝米麻薯草莓奶绿啦！🍓](/user/profile/5ef1abd4000000000101c177/6adab628000000003301ffbe?xsec_token=ABTIFRujOpmcVoiBN3DNQBhTYYsrFyi722dT3NDBvmgos=&xsec_source=pc_user) | 794 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [米麻薯草莓奶绿回来了！10.22全国上新](/user/profile/5ef1abd4000000000101c177/6ad966a2000000002c025cc4?xsec_token=ABP4PNbYLvxHeE671GGrWoW-AcORfPL3BcjYtGMpYryRU=&xsec_source=pc_user) | 57 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [不排队也能喝到米麻薯草莓奶绿啦！](/user/profile/5ef1abd4000000000101c177/6ad9644e000000002a012f78?xsec_token=ABP4PNbYLvxHeE671GGrWoW3uMhHcxEdLl7dJPVGADamo=&xsec_source=pc_user) | 140 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [一杯有米麻薯嚼感的奶绿🍓～](/user/profile/5ef1abd4000000000101c177/6ad81583000000003301a433?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WorzaTsVyoGj2UUeRChGY--I=&xsec_source=pc_user) | 460 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [WeChat｜白底头像 1点点篇🧋](https://www.xiaohongshu.com/user/profile/5ef1abd4000000000101c177/6adcdcc30000000033037117?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOVLJoVD0iTCfi8TAlxNEgJM=&xsec_source=pc_user) | 41 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [一口黏糯软香，感受治愈温柔～](https://www.xiaohongshu.com/user/profile/5ef1abd4000000000101c177/6adc38ba0000000024036ffc?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYBOKlsikRnT7hBJzZfXebg=&xsec_source=pc_user) | 45 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [刷到速看！1点点限定权益卡多劵多划算！](https://www.xiaohongshu.com/user/profile/5ef1abd4000000000101c177/6adc3769000000003101e609?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOZ-3yNsvdlfJpfrIVkqFIPI=&xsec_source=pc_user) | 20 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [白月光回国了！速接！](https://www.xiaohongshu.com/user/profile/5ef1abd4000000000101c177/6adb914f000000002b01e18f?xsec_token=ABOHjHfb6EKElMsFgRs0-rXdgFmPrfQwVCq7VNGj06pzs=&xsec_source=pc_user) | 257 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [✨ 人气金银米麻薯小料同步回归](https://www.xiaohongshu.com/user/profile/5ef1abd4000000000101c177/6adabdbd000000002c025623?xsec_token=ABTIFRujOpmcVoiBN3DNQBhYdZa9Uj1bXbxNNNeOcEYPU=&xsec_source=pc_user) | 69 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [耶！收到1点点给我发的惊喜劵了！✨ 🎁](https://www.xiaohongshu.com/user/profile/5ef1abd4000000000101c177/6adab823000000002a01f4a7?xsec_token=ABTIFRujOpmcVoiBN3DNQBhQQK7--IzcIPIH7w9Kv8Ib4=&xsec_source=pc_user) | 154 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [被@的人，要请你喝米麻薯草莓奶绿啦！🍓](https://www.xiaohongshu.com/user/profile/5ef1abd4000000000101c177/6adab628000000003301ffbe?xsec_token=ABTIFRujOpmcVoiBN3DNQBhTYYsrFyi722dT3NDBvmgos=&xsec_source=pc_user) | 794 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [米麻薯草莓奶绿回来了！10.22全国上新](https://www.xiaohongshu.com/user/profile/5ef1abd4000000000101c177/6ad966a2000000002c025cc4?xsec_token=ABP4PNbYLvxHeE671GGrWoW-AcORfPL3BcjYtGMpYryRU=&xsec_source=pc_user) | 57 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [不排队也能喝到米麻薯草莓奶绿啦！](https://www.xiaohongshu.com/user/profile/5ef1abd4000000000101c177/6ad9644e000000002a012f78?xsec_token=ABP4PNbYLvxHeE671GGrWoW3uMhHcxEdLl7dJPVGADamo=&xsec_source=pc_user) | 140 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [一杯有米麻薯嚼感的奶绿🍓～](https://www.xiaohongshu.com/user/profile/5ef1abd4000000000101c177/6ad81583000000003301a433?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WorzaTsVyoGj2UUeRChGY--I=&xsec_source=pc_user) | 460 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1163,16 +1163,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [🛒双11进行时／花西子气垫购买指南](/user/profile/55d34272f5a26377d1b784dd/6ad579520000000027021b6e?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp_0Fqi0pTdY7W-5BuVFESDU=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [🛒双11花西子粉饼／👇你pick哪一款](/user/profile/55d34272f5a26377d1b784dd/6ad578b70000000029019820?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpzJxUP8m9H2RJ-8DU6VPmc0=&xsec_source=pc_user) | 47 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [🛒花西子散粉怎么选？双11加购攻略来了！](/user/profile/55d34272f5a26377d1b784dd/6ad03125000000001301b371?xsec_token=ABIZBSQ3AsasJnBjanXdxY4tntuW_5wo85kRX958EAlmM=&xsec_source=pc_user) | 54 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [花西子天猫双11购买攻略🛒一篇看懂！](/user/profile/55d34272f5a26377d1b784dd/6acdd0a7000000001b02c35a?xsec_token=ABsaDzKuoCuGLYLqqKwfmdak7D4kNIUPh0G9Kiz_x9Y_c=&xsec_source=pc_user) | 58 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [花西子京东双11攻略｜直接抄作业！](/user/profile/55d34272f5a26377d1b784dd/6accae45000000001500d2f5?xsec_token=ABnv53kS6xMCN27KNnWIjwmbRJ7wW10DWCenPU_WPSVgc=&xsec_source=pc_user) | 58 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [有奖征集🎁一人说一个花西子回购TOP1](/user/profile/55d34272f5a26377d1b784dd/6ac8adc7000000001203eed5?xsec_token=ABOlTPWHXPakDw0n8qsJysMLAbrkM-TdMW4N2IIYl45OA=&xsec_source=pc_user) | 180 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [📅花西子双11日历／现货好礼一步到位](/user/profile/55d34272f5a26377d1b784dd/6ac75e8b000000001203b6e2?xsec_token=ABuNCNQQCSjuj6hqwGI9VLhqz47SLFBre3UZpNdtqr5D0=&xsec_source=pc_user) | 60 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [☕假期归来 元气续杯！10月贴贴榜单~](/user/profile/55d34272f5a26377d1b784dd/6abc7a9b000000001203ece9?xsec_token=ABKekNW-wYLtJDCraCSp-tK6of0CbacTeVU_UhmgWO-vc=&xsec_source=pc_user) | 128 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [🏃李佳琦直播间｜花西子定底小串抢先试](/user/profile/55d34272f5a26377d1b784dd/6abce33d0000000013018fd4?xsec_token=ABKekNW-wYLtJDCraCSp-tK_C6-fSvB_x5pXNYRBs_87c=&xsec_source=pc_user) | 78 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [花西子x李佳琦超级双11！请所有女生先试！](/user/profile/55d34272f5a26377d1b784dd/6abce2580000000012036d6b?xsec_token=ABKekNW-wYLtJDCraCSp-tK9u14IRizjV8Ud8TAzmTazo=&xsec_source=pc_user) | 89 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [🛒双11进行时／花西子气垫购买指南](https://www.xiaohongshu.com/user/profile/55d34272f5a26377d1b784dd/6ad579520000000027021b6e?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp_0Fqi0pTdY7W-5BuVFESDU=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [🛒双11花西子粉饼／👇你pick哪一款](https://www.xiaohongshu.com/user/profile/55d34272f5a26377d1b784dd/6ad578b70000000029019820?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpzJxUP8m9H2RJ-8DU6VPmc0=&xsec_source=pc_user) | 47 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [🛒花西子散粉怎么选？双11加购攻略来了！](https://www.xiaohongshu.com/user/profile/55d34272f5a26377d1b784dd/6ad03125000000001301b371?xsec_token=ABIZBSQ3AsasJnBjanXdxY4tntuW_5wo85kRX958EAlmM=&xsec_source=pc_user) | 54 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [花西子天猫双11购买攻略🛒一篇看懂！](https://www.xiaohongshu.com/user/profile/55d34272f5a26377d1b784dd/6acdd0a7000000001b02c35a?xsec_token=ABsaDzKuoCuGLYLqqKwfmdak7D4kNIUPh0G9Kiz_x9Y_c=&xsec_source=pc_user) | 58 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [花西子京东双11攻略｜直接抄作业！](https://www.xiaohongshu.com/user/profile/55d34272f5a26377d1b784dd/6accae45000000001500d2f5?xsec_token=ABnv53kS6xMCN27KNnWIjwmbRJ7wW10DWCenPU_WPSVgc=&xsec_source=pc_user) | 58 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [有奖征集🎁一人说一个花西子回购TOP1](https://www.xiaohongshu.com/user/profile/55d34272f5a26377d1b784dd/6ac8adc7000000001203eed5?xsec_token=ABOlTPWHXPakDw0n8qsJysMLAbrkM-TdMW4N2IIYl45OA=&xsec_source=pc_user) | 180 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [📅花西子双11日历／现货好礼一步到位](https://www.xiaohongshu.com/user/profile/55d34272f5a26377d1b784dd/6ac75e8b000000001203b6e2?xsec_token=ABuNCNQQCSjuj6hqwGI9VLhqz47SLFBre3UZpNdtqr5D0=&xsec_source=pc_user) | 60 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [☕假期归来 元气续杯！10月贴贴榜单~](https://www.xiaohongshu.com/user/profile/55d34272f5a26377d1b784dd/6abc7a9b000000001203ece9?xsec_token=ABKekNW-wYLtJDCraCSp-tK6of0CbacTeVU_UhmgWO-vc=&xsec_source=pc_user) | 128 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [🏃李佳琦直播间｜花西子定底小串抢先试](https://www.xiaohongshu.com/user/profile/55d34272f5a26377d1b784dd/6abce33d0000000013018fd4?xsec_token=ABKekNW-wYLtJDCraCSp-tK_C6-fSvB_x5pXNYRBs_87c=&xsec_source=pc_user) | 78 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [花西子x李佳琦超级双11！请所有女生先试！](https://www.xiaohongshu.com/user/profile/55d34272f5a26377d1b784dd/6abce2580000000012036d6b?xsec_token=ABKekNW-wYLtJDCraCSp-tK9u14IRizjV8Ud8TAzmTazo=&xsec_source=pc_user) | 89 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1184,16 +1184,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [两种挥拍，一样投入](/user/profile/5b3340c211be10137cbca836/6ad6d543000000002803d2d6?xsec_token=AB2VMklUc7m7lTuZUSNNfgXWZXBRyneihgMkZZ5PkDJ0o=&xsec_source=pc_user) | 27 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [featherweight™｜叠一下，风格加一层](/user/profile/5b3340c211be10137cbca836/6ad5e4b3000000001d02f4da?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp43jIyWTJ_jKeUiP-6A8Tc8=&xsec_source=pc_user) | 422 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [这一杆，落点上海 ⛳️](/user/profile/5b3340c211be10137cbca836/6ad2b976000000001b030624?xsec_token=ABafwMDzzk59aTQuHDEZTF2417Q_hba9UJjAazBYj52Wk=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [家门口的开门红](/user/profile/5b3340c211be10137cbca836/6ace0b1f0000000015011c45?xsec_token=AB5vde3dKnnHCqaY2b53H6aBc8ZV-tJtfg3d4-p1yvhJ0=&xsec_source=pc_user) | 90 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [2026 秋季系列，自在随型而动](/user/profile/5b3340c211be10137cbca836/6acdabc20000000014032fb3?xsec_token=ABsaDzKuoCuGLYLqqKwfmdaqTWoNYCEAt02ag9FBAbt6s=&xsec_source=pc_user) | 31 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [什么是“好状态”？今天，一起好好感受](/user/profile/5b3340c211be10137cbca836/6ac65e91000000001c02c3ab?xsec_token=AByVBH1IYNhkcat1NIeMIpprrSqp23_F6URp0nGg675jY=&xsec_source=pc_user) | 1279 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [巴黎下班穿什么?](/user/profile/5b3340c211be10137cbca836/6ac50ff9000000001c00df3f?xsec_token=AB1bqBCgPfNQN05P5ge8N9537i5irSmmrk7VQqvIbozCs=&xsec_source=pc_user) | 285 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [走出秀场，自有下一场](/user/profile/5b3340c211be10137cbca836/6ac4fbdf000000001a0317bf?xsec_token=ABq69LZoFxsRZ9Wda7cUiLYPWTpAtqw3iKi1pBNFj8UuY=&xsec_source=pc_user) | 1552 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [喧嚣日常中，TA 们如何找回身心「轻」静？](/user/profile/5b3340c211be10137cbca836/6aba3b25000000001c00e366?xsec_token=ABS8pZUasPfZ29hQXlEnV1a6YvGBaAqG3p5TFz0yxd5lk=&xsec_source=pc_user) | 3685 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [刘易斯·汉密尔顿的冬日“理想型”](/user/profile/5b3340c211be10137cbca836/6ab4c9ff0000000002012c22?xsec_token=ABbQXFl6S-QtgJzr_MRXrl3z1zBQJwTsFVZzOwDsnXDO4=&xsec_source=pc_user) | 1153 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [两种挥拍，一样投入](https://www.xiaohongshu.com/user/profile/5b3340c211be10137cbca836/6ad6d543000000002803d2d6?xsec_token=AB2VMklUc7m7lTuZUSNNfgXWZXBRyneihgMkZZ5PkDJ0o=&xsec_source=pc_user) | 27 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [featherweight™｜叠一下，风格加一层](https://www.xiaohongshu.com/user/profile/5b3340c211be10137cbca836/6ad5e4b3000000001d02f4da?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp43jIyWTJ_jKeUiP-6A8Tc8=&xsec_source=pc_user) | 422 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [这一杆，落点上海 ⛳️](https://www.xiaohongshu.com/user/profile/5b3340c211be10137cbca836/6ad2b976000000001b030624?xsec_token=ABafwMDzzk59aTQuHDEZTF2417Q_hba9UJjAazBYj52Wk=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [家门口的开门红](https://www.xiaohongshu.com/user/profile/5b3340c211be10137cbca836/6ace0b1f0000000015011c45?xsec_token=AB5vde3dKnnHCqaY2b53H6aBc8ZV-tJtfg3d4-p1yvhJ0=&xsec_source=pc_user) | 90 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [2026 秋季系列，自在随型而动](https://www.xiaohongshu.com/user/profile/5b3340c211be10137cbca836/6acdabc20000000014032fb3?xsec_token=ABsaDzKuoCuGLYLqqKwfmdaqTWoNYCEAt02ag9FBAbt6s=&xsec_source=pc_user) | 31 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [什么是“好状态”？今天，一起好好感受](https://www.xiaohongshu.com/user/profile/5b3340c211be10137cbca836/6ac65e91000000001c02c3ab?xsec_token=AByVBH1IYNhkcat1NIeMIpprrSqp23_F6URp0nGg675jY=&xsec_source=pc_user) | 1279 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [巴黎下班穿什么?](https://www.xiaohongshu.com/user/profile/5b3340c211be10137cbca836/6ac50ff9000000001c00df3f?xsec_token=AB1bqBCgPfNQN05P5ge8N9537i5irSmmrk7VQqvIbozCs=&xsec_source=pc_user) | 285 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [走出秀场，自有下一场](https://www.xiaohongshu.com/user/profile/5b3340c211be10137cbca836/6ac4fbdf000000001a0317bf?xsec_token=ABq69LZoFxsRZ9Wda7cUiLYPWTpAtqw3iKi1pBNFj8UuY=&xsec_source=pc_user) | 1552 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [喧嚣日常中，TA 们如何找回身心「轻」静？](https://www.xiaohongshu.com/user/profile/5b3340c211be10137cbca836/6aba3b25000000001c00e366?xsec_token=ABS8pZUasPfZ29hQXlEnV1a6YvGBaAqG3p5TFz0yxd5lk=&xsec_source=pc_user) | 3685 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [刘易斯·汉密尔顿的冬日“理想型”](https://www.xiaohongshu.com/user/profile/5b3340c211be10137cbca836/6ab4c9ff0000000002012c22?xsec_token=ABbQXFl6S-QtgJzr_MRXrl3z1zBQJwTsFVZzOwDsnXDO4=&xsec_source=pc_user) | 1153 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1205,15 +1205,15 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [等不及了，送奶茶基金+ Qoder CN Credits](/user/profile/5b7bafbb4452b50001169ccd/6adb305a000000002403f040?xsec_token=ABOHjHfb6EKElMsFgRs0-rXY-mWrCaQNt-VpuQHrl0cgI=&xsec_source=pc_user) | 1576 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [苟富贵勿相忘](/user/profile/5b7bafbb4452b50001169ccd/6adac035000000002c0104d4?xsec_token=ABTIFRujOpmcVoiBN3DNQBhXYIXfxdn37kqXyfKPxcunQ=&xsec_source=pc_user) | 2110 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [等不及了，送奶茶基金+ Qoder CN Credits](https://www.xiaohongshu.com/user/profile/5b7bafbb4452b50001169ccd/6adb305a000000002403f040?xsec_token=ABOHjHfb6EKElMsFgRs0-rXY-mWrCaQNt-VpuQHrl0cgI=&xsec_source=pc_user) | 1576 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [苟富贵勿相忘](https://www.xiaohongshu.com/user/profile/5b7bafbb4452b50001169ccd/6adac035000000002c0104d4?xsec_token=ABTIFRujOpmcVoiBN3DNQBhXYIXfxdn37kqXyfKPxcunQ=&xsec_source=pc_user) | 2110 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 3 | [p370 · 淘宝闪购｜我就说年下会疼人吧](https://www.xiaohongshu.com/explore/6ad96e96000000002a03a12d?xsec_token=ABP4PNbYLvxHeE671GGrWoW-zgwfh23fFUlf6NajQ46oY=&xsec_source=pc_search) | 1301 | 1301／419／548 | 3天前 上海；详情或局部已读 | #crush、#算了你肯定觉得没意思、#内容过于真实、#奶茶、#降温、#抽象 |
-| 4 | [你的心脏能坚持几关？](/user/profile/5b7bafbb4452b50001169ccd/6ad82099000000002c00f08b?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Woh3amxYDaC9ciuXaJAdbVqM=&xsec_source=pc_user) | 1193 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [你的心脏能坚持几关？](https://www.xiaohongshu.com/user/profile/5b7bafbb4452b50001169ccd/6ad82099000000002c00f08b?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Woh3amxYDaC9ciuXaJAdbVqM=&xsec_source=pc_user) | 1193 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 5 | [p371 · 淘宝闪购｜所有人，进入大飞起时代！](https://www.xiaohongshu.com/explore/6ad710a80000000028009845?xsec_token=ABpKnkYJs1kgWNR5HTNWpY47t27-rjLGLDIq2Q2Nq4Nwg=&xsec_source=pc_search) | 592 | 592／211／168 | 4天前 上海；详情或局部已读 | #抽象、#特斯拉、#特斯拉Roadster、#中国人能飞、#整活、#科幻 |
 | 6 | [p372 · 淘宝闪购｜这冰淇淋吃着不烧心](https://www.xiaohongshu.com/explore/6ad6cd6f000000000c00c037?xsec_token=AB2VMklUc7m7lTuZUSNNfgXa25XAY4FZ9FwJmuwr50XJE=&xsec_source=pc_search) | 1405 | 1405／298／451 | 5天前 上海；详情或局部已读 | #美人余、#李一桐、#乔振宇、#余梦、#狄立人、#冰激凌、#烧心、#对话框、#整活 |
-| 7 | [压垮老板的最后一个鸡腿](/user/profile/5b7bafbb4452b50001169ccd/6ad57c18000000002203d629?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp3Om4mmUUh_hLOfiuXYDLvU=&xsec_source=pc_user) | 1372 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [老板你就宠她吧](/user/profile/5b7bafbb4452b50001169ccd/6ad18aa4000000000a021ded?xsec_token=ABHrEnlCngvviMdYbCbvUXFZu3qoBhHpfS-tj8qhTeQUE=&xsec_source=pc_user) | 2776 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [月底饿饿，如何饭饭？](/user/profile/5b7bafbb4452b50001169ccd/6acf534d000000000a022a4b?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvdUKlniRe0iiZngXyIWu2AM=&xsec_source=pc_user) | 2233 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [压垮老板的最后一个鸡腿](https://www.xiaohongshu.com/user/profile/5b7bafbb4452b50001169ccd/6ad57c18000000002203d629?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp3Om4mmUUh_hLOfiuXYDLvU=&xsec_source=pc_user) | 1372 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [老板你就宠她吧](https://www.xiaohongshu.com/user/profile/5b7bafbb4452b50001169ccd/6ad18aa4000000000a021ded?xsec_token=ABHrEnlCngvviMdYbCbvUXFZu3qoBhHpfS-tj8qhTeQUE=&xsec_source=pc_user) | 2776 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [月底饿饿，如何饭饭？](https://www.xiaohongshu.com/user/profile/5b7bafbb4452b50001169ccd/6acf534d000000000a022a4b?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvdUKlniRe0iiZngXyIWu2AM=&xsec_source=pc_user) | 2233 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 10 | [顾客泥嚎，顾客泥嚎](https://www.xiaohongshu.com/explore/6acef1ec000000000a02310a?xsec_token=AB5vde3dKnnHCqaY2b53H6aJK7--QPyrqZ7U8WD6XsH04=&xsec_source=pc_search) | 731 | 未核 | 编辑于 10-14 上海；超窗仅核日期 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
@@ -1226,16 +1226,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [《小城良方》主角团昨天来必胜客吃披萨了！！](/user/profile/5e83ff5e000000000100a818/6add68ee000000002c03a2d3?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMvb33XyYzyx3oAdaJ6X8Zgk=&xsec_source=pc_user) | 43 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [意面日🍜来必胜客吃意面！](/user/profile/5e83ff5e000000000100a818/6adb140c000000002c00d6a7?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTafmzGot2kbbv9OwA8esNs=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [来来来👐追梦有良方，万事皆必胜！](/user/profile/5e83ff5e000000000100a818/6adcca55000000002b01f319?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOR-YxpaPV2nQe39itsdg5qU=&xsec_source=pc_user) | 825 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [《小城良方》主角团今晚在店里有大事要商！](/user/profile/5e83ff5e000000000100a818/6adc6d34000000003102ccbe?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOfPNosEaFc-9Pa_hO6Jk3R8=&xsec_source=pc_user) | 371 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [《小城良方》主角团昨天来必胜客吃披萨了！！](https://www.xiaohongshu.com/user/profile/5e83ff5e000000000100a818/6add68ee000000002c03a2d3?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMvb33XyYzyx3oAdaJ6X8Zgk=&xsec_source=pc_user) | 43 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [意面日🍜来必胜客吃意面！](https://www.xiaohongshu.com/user/profile/5e83ff5e000000000100a818/6adb140c000000002c00d6a7?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTafmzGot2kbbv9OwA8esNs=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [来来来👐追梦有良方，万事皆必胜！](https://www.xiaohongshu.com/user/profile/5e83ff5e000000000100a818/6adcca55000000002b01f319?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOR-YxpaPV2nQe39itsdg5qU=&xsec_source=pc_user) | 825 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [《小城良方》主角团今晚在店里有大事要商！](https://www.xiaohongshu.com/user/profile/5e83ff5e000000000100a818/6adc6d34000000003102ccbe?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOfPNosEaFc-9Pa_hO6Jk3R8=&xsec_source=pc_user) | 371 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 5 | [p374 · 必胜客｜卷边规矩立好了，路才能越走越宽！](https://www.xiaohongshu.com/explore/6adb2533000000003102f024?xsec_token=ABOHjHfb6EKElMsFgRs0-rXQhUFPFinxs0ZoYeW8P2TEU=&xsec_source=pc_search) | 23 | 未核／未核／未核 | 1天前 上海；详情或局部已读 | #必胜客、#必胜客披萨、#多谷物卷边披萨、#好吃到最后一口、#必胜客卷边披萨30周年 |
-| 6 | [上班暂停！今日霜降，来找枫叶🍂](/user/profile/5e83ff5e000000000100a818/6ad9c540000000002d004663?xsec_token=ABP4PNbYLvxHeE671GGrWoWxvNeNG5fAGgA6RueFrmkUw=&xsec_source=pc_user) | 28 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [必胜客汉堡必吃榜揭晓！堡粉节来火热开吃](/user/profile/5e83ff5e000000000100a818/6ad8b625000000002b01e39e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Woq4gSKNZ3hObYXpTHwK8tXk=&xsec_source=pc_user) | 178 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [家人们谁懂！这锅千层面把我的饭点全包了](/user/profile/5e83ff5e000000000100a818/6ad86d11000000002b001aaf?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Wom5Wh3MNnuUByp3Uurf5KUw=&xsec_source=pc_user) | 34 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [想要出手「必」中的关键是…](/user/profile/5e83ff5e000000000100a818/6ad8b097000000003300c4ee?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WonMZZbVRp0sErDC3yyZmMcw=&xsec_source=pc_user) | 255 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [来来来👐《小城良方》必胜观剧全攻略🎁](/user/profile/5e83ff5e000000000100a818/6ad8390d000000002b028f06?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Woo41Zxr-4rMvtsPeK34bfpA=&xsec_source=pc_user) | 2657 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [上班暂停！今日霜降，来找枫叶🍂](https://www.xiaohongshu.com/user/profile/5e83ff5e000000000100a818/6ad9c540000000002d004663?xsec_token=ABP4PNbYLvxHeE671GGrWoWxvNeNG5fAGgA6RueFrmkUw=&xsec_source=pc_user) | 28 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [必胜客汉堡必吃榜揭晓！堡粉节来火热开吃](https://www.xiaohongshu.com/user/profile/5e83ff5e000000000100a818/6ad8b625000000002b01e39e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Woq4gSKNZ3hObYXpTHwK8tXk=&xsec_source=pc_user) | 178 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [家人们谁懂！这锅千层面把我的饭点全包了](https://www.xiaohongshu.com/user/profile/5e83ff5e000000000100a818/6ad86d11000000002b001aaf?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Wom5Wh3MNnuUByp3Uurf5KUw=&xsec_source=pc_user) | 34 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [想要出手「必」中的关键是…](https://www.xiaohongshu.com/user/profile/5e83ff5e000000000100a818/6ad8b097000000003300c4ee?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WonMZZbVRp0sErDC3yyZmMcw=&xsec_source=pc_user) | 255 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [来来来👐《小城良方》必胜观剧全攻略🎁](https://www.xiaohongshu.com/user/profile/5e83ff5e000000000100a818/6ad8390d000000002b028f06?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Woo41Zxr-4rMvtsPeK34bfpA=&xsec_source=pc_user) | 2657 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1247,16 +1247,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [「Sing」动惊喜，抢先剧透](/user/profile/5b73ac0c49f2170001b896d5/6adcc680000000003101da6c?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOaATMeaz86MZAsV7a9jmCKg=&xsec_source=pc_user) | 15 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [守望相助，驰援救灾](/user/profile/5b73ac0c49f2170001b896d5/6adcdc9e000000002403b771?xsec_token=ABDs6XTUuQjZM-p8qe1u7lObaW8l4s9Y0qDAei7lOeDt8=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [帧帧皆灵动｜陈都灵生日派对高光回顾](/user/profile/5b73ac0c49f2170001b896d5/6ada05d2000000003101f738?xsec_token=ABTIFRujOpmcVoiBN3DNQBhedQyYYiNKoGBpCT3j9mNLU=&xsec_source=pc_user) | 1019 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [📸 捕捉小羊的花絮视角！](/user/profile/5b73ac0c49f2170001b896d5/6ad725260000000029011b55?xsec_token=ABpKnkYJs1kgWNR5HTNWpY40O5ZHTJ4jJVf0J4Ws66g5I=&xsec_source=pc_user) | 142 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [🎥幕后花絮｜杨舒予的片场“新表现”？](/user/profile/5b73ac0c49f2170001b896d5/6ad6d922000000002803e00c?xsec_token=AB2VMklUc7m7lTuZUSNNfgXcD38AF-Rn80JkHekB2TeOQ=&xsec_source=pc_user) | 315 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [绝杀🏀杨舒予的护肤突破赛，一套定胜负！](/user/profile/5b73ac0c49f2170001b896d5/6ad72fd8000000002603b29e?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4wLJusieerCBKUh09Pg-px8=&xsec_source=pc_user) | 177 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [🎉互动开奖！来看看TA们的突破故事](/user/profile/5b73ac0c49f2170001b896d5/6ad6e82e000000002f038be3?xsec_token=AB2VMklUc7m7lTuZUSNNfgXfwexexrgm_-6mKwKzHZiU4=&xsec_source=pc_user) | 18 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [灵气加载100% 陈都灵生日派对现场集锦来啦](/user/profile/5b73ac0c49f2170001b896d5/6ad4d5ac0000000026030ec1?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZsPEVHcS5_RhO2nwbFXgpcU=&xsec_source=pc_user) | 680 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [灵光破局，新岁生光 ／ 祝嘟嘟生日快乐！](/user/profile/5b73ac0c49f2170001b896d5/6ad1fe22000000001b01f066?xsec_token=ABHrEnlCngvviMdYbCbvUXFft1Ghp7ZzeCwEP8OL_1c-E=&xsec_source=pc_user) | 529 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [解锁杨舒予的赛场制胜底气](/user/profile/5b73ac0c49f2170001b896d5/6ad201b2000000001a027ea0?xsec_token=ABafwMDzzk59aTQuHDEZTF2ymZl5odSZZF4GFaLRZkfLI=&xsec_source=pc_user) | 161 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [「Sing」动惊喜，抢先剧透](https://www.xiaohongshu.com/user/profile/5b73ac0c49f2170001b896d5/6adcc680000000003101da6c?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOaATMeaz86MZAsV7a9jmCKg=&xsec_source=pc_user) | 15 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [守望相助，驰援救灾](https://www.xiaohongshu.com/user/profile/5b73ac0c49f2170001b896d5/6adcdc9e000000002403b771?xsec_token=ABDs6XTUuQjZM-p8qe1u7lObaW8l4s9Y0qDAei7lOeDt8=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [帧帧皆灵动｜陈都灵生日派对高光回顾](https://www.xiaohongshu.com/user/profile/5b73ac0c49f2170001b896d5/6ada05d2000000003101f738?xsec_token=ABTIFRujOpmcVoiBN3DNQBhedQyYYiNKoGBpCT3j9mNLU=&xsec_source=pc_user) | 1019 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [📸 捕捉小羊的花絮视角！](https://www.xiaohongshu.com/user/profile/5b73ac0c49f2170001b896d5/6ad725260000000029011b55?xsec_token=ABpKnkYJs1kgWNR5HTNWpY40O5ZHTJ4jJVf0J4Ws66g5I=&xsec_source=pc_user) | 142 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [🎥幕后花絮｜杨舒予的片场“新表现”？](https://www.xiaohongshu.com/user/profile/5b73ac0c49f2170001b896d5/6ad6d922000000002803e00c?xsec_token=AB2VMklUc7m7lTuZUSNNfgXcD38AF-Rn80JkHekB2TeOQ=&xsec_source=pc_user) | 315 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [绝杀🏀杨舒予的护肤突破赛，一套定胜负！](https://www.xiaohongshu.com/user/profile/5b73ac0c49f2170001b896d5/6ad72fd8000000002603b29e?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4wLJusieerCBKUh09Pg-px8=&xsec_source=pc_user) | 177 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [🎉互动开奖！来看看TA们的突破故事](https://www.xiaohongshu.com/user/profile/5b73ac0c49f2170001b896d5/6ad6e82e000000002f038be3?xsec_token=AB2VMklUc7m7lTuZUSNNfgXfwexexrgm_-6mKwKzHZiU4=&xsec_source=pc_user) | 18 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [灵气加载100% 陈都灵生日派对现场集锦来啦](https://www.xiaohongshu.com/user/profile/5b73ac0c49f2170001b896d5/6ad4d5ac0000000026030ec1?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZsPEVHcS5_RhO2nwbFXgpcU=&xsec_source=pc_user) | 680 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [灵光破局，新岁生光 ／ 祝嘟嘟生日快乐！](https://www.xiaohongshu.com/user/profile/5b73ac0c49f2170001b896d5/6ad1fe22000000001b01f066?xsec_token=ABHrEnlCngvviMdYbCbvUXFft1Ghp7ZzeCwEP8OL_1c-E=&xsec_source=pc_user) | 529 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [解锁杨舒予的赛场制胜底气](https://www.xiaohongshu.com/user/profile/5b73ac0c49f2170001b896d5/6ad201b2000000001a027ea0?xsec_token=ABafwMDzzk59aTQuHDEZTF2ymZl5odSZZF4GFaLRZkfLI=&xsec_source=pc_user) | 161 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1268,16 +1268,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [她们的漂浮实录](/user/profile/5ad44dda11be102aa2c6daee/6adab7c3000000002c03a315?xsec_token=ABTIFRujOpmcVoiBN3DNQBhThAvSo6joP9IQR4S4--sCI=&xsec_source=pc_user) | 397 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [捕捉游天翼的漂浮时刻](/user/profile/5ad44dda11be102aa2c6daee/6adaad7b000000002c0379e8?xsec_token=ABTIFRujOpmcVoiBN3DNQBhTH5fD7lCMvZ4HKy9PcLfMk=&xsec_source=pc_user) | 22 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [漂浮倒计时](/user/profile/5ad44dda11be102aa2c6daee/6ad9b3de000000002a032bbc?xsec_token=ABP4PNbYLvxHeE671GGrWoWyBGFlIBpIb595-MI93c9p4=&xsec_source=pc_user) | 134 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [今夜，随心漂浮](/user/profile/5ad44dda11be102aa2c6daee/6ad9ad02000000003103a6d3?xsec_token=ABP4PNbYLvxHeE671GGrWoW1rqT5gbbZA1lihagAkhAak=&xsec_source=pc_user) | 290 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [和张婧仪一起轻盈出发](/user/profile/5ad44dda11be102aa2c6daee/6ad8d6a70000000033030e9d?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoignO4-aH9ovNjSiorrH9IA=&xsec_source=pc_user) | 277 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [张婧仪，准备漂浮](/user/profile/5ad44dda11be102aa2c6daee/6ad72c560000000028025969?xsec_token=ABpKnkYJs1kgWNR5HTNWpY47TZ453nm8wFxP-ckHqKh-4=&xsec_source=pc_user) | 692 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [漂浮的夜，轻盈发生](/user/profile/5ad44dda11be102aa2c6daee/6ad5e89e0000000028038a58?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp8tIlMFFpIUEkowicL7h8-0=&xsec_source=pc_user) | 316 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [一抹冰川蓝](/user/profile/5ad44dda11be102aa2c6daee/6ad5a5520000000031007460?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp6-zTnnsoFXaqq7PcUjSoP8=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [此刻在握🔍你的冬日好友即将上线！](/user/profile/5ad44dda11be102aa2c6daee/6ad4cdef0000000028020103?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZh3EEG4QFghvQAjxq8dw_CI=&xsec_source=pc_user) | 330 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [从相识到相知](/user/profile/5ad44dda11be102aa2c6daee/6ad03a3f000000000201138d?xsec_token=ABIZBSQ3AsasJnBjanXdxY4lWB2BOUindDPByn9XH_P18=&xsec_source=pc_user) | 17 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [她们的漂浮实录](https://www.xiaohongshu.com/user/profile/5ad44dda11be102aa2c6daee/6adab7c3000000002c03a315?xsec_token=ABTIFRujOpmcVoiBN3DNQBhThAvSo6joP9IQR4S4--sCI=&xsec_source=pc_user) | 397 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [捕捉游天翼的漂浮时刻](https://www.xiaohongshu.com/user/profile/5ad44dda11be102aa2c6daee/6adaad7b000000002c0379e8?xsec_token=ABTIFRujOpmcVoiBN3DNQBhTH5fD7lCMvZ4HKy9PcLfMk=&xsec_source=pc_user) | 22 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [漂浮倒计时](https://www.xiaohongshu.com/user/profile/5ad44dda11be102aa2c6daee/6ad9b3de000000002a032bbc?xsec_token=ABP4PNbYLvxHeE671GGrWoWyBGFlIBpIb595-MI93c9p4=&xsec_source=pc_user) | 134 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [今夜，随心漂浮](https://www.xiaohongshu.com/user/profile/5ad44dda11be102aa2c6daee/6ad9ad02000000003103a6d3?xsec_token=ABP4PNbYLvxHeE671GGrWoW1rqT5gbbZA1lihagAkhAak=&xsec_source=pc_user) | 290 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [和张婧仪一起轻盈出发](https://www.xiaohongshu.com/user/profile/5ad44dda11be102aa2c6daee/6ad8d6a70000000033030e9d?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoignO4-aH9ovNjSiorrH9IA=&xsec_source=pc_user) | 277 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [张婧仪，准备漂浮](https://www.xiaohongshu.com/user/profile/5ad44dda11be102aa2c6daee/6ad72c560000000028025969?xsec_token=ABpKnkYJs1kgWNR5HTNWpY47TZ453nm8wFxP-ckHqKh-4=&xsec_source=pc_user) | 692 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [漂浮的夜，轻盈发生](https://www.xiaohongshu.com/user/profile/5ad44dda11be102aa2c6daee/6ad5e89e0000000028038a58?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp8tIlMFFpIUEkowicL7h8-0=&xsec_source=pc_user) | 316 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [一抹冰川蓝](https://www.xiaohongshu.com/user/profile/5ad44dda11be102aa2c6daee/6ad5a5520000000031007460?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp6-zTnnsoFXaqq7PcUjSoP8=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [此刻在握🔍你的冬日好友即将上线！](https://www.xiaohongshu.com/user/profile/5ad44dda11be102aa2c6daee/6ad4cdef0000000028020103?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZh3EEG4QFghvQAjxq8dw_CI=&xsec_source=pc_user) | 330 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [从相识到相知](https://www.xiaohongshu.com/user/profile/5ad44dda11be102aa2c6daee/6ad03a3f000000000201138d?xsec_token=ABIZBSQ3AsasJnBjanXdxY4lWB2BOUindDPByn9XH_P18=&xsec_source=pc_user) | 17 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1289,16 +1289,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [重庆卡友专属！出境刷卡最高减500元](/user/profile/5b8fa3ff8cd12e000165f240/6adb40dc000000002b00f333?xsec_token=ABOHjHfb6EKElMsFgRs0-rXcTOJSda9m6M_SFHdBpqV9A=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [瑞妍怎么买划算？贵妇护肤也能省！](/user/profile/5b8fa3ff8cd12e000165f240/6adb3f26000000002c00cfe6?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZsXnNID6dam-dqJAw2PjaU=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [北上深周末探店！欧洲百年名瓷怎么买超划算](/user/profile/5b8fa3ff8cd12e000165f240/6ad1f4f6000000001c02ca58?xsec_token=ABHrEnlCngvviMdYbCbvUXFZ0ZGqCZ1rk_KLnBv58V8iA=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [出境买买买记得用银联！多省了8000元！](/user/profile/5b8fa3ff8cd12e000165f240/6ad0b7d00000000018029c40?xsec_token=ABIZBSQ3AsasJnBjanXdxY4o1a9pzVKhtPlE8fqIW-glo=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [三亚海旅免税城／省钱帖！券后低至7.7折](/user/profile/5b8fa3ff8cd12e000165f240/6ad0b4db0000000015008555?xsec_token=ABIZBSQ3AsasJnBjanXdxY4i9l6glcdvPY9zhrJj5GqjA=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [跟着汪顺解锁BOSS秋冬新尚，限时领双倍返现](/user/profile/5b8fa3ff8cd12e000165f240/6ac0cd8a000000001500855a?xsec_token=ABx1tOmflVZ_ep0789UbdpykC_ySGsbGktSJuzegRYKoY=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [TORY BURCH秋冬新系列-双重返现省钱指南](/user/profile/5b8fa3ff8cd12e000165f240/6aba5ba4000000000b00772e?xsec_token=ABS8pZUasPfZ29hQXlEnV1a-qYWRVI3zR9ccg8QjmGofI=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [95折+黄金周大促+赠礼!迪拜免税店别错过](/user/profile/5b8fa3ff8cd12e000165f240/6aaf586e000000001103114c?xsec_token=AB-H7Hg_z6-YhPmg7gGh7XZZWtmxGTSK3HlVkvI17PYM4=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [95折+4%返现攻略!关西机场免税店不要太好逛](/user/profile/5b8fa3ff8cd12e000165f240/6aa74c99000000000d02513a?xsec_token=ABqM5GxLiT09f8YMeuATQNbfiQkY-WrgpqxFmcubH12n4=&xsec_source=pc_user) | 24 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [泰国王权免税店三大热门门店选店&省钱攻略](/user/profile/5b8fa3ff8cd12e000165f240/6aa428ad0000000026014b8a?xsec_token=ABGXvOKBy1mVVk7q_AGlDtffyyKG1FJ0oQoygdyBpWW4Q=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [重庆卡友专属！出境刷卡最高减500元](https://www.xiaohongshu.com/user/profile/5b8fa3ff8cd12e000165f240/6adb40dc000000002b00f333?xsec_token=ABOHjHfb6EKElMsFgRs0-rXcTOJSda9m6M_SFHdBpqV9A=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [瑞妍怎么买划算？贵妇护肤也能省！](https://www.xiaohongshu.com/user/profile/5b8fa3ff8cd12e000165f240/6adb3f26000000002c00cfe6?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZsXnNID6dam-dqJAw2PjaU=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [北上深周末探店！欧洲百年名瓷怎么买超划算](https://www.xiaohongshu.com/user/profile/5b8fa3ff8cd12e000165f240/6ad1f4f6000000001c02ca58?xsec_token=ABHrEnlCngvviMdYbCbvUXFZ0ZGqCZ1rk_KLnBv58V8iA=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [出境买买买记得用银联！多省了8000元！](https://www.xiaohongshu.com/user/profile/5b8fa3ff8cd12e000165f240/6ad0b7d00000000018029c40?xsec_token=ABIZBSQ3AsasJnBjanXdxY4o1a9pzVKhtPlE8fqIW-glo=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [三亚海旅免税城／省钱帖！券后低至7.7折](https://www.xiaohongshu.com/user/profile/5b8fa3ff8cd12e000165f240/6ad0b4db0000000015008555?xsec_token=ABIZBSQ3AsasJnBjanXdxY4i9l6glcdvPY9zhrJj5GqjA=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [跟着汪顺解锁BOSS秋冬新尚，限时领双倍返现](https://www.xiaohongshu.com/user/profile/5b8fa3ff8cd12e000165f240/6ac0cd8a000000001500855a?xsec_token=ABx1tOmflVZ_ep0789UbdpykC_ySGsbGktSJuzegRYKoY=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [TORY BURCH秋冬新系列-双重返现省钱指南](https://www.xiaohongshu.com/user/profile/5b8fa3ff8cd12e000165f240/6aba5ba4000000000b00772e?xsec_token=ABS8pZUasPfZ29hQXlEnV1a-qYWRVI3zR9ccg8QjmGofI=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [95折+黄金周大促+赠礼!迪拜免税店别错过](https://www.xiaohongshu.com/user/profile/5b8fa3ff8cd12e000165f240/6aaf586e000000001103114c?xsec_token=AB-H7Hg_z6-YhPmg7gGh7XZZWtmxGTSK3HlVkvI17PYM4=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [95折+4%返现攻略!关西机场免税店不要太好逛](https://www.xiaohongshu.com/user/profile/5b8fa3ff8cd12e000165f240/6aa74c99000000000d02513a?xsec_token=ABqM5GxLiT09f8YMeuATQNbfiQkY-WrgpqxFmcubH12n4=&xsec_source=pc_user) | 24 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [泰国王权免税店三大热门门店选店&省钱攻略](https://www.xiaohongshu.com/user/profile/5b8fa3ff8cd12e000165f240/6aa428ad0000000026014b8a?xsec_token=ABGXvOKBy1mVVk7q_AGlDtffyyKG1FJ0oQoygdyBpWW4Q=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1310,16 +1310,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [乐园邀约，等你亲启🎶](/user/profile/5bfe5d9e0000000008008705/6adb0f9500000000310244da?xsec_token=ABOHjHfb6EKElMsFgRs0-rXUZ1N6Hjmm5Gy8DJnEHwwbc=&xsec_source=pc_user) | 247 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [真假沪上千金😉辨别大挑战！](/user/profile/5bfe5d9e0000000008008705/6ad9a117000000003101fabd?xsec_token=ABP4PNbYLvxHeE671GGrWoW3blAolRzXMFj2ilDtycMu4=&xsec_source=pc_user) | 837 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [沪上阿姨×未来有你2026演唱会✨联动机制！](/user/profile/5bfe5d9e0000000008008705/6ad853ca000000002c011cdc?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WotQqbsRsDnMkI1lt_dxXJZY=&xsec_source=pc_user) | 1431 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [新联动丨通往有你的未来，总是快乐相伴](/user/profile/5bfe5d9e0000000008008705/6ad8236e0000000024038771?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoiAPxPJgnuSXDYpHf9O4TfM=&xsec_source=pc_user) | 308 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [固体杨枝甘露，1杯6重满足！](/user/profile/5bfe5d9e0000000008008705/6ad6dbd0000000000c00d744?xsec_token=AB2VMklUc7m7lTuZUSNNfgXcFJnSl7uEeuFiYFUayD5YM=&xsec_source=pc_user) | 396 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [香草脑袋不容错过的一杯！](/user/profile/5bfe5d9e0000000008008705/6ad58b4d00000000270369e3?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpxQ9pB3z1xftGFtEzSoqXXw=&xsec_source=pc_user) | 201 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [品尝秋天独有的栗香@马凡丁](/user/profile/5bfe5d9e0000000008008705/6ad1c3e0000000001303da11?xsec_token=ABHrEnlCngvviMdYbCbvUXFVC5GiG_mVJQ7ddmOdtb1O8=&xsec_source=pc_user) | 446 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [代言人@田曦薇 新剧播出，云包场安排！](/user/profile/5bfe5d9e0000000008008705/6ad189e80000000018010c1b?xsec_token=ABHrEnlCngvviMdYbCbvUXFVaGx2GMYbVYI6cHjNDjq_Y=&xsec_source=pc_user) | 2139 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [爱意植于荒漠🌳@田曦薇 1014生日公益！](/user/profile/5bfe5d9e0000000008008705/6acf432d00000000180130db?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvboa6Igvpgt0pO0lVAGnklE=&xsec_source=pc_user) | 4147 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [秋饮糖烤板栗，一起接顺栗！](/user/profile/5bfe5d9e0000000008008705/6aceefea000000000a024e67?xsec_token=AB5vde3dKnnHCqaY2b53H6aE8nA2uZNsmAQSaYVTgTDOk=&xsec_source=pc_user) | 158 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [乐园邀约，等你亲启🎶](https://www.xiaohongshu.com/user/profile/5bfe5d9e0000000008008705/6adb0f9500000000310244da?xsec_token=ABOHjHfb6EKElMsFgRs0-rXUZ1N6Hjmm5Gy8DJnEHwwbc=&xsec_source=pc_user) | 247 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [真假沪上千金😉辨别大挑战！](https://www.xiaohongshu.com/user/profile/5bfe5d9e0000000008008705/6ad9a117000000003101fabd?xsec_token=ABP4PNbYLvxHeE671GGrWoW3blAolRzXMFj2ilDtycMu4=&xsec_source=pc_user) | 837 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [沪上阿姨×未来有你2026演唱会✨联动机制！](https://www.xiaohongshu.com/user/profile/5bfe5d9e0000000008008705/6ad853ca000000002c011cdc?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WotQqbsRsDnMkI1lt_dxXJZY=&xsec_source=pc_user) | 1431 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [新联动丨通往有你的未来，总是快乐相伴](https://www.xiaohongshu.com/user/profile/5bfe5d9e0000000008008705/6ad8236e0000000024038771?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoiAPxPJgnuSXDYpHf9O4TfM=&xsec_source=pc_user) | 308 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [固体杨枝甘露，1杯6重满足！](https://www.xiaohongshu.com/user/profile/5bfe5d9e0000000008008705/6ad6dbd0000000000c00d744?xsec_token=AB2VMklUc7m7lTuZUSNNfgXcFJnSl7uEeuFiYFUayD5YM=&xsec_source=pc_user) | 396 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [香草脑袋不容错过的一杯！](https://www.xiaohongshu.com/user/profile/5bfe5d9e0000000008008705/6ad58b4d00000000270369e3?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpxQ9pB3z1xftGFtEzSoqXXw=&xsec_source=pc_user) | 201 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [品尝秋天独有的栗香@马凡丁](https://www.xiaohongshu.com/user/profile/5bfe5d9e0000000008008705/6ad1c3e0000000001303da11?xsec_token=ABHrEnlCngvviMdYbCbvUXFVC5GiG_mVJQ7ddmOdtb1O8=&xsec_source=pc_user) | 446 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [代言人@田曦薇 新剧播出，云包场安排！](https://www.xiaohongshu.com/user/profile/5bfe5d9e0000000008008705/6ad189e80000000018010c1b?xsec_token=ABHrEnlCngvviMdYbCbvUXFVaGx2GMYbVYI6cHjNDjq_Y=&xsec_source=pc_user) | 2139 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [爱意植于荒漠🌳@田曦薇 1014生日公益！](https://www.xiaohongshu.com/user/profile/5bfe5d9e0000000008008705/6acf432d00000000180130db?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvboa6Igvpgt0pO0lVAGnklE=&xsec_source=pc_user) | 4147 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [秋饮糖烤板栗，一起接顺栗！](https://www.xiaohongshu.com/user/profile/5bfe5d9e0000000008008705/6aceefea000000000a024e67?xsec_token=AB5vde3dKnnHCqaY2b53H6aE8nA2uZNsmAQSaYVTgTDOk=&xsec_source=pc_user) | 158 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1331,16 +1331,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [国家认证！可复美背后的创新力量](/user/profile/58cca0d26a6a690f4a370656/6adb5733000000002403f253?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZ_H1c1fftqZ4SYDpLCALgM=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [中国场景，引领未来！](/user/profile/58cca0d26a6a690f4a370656/6adb3f2b000000003300fa85?xsec_token=ABOHjHfb6EKElMsFgRs0-rXcfKGNB85VUod8JBtSmHT3A=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [圆满收官丨可复美 × 屈臣氏全明星狂欢盛典](/user/profile/58cca0d26a6a690f4a370656/6ad850a5000000002b00f2ec?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WooEF5Hmv9gdavI64nXFExaw=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [香港快闪回顾｜健康皮肤，随时在线🚐](/user/profile/58cca0d26a6a690f4a370656/6ad700930000000029017103?xsec_token=ABpKnkYJs1kgWNR5HTNWpY44D4yJ53rMr63CwBzXWhh6o=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [可复美小蓝针水乳丨皮肤唤启高光时刻](/user/profile/58cca0d26a6a690f4a370656/6ad6d2b2000000002901a707?xsec_token=AB2VMklUc7m7lTuZUSNNfgXYqodZuKmJn9AlFBUHFGq-8=&xsec_source=pc_user) | 19 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [重磅新品丨一片随行，解锁「专业护理时刻」](/user/profile/58cca0d26a6a690f4a370656/6ad5f243000000000c00ea0f?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpxnIFjqJ8ydd1PGazQ1CtRo=&xsec_source=pc_user) | 23 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [直击现场｜可复美×屈臣氏全明星狂欢盛典](/user/profile/58cca0d26a6a690f4a370656/6ad4819f000000000c008ffb?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZg72U_bhEPfdlIwr-7hk-ow=&xsec_source=pc_user) | 46 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [🎁9月互动打榜结束啦！](/user/profile/58cca0d26a6a690f4a370656/6ad1b7d500000000180393a3?xsec_token=ABHrEnlCngvviMdYbCbvUXFZeAj0LiFektSL7uVgzIFbU=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [线下派对今日开启，速来「玩妆」赢好礼！](/user/profile/58cca0d26a6a690f4a370656/6ad0a1d0000000001803aff8?xsec_token=ABIZBSQ3AsasJnBjanXdxY4gIQ3S_ndafNZUIFUMeWGgE=&xsec_source=pc_user) | 32 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [🎁互动有礼丨李佳琦狂夸的面膜等你来拿](/user/profile/58cca0d26a6a690f4a370656/6ad0d3820000000018010d07?xsec_token=ABIZBSQ3AsasJnBjanXdxY4lDgzLeDEkTTlla96Qs7xzM=&xsec_source=pc_user) | 587 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [国家认证！可复美背后的创新力量](https://www.xiaohongshu.com/user/profile/58cca0d26a6a690f4a370656/6adb5733000000002403f253?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZ_H1c1fftqZ4SYDpLCALgM=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [中国场景，引领未来！](https://www.xiaohongshu.com/user/profile/58cca0d26a6a690f4a370656/6adb3f2b000000003300fa85?xsec_token=ABOHjHfb6EKElMsFgRs0-rXcfKGNB85VUod8JBtSmHT3A=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [圆满收官丨可复美 × 屈臣氏全明星狂欢盛典](https://www.xiaohongshu.com/user/profile/58cca0d26a6a690f4a370656/6ad850a5000000002b00f2ec?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WooEF5Hmv9gdavI64nXFExaw=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [香港快闪回顾｜健康皮肤，随时在线🚐](https://www.xiaohongshu.com/user/profile/58cca0d26a6a690f4a370656/6ad700930000000029017103?xsec_token=ABpKnkYJs1kgWNR5HTNWpY44D4yJ53rMr63CwBzXWhh6o=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [可复美小蓝针水乳丨皮肤唤启高光时刻](https://www.xiaohongshu.com/user/profile/58cca0d26a6a690f4a370656/6ad6d2b2000000002901a707?xsec_token=AB2VMklUc7m7lTuZUSNNfgXYqodZuKmJn9AlFBUHFGq-8=&xsec_source=pc_user) | 19 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [重磅新品丨一片随行，解锁「专业护理时刻」](https://www.xiaohongshu.com/user/profile/58cca0d26a6a690f4a370656/6ad5f243000000000c00ea0f?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpxnIFjqJ8ydd1PGazQ1CtRo=&xsec_source=pc_user) | 23 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [直击现场｜可复美×屈臣氏全明星狂欢盛典](https://www.xiaohongshu.com/user/profile/58cca0d26a6a690f4a370656/6ad4819f000000000c008ffb?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZg72U_bhEPfdlIwr-7hk-ow=&xsec_source=pc_user) | 46 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [🎁9月互动打榜结束啦！](https://www.xiaohongshu.com/user/profile/58cca0d26a6a690f4a370656/6ad1b7d500000000180393a3?xsec_token=ABHrEnlCngvviMdYbCbvUXFZeAj0LiFektSL7uVgzIFbU=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [线下派对今日开启，速来「玩妆」赢好礼！](https://www.xiaohongshu.com/user/profile/58cca0d26a6a690f4a370656/6ad0a1d0000000001803aff8?xsec_token=ABIZBSQ3AsasJnBjanXdxY4gIQ3S_ndafNZUIFUMeWGgE=&xsec_source=pc_user) | 32 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [🎁互动有礼丨李佳琦狂夸的面膜等你来拿](https://www.xiaohongshu.com/user/profile/58cca0d26a6a690f4a370656/6ad0d3820000000018010d07?xsec_token=ABIZBSQ3AsasJnBjanXdxY4lDgzLeDEkTTlla96Qs7xzM=&xsec_source=pc_user) | 587 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1352,16 +1352,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [靴筒可拆卸堆堆靴👢街头出片一鞋两穿太香](/user/profile/5c1773ac0000000005013eca/6ad97770000000002c0188f9?xsec_token=ABP4PNbYLvxHeE671GGrWoW1vMZA5cHDVs7kkGaArWsVk=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [👢今年堆堆靴火了！宽筒显瘦不勒腿🔥](/user/profile/5c1773ac0000000005013eca/6ad9747a000000003101c39d?xsec_token=ABP4PNbYLvxHeE671GGrWoW_-8yLBPvWQerhHoZNJQ40w=&xsec_source=pc_user) | 17 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [旷野骑士靴上新👢脚步所至 皆是旷野](/user/profile/5c1773ac0000000005013eca/6ad8182b0000000024036680?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WonYEba-A20_c1HLAOgwqSvU=&xsec_source=pc_user) | 18 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [👢按腿型选靴子，显瘦显腿直效果翻倍！](/user/profile/5c1773ac0000000005013eca/6ad882d9000000002403d6c3?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoqlYf-c-0FnEVktzpJv8IgU=&xsec_source=pc_user) | 42 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [心动款投票🎁哪双骑士靴是你的本命？👢](/user/profile/5c1773ac0000000005013eca/6ad5ebc00000000027017e91?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp9OuzTCicDBold0nmCpx1DU=&xsec_source=pc_user) | 69 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [旷野骑士靴上新👢脚步所至 皆是旷野🌾](/user/profile/5c1773ac0000000005013eca/6ad5e6d70000000026031a72?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcpw7pS0Vf03ZJ0_DnNSLzJuA=&xsec_source=pc_user) | 29 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [🎁宠粉福利｜0 元送羊皮革复古单鞋👞](/user/profile/5c1773ac0000000005013eca/6ad1f217000000001403852c?xsec_token=ABHrEnlCngvviMdYbCbvUXFU_ihxLkwBnPou6dldXoa_s=&xsec_source=pc_user) | 852 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [热风小课堂｜5招养出质感好鞋👞](/user/profile/5c1773ac0000000005013eca/6ad1e5bf0000000014003557?xsec_token=ABHrEnlCngvviMdYbCbvUXFaSoR3vC_69sFfN9w2Jb5cw=&xsec_source=pc_user) | 15 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [热风复古羊皮革皮鞋👞温柔棕调，慢步时光](/user/profile/5c1773ac0000000005013eca/6ad0a4a2000000001303da8a?xsec_token=ABIZBSQ3AsasJnBjanXdxY4mQ1sQ9DSMQmj7qBUKAzYng=&xsec_source=pc_user) | 22 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [勃肯鞋系列上新｜秋季松弛感穿搭🍂](/user/profile/5c1773ac0000000005013eca/6acdec7b0000000018005832?xsec_token=ABsaDzKuoCuGLYLqqKwfmdavCD1-au24FjmTNVO5Zy-es=&xsec_source=pc_user) | 23 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [靴筒可拆卸堆堆靴👢街头出片一鞋两穿太香](https://www.xiaohongshu.com/user/profile/5c1773ac0000000005013eca/6ad97770000000002c0188f9?xsec_token=ABP4PNbYLvxHeE671GGrWoW1vMZA5cHDVs7kkGaArWsVk=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [👢今年堆堆靴火了！宽筒显瘦不勒腿🔥](https://www.xiaohongshu.com/user/profile/5c1773ac0000000005013eca/6ad9747a000000003101c39d?xsec_token=ABP4PNbYLvxHeE671GGrWoW_-8yLBPvWQerhHoZNJQ40w=&xsec_source=pc_user) | 17 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [旷野骑士靴上新👢脚步所至 皆是旷野](https://www.xiaohongshu.com/user/profile/5c1773ac0000000005013eca/6ad8182b0000000024036680?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WonYEba-A20_c1HLAOgwqSvU=&xsec_source=pc_user) | 18 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [👢按腿型选靴子，显瘦显腿直效果翻倍！](https://www.xiaohongshu.com/user/profile/5c1773ac0000000005013eca/6ad882d9000000002403d6c3?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoqlYf-c-0FnEVktzpJv8IgU=&xsec_source=pc_user) | 42 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [心动款投票🎁哪双骑士靴是你的本命？👢](https://www.xiaohongshu.com/user/profile/5c1773ac0000000005013eca/6ad5ebc00000000027017e91?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp9OuzTCicDBold0nmCpx1DU=&xsec_source=pc_user) | 69 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [旷野骑士靴上新👢脚步所至 皆是旷野🌾](https://www.xiaohongshu.com/user/profile/5c1773ac0000000005013eca/6ad5e6d70000000026031a72?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcpw7pS0Vf03ZJ0_DnNSLzJuA=&xsec_source=pc_user) | 29 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [🎁宠粉福利｜0 元送羊皮革复古单鞋👞](https://www.xiaohongshu.com/user/profile/5c1773ac0000000005013eca/6ad1f217000000001403852c?xsec_token=ABHrEnlCngvviMdYbCbvUXFU_ihxLkwBnPou6dldXoa_s=&xsec_source=pc_user) | 852 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [热风小课堂｜5招养出质感好鞋👞](https://www.xiaohongshu.com/user/profile/5c1773ac0000000005013eca/6ad1e5bf0000000014003557?xsec_token=ABHrEnlCngvviMdYbCbvUXFaSoR3vC_69sFfN9w2Jb5cw=&xsec_source=pc_user) | 15 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [热风复古羊皮革皮鞋👞温柔棕调，慢步时光](https://www.xiaohongshu.com/user/profile/5c1773ac0000000005013eca/6ad0a4a2000000001303da8a?xsec_token=ABIZBSQ3AsasJnBjanXdxY4mQ1sQ9DSMQmj7qBUKAzYng=&xsec_source=pc_user) | 22 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [勃肯鞋系列上新｜秋季松弛感穿搭🍂](https://www.xiaohongshu.com/user/profile/5c1773ac0000000005013eca/6acdec7b0000000018005832?xsec_token=ABsaDzKuoCuGLYLqqKwfmdavCD1-au24FjmTNVO5Zy-es=&xsec_source=pc_user) | 23 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1373,16 +1373,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [闫桉柿子生日惊喜大放送📖](/user/profile/5c1e727e000000000600b30c/6add68890000000031026c0e?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMnDCiI92ATSv0KOHSmrR8mc=&xsec_source=pc_user) | 542 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [【互动有奖】看《嫁金钗》兑「金」喜好礼🎁](/user/profile/5c1e727e000000000600b30c/6add62ab000000002403949c?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMgLWVUCA9oWjoqvHSSY8B30=&xsec_source=pc_user) | 90 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [我本该命途齐天，唯有破开了天](/user/profile/5c1e727e000000000600b30c/6adc90810000000024036c52?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOUTfXQ4MXBNpnZ5frIPKwx4=&xsec_source=pc_user) | 1230 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [当回避型魏娆遇到安全型陆濯](/user/profile/5c1e727e000000000600b30c/6adc8d7d000000002c01729a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOe1HZe73NbVuOOLo7Vo-CQU=&xsec_source=pc_user) | 377 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [魏娆：我妈的超前择偶观！](/user/profile/5c1e727e000000000600b30c/6adc3bcd000000002403e420?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOTOiRqU_dZ1Jvmfa02MNwQg=&xsec_source=pc_user) | 921 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [陆濯你说一年的时候会想到回旋镖终是命中自己吗？](/user/profile/5c1e727e000000000600b30c/6adc3922000000002c014925?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYavRoCxTLNdSYKCQ6FEyeg=&xsec_source=pc_user) | 275 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [大伯母演我对讨厌的人的态度！](/user/profile/5c1e727e000000000600b30c/6adc36e7000000002c010c1c?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOcR5HxVy2KPPXkMBJ3VD6SI=&xsec_source=pc_user) | 129 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [丽昭仪&郭虞凤 上一代的拉扯](/user/profile/5c1e727e000000000600b30c/6adc3494000000002c018577?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWyAhwYSMO9kIONwPU7UQZA=&xsec_source=pc_user) | 218 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [猜大家想看很久的“追女火葬场”](/user/profile/5c1e727e000000000600b30c/6adc306200000000240340e8?xsec_token=ABDs6XTUuQjZM-p8qe1u7lObCOaoF-0Y-6es-vHY30J_k=&xsec_source=pc_user) | 216 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [魏娆提出和离？世子：心碎了……](/user/profile/5c1e727e000000000600b30c/6adc0629000000003101d192?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOUU4PPoWdHSSW6Nsggv0mYQ=&xsec_source=pc_user) | 327 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [闫桉柿子生日惊喜大放送📖](https://www.xiaohongshu.com/user/profile/5c1e727e000000000600b30c/6add68890000000031026c0e?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMnDCiI92ATSv0KOHSmrR8mc=&xsec_source=pc_user) | 542 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [【互动有奖】看《嫁金钗》兑「金」喜好礼🎁](https://www.xiaohongshu.com/user/profile/5c1e727e000000000600b30c/6add62ab000000002403949c?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMgLWVUCA9oWjoqvHSSY8B30=&xsec_source=pc_user) | 90 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [我本该命途齐天，唯有破开了天](https://www.xiaohongshu.com/user/profile/5c1e727e000000000600b30c/6adc90810000000024036c52?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOUTfXQ4MXBNpnZ5frIPKwx4=&xsec_source=pc_user) | 1230 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [当回避型魏娆遇到安全型陆濯](https://www.xiaohongshu.com/user/profile/5c1e727e000000000600b30c/6adc8d7d000000002c01729a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOe1HZe73NbVuOOLo7Vo-CQU=&xsec_source=pc_user) | 377 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [魏娆：我妈的超前择偶观！](https://www.xiaohongshu.com/user/profile/5c1e727e000000000600b30c/6adc3bcd000000002403e420?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOTOiRqU_dZ1Jvmfa02MNwQg=&xsec_source=pc_user) | 921 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [陆濯你说一年的时候会想到回旋镖终是命中自己吗？](https://www.xiaohongshu.com/user/profile/5c1e727e000000000600b30c/6adc3922000000002c014925?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYavRoCxTLNdSYKCQ6FEyeg=&xsec_source=pc_user) | 275 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [大伯母演我对讨厌的人的态度！](https://www.xiaohongshu.com/user/profile/5c1e727e000000000600b30c/6adc36e7000000002c010c1c?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOcR5HxVy2KPPXkMBJ3VD6SI=&xsec_source=pc_user) | 129 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [丽昭仪&郭虞凤 上一代的拉扯](https://www.xiaohongshu.com/user/profile/5c1e727e000000000600b30c/6adc3494000000002c018577?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWyAhwYSMO9kIONwPU7UQZA=&xsec_source=pc_user) | 218 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [猜大家想看很久的“追女火葬场”](https://www.xiaohongshu.com/user/profile/5c1e727e000000000600b30c/6adc306200000000240340e8?xsec_token=ABDs6XTUuQjZM-p8qe1u7lObCOaoF-0Y-6es-vHY30J_k=&xsec_source=pc_user) | 216 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [魏娆提出和离？世子：心碎了……](https://www.xiaohongshu.com/user/profile/5c1e727e000000000600b30c/6adc0629000000003101d192?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOUU4PPoWdHSSW6Nsggv0mYQ=&xsec_source=pc_user) | 327 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1394,16 +1394,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [汉堡王首席品鉴官潘玮柏前来报道✌️](/user/profile/5b8fd298390ed20001e85eab/6ad9eddc000000003101e1ab?xsec_token=ABP4PNbYLvxHeE671GGrWoWyaohsSIaX_qbu7sgvWAExE=&xsec_source=pc_user) | 1036 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [汉堡王首席品鉴官潘玮柏前来报道✌️](https://www.xiaohongshu.com/user/profile/5b8fd298390ed20001e85eab/6ad9eddc000000003101e1ab?xsec_token=ABP4PNbYLvxHeE671GGrWoWyaohsSIaX_qbu7sgvWAExE=&xsec_source=pc_user) | 1036 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 2 | [p375 · 汉堡王｜抱着让所有人过瘾的想法就那样做了！](https://www.xiaohongshu.com/explore/6ad08fd6000000001800427c?xsec_token=ABIZBSQ3AsasJnBjanXdxY4ilXzCykoybqm0y4EQE0NWU=&xsec_source=pc_search) | 76 | 76／51／92 | 6天前 福建；详情或局部已读 | #吃大皇堡的1000个理由、#抽象 |
-| 3 | [你有一条时理新委托🔔请查收！](/user/profile/5b8fd298390ed20001e85eab/6acdad34000000000a02126c?xsec_token=ABsaDzKuoCuGLYLqqKwfmdanjqwKxjTKHSAYjiA03Feec=&xsec_source=pc_user) | 414 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [汉堡王x《时光代理人》联动今日开启](/user/profile/5b8fd298390ed20001e85eab/6acdb0b6000000001403884c?xsec_token=ABsaDzKuoCuGLYLqqKwfmdapaGi9xFhN7bKDIvmKEhwXc=&xsec_source=pc_user) | 188 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [吸吸此贴，助你抽卡一发入魂！](/user/profile/5b8fd298390ed20001e85eab/6ad0c9c5000000001801acdb?xsec_token=ABIZBSQ3AsasJnBjanXdxY4ptLL6wJ_fA7S6S3F_cnsfo=&xsec_source=pc_user) | 261 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [这冰箱贴我先要了，好吃不烧心！](/user/profile/5b8fd298390ed20001e85eab/6acdc5c6000000000202b7be?xsec_token=ABsaDzKuoCuGLYLqqKwfmdanjIVap4qLFWHDrd8oAkyJ4=&xsec_source=pc_user) | 97 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [哄自己上班这一块我自有妙计😏](/user/profile/5b8fd298390ed20001e85eab/6acdab74000000000a027595?xsec_token=ABsaDzKuoCuGLYLqqKwfmdauLoqXdROXVqP7jWb611YjM=&xsec_source=pc_user) | 142 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [时光回溯，你想从哪张照片回到过去？](/user/profile/5b8fd298390ed20001e85eab/6ac704c100000000180175fe?xsec_token=ABuNCNQQCSjuj6hqwGI9VLhnnnFt8iboSz8qbhFH8AUb0=&xsec_source=pc_user) | 60 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [北京国安的球迷，请你看比赛啦⚽️](/user/profile/5b8fd298390ed20001e85eab/6ac9a60c00000000180282d7?xsec_token=ABh4tbhavef8bzCjfEpYZ_aPvCvaIljcGatcvzuFnVtCw=&xsec_source=pc_user) | 108 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [📢汉堡王x时光代理人联动主题店抢先看！](/user/profile/5b8fd298390ed20001e85eab/6ac73043000000001801a2ce?xsec_token=ABuNCNQQCSjuj6hqwGI9VLhmdvkReWuWsWY8vxwUwpTTc=&xsec_source=pc_user) | 566 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [你有一条时理新委托🔔请查收！](https://www.xiaohongshu.com/user/profile/5b8fd298390ed20001e85eab/6acdad34000000000a02126c?xsec_token=ABsaDzKuoCuGLYLqqKwfmdanjqwKxjTKHSAYjiA03Feec=&xsec_source=pc_user) | 414 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [汉堡王x《时光代理人》联动今日开启](https://www.xiaohongshu.com/user/profile/5b8fd298390ed20001e85eab/6acdb0b6000000001403884c?xsec_token=ABsaDzKuoCuGLYLqqKwfmdapaGi9xFhN7bKDIvmKEhwXc=&xsec_source=pc_user) | 188 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [吸吸此贴，助你抽卡一发入魂！](https://www.xiaohongshu.com/user/profile/5b8fd298390ed20001e85eab/6ad0c9c5000000001801acdb?xsec_token=ABIZBSQ3AsasJnBjanXdxY4ptLL6wJ_fA7S6S3F_cnsfo=&xsec_source=pc_user) | 261 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [这冰箱贴我先要了，好吃不烧心！](https://www.xiaohongshu.com/user/profile/5b8fd298390ed20001e85eab/6acdc5c6000000000202b7be?xsec_token=ABsaDzKuoCuGLYLqqKwfmdanjIVap4qLFWHDrd8oAkyJ4=&xsec_source=pc_user) | 97 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [哄自己上班这一块我自有妙计😏](https://www.xiaohongshu.com/user/profile/5b8fd298390ed20001e85eab/6acdab74000000000a027595?xsec_token=ABsaDzKuoCuGLYLqqKwfmdauLoqXdROXVqP7jWb611YjM=&xsec_source=pc_user) | 142 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [时光回溯，你想从哪张照片回到过去？](https://www.xiaohongshu.com/user/profile/5b8fd298390ed20001e85eab/6ac704c100000000180175fe?xsec_token=ABuNCNQQCSjuj6hqwGI9VLhnnnFt8iboSz8qbhFH8AUb0=&xsec_source=pc_user) | 60 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [北京国安的球迷，请你看比赛啦⚽️](https://www.xiaohongshu.com/user/profile/5b8fd298390ed20001e85eab/6ac9a60c00000000180282d7?xsec_token=ABh4tbhavef8bzCjfEpYZ_aPvCvaIljcGatcvzuFnVtCw=&xsec_source=pc_user) | 108 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [📢汉堡王x时光代理人联动主题店抢先看！](https://www.xiaohongshu.com/user/profile/5b8fd298390ed20001e85eab/6ac73043000000001801a2ce?xsec_token=ABuNCNQQCSjuj6hqwGI9VLhmdvkReWuWsWY8vxwUwpTTc=&xsec_source=pc_user) | 566 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1415,16 +1415,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [GRWM｜5mins打造「银座秘密派对妆」](/user/profile/55a9bd48b7ba2274b5cb39e7/6ad9d41d000000002a01072a?xsec_token=ABP4PNbYLvxHeE671GGrWoWwzkl7HO1LB85CPOq4k7pb4=&xsec_source=pc_user) | 14 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [愿美资生｜派对「出彩清单」已就位](/user/profile/55a9bd48b7ba2274b5cb39e7/6ad89039000000003301b785?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WokGiW10VrRqPGb_X3qvJKE8=&xsec_source=pc_user) | 66 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [官宣丨资生堂品牌护肤大使张康乐](/user/profile/55a9bd48b7ba2274b5cb39e7/6ad098e30000000014031b28?xsec_token=ABIZBSQ3AsasJnBjanXdxY4s-6kq7IliVijoSys9-IW2w=&xsec_source=pc_user) | 1714 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [开始全职研究Ella的护肤routine🔍](/user/profile/55a9bd48b7ba2274b5cb39e7/6ac8a528000000001402f2f2?xsec_token=ABOlTPWHXPakDw0n8qsJysMG67UCZF9aP2iNSqrEgmALw=&xsec_source=pc_user) | 137 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [跟随王玉雯，两步养出胶原感](/user/profile/55a9bd48b7ba2274b5cb39e7/6ac8a4a6000000000202bf89?xsec_token=ABOlTPWHXPakDw0n8qsJysMLejgcpbSy6zwfvnQW18XcY=&xsec_source=pc_user) | 374 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [王玉雯嘭弹的秘密是?一键解锁，安稳入秋🍂](/user/profile/55a9bd48b7ba2274b5cb39e7/6ac8a2e000000000020117b0?xsec_token=ABOlTPWHXPakDw0n8qsJysMOq1O-2tIqwoPRy4DBjV454=&xsec_source=pc_user) | 295 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [3,000份！悦薇胶原炮面霜又双叒来了！](/user/profile/55a9bd48b7ba2274b5cb39e7/6ab3ae30000000000a01e983?xsec_token=ABp9-Jzi9gO1mfapXCCu6_ALg8Thtc-k9H5IJ_OUJpLog=&xsec_source=pc_user) | 3057 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [全新资生堂「水光眼颊彩」光感上新](/user/profile/55a9bd48b7ba2274b5cb39e7/6abb3647000000000a01e92c?xsec_token=ABdHpgiKotmtyFtqIZq4q8A8p7r8O6ac0k3qLTWkN4XqY=&xsec_source=pc_user) | 58 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [随刘亦菲开启护肤奢愈仪式](/user/profile/55a9bd48b7ba2274b5cb39e7/6aacf576000000002b01024a?xsec_token=ABiC6GTCpSaItj6oKwr8BBj9rWbpc9aIIVOfVilnbzkjU=&xsec_source=pc_user) | 762 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [跟随刘亦菲假日轻盈启程](/user/profile/55a9bd48b7ba2274b5cb39e7/6aacf4ea000000002802b23a?xsec_token=ABiC6GTCpSaItj6oKwr8BBjzy2HrKQ36Tcwk2nJtdeins=&xsec_source=pc_user) | 2279 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [GRWM｜5mins打造「银座秘密派对妆」](https://www.xiaohongshu.com/user/profile/55a9bd48b7ba2274b5cb39e7/6ad9d41d000000002a01072a?xsec_token=ABP4PNbYLvxHeE671GGrWoWwzkl7HO1LB85CPOq4k7pb4=&xsec_source=pc_user) | 14 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [愿美资生｜派对「出彩清单」已就位](https://www.xiaohongshu.com/user/profile/55a9bd48b7ba2274b5cb39e7/6ad89039000000003301b785?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WokGiW10VrRqPGb_X3qvJKE8=&xsec_source=pc_user) | 66 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [官宣丨资生堂品牌护肤大使张康乐](https://www.xiaohongshu.com/user/profile/55a9bd48b7ba2274b5cb39e7/6ad098e30000000014031b28?xsec_token=ABIZBSQ3AsasJnBjanXdxY4s-6kq7IliVijoSys9-IW2w=&xsec_source=pc_user) | 1714 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [开始全职研究Ella的护肤routine🔍](https://www.xiaohongshu.com/user/profile/55a9bd48b7ba2274b5cb39e7/6ac8a528000000001402f2f2?xsec_token=ABOlTPWHXPakDw0n8qsJysMG67UCZF9aP2iNSqrEgmALw=&xsec_source=pc_user) | 137 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [跟随王玉雯，两步养出胶原感](https://www.xiaohongshu.com/user/profile/55a9bd48b7ba2274b5cb39e7/6ac8a4a6000000000202bf89?xsec_token=ABOlTPWHXPakDw0n8qsJysMLejgcpbSy6zwfvnQW18XcY=&xsec_source=pc_user) | 374 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [王玉雯嘭弹的秘密是?一键解锁，安稳入秋🍂](https://www.xiaohongshu.com/user/profile/55a9bd48b7ba2274b5cb39e7/6ac8a2e000000000020117b0?xsec_token=ABOlTPWHXPakDw0n8qsJysMOq1O-2tIqwoPRy4DBjV454=&xsec_source=pc_user) | 295 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [3,000份！悦薇胶原炮面霜又双叒来了！](https://www.xiaohongshu.com/user/profile/55a9bd48b7ba2274b5cb39e7/6ab3ae30000000000a01e983?xsec_token=ABp9-Jzi9gO1mfapXCCu6_ALg8Thtc-k9H5IJ_OUJpLog=&xsec_source=pc_user) | 3057 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [全新资生堂「水光眼颊彩」光感上新](https://www.xiaohongshu.com/user/profile/55a9bd48b7ba2274b5cb39e7/6abb3647000000000a01e92c?xsec_token=ABdHpgiKotmtyFtqIZq4q8A8p7r8O6ac0k3qLTWkN4XqY=&xsec_source=pc_user) | 58 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [随刘亦菲开启护肤奢愈仪式](https://www.xiaohongshu.com/user/profile/55a9bd48b7ba2274b5cb39e7/6aacf576000000002b01024a?xsec_token=ABiC6GTCpSaItj6oKwr8BBj9rWbpc9aIIVOfVilnbzkjU=&xsec_source=pc_user) | 762 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [跟随刘亦菲假日轻盈启程](https://www.xiaohongshu.com/user/profile/55a9bd48b7ba2274b5cb39e7/6aacf4ea000000002802b23a?xsec_token=ABiC6GTCpSaItj6oKwr8BBjzy2HrKQ36Tcwk2nJtdeins=&xsec_source=pc_user) | 2279 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1436,16 +1436,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [凛冬旷野，从容拥抱风雪旅途](/user/profile/57f754257fc5b87221b479da/6ac8a075000000000b005fe7?xsec_token=ABOlTPWHXPakDw0n8qsJysMLuyShZ0aHwTlReL6xFl2l4=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [踏过山与风，轻暖随每一次呼吸相伴](/user/profile/57f754257fc5b87221b479da/6ac89f63000000000a0247b9?xsec_token=ABOlTPWHXPakDw0n8qsJysMBo-yD4FKKzvysgociFPtcc=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [🍃踏过草滩，邂逅山野林间光景](/user/profile/57f754257fc5b87221b479da/6ac89e8f0000000018004091?xsec_token=ABOlTPWHXPakDw0n8qsJysMHv0ohb1N5CoeymjNOydrfE=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [奔赴山野，把轻盈暖意穿在身上](/user/profile/57f754257fc5b87221b479da/6ac89ce7000000000b004a63?xsec_token=ABOlTPWHXPakDw0n8qsJysMDAeKSa63WacGp06jQe7HVs=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [风雪来时，护住眼角与面颊的暖意](/user/profile/57f754257fc5b87221b479da/6ac89bc7000000001303fc98?xsec_token=ABOlTPWHXPakDw0n8qsJysMMhTcX3tjXc1ywLRixuMnfE=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [赴山野之约，让暖意随步履同行](/user/profile/57f754257fc5b87221b479da/6ac89a62000000000a020432?xsec_token=ABOlTPWHXPakDw0n8qsJysMPA0l2IuaV7Xc4BoZhyuwSc=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [风来有暖，不被厚衣束缚的冬日](/user/profile/57f754257fc5b87221b479da/6abcb7a6000000000b00501e?xsec_token=ABKekNW-wYLtJDCraCSp-tK1Kx3uzQVskV7Sv2aIgHb0Q=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [🏜️沙海行迹，拥抱荒野自由呼吸](/user/profile/57f754257fc5b87221b479da/6abcb40900000000140027ff?xsec_token=ABKekNW-wYLtJDCraCSp-tK4J0hj16V3KJYNdGJD7yeIw=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [分区聚温锁暖，轻绒相伴自在穿行](/user/profile/57f754257fc5b87221b479da/6abcb2ef000000001400215a?xsec_token=ABKekNW-wYLtJDCraCSp-tK2bda7_EC-amPLtuqbIQsPg=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [山野赴寒，于山野拥抱轻盈暖意](/user/profile/57f754257fc5b87221b479da/6abcb25e000000000b006f6d?xsec_token=ABKekNW-wYLtJDCraCSp-tK8ATtgT0XQdkyZ9B0dS9AFE=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [凛冬旷野，从容拥抱风雪旅途](https://www.xiaohongshu.com/user/profile/57f754257fc5b87221b479da/6ac8a075000000000b005fe7?xsec_token=ABOlTPWHXPakDw0n8qsJysMLuyShZ0aHwTlReL6xFl2l4=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [踏过山与风，轻暖随每一次呼吸相伴](https://www.xiaohongshu.com/user/profile/57f754257fc5b87221b479da/6ac89f63000000000a0247b9?xsec_token=ABOlTPWHXPakDw0n8qsJysMBo-yD4FKKzvysgociFPtcc=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [🍃踏过草滩，邂逅山野林间光景](https://www.xiaohongshu.com/user/profile/57f754257fc5b87221b479da/6ac89e8f0000000018004091?xsec_token=ABOlTPWHXPakDw0n8qsJysMHv0ohb1N5CoeymjNOydrfE=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [奔赴山野，把轻盈暖意穿在身上](https://www.xiaohongshu.com/user/profile/57f754257fc5b87221b479da/6ac89ce7000000000b004a63?xsec_token=ABOlTPWHXPakDw0n8qsJysMDAeKSa63WacGp06jQe7HVs=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [风雪来时，护住眼角与面颊的暖意](https://www.xiaohongshu.com/user/profile/57f754257fc5b87221b479da/6ac89bc7000000001303fc98?xsec_token=ABOlTPWHXPakDw0n8qsJysMMhTcX3tjXc1ywLRixuMnfE=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [赴山野之约，让暖意随步履同行](https://www.xiaohongshu.com/user/profile/57f754257fc5b87221b479da/6ac89a62000000000a020432?xsec_token=ABOlTPWHXPakDw0n8qsJysMPA0l2IuaV7Xc4BoZhyuwSc=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [风来有暖，不被厚衣束缚的冬日](https://www.xiaohongshu.com/user/profile/57f754257fc5b87221b479da/6abcb7a6000000000b00501e?xsec_token=ABKekNW-wYLtJDCraCSp-tK1Kx3uzQVskV7Sv2aIgHb0Q=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [🏜️沙海行迹，拥抱荒野自由呼吸](https://www.xiaohongshu.com/user/profile/57f754257fc5b87221b479da/6abcb40900000000140027ff?xsec_token=ABKekNW-wYLtJDCraCSp-tK4J0hj16V3KJYNdGJD7yeIw=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [分区聚温锁暖，轻绒相伴自在穿行](https://www.xiaohongshu.com/user/profile/57f754257fc5b87221b479da/6abcb2ef000000001400215a?xsec_token=ABKekNW-wYLtJDCraCSp-tK2bda7_EC-amPLtuqbIQsPg=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [山野赴寒，于山野拥抱轻盈暖意](https://www.xiaohongshu.com/user/profile/57f754257fc5b87221b479da/6abcb25e000000000b006f6d?xsec_token=ABKekNW-wYLtJDCraCSp-tK8ATtgT0XQdkyZ9B0dS9AFE=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1457,16 +1457,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [痛苦蚕食着心气](/user/profile/5bc9f654ab95290001824e34/6adc8d80000000002403fd8a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOb_OLshW3J2fNJ_e9e6H7Lw=&xsec_source=pc_user) | 156 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [执念会变成遗憾吗？](/user/profile/5bc9f654ab95290001824e34/6adc8d5e000000002c01888b?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWUEiLN9m1r5lYgShaF8Cek=&xsec_source=pc_user) | 127 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [虞昶轩永远不会放弃叶平君](/user/profile/5bc9f654ab95290001824e34/6adc8d370000000031027750?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOTX-eFreAyUk-pFHCQLrHvk=&xsec_source=pc_user) | 110 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [默默守护已是你我间最近的距离](/user/profile/5bc9f654ab95290001824e34/6adc8d02000000002c013d7b?xsec_token=ABDs6XTUuQjZM-p8qe1u7lORe5ahCqApitTCVQPA7ehrc=&xsec_source=pc_user) | 142 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [生于微末，向上扎根](/user/profile/5bc9f654ab95290001824e34/6adc8c52000000002403b5bc?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOUXc24NRxptBn9rWss1HnRQ=&xsec_source=pc_user) | 171 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [婚书一字一句皆是真情](/user/profile/5bc9f654ab95290001824e34/6adc8c0e000000002c0136f5?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOW3n_MK1RrE1LtMxynR4c3A=&xsec_source=pc_user) | 57 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [咫尺间只剩你我的呼吸交叠](/user/profile/5bc9f654ab95290001824e34/6adc8be0000000002c0167c6?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWcyN6dkzcrT8xweVfKy-DY=&xsec_source=pc_user) | 92 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [滚烫心愿夜，三倍生日快乐！哥哥们齐聚为邵子恒 邵子娇 和王以太 儿子陶陶送上生日](/user/profile/5bc9f654ab95290001824e34/6adc76650000000032017e4e?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOd7tiBwW52_4z7PDLBlB4Nw=&xsec_source=pc_user) | 787 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [永远会被伟大的群像感动！小沈阳 带领哥哥唱响《我的好兄弟》，一句歌词一份情谊，是](/user/profile/5bc9f654ab95290001824e34/6adc765d000000002b02a93a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOcSEwc-qyont90oqJNiGFh0=&xsec_source=pc_user) | 685 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [满江 给 邵子恒 颁 “最美少年” 奖忍不住泪目，感慨jojo和子恒是他来节目最](/user/profile/5bc9f654ab95290001824e34/6adc73e60000000033009659?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOZZ8uXzb43EHyLZEVz_nevs=&xsec_source=pc_user) | 278 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [痛苦蚕食着心气](https://www.xiaohongshu.com/user/profile/5bc9f654ab95290001824e34/6adc8d80000000002403fd8a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOb_OLshW3J2fNJ_e9e6H7Lw=&xsec_source=pc_user) | 156 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [执念会变成遗憾吗？](https://www.xiaohongshu.com/user/profile/5bc9f654ab95290001824e34/6adc8d5e000000002c01888b?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWUEiLN9m1r5lYgShaF8Cek=&xsec_source=pc_user) | 127 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [虞昶轩永远不会放弃叶平君](https://www.xiaohongshu.com/user/profile/5bc9f654ab95290001824e34/6adc8d370000000031027750?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOTX-eFreAyUk-pFHCQLrHvk=&xsec_source=pc_user) | 110 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [默默守护已是你我间最近的距离](https://www.xiaohongshu.com/user/profile/5bc9f654ab95290001824e34/6adc8d02000000002c013d7b?xsec_token=ABDs6XTUuQjZM-p8qe1u7lORe5ahCqApitTCVQPA7ehrc=&xsec_source=pc_user) | 142 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [生于微末，向上扎根](https://www.xiaohongshu.com/user/profile/5bc9f654ab95290001824e34/6adc8c52000000002403b5bc?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOUXc24NRxptBn9rWss1HnRQ=&xsec_source=pc_user) | 171 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [婚书一字一句皆是真情](https://www.xiaohongshu.com/user/profile/5bc9f654ab95290001824e34/6adc8c0e000000002c0136f5?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOW3n_MK1RrE1LtMxynR4c3A=&xsec_source=pc_user) | 57 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [咫尺间只剩你我的呼吸交叠](https://www.xiaohongshu.com/user/profile/5bc9f654ab95290001824e34/6adc8be0000000002c0167c6?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWcyN6dkzcrT8xweVfKy-DY=&xsec_source=pc_user) | 92 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [滚烫心愿夜，三倍生日快乐！哥哥们齐聚为邵子恒 邵子娇 和王以太 儿子陶陶送上生日](https://www.xiaohongshu.com/user/profile/5bc9f654ab95290001824e34/6adc76650000000032017e4e?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOd7tiBwW52_4z7PDLBlB4Nw=&xsec_source=pc_user) | 787 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [永远会被伟大的群像感动！小沈阳 带领哥哥唱响《我的好兄弟》，一句歌词一份情谊，是](https://www.xiaohongshu.com/user/profile/5bc9f654ab95290001824e34/6adc765d000000002b02a93a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOcSEwc-qyont90oqJNiGFh0=&xsec_source=pc_user) | 685 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [满江 给 邵子恒 颁 “最美少年” 奖忍不住泪目，感慨jojo和子恒是他来节目最](https://www.xiaohongshu.com/user/profile/5bc9f654ab95290001824e34/6adc73e60000000033009659?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOZZ8uXzb43EHyLZEVz_nevs=&xsec_source=pc_user) | 278 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1478,16 +1478,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [上海陆家嘴咖啡节猝不及防地结束了](/user/profile/5fc8ad9d0000000001008fa9/6adcc54c0000000033036e50?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYtbdEuoaVB4KaklKkbWRI4=&xsec_source=pc_user) | 378 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [全球咖啡馆最多的城市，茶颜来拜师了！](/user/profile/5fc8ad9d0000000001008fa9/6adc69e90000000033029ccc?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOTmD7qdbPSJPt4gBCcVpUTY=&xsec_source=pc_user) | 184 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [受台风”蔷琵”影响🌀陆家嘴咖啡节暂停🈺一天](/user/profile/5fc8ad9d0000000001008fa9/6adb6bcb0000000025021141?xsec_token=ABOHjHfb6EKElMsFgRs0-rXdxyLsT49bUkL8yNScBnysY=&xsec_source=pc_user) | 174 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [降温了，来茶颜喝杯热的暖暖身子吧~](/user/profile/5fc8ad9d0000000001008fa9/6ad8824e0000000033028ddd?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WorXvDTtMT-Eq2R8FAn0tSig=&xsec_source=pc_user) | 296 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [带你陆家嘴咖啡节找茶颜，还有现场最新调整！](/user/profile/5fc8ad9d0000000001008fa9/6ad8341000000000310377e0?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WogKVinFqHekPNirCHkK6-3c=&xsec_source=pc_user) | 259 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [✌️茶颜陆家嘴咖啡节第一天！沪湘学习一下~](/user/profile/5fc8ad9d0000000001008fa9/6ad71884000000003100a40c?xsec_token=ABpKnkYJs1kgWNR5HTNWpY43ekUC8Gv6C6n_m9e2Eia_E=&xsec_source=pc_user) | 259 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [未来七天☕️上海陆家嘴咖啡节👋请多多关照](/user/profile/5fc8ad9d0000000001008fa9/6ad498c2000000002803ddee?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZlsjBjhDUy2sDJmfb5X5JTo=&xsec_source=pc_user) | 1519 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [我写文案✍️崽也“写”文案](/user/profile/5fc8ad9d0000000001008fa9/6ad2ebe200000000020125ac?xsec_token=ABafwMDzzk59aTQuHDEZTF25poisM3VN-GOeVGJfUCO7M=&xsec_source=pc_user) | 253 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [茶颜入沪，咖啡节限定周边来咯🎉揪6️⃣先送🎁](/user/profile/5fc8ad9d0000000001008fa9/6acefb5700000000150039ef?xsec_token=AB5vde3dKnnHCqaY2b53H6aNz7h7RwJNdG4z9qs04hQqM=&xsec_source=pc_user) | 638 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [终于来沪🥰欢迎光临陆家嘴咖啡节🎊](/user/profile/5fc8ad9d0000000001008fa9/6acdb50b000000001a032f20?xsec_token=ABsaDzKuoCuGLYLqqKwfmdav5Q3srdW4br1dHA0rBfCgk=&xsec_source=pc_user) | 3801 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [上海陆家嘴咖啡节猝不及防地结束了](https://www.xiaohongshu.com/user/profile/5fc8ad9d0000000001008fa9/6adcc54c0000000033036e50?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYtbdEuoaVB4KaklKkbWRI4=&xsec_source=pc_user) | 378 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [全球咖啡馆最多的城市，茶颜来拜师了！](https://www.xiaohongshu.com/user/profile/5fc8ad9d0000000001008fa9/6adc69e90000000033029ccc?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOTmD7qdbPSJPt4gBCcVpUTY=&xsec_source=pc_user) | 184 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [受台风”蔷琵”影响🌀陆家嘴咖啡节暂停🈺一天](https://www.xiaohongshu.com/user/profile/5fc8ad9d0000000001008fa9/6adb6bcb0000000025021141?xsec_token=ABOHjHfb6EKElMsFgRs0-rXdxyLsT49bUkL8yNScBnysY=&xsec_source=pc_user) | 174 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [降温了，来茶颜喝杯热的暖暖身子吧~](https://www.xiaohongshu.com/user/profile/5fc8ad9d0000000001008fa9/6ad8824e0000000033028ddd?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WorXvDTtMT-Eq2R8FAn0tSig=&xsec_source=pc_user) | 296 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [带你陆家嘴咖啡节找茶颜，还有现场最新调整！](https://www.xiaohongshu.com/user/profile/5fc8ad9d0000000001008fa9/6ad8341000000000310377e0?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WogKVinFqHekPNirCHkK6-3c=&xsec_source=pc_user) | 259 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [✌️茶颜陆家嘴咖啡节第一天！沪湘学习一下~](https://www.xiaohongshu.com/user/profile/5fc8ad9d0000000001008fa9/6ad71884000000003100a40c?xsec_token=ABpKnkYJs1kgWNR5HTNWpY43ekUC8Gv6C6n_m9e2Eia_E=&xsec_source=pc_user) | 259 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [未来七天☕️上海陆家嘴咖啡节👋请多多关照](https://www.xiaohongshu.com/user/profile/5fc8ad9d0000000001008fa9/6ad498c2000000002803ddee?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZlsjBjhDUy2sDJmfb5X5JTo=&xsec_source=pc_user) | 1519 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [我写文案✍️崽也“写”文案](https://www.xiaohongshu.com/user/profile/5fc8ad9d0000000001008fa9/6ad2ebe200000000020125ac?xsec_token=ABafwMDzzk59aTQuHDEZTF25poisM3VN-GOeVGJfUCO7M=&xsec_source=pc_user) | 253 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [茶颜入沪，咖啡节限定周边来咯🎉揪6️⃣先送🎁](https://www.xiaohongshu.com/user/profile/5fc8ad9d0000000001008fa9/6acefb5700000000150039ef?xsec_token=AB5vde3dKnnHCqaY2b53H6aNz7h7RwJNdG4z9qs04hQqM=&xsec_source=pc_user) | 638 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [终于来沪🥰欢迎光临陆家嘴咖啡节🎊](https://www.xiaohongshu.com/user/profile/5fc8ad9d0000000001008fa9/6acdb50b000000001a032f20?xsec_token=ABsaDzKuoCuGLYLqqKwfmdav5Q3srdW4br1dHA0rBfCgk=&xsec_source=pc_user) | 3801 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1499,16 +1499,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [第一场秋雨，轻轻敲着窗](/user/profile/5c6d04800000000012006440/6adc4752000000002403a6d6?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOSLHL0KlkfIJC4Dh2986yVE=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [叶落知霜降，肤燥知秋深](/user/profile/5c6d04800000000012006440/6adad117000000002c012837?xsec_token=ABTIFRujOpmcVoiBN3DNQBhXLR2Vjya2jxwhpz6jwy0_w=&xsec_source=pc_user) | 54 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [一抹属于深秋的明媚色彩](/user/profile/5c6d04800000000012006440/6ad9ce06000000003101cbf8?xsec_token=ABP4PNbYLvxHeE671GGrWoW2IxJHQUSmBx5NhqqCshTIM=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [关于益生菌287面膜，一次说清👇](/user/profile/5c6d04800000000012006440/6ad8638b000000002c0101d5?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WotcHikBK7wAXUOrkq9EVgP0=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [「万物在场，共生本真」](/user/profile/5c6d04800000000012006440/6ad72c78000000002900991c?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4wv8LsbW1FgA922BtP5cs7Y=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [🍂秋季内外修护局，姨妈期也要稳稳的！](/user/profile/5c6d04800000000012006440/6ad6dbd7000000000c00d779?xsec_token=AB2VMklUc7m7lTuZUSNNfgXUXdRRQnslMH6sRM0-qrFyA=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [近距离社交的底气，是好皮肤给的！](/user/profile/5c6d04800000000012006440/6ad1e4bf0000000018006eee?xsec_token=ABHrEnlCngvviMdYbCbvUXFaszR3yoxUSg1mkL59JUHBg=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [从1到9，瑷尔博士4度登榜IFSCC](/user/profile/5c6d04800000000012006440/6acf2940000000000b0056d0?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvYUuW9e-1aW5sBQzNDCm1GM=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [IFSCC科研成果落地！细胞级修护面膜](/user/profile/5c6d04800000000012006440/6acc9470000000000a0279b1?xsec_token=ABnv53kS6xMCN27KNnWIjwmf7_vfpTeLi1zbkwHsO3cOw=&xsec_source=pc_user) | 11 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [瑷尔博士周年庆来袭💙](/user/profile/5c6d04800000000012006440/6acc52c5000000001303d8f2?xsec_token=ABnv53kS6xMCN27KNnWIjwmQGnEDJ06Kre73e_5bX30uc=&xsec_source=pc_user) | 547 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [第一场秋雨，轻轻敲着窗](https://www.xiaohongshu.com/user/profile/5c6d04800000000012006440/6adc4752000000002403a6d6?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOSLHL0KlkfIJC4Dh2986yVE=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [叶落知霜降，肤燥知秋深](https://www.xiaohongshu.com/user/profile/5c6d04800000000012006440/6adad117000000002c012837?xsec_token=ABTIFRujOpmcVoiBN3DNQBhXLR2Vjya2jxwhpz6jwy0_w=&xsec_source=pc_user) | 54 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [一抹属于深秋的明媚色彩](https://www.xiaohongshu.com/user/profile/5c6d04800000000012006440/6ad9ce06000000003101cbf8?xsec_token=ABP4PNbYLvxHeE671GGrWoW2IxJHQUSmBx5NhqqCshTIM=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [关于益生菌287面膜，一次说清👇](https://www.xiaohongshu.com/user/profile/5c6d04800000000012006440/6ad8638b000000002c0101d5?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WotcHikBK7wAXUOrkq9EVgP0=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [「万物在场，共生本真」](https://www.xiaohongshu.com/user/profile/5c6d04800000000012006440/6ad72c78000000002900991c?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4wv8LsbW1FgA922BtP5cs7Y=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [🍂秋季内外修护局，姨妈期也要稳稳的！](https://www.xiaohongshu.com/user/profile/5c6d04800000000012006440/6ad6dbd7000000000c00d779?xsec_token=AB2VMklUc7m7lTuZUSNNfgXUXdRRQnslMH6sRM0-qrFyA=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [近距离社交的底气，是好皮肤给的！](https://www.xiaohongshu.com/user/profile/5c6d04800000000012006440/6ad1e4bf0000000018006eee?xsec_token=ABHrEnlCngvviMdYbCbvUXFaszR3yoxUSg1mkL59JUHBg=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [从1到9，瑷尔博士4度登榜IFSCC](https://www.xiaohongshu.com/user/profile/5c6d04800000000012006440/6acf2940000000000b0056d0?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvYUuW9e-1aW5sBQzNDCm1GM=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [IFSCC科研成果落地！细胞级修护面膜](https://www.xiaohongshu.com/user/profile/5c6d04800000000012006440/6acc9470000000000a0279b1?xsec_token=ABnv53kS6xMCN27KNnWIjwmf7_vfpTeLi1zbkwHsO3cOw=&xsec_source=pc_user) | 11 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [瑷尔博士周年庆来袭💙](https://www.xiaohongshu.com/user/profile/5c6d04800000000012006440/6acc52c5000000001303d8f2?xsec_token=ABnv53kS6xMCN27KNnWIjwmQGnEDJ06Kre73e_5bX30uc=&xsec_source=pc_user) | 547 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1520,16 +1520,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [海口出片预警🚨来海边承包你的OOTD！](/user/profile/5bab4fbc6c0ad900015d6ac1/6adb0ac10000000032014cab?xsec_token=ABOHjHfb6EKElMsFgRs0-rXceOuUYrZhjpdWUNf4_hLDE=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [滴！秋冬必buy单品，CC交卷了👀](/user/profile/5bab4fbc6c0ad900015d6ac1/6ad724ad000000003100450c?xsec_token=ABpKnkYJs1kgWNR5HTNWpY48M3gzlzPHFzVhxbxJ6V1tU=&xsec_source=pc_user) | 46 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [捕捉CC的云感松弛时刻](/user/profile/5bab4fbc6c0ad900015d6ac1/6ad724970000000026038aec?xsec_token=ABpKnkYJs1kgWNR5HTNWpY45AtZm-ffgOcrOezTIdA7dE=&xsec_source=pc_user) | 69 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [跨洋签收｜来自洛杉矶的加急包裹 ✈️📦](/user/profile/5bab4fbc6c0ad900015d6ac1/6ad9ff43000000002b01e2f3?xsec_token=ABP4PNbYLvxHeE671GGrWoW-0GdsMKDy0hys9P2x-CAcw=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [今天的C位，当然是CC🎂](/user/profile/5bab4fbc6c0ad900015d6ac1/6ad9bc87000000002a028cdd?xsec_token=ABP4PNbYLvxHeE671GGrWoW5FbFmiXGiZ99JIxHMAGg2w=&xsec_source=pc_user) | 107 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [温暖加身，刚刚好](/user/profile/5bab4fbc6c0ad900015d6ac1/6ad724750000000030007553?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4_tQxnLPm0Rf5lqK3lRJBCo=&xsec_source=pc_user) | 60 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [秋日一身轻云感，刚刚好 ☁ 🍂](/user/profile/5bab4fbc6c0ad900015d6ac1/6ad750490000000027020976?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4xN_P2DwzhN4x22biu4d8TI=&xsec_source=pc_user) | 35 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [一块碳板，藏着怎样的舒适科技创新](/user/profile/5bab4fbc6c0ad900015d6ac1/6ad85a53000000002d0071b3?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WomettS-0soYsLpowUY-QusQ=&xsec_source=pc_user) | 18 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [女子百公里冠军！尚雪儿把九寨沟跑成主场！](/user/profile/5bab4fbc6c0ad900015d6ac1/6ad75d74000000002a004f73?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4xhehw7jSTVy8-MVENKa4Bk=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [刷新PB不受伤｜4个稳中求胜的小Tips💡](/user/profile/5bab4fbc6c0ad900015d6ac1/6ad615fe000000002803a6f7?xsec_token=AB2VMklUc7m7lTuZUSNNfgXRwBpa605iOA7-25pfD2HCQ=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [海口出片预警🚨来海边承包你的OOTD！](https://www.xiaohongshu.com/user/profile/5bab4fbc6c0ad900015d6ac1/6adb0ac10000000032014cab?xsec_token=ABOHjHfb6EKElMsFgRs0-rXceOuUYrZhjpdWUNf4_hLDE=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [滴！秋冬必buy单品，CC交卷了👀](https://www.xiaohongshu.com/user/profile/5bab4fbc6c0ad900015d6ac1/6ad724ad000000003100450c?xsec_token=ABpKnkYJs1kgWNR5HTNWpY48M3gzlzPHFzVhxbxJ6V1tU=&xsec_source=pc_user) | 46 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [捕捉CC的云感松弛时刻](https://www.xiaohongshu.com/user/profile/5bab4fbc6c0ad900015d6ac1/6ad724970000000026038aec?xsec_token=ABpKnkYJs1kgWNR5HTNWpY45AtZm-ffgOcrOezTIdA7dE=&xsec_source=pc_user) | 69 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [跨洋签收｜来自洛杉矶的加急包裹 ✈️📦](https://www.xiaohongshu.com/user/profile/5bab4fbc6c0ad900015d6ac1/6ad9ff43000000002b01e2f3?xsec_token=ABP4PNbYLvxHeE671GGrWoW-0GdsMKDy0hys9P2x-CAcw=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [今天的C位，当然是CC🎂](https://www.xiaohongshu.com/user/profile/5bab4fbc6c0ad900015d6ac1/6ad9bc87000000002a028cdd?xsec_token=ABP4PNbYLvxHeE671GGrWoW5FbFmiXGiZ99JIxHMAGg2w=&xsec_source=pc_user) | 107 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [温暖加身，刚刚好](https://www.xiaohongshu.com/user/profile/5bab4fbc6c0ad900015d6ac1/6ad724750000000030007553?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4_tQxnLPm0Rf5lqK3lRJBCo=&xsec_source=pc_user) | 60 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [秋日一身轻云感，刚刚好 ☁ 🍂](https://www.xiaohongshu.com/user/profile/5bab4fbc6c0ad900015d6ac1/6ad750490000000027020976?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4xN_P2DwzhN4x22biu4d8TI=&xsec_source=pc_user) | 35 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [一块碳板，藏着怎样的舒适科技创新](https://www.xiaohongshu.com/user/profile/5bab4fbc6c0ad900015d6ac1/6ad85a53000000002d0071b3?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WomettS-0soYsLpowUY-QusQ=&xsec_source=pc_user) | 18 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [女子百公里冠军！尚雪儿把九寨沟跑成主场！](https://www.xiaohongshu.com/user/profile/5bab4fbc6c0ad900015d6ac1/6ad75d74000000002a004f73?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4xhehw7jSTVy8-MVENKa4Bk=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [刷新PB不受伤｜4个稳中求胜的小Tips💡](https://www.xiaohongshu.com/user/profile/5bab4fbc6c0ad900015d6ac1/6ad615fe000000002803a6f7?xsec_token=AB2VMklUc7m7lTuZUSNNfgXRwBpa605iOA7-25pfD2HCQ=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1541,16 +1541,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [遇到催婚催生我就这样回怼](/user/profile/5c558aae000000001100ddb8/6add62fd000000003302a43f?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMnEUOyS-vLhMD7ojh4kmAUs=&xsec_source=pc_user) | 31 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [言尚疯感](/user/profile/5c558aae000000001100ddb8/6add6273000000002c01d0dc?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMlVYVLzMOvQ_5YNWmmmFRxE=&xsec_source=pc_user) | 835 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [待到河清海晏，我们后会有期](/user/profile/5c558aae000000001100ddb8/6add518d000000002c031874?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMqmVP8tgwSEIGk4MgdlQ4PE=&xsec_source=pc_user) | 377 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [漫天烟花下，我们拉钩盖章](/user/profile/5c558aae000000001100ddb8/6add510c000000002c0202c1?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMl-C9TAQIqMSz0J1JyQOGOY=&xsec_source=pc_user) | 552 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [河清海晏首发剧照](/user/profile/5c558aae000000001100ddb8/6add5298000000002a01daa3?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMgnRi1MSmGRJeE_I4xdLqKY=&xsec_source=pc_user) | 163 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [书生傍上公主喜提大house](/user/profile/5c558aae000000001100ddb8/6add6264000000002c024ae5?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMmkfOZRfSPkG-lXrGg1dvr0=&xsec_source=pc_user) | 383 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [河清海晏官宣杀青](/user/profile/5c558aae000000001100ddb8/6add520d000000003103a68d?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMvS7CRiaeHiniCseLa50doE=&xsec_source=pc_user) | 251 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [言尚被长公主迷晕带走](/user/profile/5c558aae000000001100ddb8/6add61bb000000002a01fa67?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMjXC1MfJEj7EprCSTAYgMDY=&xsec_source=pc_user) | 1007 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [宋雨琦你还有多少惊喜](/user/profile/5c558aae000000001100ddb8/6adcaf96000000003303064a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYdxGf6xhPYhc5KEeeZha0A=&xsec_source=pc_user) | 2214 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [宋雨琦真是又美又会唱又会创作](/user/profile/5c558aae000000001100ddb8/6adcad1e0000000033033d5a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOUpjf_lPzVOcrt4MhR6p81c=&xsec_source=pc_user) | 926 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [遇到催婚催生我就这样回怼](https://www.xiaohongshu.com/user/profile/5c558aae000000001100ddb8/6add62fd000000003302a43f?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMnEUOyS-vLhMD7ojh4kmAUs=&xsec_source=pc_user) | 31 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [言尚疯感](https://www.xiaohongshu.com/user/profile/5c558aae000000001100ddb8/6add6273000000002c01d0dc?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMlVYVLzMOvQ_5YNWmmmFRxE=&xsec_source=pc_user) | 835 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [待到河清海晏，我们后会有期](https://www.xiaohongshu.com/user/profile/5c558aae000000001100ddb8/6add518d000000002c031874?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMqmVP8tgwSEIGk4MgdlQ4PE=&xsec_source=pc_user) | 377 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [漫天烟花下，我们拉钩盖章](https://www.xiaohongshu.com/user/profile/5c558aae000000001100ddb8/6add510c000000002c0202c1?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMl-C9TAQIqMSz0J1JyQOGOY=&xsec_source=pc_user) | 552 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [河清海晏首发剧照](https://www.xiaohongshu.com/user/profile/5c558aae000000001100ddb8/6add5298000000002a01daa3?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMgnRi1MSmGRJeE_I4xdLqKY=&xsec_source=pc_user) | 163 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [书生傍上公主喜提大house](https://www.xiaohongshu.com/user/profile/5c558aae000000001100ddb8/6add6264000000002c024ae5?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMmkfOZRfSPkG-lXrGg1dvr0=&xsec_source=pc_user) | 383 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [河清海晏官宣杀青](https://www.xiaohongshu.com/user/profile/5c558aae000000001100ddb8/6add520d000000003103a68d?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMvS7CRiaeHiniCseLa50doE=&xsec_source=pc_user) | 251 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [言尚被长公主迷晕带走](https://www.xiaohongshu.com/user/profile/5c558aae000000001100ddb8/6add61bb000000002a01fa67?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMjXC1MfJEj7EprCSTAYgMDY=&xsec_source=pc_user) | 1007 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [宋雨琦你还有多少惊喜](https://www.xiaohongshu.com/user/profile/5c558aae000000001100ddb8/6adcaf96000000003303064a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYdxGf6xhPYhc5KEeeZha0A=&xsec_source=pc_user) | 2214 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [宋雨琦真是又美又会唱又会创作](https://www.xiaohongshu.com/user/profile/5c558aae000000001100ddb8/6adcad1e0000000033033d5a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOUpjf_lPzVOcrt4MhR6p81c=&xsec_source=pc_user) | 926 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1562,16 +1562,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [复活时刻中奖公布｜一年份复活水派送中](/user/profile/5c3eb2260000000007025621/6ad0aaa70000000018014441?xsec_token=ABIZBSQ3AsasJnBjanXdxY4qUjJ5pk3zDEizwntYnV3TM=&xsec_source=pc_user) | 196 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [持妆明星NO.1🥇DW粉底液限时惊喜空降🎁](/user/profile/5c3eb2260000000007025621/6ad040c200000000140039c6?xsec_token=ABIZBSQ3AsasJnBjanXdxY4heov8oy2JIoSTDlKqk9loU=&xsec_source=pc_user) | 1986 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [幕后花絮｜吴千语纵横人生的答案](/user/profile/5c3eb2260000000007025621/6acf3e4400000000020294ce?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvcCBqlb6Cyq-4fvJb5vzd_U=&xsec_source=pc_user) | 69 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [惊喜盒子限时上线，好礼等你来🐱🎁](/user/profile/5c3eb2260000000007025621/6acf50ba000000001c01cf32?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvRQNsXKFpOF6VBvql83eTSo=&xsec_source=pc_user) | 2140 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [4500份惊喜好礼掉落中，速来体验！](/user/profile/5c3eb2260000000007025621/6acf4b3b0000000015002da5?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvcqGUUppNNZhJrhilxyOsOQ=&xsec_source=pc_user) | 635 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [⏳惊喜盒子限时开抢，福利空降🎁](/user/profile/5c3eb2260000000007025621/6acdcdb9000000001a02451a?xsec_token=ABsaDzKuoCuGLYLqqKwfmdamREOpRiGPicXynma3jpzJY=&xsec_source=pc_user) | 1672 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [惊喜盒子｜雅诗兰黛白金黑神话面霜掉落中](/user/profile/5c3eb2260000000007025621/6acdf38c000000001403bdcc?xsec_token=ABsaDzKuoCuGLYLqqKwfmdasOojLOdWezf0PRUCic3afA=&xsec_source=pc_user) | 1053 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [粉红丝带｜守护女性乳腺健康，进阶年轻状态](/user/profile/5c3eb2260000000007025621/6acc8bcf0000000018010eab?xsec_token=ABnv53kS6xMCN27KNnWIjwmSFo51MEdJ890qZjfL549QA=&xsec_source=pc_user) | 82 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [粉红丝带关爱月，从关注乳腺健康开始](/user/profile/5c3eb2260000000007025621/6aca2b33000000001403a435?xsec_token=ABlMUfWD2WP_ZhwbJA6vmyRJSjDh01KvpPnCMlbLKJ21g=&xsec_source=pc_user) | 46 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [解锁Twins的肌肤全修秘诀](/user/profile/5c3eb2260000000007025621/6acc4d800000000018014c38?xsec_token=ABnv53kS6xMCN27KNnWIjwmYoFevG8jtS4Vo9kbeNGAkQ=&xsec_source=pc_user) | 665 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [复活时刻中奖公布｜一年份复活水派送中](https://www.xiaohongshu.com/user/profile/5c3eb2260000000007025621/6ad0aaa70000000018014441?xsec_token=ABIZBSQ3AsasJnBjanXdxY4qUjJ5pk3zDEizwntYnV3TM=&xsec_source=pc_user) | 196 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [持妆明星NO.1🥇DW粉底液限时惊喜空降🎁](https://www.xiaohongshu.com/user/profile/5c3eb2260000000007025621/6ad040c200000000140039c6?xsec_token=ABIZBSQ3AsasJnBjanXdxY4heov8oy2JIoSTDlKqk9loU=&xsec_source=pc_user) | 1986 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [幕后花絮｜吴千语纵横人生的答案](https://www.xiaohongshu.com/user/profile/5c3eb2260000000007025621/6acf3e4400000000020294ce?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvcCBqlb6Cyq-4fvJb5vzd_U=&xsec_source=pc_user) | 69 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [惊喜盒子限时上线，好礼等你来🐱🎁](https://www.xiaohongshu.com/user/profile/5c3eb2260000000007025621/6acf50ba000000001c01cf32?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvRQNsXKFpOF6VBvql83eTSo=&xsec_source=pc_user) | 2140 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [4500份惊喜好礼掉落中，速来体验！](https://www.xiaohongshu.com/user/profile/5c3eb2260000000007025621/6acf4b3b0000000015002da5?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvcqGUUppNNZhJrhilxyOsOQ=&xsec_source=pc_user) | 635 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [⏳惊喜盒子限时开抢，福利空降🎁](https://www.xiaohongshu.com/user/profile/5c3eb2260000000007025621/6acdcdb9000000001a02451a?xsec_token=ABsaDzKuoCuGLYLqqKwfmdamREOpRiGPicXynma3jpzJY=&xsec_source=pc_user) | 1672 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [惊喜盒子｜雅诗兰黛白金黑神话面霜掉落中](https://www.xiaohongshu.com/user/profile/5c3eb2260000000007025621/6acdf38c000000001403bdcc?xsec_token=ABsaDzKuoCuGLYLqqKwfmdasOojLOdWezf0PRUCic3afA=&xsec_source=pc_user) | 1053 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [粉红丝带｜守护女性乳腺健康，进阶年轻状态](https://www.xiaohongshu.com/user/profile/5c3eb2260000000007025621/6acc8bcf0000000018010eab?xsec_token=ABnv53kS6xMCN27KNnWIjwmSFo51MEdJ890qZjfL549QA=&xsec_source=pc_user) | 82 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [粉红丝带关爱月，从关注乳腺健康开始](https://www.xiaohongshu.com/user/profile/5c3eb2260000000007025621/6aca2b33000000001403a435?xsec_token=ABlMUfWD2WP_ZhwbJA6vmyRJSjDh01KvpPnCMlbLKJ21g=&xsec_source=pc_user) | 46 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [解锁Twins的肌肤全修秘诀](https://www.xiaohongshu.com/user/profile/5c3eb2260000000007025621/6acc4d800000000018014c38?xsec_token=ABnv53kS6xMCN27KNnWIjwmYoFevG8jtS4Vo9kbeNGAkQ=&xsec_source=pc_user) | 665 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1583,16 +1583,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [NikeSKIMS ／ 简而不凡](/user/profile/5c65661700000000100130cf/6adc69c9000000002c01c832?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWl2heiJMRZu28xE4fd6lAc=&xsec_source=pc_user) | 33 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [所有人，外表保持冷酷🕶️](/user/profile/5c65661700000000100130cf/6adb11fb0000000033020877?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVjmxGPl0PMJu9NF427J-80=&xsec_source=pc_user) | 32 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [以设计，改写赛场。 Nike United系列，由劳伦·詹姆斯、索菲娅·威尔逊、](/user/profile/5c65661700000000100130cf/6adb2bc4000000002a010b30?xsec_token=ABOHjHfb6EKElMsFgRs0-rXcD9TKQC78x39J2eKU705os=&xsec_source=pc_user) | 35 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [每一双战靴背后，尽显非凡。](/user/profile/5c65661700000000100130cf/6adb2ba10000000025022c52?xsec_token=ABOHjHfb6EKElMsFgRs0-rXc_U7ERq9p-8Np4YbIJkMj8=&xsec_source=pc_user) | 48 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [与球场上的狠角色联手出击。](/user/profile/5c65661700000000100130cf/6adb27a5000000003301e3fc?xsec_token=ABOHjHfb6EKElMsFgRs0-rXV1IUzq2DMg13m7xE85N91w=&xsec_source=pc_user) | 39 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [片场日记｜👀迪娜DINA最近在忙什么？](/user/profile/5c65661700000000100130cf/6ada0ed40000000033018427?xsec_token=ABTIFRujOpmcVoiBN3DNQBhbD2p5IeDLoZFk7n-F3s9o4=&xsec_source=pc_user) | 40 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [全冬无休系列｜风头无休](/user/profile/5c65661700000000100130cf/6ada0ea0000000002a010edf?xsec_token=ABTIFRujOpmcVoiBN3DNQBhWJXyUxeQ_tNH1LE17UKt1c=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [👂来听听米卡的答案是…](/user/profile/5c65661700000000100130cf/6ada0aa5000000002c01edb0?xsec_token=ABTIFRujOpmcVoiBN3DNQBhfCzVHFfGxMJ2WzWtlD9xnQ=&xsec_source=pc_user) | 662 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [全冬无休｜冬天坚持出门的人，都穿什么？](/user/profile/5c65661700000000100130cf/6adab191000000002a02a7fc?xsec_token=ABTIFRujOpmcVoiBN3DNQBhQuuIfq6Qv3ewWlHrGbcJgY=&xsec_source=pc_user) | 1342 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [这一站，上海。](/user/profile/5c65661700000000100130cf/6ad9eeb8000000002c024ede?xsec_token=ABP4PNbYLvxHeE671GGrWoW1Pvi75UrMi5ujX4RDV8VKE=&xsec_source=pc_user) | 196 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [NikeSKIMS ／ 简而不凡](https://www.xiaohongshu.com/user/profile/5c65661700000000100130cf/6adc69c9000000002c01c832?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWl2heiJMRZu28xE4fd6lAc=&xsec_source=pc_user) | 33 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [所有人，外表保持冷酷🕶️](https://www.xiaohongshu.com/user/profile/5c65661700000000100130cf/6adb11fb0000000033020877?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVjmxGPl0PMJu9NF427J-80=&xsec_source=pc_user) | 32 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [以设计，改写赛场。 Nike United系列，由劳伦·詹姆斯、索菲娅·威尔逊、](https://www.xiaohongshu.com/user/profile/5c65661700000000100130cf/6adb2bc4000000002a010b30?xsec_token=ABOHjHfb6EKElMsFgRs0-rXcD9TKQC78x39J2eKU705os=&xsec_source=pc_user) | 35 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [每一双战靴背后，尽显非凡。](https://www.xiaohongshu.com/user/profile/5c65661700000000100130cf/6adb2ba10000000025022c52?xsec_token=ABOHjHfb6EKElMsFgRs0-rXc_U7ERq9p-8Np4YbIJkMj8=&xsec_source=pc_user) | 48 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [与球场上的狠角色联手出击。](https://www.xiaohongshu.com/user/profile/5c65661700000000100130cf/6adb27a5000000003301e3fc?xsec_token=ABOHjHfb6EKElMsFgRs0-rXV1IUzq2DMg13m7xE85N91w=&xsec_source=pc_user) | 39 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [片场日记｜👀迪娜DINA最近在忙什么？](https://www.xiaohongshu.com/user/profile/5c65661700000000100130cf/6ada0ed40000000033018427?xsec_token=ABTIFRujOpmcVoiBN3DNQBhbD2p5IeDLoZFk7n-F3s9o4=&xsec_source=pc_user) | 40 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [全冬无休系列｜风头无休](https://www.xiaohongshu.com/user/profile/5c65661700000000100130cf/6ada0ea0000000002a010edf?xsec_token=ABTIFRujOpmcVoiBN3DNQBhWJXyUxeQ_tNH1LE17UKt1c=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [👂来听听米卡的答案是…](https://www.xiaohongshu.com/user/profile/5c65661700000000100130cf/6ada0aa5000000002c01edb0?xsec_token=ABTIFRujOpmcVoiBN3DNQBhfCzVHFfGxMJ2WzWtlD9xnQ=&xsec_source=pc_user) | 662 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [全冬无休｜冬天坚持出门的人，都穿什么？](https://www.xiaohongshu.com/user/profile/5c65661700000000100130cf/6adab191000000002a02a7fc?xsec_token=ABTIFRujOpmcVoiBN3DNQBhQuuIfq6Qv3ewWlHrGbcJgY=&xsec_source=pc_user) | 1342 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [这一站，上海。](https://www.xiaohongshu.com/user/profile/5c65661700000000100130cf/6ad9eeb8000000002c024ede?xsec_token=ABP4PNbYLvxHeE671GGrWoW1Pvi75UrMi5ujX4RDV8VKE=&xsec_source=pc_user) | 196 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1604,16 +1604,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [香港迪士尼超级品牌日惊喜来袭](/user/profile/58e661d75e87e72d1c663b25/6adc734c0000000032021e62?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOXGwDK12RRQ6k6gNEwWVbsI=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [泰顺，来，就顺了！](/user/profile/58e661d75e87e72d1c663b25/6adb147a000000002a030b8a?xsec_token=ABOHjHfb6EKElMsFgRs0-rXatLlATEB2UjH67y7hBTYJE=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [上海迪士尼双11来了！解锁奇妙新惊喜🏰](/user/profile/58e661d75e87e72d1c663b25/6ad9732000000000310261e5?xsec_token=ABP4PNbYLvxHeE671GGrWoW-gqZ6igThmx8x1J3nVD2zM=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [飞猪双11｜旅行搭子晒单接力开启](/user/profile/58e661d75e87e72d1c663b25/6ad8546a000000002c01a60f?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WouxArSM7k2GpyJaTUzA3-1E=&xsec_source=pc_user) | 48 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [🔥长隆双11！三大福利搞定元旦寒假](/user/profile/58e661d75e87e72d1c663b25/6ad7692b0000000027034581?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4_gBdqS0SxrGrm9FC0Raxk4=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [飞猪超品日 × 上海乐高乐园双 11来袭](/user/profile/58e661d75e87e72d1c663b25/6ad5b228000000003100264f?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpyqE0TkH_gGWy2cDgYBab70=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [谁还不知道万豪双11已经开始了？！](/user/profile/58e661d75e87e72d1c663b25/6ad19670000000001203992b?xsec_token=ABHrEnlCngvviMdYbCbvUXFelw04W0gb_dSG0BCukuEvY=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [双11王炸！￥9.9抵千元？开元森泊赢麻了](/user/profile/58e661d75e87e72d1c663b25/6ad1b9dd000000001c02f6a8?xsec_token=ABHrEnlCngvviMdYbCbvUXFb9bJwZWa9NUAtWlD9CyNZ4=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [官方发布！2026飞猪双11旅行爆款清单来袭！](/user/profile/58e661d75e87e72d1c663b25/6ad0a135000000001400392f?xsec_token=ABIZBSQ3AsasJnBjanXdxY4mFkeoyhlqeWEKopZC6WrA8=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [超级闪促上新！大牌酒店至高加赠6000积分！](/user/profile/58e661d75e87e72d1c663b25/6ad08a49000000001b031eb9?xsec_token=ABIZBSQ3AsasJnBjanXdxY4nxC_XbgJg3y58vgL4_HfAw=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [香港迪士尼超级品牌日惊喜来袭](https://www.xiaohongshu.com/user/profile/58e661d75e87e72d1c663b25/6adc734c0000000032021e62?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOXGwDK12RRQ6k6gNEwWVbsI=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [泰顺，来，就顺了！](https://www.xiaohongshu.com/user/profile/58e661d75e87e72d1c663b25/6adb147a000000002a030b8a?xsec_token=ABOHjHfb6EKElMsFgRs0-rXatLlATEB2UjH67y7hBTYJE=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [上海迪士尼双11来了！解锁奇妙新惊喜🏰](https://www.xiaohongshu.com/user/profile/58e661d75e87e72d1c663b25/6ad9732000000000310261e5?xsec_token=ABP4PNbYLvxHeE671GGrWoW-gqZ6igThmx8x1J3nVD2zM=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [飞猪双11｜旅行搭子晒单接力开启](https://www.xiaohongshu.com/user/profile/58e661d75e87e72d1c663b25/6ad8546a000000002c01a60f?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WouxArSM7k2GpyJaTUzA3-1E=&xsec_source=pc_user) | 48 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [🔥长隆双11！三大福利搞定元旦寒假](https://www.xiaohongshu.com/user/profile/58e661d75e87e72d1c663b25/6ad7692b0000000027034581?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4_gBdqS0SxrGrm9FC0Raxk4=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [飞猪超品日 × 上海乐高乐园双 11来袭](https://www.xiaohongshu.com/user/profile/58e661d75e87e72d1c663b25/6ad5b228000000003100264f?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpyqE0TkH_gGWy2cDgYBab70=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [谁还不知道万豪双11已经开始了？！](https://www.xiaohongshu.com/user/profile/58e661d75e87e72d1c663b25/6ad19670000000001203992b?xsec_token=ABHrEnlCngvviMdYbCbvUXFelw04W0gb_dSG0BCukuEvY=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [双11王炸！￥9.9抵千元？开元森泊赢麻了](https://www.xiaohongshu.com/user/profile/58e661d75e87e72d1c663b25/6ad1b9dd000000001c02f6a8?xsec_token=ABHrEnlCngvviMdYbCbvUXFb9bJwZWa9NUAtWlD9CyNZ4=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [官方发布！2026飞猪双11旅行爆款清单来袭！](https://www.xiaohongshu.com/user/profile/58e661d75e87e72d1c663b25/6ad0a135000000001400392f?xsec_token=ABIZBSQ3AsasJnBjanXdxY4mFkeoyhlqeWEKopZC6WrA8=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [超级闪促上新！大牌酒店至高加赠6000积分！](https://www.xiaohongshu.com/user/profile/58e661d75e87e72d1c663b25/6ad08a49000000001b031eb9?xsec_token=ABIZBSQ3AsasJnBjanXdxY4nxC_XbgJg3y58vgL4_HfAw=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1625,16 +1625,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [🎃万圣节显现，四小只居然有“两副面孔”](/user/profile/601bdd46000000000100222d/6ad9f013000000003102c6af?xsec_token=ABP4PNbYLvxHeE671GGrWoW-EwobL1zjmSvENfSm5mTR4=&xsec_source=pc_user) | 175 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [真栗子来了！给你往暴风雪里放！大块的！](/user/profile/601bdd46000000000100222d/6ad0acf8000000001c00e782?xsec_token=ABIZBSQ3AsasJnBjanXdxY4nmL0wUlG8Irwv3NCXEKZ4E=&xsec_source=pc_user) | 387 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [尊敬的车主，请取走您的专属冰淇淋](/user/profile/601bdd46000000000100222d/6ad398820000000014038a0a?xsec_token=ABEpy5U4CWHv0fVYXHUJV7biXlF8mPhvy0fpqqk6iOXoM=&xsec_source=pc_user) | 293 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [这杯葡萄奶昔，可吸又可嚼？](/user/profile/601bdd46000000000100222d/6acc7e70000000001203b15a?xsec_token=ABnv53kS6xMCN27KNnWIjwmSItSs-5Fj8RP7LAVYqicpI=&xsec_source=pc_user) | 668 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [有颜又有料！出片率99.9%的巨峰葡萄暴风雪](/user/profile/601bdd46000000000100222d/6ac9f6e7000000001802e9e0?xsec_token=ABh4tbhavef8bzCjfEpYZ_aGYGFuSYtY5_3vJIFal1dis=&xsec_source=pc_user) | 398 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [@所有DQ收藏家，请出战！](/user/profile/601bdd46000000000100222d/6ac78026000000000b0044ea?xsec_token=ABuNCNQQCSjuj6hqwGI9VLhp43bfAJacS_SZVizfQxe10=&xsec_source=pc_user) | 79 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [树番茄奶昔上新！一口喝掉秋天的柔风](/user/profile/601bdd46000000000100222d/6abbb02f000000000a026c69?xsec_token=ABdHpgiKotmtyFtqIZq4q8A_KYjxJWGUzIUx63hXCMf3Y=&xsec_source=pc_user) | 163 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [掌管秋日氛围感的蛋糕是？？](/user/profile/601bdd46000000000100222d/6abba752000000000b004205?xsec_token=ABdHpgiKotmtyFtqIZq4q8A6pxLsewkbb86_oGwoEAExA=&xsec_source=pc_user) | 128 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [迎接惊喜，DQ x 雪未来 如约而至！](/user/profile/601bdd46000000000100222d/6ab0b5be000000001203d14b?xsec_token=ABagEmi9ew6kLXsjL_mgtL94bymtZA_UvGm28MAuqHjtM=&xsec_source=pc_user) | 596 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [321变身！「可可不焦绿」报到！](/user/profile/601bdd46000000000100222d/6ab4fe02000000001b02eb70?xsec_token=ABbQXFl6S-QtgJzr_MRXrl37p2ijPzTD9NxyIuh1bt6AY=&xsec_source=pc_user) | 70 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [🎃万圣节显现，四小只居然有“两副面孔”](https://www.xiaohongshu.com/user/profile/601bdd46000000000100222d/6ad9f013000000003102c6af?xsec_token=ABP4PNbYLvxHeE671GGrWoW-EwobL1zjmSvENfSm5mTR4=&xsec_source=pc_user) | 175 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [真栗子来了！给你往暴风雪里放！大块的！](https://www.xiaohongshu.com/user/profile/601bdd46000000000100222d/6ad0acf8000000001c00e782?xsec_token=ABIZBSQ3AsasJnBjanXdxY4nmL0wUlG8Irwv3NCXEKZ4E=&xsec_source=pc_user) | 387 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [尊敬的车主，请取走您的专属冰淇淋](https://www.xiaohongshu.com/user/profile/601bdd46000000000100222d/6ad398820000000014038a0a?xsec_token=ABEpy5U4CWHv0fVYXHUJV7biXlF8mPhvy0fpqqk6iOXoM=&xsec_source=pc_user) | 293 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [这杯葡萄奶昔，可吸又可嚼？](https://www.xiaohongshu.com/user/profile/601bdd46000000000100222d/6acc7e70000000001203b15a?xsec_token=ABnv53kS6xMCN27KNnWIjwmSItSs-5Fj8RP7LAVYqicpI=&xsec_source=pc_user) | 668 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [有颜又有料！出片率99.9%的巨峰葡萄暴风雪](https://www.xiaohongshu.com/user/profile/601bdd46000000000100222d/6ac9f6e7000000001802e9e0?xsec_token=ABh4tbhavef8bzCjfEpYZ_aGYGFuSYtY5_3vJIFal1dis=&xsec_source=pc_user) | 398 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [@所有DQ收藏家，请出战！](https://www.xiaohongshu.com/user/profile/601bdd46000000000100222d/6ac78026000000000b0044ea?xsec_token=ABuNCNQQCSjuj6hqwGI9VLhp43bfAJacS_SZVizfQxe10=&xsec_source=pc_user) | 79 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [树番茄奶昔上新！一口喝掉秋天的柔风](https://www.xiaohongshu.com/user/profile/601bdd46000000000100222d/6abbb02f000000000a026c69?xsec_token=ABdHpgiKotmtyFtqIZq4q8A_KYjxJWGUzIUx63hXCMf3Y=&xsec_source=pc_user) | 163 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [掌管秋日氛围感的蛋糕是？？](https://www.xiaohongshu.com/user/profile/601bdd46000000000100222d/6abba752000000000b004205?xsec_token=ABdHpgiKotmtyFtqIZq4q8A6pxLsewkbb86_oGwoEAExA=&xsec_source=pc_user) | 128 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [迎接惊喜，DQ x 雪未来 如约而至！](https://www.xiaohongshu.com/user/profile/601bdd46000000000100222d/6ab0b5be000000001203d14b?xsec_token=ABagEmi9ew6kLXsjL_mgtL94bymtZA_UvGm28MAuqHjtM=&xsec_source=pc_user) | 596 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [321变身！「可可不焦绿」报到！](https://www.xiaohongshu.com/user/profile/601bdd46000000000100222d/6ab4fe02000000001b02eb70?xsec_token=ABbQXFl6S-QtgJzr_MRXrl37p2ijPzTD9NxyIuh1bt6AY=&xsec_source=pc_user) | 70 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1646,16 +1646,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [白皮书解读01／一篇get国人衰老真相](/user/profile/5b0265794eacab4f29f38362/6adb0574000000002b00f969?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTYCte0sOX_xFK83oe_Sn6c=&xsec_source=pc_user) | 11 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [耳朵治愈！自然堂把喜马拉雅的声音做进歌单](/user/profile/5b0265794eacab4f29f38362/6adb04ee000000002c03a79d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTmDk4JaoSO_XgYh1gNBU3M=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [即刻点击！看看露思的上头好「思露」](/user/profile/5b0265794eacab4f29f38362/6adb091a000000003102fc52?xsec_token=ABOHjHfb6EKElMsFgRs0-rXRTslAtQOT8he5cndG1N_Gs=&xsec_source=pc_user) | 168 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [李佳琦严选👉自然堂极地雪松油敷膜¹](/user/profile/5b0265794eacab4f29f38362/6adac086000000002c010681?xsec_token=ABTIFRujOpmcVoiBN3DNQBhWTa_Tlgvp7ELzqge5tK6ac=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [秋冬肌肤干燥泛红？吃下李佳琦这份安利](/user/profile/5b0265794eacab4f29f38362/6ad9ecb2000000002c017b42?xsec_token=ABP4PNbYLvxHeE671GGrWoW06mKVpMwKgxXyskX6wwfQY=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [李佳琦小课堂挖到宝✨小紫瓶超抗霜¹太能打](/user/profile/5b0265794eacab4f29f38362/6ad9cd64000000003101c7bc?xsec_token=ABP4PNbYLvxHeE671GGrWoW_Dl4RzCJJ_ue_sjcNZvWcQ=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [李佳琦小课堂划重点啦~这份安利我先吃为敬](/user/profile/5b0265794eacab4f29f38362/6ad9ccfa000000003101c4f6?xsec_token=ABP4PNbYLvxHeE671GGrWoW2NrXTBn4R1ikL_HgTn9Qv4=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [李佳琦小课堂力荐！第七代小紫瓶有点东西❤](/user/profile/5b0265794eacab4f29f38362/6ad9cc14000000002c012bab?xsec_token=ABP4PNbYLvxHeE671GGrWoW5xR5aCn67AXgLaLi9C9yQw=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [合伙人爆单好物！美力一键拉满✨](/user/profile/5b0265794eacab4f29f38362/6adad220000000002403ad9f?xsec_token=ABTIFRujOpmcVoiBN3DNQBhVGkUjgaK9cvuL7yjHYYfmE=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [蓬松续航｜露思直播切片，根本看不够✨ ](/user/profile/5b0265794eacab4f29f38362/6adad19a000000002c01b4a4?xsec_token=ABTIFRujOpmcVoiBN3DNQBhSK6UOr6ST6n7sajOwkO0To=&xsec_source=pc_user) | 134 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [白皮书解读01／一篇get国人衰老真相](https://www.xiaohongshu.com/user/profile/5b0265794eacab4f29f38362/6adb0574000000002b00f969?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTYCte0sOX_xFK83oe_Sn6c=&xsec_source=pc_user) | 11 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [耳朵治愈！自然堂把喜马拉雅的声音做进歌单](https://www.xiaohongshu.com/user/profile/5b0265794eacab4f29f38362/6adb04ee000000002c03a79d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTmDk4JaoSO_XgYh1gNBU3M=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [即刻点击！看看露思的上头好「思露」](https://www.xiaohongshu.com/user/profile/5b0265794eacab4f29f38362/6adb091a000000003102fc52?xsec_token=ABOHjHfb6EKElMsFgRs0-rXRTslAtQOT8he5cndG1N_Gs=&xsec_source=pc_user) | 168 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [李佳琦严选👉自然堂极地雪松油敷膜¹](https://www.xiaohongshu.com/user/profile/5b0265794eacab4f29f38362/6adac086000000002c010681?xsec_token=ABTIFRujOpmcVoiBN3DNQBhWTa_Tlgvp7ELzqge5tK6ac=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [秋冬肌肤干燥泛红？吃下李佳琦这份安利](https://www.xiaohongshu.com/user/profile/5b0265794eacab4f29f38362/6ad9ecb2000000002c017b42?xsec_token=ABP4PNbYLvxHeE671GGrWoW06mKVpMwKgxXyskX6wwfQY=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [李佳琦小课堂挖到宝✨小紫瓶超抗霜¹太能打](https://www.xiaohongshu.com/user/profile/5b0265794eacab4f29f38362/6ad9cd64000000003101c7bc?xsec_token=ABP4PNbYLvxHeE671GGrWoW_Dl4RzCJJ_ue_sjcNZvWcQ=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [李佳琦小课堂划重点啦~这份安利我先吃为敬](https://www.xiaohongshu.com/user/profile/5b0265794eacab4f29f38362/6ad9ccfa000000003101c4f6?xsec_token=ABP4PNbYLvxHeE671GGrWoW2NrXTBn4R1ikL_HgTn9Qv4=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [李佳琦小课堂力荐！第七代小紫瓶有点东西❤](https://www.xiaohongshu.com/user/profile/5b0265794eacab4f29f38362/6ad9cc14000000002c012bab?xsec_token=ABP4PNbYLvxHeE671GGrWoW5xR5aCn67AXgLaLi9C9yQw=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [合伙人爆单好物！美力一键拉满✨](https://www.xiaohongshu.com/user/profile/5b0265794eacab4f29f38362/6adad220000000002403ad9f?xsec_token=ABTIFRujOpmcVoiBN3DNQBhVGkUjgaK9cvuL7yjHYYfmE=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [蓬松续航｜露思直播切片，根本看不够✨ ](https://www.xiaohongshu.com/user/profile/5b0265794eacab4f29f38362/6adad19a000000002c01b4a4?xsec_token=ABTIFRujOpmcVoiBN3DNQBhSK6UOr6ST6n7sajOwkO0To=&xsec_source=pc_user) | 134 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1667,16 +1667,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [跑者的「迷」之日常](/user/profile/5b10c1a1f7e8b90a8d7040f9/6adb2987000000002b02ba9e?xsec_token=ABOHjHfb6EKElMsFgRs0-rXdLNo0Aa_bh0sJOWAfCIlrQ=&xsec_source=pc_user) | 53 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [小心，此处有神兽出没⚠️](/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad9ca370000000024039a83?xsec_token=ABP4PNbYLvxHeE671GGrWoW0QbrjUIRIMvNCCcvMHJZzY=&xsec_source=pc_user) | 528 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [adidas x SATISFY第二章，跑步狂热即将解锁](/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad8bc11000000002a011d24?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WolfKaGCnc9Gb90Wtmg088v8=&xsec_source=pc_user) | 116 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [这节体育课是萨维给我上的🤯](/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad5c33a0000000029008cc9?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp45uZyhGI525Uod2KvmDkNg=&xsec_source=pc_user) | 395 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [步步耕耘，终有收获](/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad5bc3800000000260305b2?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp9vGmSSZ79XW9-BXlQ3JxJA=&xsec_source=pc_user) | 929 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [42.195公里，每个人都有自己的故事](/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad4f02a000000000c00de15?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZv1jdrvKOrBR7CK9GZzr15A=&xsec_source=pc_user) | 493 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [北马赛道上这些话 戳到你了吗](/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad4795700000000270364a9?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZoY_rPqs8wU6fK_VCAnJEYs=&xsec_source=pc_user) | 1583 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [收手吧，外面全是三条纹🏅🥈🥉](/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad46c440000000029008020?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZrttoLjpS8HvpkjwRngRc_8=&xsec_source=pc_user) | 507 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [萨维在北京遛弯儿的天☁️](/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad2d8d40000000014002291?xsec_token=ABafwMDzzk59aTQuHDEZTF27PJK2YC3V7SpODtETU_tkA=&xsec_source=pc_user) | 4581 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [这些新品，让人眼前一亮又一亮👀](/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad20ca7000000001203abf7?xsec_token=ABafwMDzzk59aTQuHDEZTF28ZYLJKeEb1mYyjdZZYPgdY=&xsec_source=pc_user) | 195 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [跑者的「迷」之日常](https://www.xiaohongshu.com/user/profile/5b10c1a1f7e8b90a8d7040f9/6adb2987000000002b02ba9e?xsec_token=ABOHjHfb6EKElMsFgRs0-rXdLNo0Aa_bh0sJOWAfCIlrQ=&xsec_source=pc_user) | 53 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [小心，此处有神兽出没⚠️](https://www.xiaohongshu.com/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad9ca370000000024039a83?xsec_token=ABP4PNbYLvxHeE671GGrWoW0QbrjUIRIMvNCCcvMHJZzY=&xsec_source=pc_user) | 528 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [adidas x SATISFY第二章，跑步狂热即将解锁](https://www.xiaohongshu.com/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad8bc11000000002a011d24?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WolfKaGCnc9Gb90Wtmg088v8=&xsec_source=pc_user) | 116 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [这节体育课是萨维给我上的🤯](https://www.xiaohongshu.com/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad5c33a0000000029008cc9?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp45uZyhGI525Uod2KvmDkNg=&xsec_source=pc_user) | 395 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [步步耕耘，终有收获](https://www.xiaohongshu.com/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad5bc3800000000260305b2?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp9vGmSSZ79XW9-BXlQ3JxJA=&xsec_source=pc_user) | 929 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [42.195公里，每个人都有自己的故事](https://www.xiaohongshu.com/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad4f02a000000000c00de15?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZv1jdrvKOrBR7CK9GZzr15A=&xsec_source=pc_user) | 493 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [北马赛道上这些话 戳到你了吗](https://www.xiaohongshu.com/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad4795700000000270364a9?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZoY_rPqs8wU6fK_VCAnJEYs=&xsec_source=pc_user) | 1583 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [收手吧，外面全是三条纹🏅🥈🥉](https://www.xiaohongshu.com/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad46c440000000029008020?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZrttoLjpS8HvpkjwRngRc_8=&xsec_source=pc_user) | 507 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [萨维在北京遛弯儿的天☁️](https://www.xiaohongshu.com/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad2d8d40000000014002291?xsec_token=ABafwMDzzk59aTQuHDEZTF27PJK2YC3V7SpODtETU_tkA=&xsec_source=pc_user) | 4581 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [这些新品，让人眼前一亮又一亮👀](https://www.xiaohongshu.com/user/profile/5b10c1a1f7e8b90a8d7040f9/6ad20ca7000000001203abf7?xsec_token=ABafwMDzzk59aTQuHDEZTF28ZYLJKeEb1mYyjdZZYPgdY=&xsec_source=pc_user) | 195 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1688,16 +1688,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [小城良方群像剧照送达！](/user/profile/5c84e8790000000010024691/6add721a000000002403431d?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMptE-UxAIsQQp3G1d_0A84E=&xsec_source=pc_user) | 83 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [小城良方今日剧照上新！](/user/profile/5c84e8790000000010024691/6add63260000000031024f75?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMr_kf22UmGgjhL2oSRNmRaI=&xsec_source=pc_user) | 478 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [天地剑心开播一周年快乐！7天全集限免开启](/user/profile/5c84e8790000000010024691/6ad72f87000000002900add9?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4xzHNwiqUOQ_qvlq_G-i2Mo=&xsec_source=pc_user) | 915 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [桃桃早安说丨《听谁在唱歌2》鹭卓](/user/profile/5c84e8790000000010024691/6ad5cffc000000000c00a4c3?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpxKuAPetFu_0QEnBbBEvrxM=&xsec_source=pc_user) | 73 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [把黑夜点燃丨晚安值班员陈善来啦~](/user/profile/5c84e8790000000010024691/6ad9c286000000002c012df6?xsec_token=ABP4PNbYLvxHeE671GGrWoW_MEU29ZM1yPprAwAOgUyVI=&xsec_source=pc_user) | 247 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [艾辰邀请刘铮亮吃饭，刘铮亮尝试融入小西门](/user/profile/5c84e8790000000010024691/6adc7fdd000000002c015246?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOXPuYGSeEY-QsR3Vtl412bU=&xsec_source=pc_user) | 877 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [小西门众人眼中的刘铮亮：软硬不吃感情没有](/user/profile/5c84e8790000000010024691/6adc80ba0000000024037e9b?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWXS2ER1slPARwS4eUIrSuk=&xsec_source=pc_user) | 1980 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [病发到死亡仅一小时，刘铮亮疑似被做局？](/user/profile/5c84e8790000000010024691/6adc1e98000000002c0139da?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOcdjMsLGpuhOfItFKKobx80=&xsec_source=pc_user) | 2128 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [小城良方 ／ 张娇真的苏醒了](/user/profile/5c84e8790000000010024691/6adc43b6000000002c0114d8?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYayeFJ1kq02xmWSkk3WQP0=&xsec_source=pc_user) | 4846 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [《请回答1988》慢邮·双门洞主题收藏卡上线](/user/profile/5c84e8790000000010024691/6adb21d9000000003101d9fe?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTSLRuYU3MrL_KL7oBMrsQg=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [小城良方群像剧照送达！](https://www.xiaohongshu.com/user/profile/5c84e8790000000010024691/6add721a000000002403431d?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMptE-UxAIsQQp3G1d_0A84E=&xsec_source=pc_user) | 83 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [小城良方今日剧照上新！](https://www.xiaohongshu.com/user/profile/5c84e8790000000010024691/6add63260000000031024f75?xsec_token=ABVeKlONcxZ-NOH77Zi-wVMr_kf22UmGgjhL2oSRNmRaI=&xsec_source=pc_user) | 478 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [天地剑心开播一周年快乐！7天全集限免开启](https://www.xiaohongshu.com/user/profile/5c84e8790000000010024691/6ad72f87000000002900add9?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4xzHNwiqUOQ_qvlq_G-i2Mo=&xsec_source=pc_user) | 915 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [桃桃早安说丨《听谁在唱歌2》鹭卓](https://www.xiaohongshu.com/user/profile/5c84e8790000000010024691/6ad5cffc000000000c00a4c3?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpxKuAPetFu_0QEnBbBEvrxM=&xsec_source=pc_user) | 73 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [把黑夜点燃丨晚安值班员陈善来啦~](https://www.xiaohongshu.com/user/profile/5c84e8790000000010024691/6ad9c286000000002c012df6?xsec_token=ABP4PNbYLvxHeE671GGrWoW_MEU29ZM1yPprAwAOgUyVI=&xsec_source=pc_user) | 247 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [艾辰邀请刘铮亮吃饭，刘铮亮尝试融入小西门](https://www.xiaohongshu.com/user/profile/5c84e8790000000010024691/6adc7fdd000000002c015246?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOXPuYGSeEY-QsR3Vtl412bU=&xsec_source=pc_user) | 877 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [小西门众人眼中的刘铮亮：软硬不吃感情没有](https://www.xiaohongshu.com/user/profile/5c84e8790000000010024691/6adc80ba0000000024037e9b?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWXS2ER1slPARwS4eUIrSuk=&xsec_source=pc_user) | 1980 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [病发到死亡仅一小时，刘铮亮疑似被做局？](https://www.xiaohongshu.com/user/profile/5c84e8790000000010024691/6adc1e98000000002c0139da?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOcdjMsLGpuhOfItFKKobx80=&xsec_source=pc_user) | 2128 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [小城良方 ／ 张娇真的苏醒了](https://www.xiaohongshu.com/user/profile/5c84e8790000000010024691/6adc43b6000000002c0114d8?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYayeFJ1kq02xmWSkk3WQP0=&xsec_source=pc_user) | 4846 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [《请回答1988》慢邮·双门洞主题收藏卡上线](https://www.xiaohongshu.com/user/profile/5c84e8790000000010024691/6adb21d9000000003101d9fe?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTSLRuYU3MrL_KL7oBMrsQg=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1709,16 +1709,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [萌晕！谁能拒绝旺仔的万圣节幽灵小手指DIY](/user/profile/5b34f079e8ac2b7e94aaa986/6adb196d000000002403caf8?xsec_token=ABOHjHfb6EKElMsFgRs0-rXda-9jwwwYxe6tLTRAoNM7U=&xsec_source=pc_user) | 43 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [【旺豆乳 AI 创作大赛】圆满收官](/user/profile/5b34f079e8ac2b7e94aaa986/6adb31cf0000000024035707?xsec_token=ABOHjHfb6EKElMsFgRs0-rXQggYn6A2VpCLBEPqEBZHsw=&xsec_source=pc_user) | 28 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [🎵山海回响・四季同歌](/user/profile/5b34f079e8ac2b7e94aaa986/6adab337000000002403cc58?xsec_token=ABTIFRujOpmcVoiBN3DNQBhb-yWwLZNvSCrh6HndacBHM=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [旺旺x上海交通广播](/user/profile/5b34f079e8ac2b7e94aaa986/6adab39f000000003101e1aa?xsec_token=ABTIFRujOpmcVoiBN3DNQBhdKuNxD9QZ14seNy1XoljeU=&xsec_source=pc_user) | 19 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [萌晕！谁能拒绝旺仔的万圣节幽灵小手指DIY](https://www.xiaohongshu.com/user/profile/5b34f079e8ac2b7e94aaa986/6adb196d000000002403caf8?xsec_token=ABOHjHfb6EKElMsFgRs0-rXda-9jwwwYxe6tLTRAoNM7U=&xsec_source=pc_user) | 43 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [【旺豆乳 AI 创作大赛】圆满收官](https://www.xiaohongshu.com/user/profile/5b34f079e8ac2b7e94aaa986/6adb31cf0000000024035707?xsec_token=ABOHjHfb6EKElMsFgRs0-rXQggYn6A2VpCLBEPqEBZHsw=&xsec_source=pc_user) | 28 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [🎵山海回响・四季同歌](https://www.xiaohongshu.com/user/profile/5b34f079e8ac2b7e94aaa986/6adab337000000002403cc58?xsec_token=ABTIFRujOpmcVoiBN3DNQBhb-yWwLZNvSCrh6HndacBHM=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [旺旺x上海交通广播](https://www.xiaohongshu.com/user/profile/5b34f079e8ac2b7e94aaa986/6adab39f000000003101e1aa?xsec_token=ABTIFRujOpmcVoiBN3DNQBhdKuNxD9QZ14seNy1XoljeU=&xsec_source=pc_user) | 19 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 5 | [p376 · 旺仔俱乐部｜👆🤓一种很适合旺旺的P图 方式出现了](https://www.xiaohongshu.com/explore/6ad9b3d1000000002403d4f6?xsec_token=ABP4PNbYLvxHeE671GGrWoW2atP5WMThaHSVscmtLBuVM=&xsec_source=pc_search) | 26 | 未核／未核／未核 | 2天前 上海；详情或局部已读 | #旺旺、#旺仔的奇思妙想、#P图、#很新的P图方式、#旺旺雪饼 |
-| 6 | [♥️旺旺一直都在～](/user/profile/5b34f079e8ac2b7e94aaa986/6ad99090000000002c019c6a?xsec_token=ABP4PNbYLvxHeE671GGrWoW1R0xxjzA9b4QSlDmCR_a3g=&xsec_source=pc_user) | 139 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [旺旺公益｜敬老爱老、致敬坚守多地传递暖意](/user/profile/5b34f079e8ac2b7e94aaa986/6ad974cd000000002403f21e?xsec_token=ABP4PNbYLvxHeE671GGrWoW0xmZtacC5jg-vYdYu1Csz0=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [🧐旺旺维多粒生产流程全揭秘！](/user/profile/5b34f079e8ac2b7e94aaa986/6ad97398000000002403eae9?xsec_token=ABP4PNbYLvxHeE671GGrWoW0_1CGFhJFPqcyW1k7UQrSQ=&xsec_source=pc_user) | 32 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [♥️旺旺一直都在～](https://www.xiaohongshu.com/user/profile/5b34f079e8ac2b7e94aaa986/6ad99090000000002c019c6a?xsec_token=ABP4PNbYLvxHeE671GGrWoW1R0xxjzA9b4QSlDmCR_a3g=&xsec_source=pc_user) | 139 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [旺旺公益｜敬老爱老、致敬坚守多地传递暖意](https://www.xiaohongshu.com/user/profile/5b34f079e8ac2b7e94aaa986/6ad974cd000000002403f21e?xsec_token=ABP4PNbYLvxHeE671GGrWoW0xmZtacC5jg-vYdYu1Csz0=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [🧐旺旺维多粒生产流程全揭秘！](https://www.xiaohongshu.com/user/profile/5b34f079e8ac2b7e94aaa986/6ad97398000000002403eae9?xsec_token=ABP4PNbYLvxHeE671GGrWoW0_1CGFhJFPqcyW1k7UQrSQ=&xsec_source=pc_user) | 32 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 9 | [p377 · 旺仔俱乐部｜👆🤓已全面进入“大飞行时代”](https://www.xiaohongshu.com/explore/6ad81442000000002403b780?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Woi3oib7jSscFfDRhIJk4nR0=&xsec_source=pc_search) | 137 | 未核／未核／未核 | 编辑于 3天前 上海；详情或局部已读 | #饮养速补、#抽象、#整活、#飞行汽车、#已全面进入大飞行时代、#旺旺、#特斯拉 |
-| 10 | [♥️为什么旺旺雪饼仙贝能成为童年回忆](/user/profile/5b34f079e8ac2b7e94aaa986/6ad745d4000000000c00ebfe?xsec_token=ABpKnkYJs1kgWNR5HTNWpY436x9i10hSFjeB0bA3Qdwmc=&xsec_source=pc_user) | 114 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [♥️为什么旺旺雪饼仙贝能成为童年回忆](https://www.xiaohongshu.com/user/profile/5b34f079e8ac2b7e94aaa986/6ad745d4000000000c00ebfe?xsec_token=ABpKnkYJs1kgWNR5HTNWpY436x9i10hSFjeB0bA3Qdwmc=&xsec_source=pc_user) | 114 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1731,15 +1731,15 @@
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
 | 1 | [p378 · Colorkey珂拉琪｜是欣赏，是心动，是知音难得🍷](https://www.xiaohongshu.com/explore/6adb2257000000002a01ff62?xsec_token=ABOHjHfb6EKElMsFgRs0-rXdso5IThigqtl4a0OhkrGUs=&xsec_source=pc_search) | 23 | 未核／未核／未核 | 编辑于 1天前 广东；详情或局部已读 | #珂拉琪水唇纱、#珂拉琪唇釉、#水唇纱、#港风、#复古红唇妆、#黑发红唇、#推给有品味的人、#秋冬口红、#显白口红、#不沾杯口红 |
-| 2 | [珂拉琪×薇诺娜 ／ 双11联合宠粉大礼包🎁](/user/profile/5afd03e311be10433b03dd71/6adac1a90000000033011d19?xsec_token=ABTIFRujOpmcVoiBN3DNQBhZhA3CcWmSN0VtfWY2JENRs=&xsec_source=pc_user) | 230 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [原生日杂眼妆 ／ 日常温柔高智感拉满](/user/profile/5afd03e311be10433b03dd71/6ad6dd6b000000002701f128?xsec_token=AB2VMklUc7m7lTuZUSNNfgXQ_m6r_7zbQ4VJqN3qVvO08=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [秋冬养肤底妆✨鱼子酱磨皮气垫棕古上新](/user/profile/5afd03e311be10433b03dd71/6ad6db91000000002701e5d7?xsec_token=AB2VMklUc7m7lTuZUSNNfgXUcvkIRgqQ3MCFJjq77C07Y=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [🍂黄皮秋冬本命唇色 ／ 无法拒绝的美腻！](/user/profile/5afd03e311be10433b03dd71/6ad6da06000000002f030e3e?xsec_token=AB2VMklUc7m7lTuZUSNNfgXXHpvXqcxTQ_IwhZyrifB9k=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [💄棕感焕新 ／ 秋冬黄皮淡颜看这里！](/user/profile/5afd03e311be10433b03dd71/6ad6d921000000002803e006?xsec_token=AB2VMklUc7m7lTuZUSNNfgXRMwLzeI6ngSMqR4DUCzrWg=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [🤎秋冬清透本命｜原生日杂妆上线](/user/profile/5afd03e311be10433b03dd71/6ad1d0f800000000180134dc?xsec_token=ABHrEnlCngvviMdYbCbvUXFX7i9VpvLbD32dgn_nWVLwU=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [🎁隔空投送！秋冬第一支棕色系唇釉请查收](/user/profile/5afd03e311be10433b03dd71/6ad2e269000000001802bef3?xsec_token=ABafwMDzzk59aTQuHDEZTF2yu2xwqky3tZuJYgkkcEra0=&xsec_source=pc_user) | 166 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [笔刷一体⛰️立体骨相脸手拿把掐~](/user/profile/5afd03e311be10433b03dd71/6ad06e67000000000b004aac?xsec_token=ABIZBSQ3AsasJnBjanXdxY4uDfrpOZxWg9oILF7D-8wXw=&xsec_source=pc_user) | 10 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [浓颜复古上镜✨解锁棕古亚裔眼妆](/user/profile/5afd03e311be10433b03dd71/6ad05047000000000a0255b2?xsec_token=ABIZBSQ3AsasJnBjanXdxY4izVmWCMzzyHrpn4H4n9oM0=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [珂拉琪×薇诺娜 ／ 双11联合宠粉大礼包🎁](https://www.xiaohongshu.com/user/profile/5afd03e311be10433b03dd71/6adac1a90000000033011d19?xsec_token=ABTIFRujOpmcVoiBN3DNQBhZhA3CcWmSN0VtfWY2JENRs=&xsec_source=pc_user) | 230 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [原生日杂眼妆 ／ 日常温柔高智感拉满](https://www.xiaohongshu.com/user/profile/5afd03e311be10433b03dd71/6ad6dd6b000000002701f128?xsec_token=AB2VMklUc7m7lTuZUSNNfgXQ_m6r_7zbQ4VJqN3qVvO08=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [秋冬养肤底妆✨鱼子酱磨皮气垫棕古上新](https://www.xiaohongshu.com/user/profile/5afd03e311be10433b03dd71/6ad6db91000000002701e5d7?xsec_token=AB2VMklUc7m7lTuZUSNNfgXUcvkIRgqQ3MCFJjq77C07Y=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [🍂黄皮秋冬本命唇色 ／ 无法拒绝的美腻！](https://www.xiaohongshu.com/user/profile/5afd03e311be10433b03dd71/6ad6da06000000002f030e3e?xsec_token=AB2VMklUc7m7lTuZUSNNfgXXHpvXqcxTQ_IwhZyrifB9k=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [💄棕感焕新 ／ 秋冬黄皮淡颜看这里！](https://www.xiaohongshu.com/user/profile/5afd03e311be10433b03dd71/6ad6d921000000002803e006?xsec_token=AB2VMklUc7m7lTuZUSNNfgXRMwLzeI6ngSMqR4DUCzrWg=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [🤎秋冬清透本命｜原生日杂妆上线](https://www.xiaohongshu.com/user/profile/5afd03e311be10433b03dd71/6ad1d0f800000000180134dc?xsec_token=ABHrEnlCngvviMdYbCbvUXFX7i9VpvLbD32dgn_nWVLwU=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [🎁隔空投送！秋冬第一支棕色系唇釉请查收](https://www.xiaohongshu.com/user/profile/5afd03e311be10433b03dd71/6ad2e269000000001802bef3?xsec_token=ABafwMDzzk59aTQuHDEZTF2yu2xwqky3tZuJYgkkcEra0=&xsec_source=pc_user) | 166 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [笔刷一体⛰️立体骨相脸手拿把掐~](https://www.xiaohongshu.com/user/profile/5afd03e311be10433b03dd71/6ad06e67000000000b004aac?xsec_token=ABIZBSQ3AsasJnBjanXdxY4uDfrpOZxWg9oILF7D-8wXw=&xsec_source=pc_user) | 10 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [浓颜复古上镜✨解锁棕古亚裔眼妆](https://www.xiaohongshu.com/user/profile/5afd03e311be10433b03dd71/6ad05047000000000a0255b2?xsec_token=ABIZBSQ3AsasJnBjanXdxY4izVmWCMzzyHrpn4H4n9oM0=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1751,16 +1751,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [谁能拒绝一双暖和的安踏面包棉鞋呀🍞](/user/profile/5a082318e8ac2b1b53a01408/6adc13920000000025021cd2?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOQ7cDBzSjtp-kk-LVxeshH0=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [谁懂！安踏火壳抓绒衣太好搭了🎉](/user/profile/5a082318e8ac2b1b53a01408/6adc12b6000000003103a328?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOUfbzpaMqgJ-WyDgrGXPCm0=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [安踏雀跃｜上脚即雀跃☀️](/user/profile/5a082318e8ac2b1b53a01408/6adb308d000000002a011e71?xsec_token=ABOHjHfb6EKElMsFgRs0-rXSyllZOFQMe0epzwIr5nNqA=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [向沉闷说再见！安踏面包羽绒服添点彩🎉](/user/profile/5a082318e8ac2b1b53a01408/6adc1258000000002c023d07?xsec_token=ABDs6XTUuQjZM-p8qe1u7lORPTBBZVsIAMyeSnhU7TEIg=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [复古运动look🏸安踏x哭喊中心联名](/user/profile/5a082318e8ac2b1b53a01408/6adc11d3000000002a013649?xsec_token=ABDs6XTUuQjZM-p8qe1u7lORykZOTnSfaAEABnA0J1qrM=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [轻暖穿搭有了新思路🧩安踏火壳ootd](/user/profile/5a082318e8ac2b1b53a01408/6adc11560000000031039f2e?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOfKDbIF5wup_VXf88NxqPvo=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [一件get温暖与元气！安踏面包羽绒服🍞](/user/profile/5a082318e8ac2b1b53a01408/6adc1000000000003301dbfa?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWXMhxbZQafx2iApQeEcs_M=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [今日15点「昕」鲜出炉！面包温暖大放送🍞](/user/profile/5a082318e8ac2b1b53a01408/6adb202400000000310343d8?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVjs_ZhDagf8PQMe2dPTafc=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [安踏火壳look，保暖时尚两不误🔫](/user/profile/5a082318e8ac2b1b53a01408/6adc0dc20000000025020cfe?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOSdtxZORDZ3olzNU-sWcloY=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [安踏品牌代言人@林孝埈邀你一起“坐”客](/user/profile/5a082318e8ac2b1b53a01408/6adb3b62000000003300bcf0?xsec_token=ABOHjHfb6EKElMsFgRs0-rXbOVqF0pXiH6G5zrHbDH8As=&xsec_source=pc_user) | 937 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [谁能拒绝一双暖和的安踏面包棉鞋呀🍞](https://www.xiaohongshu.com/user/profile/5a082318e8ac2b1b53a01408/6adc13920000000025021cd2?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOQ7cDBzSjtp-kk-LVxeshH0=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [谁懂！安踏火壳抓绒衣太好搭了🎉](https://www.xiaohongshu.com/user/profile/5a082318e8ac2b1b53a01408/6adc12b6000000003103a328?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOUfbzpaMqgJ-WyDgrGXPCm0=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [安踏雀跃｜上脚即雀跃☀️](https://www.xiaohongshu.com/user/profile/5a082318e8ac2b1b53a01408/6adb308d000000002a011e71?xsec_token=ABOHjHfb6EKElMsFgRs0-rXSyllZOFQMe0epzwIr5nNqA=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [向沉闷说再见！安踏面包羽绒服添点彩🎉](https://www.xiaohongshu.com/user/profile/5a082318e8ac2b1b53a01408/6adc1258000000002c023d07?xsec_token=ABDs6XTUuQjZM-p8qe1u7lORPTBBZVsIAMyeSnhU7TEIg=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [复古运动look🏸安踏x哭喊中心联名](https://www.xiaohongshu.com/user/profile/5a082318e8ac2b1b53a01408/6adc11d3000000002a013649?xsec_token=ABDs6XTUuQjZM-p8qe1u7lORykZOTnSfaAEABnA0J1qrM=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [轻暖穿搭有了新思路🧩安踏火壳ootd](https://www.xiaohongshu.com/user/profile/5a082318e8ac2b1b53a01408/6adc11560000000031039f2e?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOfKDbIF5wup_VXf88NxqPvo=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [一件get温暖与元气！安踏面包羽绒服🍞](https://www.xiaohongshu.com/user/profile/5a082318e8ac2b1b53a01408/6adc1000000000003301dbfa?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOWXMhxbZQafx2iApQeEcs_M=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [今日15点「昕」鲜出炉！面包温暖大放送🍞](https://www.xiaohongshu.com/user/profile/5a082318e8ac2b1b53a01408/6adb202400000000310343d8?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVjs_ZhDagf8PQMe2dPTafc=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [安踏火壳look，保暖时尚两不误🔫](https://www.xiaohongshu.com/user/profile/5a082318e8ac2b1b53a01408/6adc0dc20000000025020cfe?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOSdtxZORDZ3olzNU-sWcloY=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [安踏品牌代言人@林孝埈邀你一起“坐”客](https://www.xiaohongshu.com/user/profile/5a082318e8ac2b1b53a01408/6adb3b62000000003300bcf0?xsec_token=ABOHjHfb6EKElMsFgRs0-rXbOVqF0pXiH6G5zrHbDH8As=&xsec_source=pc_user) | 937 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1772,16 +1772,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [聊到做饭，冰哥的话匣子关不住了](/user/profile/5d142aff000000001202c2da/6adb06850000000033032c64?xsec_token=ABOHjHfb6EKElMsFgRs0-rXbG7gXSdd6P6pGyrnpLQOtQ=&xsec_source=pc_user) | 315 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [冰哥带着下饭好菜来了！](/user/profile/5d142aff000000001202c2da/6adb20410000000033010731?xsec_token=ABOHjHfb6EKElMsFgRs0-rXfQfOjIl3bNI4wE02ADaXGo=&xsec_source=pc_user) | 95 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [和「盒」伙人贾冰一起，现在就开饭！](/user/profile/5d142aff000000001202c2da/6adb0226000000003301af4d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXUyku2vVE5r1Qw7DxQLsuu0=&xsec_source=pc_user) | 1340 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [和100个人边看综艺边吃火锅什么体验？](/user/profile/5d142aff000000001202c2da/6adb480d000000002c025efe?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVqieF2SjLXiKxbjbqSh9UU=&xsec_source=pc_user) | 379 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [🍲盒马鲜火锅 一口地道鲜](/user/profile/5d142aff000000001202c2da/6adaccdd0000000031037d20?xsec_token=ABTIFRujOpmcVoiBN3DNQBhbfJjJ716x-qC-UD6EssVkk=&xsec_source=pc_user) | 75 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [🥘 盒马火锅季开锅啦！](/user/profile/5d142aff000000001202c2da/6ad5c679000000002a02416f?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp4clrTuU0Tz8tG_6loW0G3I=&xsec_source=pc_user) | 52 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [现发团美味菜单，追综党速速收藏！](/user/profile/5d142aff000000001202c2da/6ad4a6ef0000000026023e38?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZieNGZ1pI1QhCHiHqo79BLY=&xsec_source=pc_user) | 42 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [重阳秋意浓，火锅正当时🍲](/user/profile/5d142aff000000001202c2da/6ad44050000000002a02d207?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZkYXjb4RoHZ-lrhXZQ2FWvI=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [Birthday限定菜单送达～](/user/profile/5d142aff000000001202c2da/6ad0bdc9000000001b02032a?xsec_token=ABIZBSQ3AsasJnBjanXdxY4nBM5_2NQJ-MC5sRsGlohtA=&xsec_source=pc_user) | 71 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [盒马火锅季，百人同吃《现在就出发》同款](/user/profile/5d142aff000000001202c2da/6acf1b6f000000001c02d2cc?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvSxlbf5OjkhiS287zENGWpw=&xsec_source=pc_user) | 73 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [聊到做饭，冰哥的话匣子关不住了](https://www.xiaohongshu.com/user/profile/5d142aff000000001202c2da/6adb06850000000033032c64?xsec_token=ABOHjHfb6EKElMsFgRs0-rXbG7gXSdd6P6pGyrnpLQOtQ=&xsec_source=pc_user) | 315 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [冰哥带着下饭好菜来了！](https://www.xiaohongshu.com/user/profile/5d142aff000000001202c2da/6adb20410000000033010731?xsec_token=ABOHjHfb6EKElMsFgRs0-rXfQfOjIl3bNI4wE02ADaXGo=&xsec_source=pc_user) | 95 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [和「盒」伙人贾冰一起，现在就开饭！](https://www.xiaohongshu.com/user/profile/5d142aff000000001202c2da/6adb0226000000003301af4d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXUyku2vVE5r1Qw7DxQLsuu0=&xsec_source=pc_user) | 1340 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [和100个人边看综艺边吃火锅什么体验？](https://www.xiaohongshu.com/user/profile/5d142aff000000001202c2da/6adb480d000000002c025efe?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVqieF2SjLXiKxbjbqSh9UU=&xsec_source=pc_user) | 379 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [🍲盒马鲜火锅 一口地道鲜](https://www.xiaohongshu.com/user/profile/5d142aff000000001202c2da/6adaccdd0000000031037d20?xsec_token=ABTIFRujOpmcVoiBN3DNQBhbfJjJ716x-qC-UD6EssVkk=&xsec_source=pc_user) | 75 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [🥘 盒马火锅季开锅啦！](https://www.xiaohongshu.com/user/profile/5d142aff000000001202c2da/6ad5c679000000002a02416f?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp4clrTuU0Tz8tG_6loW0G3I=&xsec_source=pc_user) | 52 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [现发团美味菜单，追综党速速收藏！](https://www.xiaohongshu.com/user/profile/5d142aff000000001202c2da/6ad4a6ef0000000026023e38?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZieNGZ1pI1QhCHiHqo79BLY=&xsec_source=pc_user) | 42 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [重阳秋意浓，火锅正当时🍲](https://www.xiaohongshu.com/user/profile/5d142aff000000001202c2da/6ad44050000000002a02d207?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZkYXjb4RoHZ-lrhXZQ2FWvI=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [Birthday限定菜单送达～](https://www.xiaohongshu.com/user/profile/5d142aff000000001202c2da/6ad0bdc9000000001b02032a?xsec_token=ABIZBSQ3AsasJnBjanXdxY4nBM5_2NQJ-MC5sRsGlohtA=&xsec_source=pc_user) | 71 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [盒马火锅季，百人同吃《现在就出发》同款](https://www.xiaohongshu.com/user/profile/5d142aff000000001202c2da/6acf1b6f000000001c02d2cc?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvSxlbf5OjkhiS287zENGWpw=&xsec_source=pc_user) | 73 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1794,15 +1794,15 @@
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
 | 1 | [p379 · 海底捞｜不懂就问，来海底捞必须打扮成这样吗...](https://www.xiaohongshu.com/explore/6adad21e000000002c0161ea?xsec_token=ABTIFRujOpmcVoiBN3DNQBhfLw7gssoMLP-Q_-CIIjYVk=&xsec_source=pc_search) | 144 | 144／54／161 | 编辑于 1天前 北京；详情或局部已读 | #娱乐、#天线宝宝、#海底捞、#联名、#周边、#海底捞奇怪天线小赛、#快乐信号宝宝收到 |
-| 2 | [报！天线宝宝联名已到达海底捞！](/user/profile/60d28d5b0000000001009212/6ad980cd00000000310272e5?xsec_token=ABP4PNbYLvxHeE671GGrWoW9pc0t_ov5ZUXndG58PDFhE=&xsec_source=pc_user) | 369 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [以后吃海底捞be like：](/user/profile/60d28d5b0000000001009212/6ad8aeb1000000003101ce89?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WokTGFuOvhQ4oKKB68dlH8Sg=&xsec_source=pc_user) | 124 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [谁来海底捞都得带天线宝宝周边走！](/user/profile/60d28d5b0000000001009212/6ad82e0c000000003300cd5e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WohrYTenW_46Y1WuoY3INzS0=&xsec_source=pc_user) | 414 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [带上你的抽象，来海底捞领黄金！](/user/profile/60d28d5b0000000001009212/6ad70d2b000000002203e91a?xsec_token=ABpKnkYJs1kgWNR5HTNWpY42ylnNa3UQ2aqbjr1xCown4=&xsec_source=pc_user) | 158 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [收到快乐信号！全员出发海底捞！](/user/profile/60d28d5b0000000001009212/6ad6d92700000000290169cb?xsec_token=AB2VMklUc7m7lTuZUSNNfgXXI9NRwt_PWMiKMUWRP9fJA=&xsec_source=pc_user) | 888 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [海底捞×天线宝宝联名周边抢先看！！](/user/profile/60d28d5b0000000001009212/6ad5afbe000000002701421c?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpyX5O4GoRazDVgmjYBBM3TU=&xsec_source=pc_user) | 417 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [谁家天线宝宝走丢了！还是100只！！](/user/profile/60d28d5b0000000001009212/6ad56ffc000000002a005362?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpzrH_K8apgLujmNaIZ-NBXo=&xsec_source=pc_user) | 116 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [天线宝宝全员就位！周边攻略请查收📡](/user/profile/60d28d5b0000000001009212/6ad42bc30000000027021ab5?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZsioHkdDMP9mDC8DrgsXufY=&xsec_source=pc_user) | 877 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [捞捞又来竞猜了！这次奖品包能送出去的！](/user/profile/60d28d5b0000000001009212/6ad36207000000001b02eade?xsec_token=ABEpy5U4CWHv0fVYXHUJV7blIi3FNVwolawJpclCb7RMU=&xsec_source=pc_user) | 502 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [报！天线宝宝联名已到达海底捞！](https://www.xiaohongshu.com/user/profile/60d28d5b0000000001009212/6ad980cd00000000310272e5?xsec_token=ABP4PNbYLvxHeE671GGrWoW9pc0t_ov5ZUXndG58PDFhE=&xsec_source=pc_user) | 369 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [以后吃海底捞be like：](https://www.xiaohongshu.com/user/profile/60d28d5b0000000001009212/6ad8aeb1000000003101ce89?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WokTGFuOvhQ4oKKB68dlH8Sg=&xsec_source=pc_user) | 124 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [谁来海底捞都得带天线宝宝周边走！](https://www.xiaohongshu.com/user/profile/60d28d5b0000000001009212/6ad82e0c000000003300cd5e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WohrYTenW_46Y1WuoY3INzS0=&xsec_source=pc_user) | 414 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [带上你的抽象，来海底捞领黄金！](https://www.xiaohongshu.com/user/profile/60d28d5b0000000001009212/6ad70d2b000000002203e91a?xsec_token=ABpKnkYJs1kgWNR5HTNWpY42ylnNa3UQ2aqbjr1xCown4=&xsec_source=pc_user) | 158 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [收到快乐信号！全员出发海底捞！](https://www.xiaohongshu.com/user/profile/60d28d5b0000000001009212/6ad6d92700000000290169cb?xsec_token=AB2VMklUc7m7lTuZUSNNfgXXI9NRwt_PWMiKMUWRP9fJA=&xsec_source=pc_user) | 888 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [海底捞×天线宝宝联名周边抢先看！！](https://www.xiaohongshu.com/user/profile/60d28d5b0000000001009212/6ad5afbe000000002701421c?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpyX5O4GoRazDVgmjYBBM3TU=&xsec_source=pc_user) | 417 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [谁家天线宝宝走丢了！还是100只！！](https://www.xiaohongshu.com/user/profile/60d28d5b0000000001009212/6ad56ffc000000002a005362?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpzrH_K8apgLujmNaIZ-NBXo=&xsec_source=pc_user) | 116 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [天线宝宝全员就位！周边攻略请查收📡](https://www.xiaohongshu.com/user/profile/60d28d5b0000000001009212/6ad42bc30000000027021ab5?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZsioHkdDMP9mDC8DrgsXufY=&xsec_source=pc_user) | 877 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [捞捞又来竞猜了！这次奖品包能送出去的！](https://www.xiaohongshu.com/user/profile/60d28d5b0000000001009212/6ad36207000000001b02eade?xsec_token=ABEpy5U4CWHv0fVYXHUJV7blIi3FNVwolawJpclCb7RMU=&xsec_source=pc_user) | 502 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1814,16 +1814,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [来学！！短剧女王同款妆容✨超上镜呐～](/user/profile/5a9661f811be1073511a9f46/6adb44da000000003102735f?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVmNC6n7VhAQjrivLdthpJg=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [一键透光💡黄皮用上就戒不掉了…](/user/profile/5a9661f811be1073511a9f46/6adb43ea000000002c0166c6?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZXz4lEXRviJLPqX6_yCEpk=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [告别大糙脸！感受牛奶肌的快乐](/user/profile/5a9661f811be1073511a9f46/6adb40d9000000002c0152ed?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVh9-0qPo9H0PS7LPw1s5Dk=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [🫧粉润透光｜早八人一抹搞定漂亮底妆](/user/profile/5a9661f811be1073511a9f46/6adb3fd6000000002c014c17?xsec_token=ABOHjHfb6EKElMsFgRs0-rXbgXJcWJlSucOdbR-XNQo_U=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [这哪是去角质！这是脸蛋清道夫！](/user/profile/5a9661f811be1073511a9f46/6adb124c000000003101f28e?xsec_token=ABOHjHfb6EKElMsFgRs0-rXY1DygS7dEFd0X5SviSbepk=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [暗沉终结者！双十一先蹲这一波！](/user/profile/5a9661f811be1073511a9f46/6adb0d6d000000002403fe49?xsec_token=ABOHjHfb6EKElMsFgRs0-rXWeqUrxD8jOHJrV4ltn-Fco=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [猜你手上还差一块贵气千金感眼影](/user/profile/5a9661f811be1073511a9f46/6adb0c21000000002403b1c7?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZgjQUp-6-8f_z1S1rRijOM=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [温和清洁这块被卷到天花板了](/user/profile/5a9661f811be1073511a9f46/6adb0b0b000000002c012f4b?xsec_token=ABOHjHfb6EKElMsFgRs0-rXU56DNDCj-7GMuDVUvZOra8=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [2年没换过的日常通勤妆（快速出门版）](/user/profile/5a9661f811be1073511a9f46/6adb0a6d000000002403ebac?xsec_token=ABOHjHfb6EKElMsFgRs0-rXRXVuA0rqeczjND3pEkc4Rk=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [底妆越透越显嫩❗30+姐姐变美抄近路！](/user/profile/5a9661f811be1073511a9f46/6adb3e5b0000000024038ec3?xsec_token=ABOHjHfb6EKElMsFgRs0-rXbqemhC8DjSUoqBC_HrnDbs=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [来学！！短剧女王同款妆容✨超上镜呐～](https://www.xiaohongshu.com/user/profile/5a9661f811be1073511a9f46/6adb44da000000003102735f?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVmNC6n7VhAQjrivLdthpJg=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [一键透光💡黄皮用上就戒不掉了…](https://www.xiaohongshu.com/user/profile/5a9661f811be1073511a9f46/6adb43ea000000002c0166c6?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZXz4lEXRviJLPqX6_yCEpk=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [告别大糙脸！感受牛奶肌的快乐](https://www.xiaohongshu.com/user/profile/5a9661f811be1073511a9f46/6adb40d9000000002c0152ed?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVh9-0qPo9H0PS7LPw1s5Dk=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [🫧粉润透光｜早八人一抹搞定漂亮底妆](https://www.xiaohongshu.com/user/profile/5a9661f811be1073511a9f46/6adb3fd6000000002c014c17?xsec_token=ABOHjHfb6EKElMsFgRs0-rXbgXJcWJlSucOdbR-XNQo_U=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [这哪是去角质！这是脸蛋清道夫！](https://www.xiaohongshu.com/user/profile/5a9661f811be1073511a9f46/6adb124c000000003101f28e?xsec_token=ABOHjHfb6EKElMsFgRs0-rXY1DygS7dEFd0X5SviSbepk=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [暗沉终结者！双十一先蹲这一波！](https://www.xiaohongshu.com/user/profile/5a9661f811be1073511a9f46/6adb0d6d000000002403fe49?xsec_token=ABOHjHfb6EKElMsFgRs0-rXWeqUrxD8jOHJrV4ltn-Fco=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [猜你手上还差一块贵气千金感眼影](https://www.xiaohongshu.com/user/profile/5a9661f811be1073511a9f46/6adb0c21000000002403b1c7?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZgjQUp-6-8f_z1S1rRijOM=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [温和清洁这块被卷到天花板了](https://www.xiaohongshu.com/user/profile/5a9661f811be1073511a9f46/6adb0b0b000000002c012f4b?xsec_token=ABOHjHfb6EKElMsFgRs0-rXU56DNDCj-7GMuDVUvZOra8=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [2年没换过的日常通勤妆（快速出门版）](https://www.xiaohongshu.com/user/profile/5a9661f811be1073511a9f46/6adb0a6d000000002403ebac?xsec_token=ABOHjHfb6EKElMsFgRs0-rXRXVuA0rqeczjND3pEkc4Rk=&xsec_source=pc_user) | 未核 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [底妆越透越显嫩❗30+姐姐变美抄近路！](https://www.xiaohongshu.com/user/profile/5a9661f811be1073511a9f46/6adb3e5b0000000024038ec3?xsec_token=ABOHjHfb6EKElMsFgRs0-rXbqemhC8DjSUoqBC_HrnDbs=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1835,16 +1835,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [雨天也挡不住！波司登50周年展人潮涌动](/user/profile/5b9de96c0dc991000153173d/6adcc391000000002c01b7c2?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOc5N_OjWlKoS-Tv4itx0NmY=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [与付辛博一起走进波司登50周年](/user/profile/5b9de96c0dc991000153173d/6adc4c940000000033031bd4?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOcSMByXgCwRVeuL0PznzB6Q=&xsec_source=pc_user) | 95 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [时空解码 温暖XIN探](/user/profile/5b9de96c0dc991000153173d/6adb6d710000000025006062?xsec_token=ABOHjHfb6EKElMsFgRs0-rXRRd-9d0ISDAG2Pnp_K4Y_A=&xsec_source=pc_user) | 142 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [心系西藏那曲，波司登驰援灾区](/user/profile/5b9de96c0dc991000153173d/6adb3bab0000000024035a24?xsec_token=ABOHjHfb6EKElMsFgRs0-rXf0Pp7Flfzd26ySkQFW0saA=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [专衣专洗，羽绒养护有章法](/user/profile/5b9de96c0dc991000153173d/6adad2bb000000002c01d8b4?xsec_token=ABTIFRujOpmcVoiBN3DNQBhYygCKSS2Lir3CGtEMQwETU=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [波司登Kids ／ Hello Kitty联名萌出街](/user/profile/5b9de96c0dc991000153173d/6ad9d86c000000003303554f?xsec_token=ABP4PNbYLvxHeE671GGrWoW5xpzL4bs3MD-qwmZ3qc6Qc=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [解码温暖丨章子怡请回答：温暖如何保持在线](/user/profile/5b9de96c0dc991000153173d/6ad97453000000002c0333e4?xsec_token=ABP4PNbYLvxHeE671GGrWoW_6bDg-jyhSS7lGW3uw5G5g=&xsec_source=pc_user) | 192 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [解码温暖丨夏浩然请回答：温暖如何不改初心](/user/profile/5b9de96c0dc991000153173d/6ad9da26000000002c0336a2?xsec_token=ABP4PNbYLvxHeE671GGrWoWx4jKQYeWR6_wCS-gIPGwj4=&xsec_source=pc_user) | 124 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [解码温暖丨毛晓彤请回答：温暖如何陪伴成长](/user/profile/5b9de96c0dc991000153173d/6ad9f24b000000002c00fed9?xsec_token=ABP4PNbYLvxHeE671GGrWoW8jDHZzQhAjQ4Ix6lz2EhZE=&xsec_source=pc_user) | 195 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [解码温暖丨朱亚文，请回答：温暖如何被传承](/user/profile/5b9de96c0dc991000153173d/6ad9f036000000002500532d?xsec_token=ABP4PNbYLvxHeE671GGrWoW-um4HuSDC9nKrk87avuRaE=&xsec_source=pc_user) | 194 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [雨天也挡不住！波司登50周年展人潮涌动](https://www.xiaohongshu.com/user/profile/5b9de96c0dc991000153173d/6adcc391000000002c01b7c2?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOc5N_OjWlKoS-Tv4itx0NmY=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [与付辛博一起走进波司登50周年](https://www.xiaohongshu.com/user/profile/5b9de96c0dc991000153173d/6adc4c940000000033031bd4?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOcSMByXgCwRVeuL0PznzB6Q=&xsec_source=pc_user) | 95 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [时空解码 温暖XIN探](https://www.xiaohongshu.com/user/profile/5b9de96c0dc991000153173d/6adb6d710000000025006062?xsec_token=ABOHjHfb6EKElMsFgRs0-rXRRd-9d0ISDAG2Pnp_K4Y_A=&xsec_source=pc_user) | 142 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [心系西藏那曲，波司登驰援灾区](https://www.xiaohongshu.com/user/profile/5b9de96c0dc991000153173d/6adb3bab0000000024035a24?xsec_token=ABOHjHfb6EKElMsFgRs0-rXf0Pp7Flfzd26ySkQFW0saA=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [专衣专洗，羽绒养护有章法](https://www.xiaohongshu.com/user/profile/5b9de96c0dc991000153173d/6adad2bb000000002c01d8b4?xsec_token=ABTIFRujOpmcVoiBN3DNQBhYygCKSS2Lir3CGtEMQwETU=&xsec_source=pc_user) | 1 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [波司登Kids ／ Hello Kitty联名萌出街](https://www.xiaohongshu.com/user/profile/5b9de96c0dc991000153173d/6ad9d86c000000003303554f?xsec_token=ABP4PNbYLvxHeE671GGrWoW5xpzL4bs3MD-qwmZ3qc6Qc=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [解码温暖丨章子怡请回答：温暖如何保持在线](https://www.xiaohongshu.com/user/profile/5b9de96c0dc991000153173d/6ad97453000000002c0333e4?xsec_token=ABP4PNbYLvxHeE671GGrWoW_6bDg-jyhSS7lGW3uw5G5g=&xsec_source=pc_user) | 192 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [解码温暖丨夏浩然请回答：温暖如何不改初心](https://www.xiaohongshu.com/user/profile/5b9de96c0dc991000153173d/6ad9da26000000002c0336a2?xsec_token=ABP4PNbYLvxHeE671GGrWoWx4jKQYeWR6_wCS-gIPGwj4=&xsec_source=pc_user) | 124 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [解码温暖丨毛晓彤请回答：温暖如何陪伴成长](https://www.xiaohongshu.com/user/profile/5b9de96c0dc991000153173d/6ad9f24b000000002c00fed9?xsec_token=ABP4PNbYLvxHeE671GGrWoW8jDHZzQhAjQ4Ix6lz2EhZE=&xsec_source=pc_user) | 195 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [解码温暖丨朱亚文，请回答：温暖如何被传承](https://www.xiaohongshu.com/user/profile/5b9de96c0dc991000153173d/6ad9f036000000002500532d?xsec_token=ABP4PNbYLvxHeE671GGrWoW-um4HuSDC9nKrk87avuRaE=&xsec_source=pc_user) | 194 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1856,16 +1856,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [开售啦❗陆光「时之礼」坐姿娃套装来啦！](/user/profile/622a11ec0000000010004051/6adb385b000000002d00720d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTP5hpmGO8LZw79iUGsEUxY=&xsec_source=pc_user) | 65 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [🩵芙莉莲「连衣裙ver.」景品！好温柔捏~](/user/profile/622a11ec0000000010004051/6adb3da5000000003300f42d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTp64fOb3qmsdAsT9mnSld4=&xsec_source=pc_user) | 57 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [时光代理人打折💰还有更多好价周边！](/user/profile/622a11ec0000000010004051/6adb3544000000002b02aebd?xsec_token=ABOHjHfb6EKElMsFgRs0-rXaFNdyxnOne3-H6Gt6Ry3Xc=&xsec_source=pc_user) | 46 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [罗小黑吧唧也有香香价🍚😴瞌睡小猫！](/user/profile/622a11ec0000000010004051/6adb2f20000000002a03959d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZhSDqdrvnxf9BeoVnxWRUc=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [鸣潮交通卡售卖中！好漂亮✨Blingbling的！](/user/profile/622a11ec0000000010004051/6adb2e8b000000002a03931a?xsec_token=ABOHjHfb6EKElMsFgRs0-rXfjqfvGditOIBq_DwcRGqkY=&xsec_source=pc_user) | 10 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [时光代理人｜陆光时之礼系列温柔登场💙](/user/profile/622a11ec0000000010004051/6adb27ee00000000320144ca?xsec_token=ABOHjHfb6EKElMsFgRs0-rXUpOyG2Fe4tHksOEiOpHTqA=&xsec_source=pc_user) | 55 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [终末地 ／ 管理员请注意🥳新努努报道！](/user/profile/622a11ec0000000010004051/6adb220e000000002b01c1d7?xsec_token=ABOHjHfb6EKElMsFgRs0-rXYE2xgR-ESwnxKuaSCCEI0E=&xsec_source=pc_user) | 26 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [NCT WISH「I SPY」快闪周边现已上架会员购](/user/profile/622a11ec0000000010004051/6adaf8f5000000002c00f15b?xsec_token=ABTIFRujOpmcVoiBN3DNQBhdaM0EU7gPkZ7nX1AL8cFpI=&xsec_source=pc_user) | 24 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [👻 幻影敢死队毛绒！镰仓除灵小队来啦！](/user/profile/622a11ec0000000010004051/6ad9ed2d000000002b003f7d?xsec_token=ABP4PNbYLvxHeE671GGrWoW2B_haIpqrFePdczu_0HNrY=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [🎀Hello Kitty 50周年纪念艺术画集！](/user/profile/622a11ec0000000010004051/6ad9e50e000000002c03471f?xsec_token=ABP4PNbYLvxHeE671GGrWoW7czpadTklmqKwkDVs613qw=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [开售啦❗陆光「时之礼」坐姿娃套装来啦！](https://www.xiaohongshu.com/user/profile/622a11ec0000000010004051/6adb385b000000002d00720d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTP5hpmGO8LZw79iUGsEUxY=&xsec_source=pc_user) | 65 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [🩵芙莉莲「连衣裙ver.」景品！好温柔捏~](https://www.xiaohongshu.com/user/profile/622a11ec0000000010004051/6adb3da5000000003300f42d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTp64fOb3qmsdAsT9mnSld4=&xsec_source=pc_user) | 57 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [时光代理人打折💰还有更多好价周边！](https://www.xiaohongshu.com/user/profile/622a11ec0000000010004051/6adb3544000000002b02aebd?xsec_token=ABOHjHfb6EKElMsFgRs0-rXaFNdyxnOne3-H6Gt6Ry3Xc=&xsec_source=pc_user) | 46 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [罗小黑吧唧也有香香价🍚😴瞌睡小猫！](https://www.xiaohongshu.com/user/profile/622a11ec0000000010004051/6adb2f20000000002a03959d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXZhSDqdrvnxf9BeoVnxWRUc=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [鸣潮交通卡售卖中！好漂亮✨Blingbling的！](https://www.xiaohongshu.com/user/profile/622a11ec0000000010004051/6adb2e8b000000002a03931a?xsec_token=ABOHjHfb6EKElMsFgRs0-rXfjqfvGditOIBq_DwcRGqkY=&xsec_source=pc_user) | 10 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [时光代理人｜陆光时之礼系列温柔登场💙](https://www.xiaohongshu.com/user/profile/622a11ec0000000010004051/6adb27ee00000000320144ca?xsec_token=ABOHjHfb6EKElMsFgRs0-rXUpOyG2Fe4tHksOEiOpHTqA=&xsec_source=pc_user) | 55 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [终末地 ／ 管理员请注意🥳新努努报道！](https://www.xiaohongshu.com/user/profile/622a11ec0000000010004051/6adb220e000000002b01c1d7?xsec_token=ABOHjHfb6EKElMsFgRs0-rXYE2xgR-ESwnxKuaSCCEI0E=&xsec_source=pc_user) | 26 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [NCT WISH「I SPY」快闪周边现已上架会员购](https://www.xiaohongshu.com/user/profile/622a11ec0000000010004051/6adaf8f5000000002c00f15b?xsec_token=ABTIFRujOpmcVoiBN3DNQBhdaM0EU7gPkZ7nX1AL8cFpI=&xsec_source=pc_user) | 24 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [👻 幻影敢死队毛绒！镰仓除灵小队来啦！](https://www.xiaohongshu.com/user/profile/622a11ec0000000010004051/6ad9ed2d000000002b003f7d?xsec_token=ABP4PNbYLvxHeE671GGrWoW2B_haIpqrFePdczu_0HNrY=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [🎀Hello Kitty 50周年纪念艺术画集！](https://www.xiaohongshu.com/user/profile/622a11ec0000000010004051/6ad9e50e000000002c03471f?xsec_token=ABP4PNbYLvxHeE671GGrWoW7czpadTklmqKwkDVs613qw=&xsec_source=pc_user) | 16 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1877,16 +1877,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [万圣节有奖征集📢送不伤肤特护卸妆油](/user/profile/5a9cfa724eacab219e9645da/6adb2b30000000002c010bd9?xsec_token=ABOHjHfb6EKElMsFgRs0-rXavIqngTvwo6LrvmXpKL2ak=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [广州海心沙特护营快闪活动圆满收官](/user/profile/5a9cfa724eacab219e9645da/6ad9f071000000002c01a785?xsec_token=ABP4PNbYLvxHeE671GGrWoW7b_6We7tbUxf9EhqwYBWjw=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [囤完特护霜！今年带件唇部特护霜](/user/profile/5a9cfa724eacab219e9645da/6ad9df51000000002c0165a4?xsec_token=ABP4PNbYLvxHeE671GGrWoW4aUeLB94QwmiMN5Yriofo4=&xsec_source=pc_user) | 11 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [一卸妆就敏感？双11认准这对CP！](/user/profile/5a9cfa724eacab219e9645da/6ad9dea4000000002c012c4f?xsec_token=ABP4PNbYLvxHeE671GGrWoW0zjWlZlZVzx1svCaXfPka8=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [🎁换季肌肤状态掉线？稳肤攻略奉上✨](/user/profile/5a9cfa724eacab219e9645da/6ad88f01000000002c012c63?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WosbiQ7WfGfSX-aVwGbhFgFc=&xsec_source=pc_user) | 53 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [十年相伴｜是护肤搭子，更是一路同行的老友](/user/profile/5a9cfa724eacab219e9645da/6ad6cf5c000000000c00cb71?xsec_token=AB2VMklUc7m7lTuZUSNNfgXWP2jF0VKSlURMAPbHD43BM=&xsec_source=pc_user) | 231 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [🎡姑苏乐园日光下，赴一场十年敏肌之约](/user/profile/5a9cfa724eacab219e9645da/6ad5e780000000000c00e178?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp7Q_t3q10tA2eaQGmFAc-M4=&xsec_source=pc_user) | 221 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [薇诺娜×全红婵／「特护冠军之夜」圆满收官](/user/profile/5a9cfa724eacab219e9645da/6ad5b460000000002701e427?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp_du2XQensmFyAPDKw1aHco=&xsec_source=pc_user) | 198 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [屏障受损不要慌！薇诺娜311屏障系列掉落中](/user/profile/5a9cfa724eacab219e9645da/6ad1f7a90000000018007d21?xsec_token=ABHrEnlCngvviMdYbCbvUXFdw7fLNfzlPyeDggy0VdT30=&xsec_source=pc_user) | 360 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [快问快答／应对肌肤敏感，婵宝的对策是？](/user/profile/5a9cfa724eacab219e9645da/6ad1a54900000000140027c2?xsec_token=ABHrEnlCngvviMdYbCbvUXFV7fph-e9Z1bKaodtxMQqq4=&xsec_source=pc_user) | 41 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [万圣节有奖征集📢送不伤肤特护卸妆油](https://www.xiaohongshu.com/user/profile/5a9cfa724eacab219e9645da/6adb2b30000000002c010bd9?xsec_token=ABOHjHfb6EKElMsFgRs0-rXavIqngTvwo6LrvmXpKL2ak=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [广州海心沙特护营快闪活动圆满收官](https://www.xiaohongshu.com/user/profile/5a9cfa724eacab219e9645da/6ad9f071000000002c01a785?xsec_token=ABP4PNbYLvxHeE671GGrWoW7b_6We7tbUxf9EhqwYBWjw=&xsec_source=pc_user) | 25 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [囤完特护霜！今年带件唇部特护霜](https://www.xiaohongshu.com/user/profile/5a9cfa724eacab219e9645da/6ad9df51000000002c0165a4?xsec_token=ABP4PNbYLvxHeE671GGrWoW4aUeLB94QwmiMN5Yriofo4=&xsec_source=pc_user) | 11 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [一卸妆就敏感？双11认准这对CP！](https://www.xiaohongshu.com/user/profile/5a9cfa724eacab219e9645da/6ad9dea4000000002c012c4f?xsec_token=ABP4PNbYLvxHeE671GGrWoW0zjWlZlZVzx1svCaXfPka8=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [🎁换季肌肤状态掉线？稳肤攻略奉上✨](https://www.xiaohongshu.com/user/profile/5a9cfa724eacab219e9645da/6ad88f01000000002c012c63?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WosbiQ7WfGfSX-aVwGbhFgFc=&xsec_source=pc_user) | 53 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [十年相伴｜是护肤搭子，更是一路同行的老友](https://www.xiaohongshu.com/user/profile/5a9cfa724eacab219e9645da/6ad6cf5c000000000c00cb71?xsec_token=AB2VMklUc7m7lTuZUSNNfgXWP2jF0VKSlURMAPbHD43BM=&xsec_source=pc_user) | 231 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [🎡姑苏乐园日光下，赴一场十年敏肌之约](https://www.xiaohongshu.com/user/profile/5a9cfa724eacab219e9645da/6ad5e780000000000c00e178?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp7Q_t3q10tA2eaQGmFAc-M4=&xsec_source=pc_user) | 221 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [薇诺娜×全红婵／「特护冠军之夜」圆满收官](https://www.xiaohongshu.com/user/profile/5a9cfa724eacab219e9645da/6ad5b460000000002701e427?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp_du2XQensmFyAPDKw1aHco=&xsec_source=pc_user) | 198 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [屏障受损不要慌！薇诺娜311屏障系列掉落中](https://www.xiaohongshu.com/user/profile/5a9cfa724eacab219e9645da/6ad1f7a90000000018007d21?xsec_token=ABHrEnlCngvviMdYbCbvUXFdw7fLNfzlPyeDggy0VdT30=&xsec_source=pc_user) | 360 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [快问快答／应对肌肤敏感，婵宝的对策是？](https://www.xiaohongshu.com/user/profile/5a9cfa724eacab219e9645da/6ad1a54900000000140027c2?xsec_token=ABHrEnlCngvviMdYbCbvUXFV7fph-e9Z1bKaodtxMQqq4=&xsec_source=pc_user) | 41 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1898,16 +1898,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [荣耀WIN电竞宇宙嘉年华全流程回顾](/user/profile/5b5dec0111be104bc46ad168/6adc4bac000000002a01c9ae?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOW1SgwCzo0HPzXrM5-QhlGc=&xsec_source=pc_user) | 43 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [成都一日店长活动中奖名单新鲜出炉🎉](/user/profile/5b5dec0111be104bc46ad168/6adc426b000000003301f96a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOQG0oM-4_Ql5M7hR8gvMvSI=&xsec_source=pc_user) | 22 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [荣耀Magic9系列亲友团搬进小城](/user/profile/5b5dec0111be104bc46ad168/6adc3ac7000000003301e208?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOQ6uwfjZBn9jWQtrM107EIM=&xsec_source=pc_user) | 1191 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [看台有距离，心动无远近。](/user/profile/5b5dec0111be104bc46ad168/6adc1b08000000002c01c3ff?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYUlwWd8b64MDzLSABIwIi8=&xsec_source=pc_user) | 6421 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [光影穿行金陵，热爱一路同行](/user/profile/5b5dec0111be104bc46ad168/6adb3b3f0000000032015a65?xsec_token=ABOHjHfb6EKElMsFgRs0-rXQSW5mPhkpuzubCQ5b-XzQw=&xsec_source=pc_user) | 920 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [张予曦携荣耀WIN2红蓝buff惊艳亮相！](/user/profile/5b5dec0111be104bc46ad168/6adb1fd2000000003102d7f1?xsec_token=ABOHjHfb6EKElMsFgRs0-rXUecPs95hMAQfKVeYClOHao=&xsec_source=pc_user) | 109 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [听各路大咖聊聊荣耀WIN2](/user/profile/5b5dec0111be104bc46ad168/6adad5e5000000002c01e316?xsec_token=ABTIFRujOpmcVoiBN3DNQBhdije9Rv0Lu-UyWRC4ujRrE=&xsec_source=pc_user) | 110 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [双两亿超清影像，稳稳记录舞台瞬间！](/user/profile/5b5dec0111be104bc46ad168/6ad8dc92000000003302bb3b?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WospGdnDWshXAVXdD1xuD_rM=&xsec_source=pc_user) | 2707 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [全新定制水印，限时上线！](/user/profile/5b5dec0111be104bc46ad168/6ad8d8cb00000000250212f0?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WojWsKg87fy4P_KMzY0y9Z0U=&xsec_source=pc_user) | 1140 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [沉浸式体验与小林的心动时刻！](/user/profile/5b5dec0111be104bc46ad168/6ad88a5f000000002c038bcc?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WogtB6PfD9x1O0oq9TJOg1Wg=&xsec_source=pc_user) | 879 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [荣耀WIN电竞宇宙嘉年华全流程回顾](https://www.xiaohongshu.com/user/profile/5b5dec0111be104bc46ad168/6adc4bac000000002a01c9ae?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOW1SgwCzo0HPzXrM5-QhlGc=&xsec_source=pc_user) | 43 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [成都一日店长活动中奖名单新鲜出炉🎉](https://www.xiaohongshu.com/user/profile/5b5dec0111be104bc46ad168/6adc426b000000003301f96a?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOQG0oM-4_Ql5M7hR8gvMvSI=&xsec_source=pc_user) | 22 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [荣耀Magic9系列亲友团搬进小城](https://www.xiaohongshu.com/user/profile/5b5dec0111be104bc46ad168/6adc3ac7000000003301e208?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOQ6uwfjZBn9jWQtrM107EIM=&xsec_source=pc_user) | 1191 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [看台有距离，心动无远近。](https://www.xiaohongshu.com/user/profile/5b5dec0111be104bc46ad168/6adc1b08000000002c01c3ff?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOYUlwWd8b64MDzLSABIwIi8=&xsec_source=pc_user) | 6421 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [光影穿行金陵，热爱一路同行](https://www.xiaohongshu.com/user/profile/5b5dec0111be104bc46ad168/6adb3b3f0000000032015a65?xsec_token=ABOHjHfb6EKElMsFgRs0-rXQSW5mPhkpuzubCQ5b-XzQw=&xsec_source=pc_user) | 920 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [张予曦携荣耀WIN2红蓝buff惊艳亮相！](https://www.xiaohongshu.com/user/profile/5b5dec0111be104bc46ad168/6adb1fd2000000003102d7f1?xsec_token=ABOHjHfb6EKElMsFgRs0-rXUecPs95hMAQfKVeYClOHao=&xsec_source=pc_user) | 109 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [听各路大咖聊聊荣耀WIN2](https://www.xiaohongshu.com/user/profile/5b5dec0111be104bc46ad168/6adad5e5000000002c01e316?xsec_token=ABTIFRujOpmcVoiBN3DNQBhdije9Rv0Lu-UyWRC4ujRrE=&xsec_source=pc_user) | 110 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [双两亿超清影像，稳稳记录舞台瞬间！](https://www.xiaohongshu.com/user/profile/5b5dec0111be104bc46ad168/6ad8dc92000000003302bb3b?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WospGdnDWshXAVXdD1xuD_rM=&xsec_source=pc_user) | 2707 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [全新定制水印，限时上线！](https://www.xiaohongshu.com/user/profile/5b5dec0111be104bc46ad168/6ad8d8cb00000000250212f0?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WojWsKg87fy4P_KMzY0y9Z0U=&xsec_source=pc_user) | 1140 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [沉浸式体验与小林的心动时刻！](https://www.xiaohongshu.com/user/profile/5b5dec0111be104bc46ad168/6ad88a5f000000002c038bcc?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WogtB6PfD9x1O0oq9TJOg1Wg=&xsec_source=pc_user) | 879 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1919,15 +1919,15 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [哪位姐妹想要🥕胡萝卜削皮刀的🙌来了！](/user/profile/5cf468b9000000001203dad3/6adabd9400000000240355c4?xsec_token=ABTIFRujOpmcVoiBN3DNQBhd3Qt2sc3ZUB-Ss67pq1cxg=&xsec_source=pc_user) | 29 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [1-2人食｜叮咚水产太懂备餐的烦恼了！！！](/user/profile/5cf468b9000000001203dad3/6ad9bda9000000002c03b56f?xsec_token=ABP4PNbYLvxHeE671GGrWoW0b8U4I37VqkluCUZqfmYz4=&xsec_source=pc_user) | 178 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [回来了回来了🍅喀柿红番茄重磅回归！](/user/profile/5cf468b9000000001203dad3/6ad9836c000000002b02ac5d?xsec_token=ABP4PNbYLvxHeE671GGrWoW-KYBAORXS2C6pbwHz_qcgw=&xsec_source=pc_user) | 31 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [ber???这什么啊！！！辣皮子…面包？碱水？](/user/profile/5cf468b9000000001203dad3/6ad6dc610000000026031b5d?xsec_token=AB2VMklUc7m7lTuZUSNNfgXasni3s7_ac_niXa9uafPYk=&xsec_source=pc_user) | 1030 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [听说，盘核桃又火了？？？](/user/profile/5cf468b9000000001203dad3/6ad0932b000000001203f137?xsec_token=ABIZBSQ3AsasJnBjanXdxY4hyNAMX28wjnU4LTBEw9pw4=&xsec_source=pc_user) | 51 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [我宣布：上海已进入最佳赏桂期！](/user/profile/5cf468b9000000001203dad3/6acda076000000001203ef62?xsec_token=ABsaDzKuoCuGLYLqqKwfmdap2p2ZJd6OmGKz74dm11Gf8=&xsec_source=pc_user) | 359 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [本周二萝卜封口夹返场啦！本周五……](/user/profile/5cf468b9000000001203dad3/6acd94290000000014039d39?xsec_token=ABsaDzKuoCuGLYLqqKwfmdajBf4tAeJVYxVpKhieJU1Z8=&xsec_source=pc_user) | 55 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [水产上新🆕鲜活~活~活~~的八爪鱼🐙](/user/profile/5cf468b9000000001203dad3/6acc61fb0000000014001e6f?xsec_token=ABnv53kS6xMCN27KNnWIjwmTNQtVqut-7VurcbnQBeiuI=&xsec_source=pc_user) | 60 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [这些烘焙新品🍰有口皆碑！吃着不烧心🔥](/user/profile/5cf468b9000000001203dad3/6ac89afd000000001203e684?xsec_token=ABOlTPWHXPakDw0n8qsJysMJ-WIQ_BIwJlf6t2ZBd5MaM=&xsec_source=pc_user) | 373 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [哪位姐妹想要🥕胡萝卜削皮刀的🙌来了！](https://www.xiaohongshu.com/user/profile/5cf468b9000000001203dad3/6adabd9400000000240355c4?xsec_token=ABTIFRujOpmcVoiBN3DNQBhd3Qt2sc3ZUB-Ss67pq1cxg=&xsec_source=pc_user) | 29 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [1-2人食｜叮咚水产太懂备餐的烦恼了！！！](https://www.xiaohongshu.com/user/profile/5cf468b9000000001203dad3/6ad9bda9000000002c03b56f?xsec_token=ABP4PNbYLvxHeE671GGrWoW0b8U4I37VqkluCUZqfmYz4=&xsec_source=pc_user) | 178 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [回来了回来了🍅喀柿红番茄重磅回归！](https://www.xiaohongshu.com/user/profile/5cf468b9000000001203dad3/6ad9836c000000002b02ac5d?xsec_token=ABP4PNbYLvxHeE671GGrWoW-KYBAORXS2C6pbwHz_qcgw=&xsec_source=pc_user) | 31 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [ber???这什么啊！！！辣皮子…面包？碱水？](https://www.xiaohongshu.com/user/profile/5cf468b9000000001203dad3/6ad6dc610000000026031b5d?xsec_token=AB2VMklUc7m7lTuZUSNNfgXasni3s7_ac_niXa9uafPYk=&xsec_source=pc_user) | 1030 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [听说，盘核桃又火了？？？](https://www.xiaohongshu.com/user/profile/5cf468b9000000001203dad3/6ad0932b000000001203f137?xsec_token=ABIZBSQ3AsasJnBjanXdxY4hyNAMX28wjnU4LTBEw9pw4=&xsec_source=pc_user) | 51 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [我宣布：上海已进入最佳赏桂期！](https://www.xiaohongshu.com/user/profile/5cf468b9000000001203dad3/6acda076000000001203ef62?xsec_token=ABsaDzKuoCuGLYLqqKwfmdap2p2ZJd6OmGKz74dm11Gf8=&xsec_source=pc_user) | 359 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [本周二萝卜封口夹返场啦！本周五……](https://www.xiaohongshu.com/user/profile/5cf468b9000000001203dad3/6acd94290000000014039d39?xsec_token=ABsaDzKuoCuGLYLqqKwfmdajBf4tAeJVYxVpKhieJU1Z8=&xsec_source=pc_user) | 55 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [水产上新🆕鲜活~活~活~~的八爪鱼🐙](https://www.xiaohongshu.com/user/profile/5cf468b9000000001203dad3/6acc61fb0000000014001e6f?xsec_token=ABnv53kS6xMCN27KNnWIjwmTNQtVqut-7VurcbnQBeiuI=&xsec_source=pc_user) | 60 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [这些烘焙新品🍰有口皆碑！吃着不烧心🔥](https://www.xiaohongshu.com/user/profile/5cf468b9000000001203dad3/6ac89afd000000001203e684?xsec_token=ABOlTPWHXPakDw0n8qsJysMJ-WIQ_BIwJlf6t2ZBd5MaM=&xsec_source=pc_user) | 373 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 10 | [已严肃实践大水理论！！](https://www.xiaohongshu.com/explore/6ac88bb2000000001303dbde?xsec_token=ABOlTPWHXPakDw0n8qsJysMOU74P7lbSaCse3820LCmf4=&xsec_source=pc_search) | 83 | 未核 | 编辑于 10-09 上海；超窗仅核日期 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
@@ -1940,15 +1940,15 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [潮酷碰撞！乐事跨界AAPE联名登场🔥](/user/profile/5b975b4ddedc1200018ec7b9/6adb17a2000000002c010050?xsec_token=ABOHjHfb6EKElMsFgRs0-rXaHKCbLL5XYuBOyAVIVP00M=&xsec_source=pc_user) | 24 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [乐事土豆餐厅周边区秋日焕新！🍂](/user/profile/5b975b4ddedc1200018ec7b9/6ad9a69a000000002c018f34?xsec_token=ABP4PNbYLvxHeE671GGrWoW1EnSzVUuTNS1pz4kE_hp6o=&xsec_source=pc_user) | 29 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [乐事裸米饼集体“换新装”，听说还有大动作...](/user/profile/5b975b4ddedc1200018ec7b9/6ad73c06000000002f0329ed?xsec_token=ABpKnkYJs1kgWNR5HTNWpY495YTEnp4MStAN4m4QWleLs=&xsec_source=pc_user) | 20 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [集合！来乐事土豆餐厅赴一场金秋丰收之约](/user/profile/5b975b4ddedc1200018ec7b9/6ad3c7f700000000180131ae?xsec_token=ABEpy5U4CWHv0fVYXHUJV7bjDAoVAqYjq9oueo29cMlIY=&xsec_source=pc_user) | 65 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [潮酷碰撞！乐事跨界AAPE联名登场🔥](https://www.xiaohongshu.com/user/profile/5b975b4ddedc1200018ec7b9/6adb17a2000000002c010050?xsec_token=ABOHjHfb6EKElMsFgRs0-rXaHKCbLL5XYuBOyAVIVP00M=&xsec_source=pc_user) | 24 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [乐事土豆餐厅周边区秋日焕新！🍂](https://www.xiaohongshu.com/user/profile/5b975b4ddedc1200018ec7b9/6ad9a69a000000002c018f34?xsec_token=ABP4PNbYLvxHeE671GGrWoW1EnSzVUuTNS1pz4kE_hp6o=&xsec_source=pc_user) | 29 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [乐事裸米饼集体“换新装”，听说还有大动作...](https://www.xiaohongshu.com/user/profile/5b975b4ddedc1200018ec7b9/6ad73c06000000002f0329ed?xsec_token=ABpKnkYJs1kgWNR5HTNWpY495YTEnp4MStAN4m4QWleLs=&xsec_source=pc_user) | 20 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [集合！来乐事土豆餐厅赴一场金秋丰收之约](https://www.xiaohongshu.com/user/profile/5b975b4ddedc1200018ec7b9/6ad3c7f700000000180131ae?xsec_token=ABEpy5U4CWHv0fVYXHUJV7bjDAoVAqYjq9oueo29cMlIY=&xsec_source=pc_user) | 65 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 5 | [p381 · 乐事｜一个闪身步，直奔乐事金秋土豆盛宴🥔🍽](https://www.xiaohongshu.com/explore/6ad3c7e6000000000b0075e9?xsec_token=ABEpy5U4CWHv0fVYXHUJV7bt6MLpFjY9HXHssLIPNOu_s=&xsec_source=pc_search) | 52 | 未核／未核／未核 | 6天前 广东；详情或局部已读 | #乐事、#乐事薯片、#乐事土豆餐厅、#乐事土豆餐厅金秋土豆宴 |
-| 6 | [人气王乐事薯泥POLATO金秋限定口味上新🍂](/user/profile/5b975b4ddedc1200018ec7b9/6abddaf8000000001303fc12?xsec_token=ABeN2GuOImiFq9d0aIbuDlfb6CPimmMvHWaGj4qLjLGq8=&xsec_source=pc_user) | 696 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [金秋限定菜单上新🥢乐事把丰收的土豆端上桌啦！](/user/profile/5b975b4ddedc1200018ec7b9/6abddae900000000180103e3?xsec_token=ABeN2GuOImiFq9d0aIbuDlfRbJ6Q0alQjio7F_3JfKZ8E=&xsec_source=pc_user) | 1127 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [乐事土豆餐厅大变身🍁秋日氛围已拉满](/user/profile/5b975b4ddedc1200018ec7b9/6abdda920000000014003804?xsec_token=ABeN2GuOImiFq9d0aIbuDlfV5viFar3V2h1G76DwC1SFA=&xsec_source=pc_user) | 820 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [出发带上乐事 ✈️去哪都对味](/user/profile/5b975b4ddedc1200018ec7b9/6abb7351000000001403a010?xsec_token=ABdHpgiKotmtyFtqIZq4q8A_4hkak30Lwziqwql2ovtKk=&xsec_source=pc_user) | 889 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [人气王乐事薯泥POLATO金秋限定口味上新🍂](https://www.xiaohongshu.com/user/profile/5b975b4ddedc1200018ec7b9/6abddaf8000000001303fc12?xsec_token=ABeN2GuOImiFq9d0aIbuDlfb6CPimmMvHWaGj4qLjLGq8=&xsec_source=pc_user) | 696 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [金秋限定菜单上新🥢乐事把丰收的土豆端上桌啦！](https://www.xiaohongshu.com/user/profile/5b975b4ddedc1200018ec7b9/6abddae900000000180103e3?xsec_token=ABeN2GuOImiFq9d0aIbuDlfRbJ6Q0alQjio7F_3JfKZ8E=&xsec_source=pc_user) | 1127 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [乐事土豆餐厅大变身🍁秋日氛围已拉满](https://www.xiaohongshu.com/user/profile/5b975b4ddedc1200018ec7b9/6abdda920000000014003804?xsec_token=ABeN2GuOImiFq9d0aIbuDlfV5viFar3V2h1G76DwC1SFA=&xsec_source=pc_user) | 820 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [出发带上乐事 ✈️去哪都对味](https://www.xiaohongshu.com/user/profile/5b975b4ddedc1200018ec7b9/6abb7351000000001403a010?xsec_token=ABdHpgiKotmtyFtqIZq4q8A_4hkak30Lwziqwql2ovtKk=&xsec_source=pc_user) | 889 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 10 | [YES&BUT! 🫣薯片脑袋的诚实瞬间](https://www.xiaohongshu.com/explore/6abb7342000000001303e8df?xsec_token=ABdHpgiKotmtyFtqIZq4q8A8alP7ITf6IbMmmgNYUnmJM=&xsec_source=pc_search) | 342 | 未核 | 09-29 广东；超窗仅核日期 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
@@ -1961,16 +1961,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [以防你以为秋日出门不用防晒☝🏻](/user/profile/584eb8653460945aba530d91/6adafe330000000024039d0f?xsec_token=ABTIFRujOpmcVoiBN3DNQBhUvWRvbAwK62vADkGWElgWE=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [晚间焕活护肤指南🌃](/user/profile/584eb8653460945aba530d91/6ad87081000000002403d8bc?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoppMIkJQL_dJQep9o-Q02d4=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [随机解锁护肤副本中🎮](/user/profile/584eb8653460945aba530d91/6ad5a143000000002f033694?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp0VlckmyRTnVlOEsOOmFA6k=&xsec_source=pc_user) | 133 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [球场审美积累 Ready Start 📸](/user/profile/584eb8653460945aba530d91/6acda16e000000001403b0a1?xsec_token=ABsaDzKuoCuGLYLqqKwfmdaiJSyhMX7zLn-ejdMzmjPyQ=&xsec_source=pc_user) | 112 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [谁点的洁面教学局🫧](/user/profile/584eb8653460945aba530d91/6acda14a000000001800768f?xsec_token=ABsaDzKuoCuGLYLqqKwfmdauLWLmMCWx4pXEvcmm0fl8U=&xsec_source=pc_user) | 112 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [复工消消乐，解压一小刻✅](/user/profile/584eb8653460945aba530d91/6abb699c000000001303ed5e?xsec_token=ABdHpgiKotmtyFtqIZq4q8A69-Dlk0V74jOK7pVdNJuwE=&xsec_source=pc_user) | 117 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [📸Colorwalk Plog第二弹（放假出游版）](/user/profile/584eb8653460945aba530d91/6abb67dc000000000a02635a?xsec_token=ABdHpgiKotmtyFtqIZq4q8A4y1U8Hi-OddIxQYdVYB4xM=&xsec_source=pc_user) | 91 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [对方正在投送假期🎁...](/user/profile/584eb8653460945aba530d91/6aba3920000000000b005e1e?xsec_token=ABS8pZUasPfZ29hQXlEnV1a_yG-RmeTjGqbe80_BuTwkg=&xsec_source=pc_user) | 111 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [📁维C洁面档案.zip](/user/profile/584eb8653460945aba530d91/6ab0b8f1000000003602a781?xsec_token=ABagEmi9ew6kLXsjL_mgtL93r1ywtn-EljHSY5eHvKPzY=&xsec_source=pc_user) | 132 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [维C能量行动轨迹记录中...](/user/profile/584eb8653460945aba530d91/6ab0b8770000000031011324?xsec_token=ABagEmi9ew6kLXsjL_mgtL90NnSctRyAQChXIA3f8TQdE=&xsec_source=pc_user) | 111 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [以防你以为秋日出门不用防晒☝🏻](https://www.xiaohongshu.com/user/profile/584eb8653460945aba530d91/6adafe330000000024039d0f?xsec_token=ABTIFRujOpmcVoiBN3DNQBhUvWRvbAwK62vADkGWElgWE=&xsec_source=pc_user) | 9 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [晚间焕活护肤指南🌃](https://www.xiaohongshu.com/user/profile/584eb8653460945aba530d91/6ad87081000000002403d8bc?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoppMIkJQL_dJQep9o-Q02d4=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [随机解锁护肤副本中🎮](https://www.xiaohongshu.com/user/profile/584eb8653460945aba530d91/6ad5a143000000002f033694?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp0VlckmyRTnVlOEsOOmFA6k=&xsec_source=pc_user) | 133 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [球场审美积累 Ready Start 📸](https://www.xiaohongshu.com/user/profile/584eb8653460945aba530d91/6acda16e000000001403b0a1?xsec_token=ABsaDzKuoCuGLYLqqKwfmdaiJSyhMX7zLn-ejdMzmjPyQ=&xsec_source=pc_user) | 112 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [谁点的洁面教学局🫧](https://www.xiaohongshu.com/user/profile/584eb8653460945aba530d91/6acda14a000000001800768f?xsec_token=ABsaDzKuoCuGLYLqqKwfmdauLWLmMCWx4pXEvcmm0fl8U=&xsec_source=pc_user) | 112 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [复工消消乐，解压一小刻✅](https://www.xiaohongshu.com/user/profile/584eb8653460945aba530d91/6abb699c000000001303ed5e?xsec_token=ABdHpgiKotmtyFtqIZq4q8A69-Dlk0V74jOK7pVdNJuwE=&xsec_source=pc_user) | 117 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [📸Colorwalk Plog第二弹（放假出游版）](https://www.xiaohongshu.com/user/profile/584eb8653460945aba530d91/6abb67dc000000000a02635a?xsec_token=ABdHpgiKotmtyFtqIZq4q8A4y1U8Hi-OddIxQYdVYB4xM=&xsec_source=pc_user) | 91 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [对方正在投送假期🎁...](https://www.xiaohongshu.com/user/profile/584eb8653460945aba530d91/6aba3920000000000b005e1e?xsec_token=ABS8pZUasPfZ29hQXlEnV1a_yG-RmeTjGqbe80_BuTwkg=&xsec_source=pc_user) | 111 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [📁维C洁面档案.zip](https://www.xiaohongshu.com/user/profile/584eb8653460945aba530d91/6ab0b8f1000000003602a781?xsec_token=ABagEmi9ew6kLXsjL_mgtL93r1ywtn-EljHSY5eHvKPzY=&xsec_source=pc_user) | 132 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [维C能量行动轨迹记录中...](https://www.xiaohongshu.com/user/profile/584eb8653460945aba530d91/6ab0b8770000000031011324?xsec_token=ABagEmi9ew6kLXsjL_mgtL90NnSctRyAQChXIA3f8TQdE=&xsec_source=pc_user) | 111 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -1982,16 +1982,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [秀出王嘉尔演唱会的神级现场🎁赢签名海报](/user/profile/5b6c086911be1005691fa936/6adab45b000000002b029638?xsec_token=ABTIFRujOpmcVoiBN3DNQBham9Ed1lXnwKRPhOuq3_RfY=&xsec_source=pc_user) | 180 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [vivoLife漫游者手机包🎁59元官宣上新](/user/profile/5b6c086911be1005691fa936/6adacc540000000031037b6a?xsec_token=ABTIFRujOpmcVoiBN3DNQBhdjvgYQXrY5ndiLzkQtuxqY=&xsec_source=pc_user) | 155 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [vivo Y600｜万级长续航](/user/profile/5b6c086911be1005691fa936/6ada3e5f0000000032015490?xsec_token=ABTIFRujOpmcVoiBN3DNQBhd1Dvlck7yFvesH1rLU8DEE=&xsec_source=pc_user) | 66 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [YoungLab大赛进行中，邀你定格旅拍高光时刻](/user/profile/5b6c086911be1005691fa936/6ad9ee5a0000000033019851?xsec_token=ABP4PNbYLvxHeE671GGrWoW9NzotgXr7Uqw2LYwDcM4kw=&xsec_source=pc_user) | 248 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [vivo X500系列｜2026王嘉尔上海演唱会](/user/profile/5b6c086911be1005691fa936/6ad9adce0000000033034142?xsec_token=ABP4PNbYLvxHeE671GGrWoWxZGEEyBKo9aUy3_7fL9Tb0=&xsec_source=pc_user) | 385 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [vivo X500系列丨超级慢速，慢放生动时刻](/user/profile/5b6c086911be1005691fa936/6ad0ab50000000001802b295?xsec_token=ABIZBSQ3AsasJnBjanXdxY4scrOyQs2ARksG1Tgbf3pYg=&xsec_source=pc_user) | 132 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [当你有了vivo｜邀你参与晒图大赛🎁](/user/profile/5b6c086911be1005691fa936/6ad1c9b7000000001c01f385?xsec_token=ABHrEnlCngvviMdYbCbvUXFVAn-gUTuKL0uywDLCxneYk=&xsec_source=pc_user) | 358 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [vivo X500系列丨全新视频色彩，直出电影感](/user/profile/5b6c086911be1005691fa936/6ad0aaf90000000015011fcc?xsec_token=ABIZBSQ3AsasJnBjanXdxY4mLJ51oeZN627FmFOfWNa_Y=&xsec_source=pc_user) | 114 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [追光的人，终会光芒万丈！🎁](/user/profile/5b6c086911be1005691fa936/6acba77f000000001c00f2db?xsec_token=ABt1MsGUtQEVxFa8uaLN51_K2K3oNqmlnJKOPSDEsUS-s=&xsec_source=pc_user) | 2826 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [创造历史！恭喜郑钦文中网夺冠🎁](/user/profile/5b6c086911be1005691fa936/6acb9130000000001301bcdb?xsec_token=ABt1MsGUtQEVxFa8uaLN51_NDhOvs521K-P4QiK-2knic=&xsec_source=pc_user) | 3万 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [秀出王嘉尔演唱会的神级现场🎁赢签名海报](https://www.xiaohongshu.com/user/profile/5b6c086911be1005691fa936/6adab45b000000002b029638?xsec_token=ABTIFRujOpmcVoiBN3DNQBham9Ed1lXnwKRPhOuq3_RfY=&xsec_source=pc_user) | 180 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [vivoLife漫游者手机包🎁59元官宣上新](https://www.xiaohongshu.com/user/profile/5b6c086911be1005691fa936/6adacc540000000031037b6a?xsec_token=ABTIFRujOpmcVoiBN3DNQBhdjvgYQXrY5ndiLzkQtuxqY=&xsec_source=pc_user) | 155 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [vivo Y600｜万级长续航](https://www.xiaohongshu.com/user/profile/5b6c086911be1005691fa936/6ada3e5f0000000032015490?xsec_token=ABTIFRujOpmcVoiBN3DNQBhd1Dvlck7yFvesH1rLU8DEE=&xsec_source=pc_user) | 66 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [YoungLab大赛进行中，邀你定格旅拍高光时刻](https://www.xiaohongshu.com/user/profile/5b6c086911be1005691fa936/6ad9ee5a0000000033019851?xsec_token=ABP4PNbYLvxHeE671GGrWoW9NzotgXr7Uqw2LYwDcM4kw=&xsec_source=pc_user) | 248 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [vivo X500系列｜2026王嘉尔上海演唱会](https://www.xiaohongshu.com/user/profile/5b6c086911be1005691fa936/6ad9adce0000000033034142?xsec_token=ABP4PNbYLvxHeE671GGrWoWxZGEEyBKo9aUy3_7fL9Tb0=&xsec_source=pc_user) | 385 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [vivo X500系列丨超级慢速，慢放生动时刻](https://www.xiaohongshu.com/user/profile/5b6c086911be1005691fa936/6ad0ab50000000001802b295?xsec_token=ABIZBSQ3AsasJnBjanXdxY4scrOyQs2ARksG1Tgbf3pYg=&xsec_source=pc_user) | 132 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [当你有了vivo｜邀你参与晒图大赛🎁](https://www.xiaohongshu.com/user/profile/5b6c086911be1005691fa936/6ad1c9b7000000001c01f385?xsec_token=ABHrEnlCngvviMdYbCbvUXFVAn-gUTuKL0uywDLCxneYk=&xsec_source=pc_user) | 358 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [vivo X500系列丨全新视频色彩，直出电影感](https://www.xiaohongshu.com/user/profile/5b6c086911be1005691fa936/6ad0aaf90000000015011fcc?xsec_token=ABIZBSQ3AsasJnBjanXdxY4mLJ51oeZN627FmFOfWNa_Y=&xsec_source=pc_user) | 114 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [追光的人，终会光芒万丈！🎁](https://www.xiaohongshu.com/user/profile/5b6c086911be1005691fa936/6acba77f000000001c00f2db?xsec_token=ABt1MsGUtQEVxFa8uaLN51_K2K3oNqmlnJKOPSDEsUS-s=&xsec_source=pc_user) | 2826 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [创造历史！恭喜郑钦文中网夺冠🎁](https://www.xiaohongshu.com/user/profile/5b6c086911be1005691fa936/6acb9130000000001301bcdb?xsec_token=ABt1MsGUtQEVxFa8uaLN51_NDhOvs521K-P4QiK-2knic=&xsec_source=pc_user) | 3万 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -2003,16 +2003,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [距离放假还有...？算了，先耍起！](/user/profile/58b04bdb82ec3969c592ea86/6ada06df000000002b00e79e?xsec_token=ABTIFRujOpmcVoiBN3DNQBhQd5n-yJdGnAqtwuviwvCeU=&xsec_source=pc_user) | 115 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [距离放假还有...？算了，先耍起！](https://www.xiaohongshu.com/user/profile/58b04bdb82ec3969c592ea86/6ada06df000000002b00e79e?xsec_token=ABTIFRujOpmcVoiBN3DNQBhQd5n-yJdGnAqtwuviwvCeU=&xsec_source=pc_user) | 115 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 2 | [p383 · 百事可乐｜喝前先闪一步？百事生可乐都这么喝？](https://www.xiaohongshu.com/explore/6ad9c20f0000000033034463?xsec_token=ABP4PNbYLvxHeE671GGrWoW9OD5IV_obAeJHjCpMppcr8=&xsec_source=pc_search) | 110 | 110／95／154 | 2天前 上海；详情或局部已读 | #百事生可乐、#一口生爽百事皆爽、#闪身步 |
-| 3 | [600份开心好礼发放中 ／ 开心果然对我味](/user/profile/58b04bdb82ec3969c592ea86/6accca8d000000000a0259f8?xsec_token=ABnv53kS6xMCN27KNnWIjwmeHkxR4pLTAFPL5YeRdOOwE=&xsec_source=pc_user) | 279 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [征集你的小开心 ／ 好礼放送✌](/user/profile/58b04bdb82ec3969c592ea86/6acf756c000000001303ef76?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvUZu-dWNz1sGmpVW3ETVJ4g=&xsec_source=pc_user) | 73 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [可以喝的甜点味可乐心动来袭！](/user/profile/58b04bdb82ec3969c592ea86/6ac8b069000000001801061f?xsec_token=ABOlTPWHXPakDw0n8qsJysMATDkr177WVeU_XiQPoPV6M=&xsec_source=pc_user) | 1.5万 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [📣开罐百事，做自己的开心果！](/user/profile/58b04bdb82ec3969c592ea86/6ac9b762000000000b004267?xsec_token=ABh4tbhavef8bzCjfEpYZ_aI6F2QZL3ZkLA8yfSWpiSgo=&xsec_source=pc_user) | 223 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [收官喜报📣一饭封神 2 总冠军诞生！](/user/profile/58b04bdb82ec3969c592ea86/6aaf9ac5000000000d025e7f?xsec_token=AB-H7Hg_z6-YhPmg7gGh7XZeZIRLmGzr256FrGOOYDrW4=&xsec_source=pc_user) | 66 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [国庆纯过日子人的假期公式，你的是？](/user/profile/58b04bdb82ec3969c592ea86/6ab50bef000000001b033b8a?xsec_token=ABwfKEJbYD-1n7bBdOtz_gvsT1G7ePHvc1XMyjg9Pl5YY=&xsec_source=pc_user) | 132 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [路过停一下✋「益」字成语来开脑洞！](/user/profile/58b04bdb82ec3969c592ea86/6ab50bcf000000001a02752f?xsec_token=ABwfKEJbYD-1n7bBdOtz_gvj8MihB9u39C745tOI1jp6c=&xsec_source=pc_user) | 29 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [谁被《一饭封神 2》粤味狠狠拿捏住了✨](/user/profile/58b04bdb82ec3969c592ea86/6aaf95f1000000002802c8ee?xsec_token=AB-H7Hg_z6-YhPmg7gGh7XZSCQphmJMupjgMGkNFoPDew=&xsec_source=pc_user) | 43 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [600份开心好礼发放中 ／ 开心果然对我味](https://www.xiaohongshu.com/user/profile/58b04bdb82ec3969c592ea86/6accca8d000000000a0259f8?xsec_token=ABnv53kS6xMCN27KNnWIjwmeHkxR4pLTAFPL5YeRdOOwE=&xsec_source=pc_user) | 279 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [征集你的小开心 ／ 好礼放送✌](https://www.xiaohongshu.com/user/profile/58b04bdb82ec3969c592ea86/6acf756c000000001303ef76?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvUZu-dWNz1sGmpVW3ETVJ4g=&xsec_source=pc_user) | 73 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [可以喝的甜点味可乐心动来袭！](https://www.xiaohongshu.com/user/profile/58b04bdb82ec3969c592ea86/6ac8b069000000001801061f?xsec_token=ABOlTPWHXPakDw0n8qsJysMATDkr177WVeU_XiQPoPV6M=&xsec_source=pc_user) | 1.5万 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [📣开罐百事，做自己的开心果！](https://www.xiaohongshu.com/user/profile/58b04bdb82ec3969c592ea86/6ac9b762000000000b004267?xsec_token=ABh4tbhavef8bzCjfEpYZ_aI6F2QZL3ZkLA8yfSWpiSgo=&xsec_source=pc_user) | 223 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [收官喜报📣一饭封神 2 总冠军诞生！](https://www.xiaohongshu.com/user/profile/58b04bdb82ec3969c592ea86/6aaf9ac5000000000d025e7f?xsec_token=AB-H7Hg_z6-YhPmg7gGh7XZeZIRLmGzr256FrGOOYDrW4=&xsec_source=pc_user) | 66 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [国庆纯过日子人的假期公式，你的是？](https://www.xiaohongshu.com/user/profile/58b04bdb82ec3969c592ea86/6ab50bef000000001b033b8a?xsec_token=ABwfKEJbYD-1n7bBdOtz_gvsT1G7ePHvc1XMyjg9Pl5YY=&xsec_source=pc_user) | 132 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [路过停一下✋「益」字成语来开脑洞！](https://www.xiaohongshu.com/user/profile/58b04bdb82ec3969c592ea86/6ab50bcf000000001a02752f?xsec_token=ABwfKEJbYD-1n7bBdOtz_gvj8MihB9u39C745tOI1jp6c=&xsec_source=pc_user) | 29 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [谁被《一饭封神 2》粤味狠狠拿捏住了✨](https://www.xiaohongshu.com/user/profile/58b04bdb82ec3969c592ea86/6aaf95f1000000002802c8ee?xsec_token=AB-H7Hg_z6-YhPmg7gGh7XZSCQphmJMupjgMGkNFoPDew=&xsec_source=pc_user) | 43 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -2024,16 +2024,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [接下来，全员有「芙」](/user/profile/562e304df53ee03c5a3ff47c/6adaf530000000003102f566?xsec_token=ABTIFRujOpmcVoiBN3DNQBhWTd-BYPzdgMJDs2GWQYp2Y=&xsec_source=pc_user) | 236 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [「威」你点亮](/user/profile/562e304df53ee03c5a3ff47c/6adaf46c000000002c00e23b?xsec_token=ABTIFRujOpmcVoiBN3DNQBhWjZJLgHasS5ViP_XGx_sR8=&xsec_source=pc_user) | 398 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [请接「龙」](/user/profile/562e304df53ee03c5a3ff47c/6ad8cfd2000000002c00d1fd?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WopSYNSztrDNQhI0vvFVDkZ4=&xsec_source=pc_user) | 431 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [双11“芙”礼惊喜闪现🪄](/user/profile/562e304df53ee03c5a3ff47c/6ad74841000000001e02774f?xsec_token=ABpKnkYJs1kgWNR5HTNWpY41WpuGBkdZK2xzPPugWAjXU=&xsec_source=pc_user) | 183 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [HELLO！快跟上](/user/profile/562e304df53ee03c5a3ff47c/6ad71b94000000002203e1c4?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4yOCf8gdOfQFJVXIxQ0H8wE=&xsec_source=pc_user) | 532 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [接下来，全员有「芙」](https://www.xiaohongshu.com/user/profile/562e304df53ee03c5a3ff47c/6adaf530000000003102f566?xsec_token=ABTIFRujOpmcVoiBN3DNQBhWTd-BYPzdgMJDs2GWQYp2Y=&xsec_source=pc_user) | 236 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [「威」你点亮](https://www.xiaohongshu.com/user/profile/562e304df53ee03c5a3ff47c/6adaf46c000000002c00e23b?xsec_token=ABTIFRujOpmcVoiBN3DNQBhWjZJLgHasS5ViP_XGx_sR8=&xsec_source=pc_user) | 398 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [请接「龙」](https://www.xiaohongshu.com/user/profile/562e304df53ee03c5a3ff47c/6ad8cfd2000000002c00d1fd?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WopSYNSztrDNQhI0vvFVDkZ4=&xsec_source=pc_user) | 431 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [双11“芙”礼惊喜闪现🪄](https://www.xiaohongshu.com/user/profile/562e304df53ee03c5a3ff47c/6ad74841000000001e02774f?xsec_token=ABpKnkYJs1kgWNR5HTNWpY41WpuGBkdZK2xzPPugWAjXU=&xsec_source=pc_user) | 183 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [HELLO！快跟上](https://www.xiaohongshu.com/user/profile/562e304df53ee03c5a3ff47c/6ad71b94000000002203e1c4?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4yOCf8gdOfQFJVXIxQ0H8wE=&xsec_source=pc_user) | 532 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 6 | [p384 · freeplus芙丽芳丝｜别小看我们的天分~](https://www.xiaohongshu.com/explore/6ad203c100000000150097db?xsec_token=ABafwMDzzk59aTQuHDEZTF24VnSPJLCwekyhh551isQsE=&xsec_source=pc_search) | 82 | 未核／未核／未核 | 7天前 上海；详情或局部已读 | #芙丽芳丝、#HELLOFEELME、#看见我的源生力、#芙丽芳丝hellokitty、#三丽鸥、#联名、#hellokitty |
-| 7 | [🎁哈“卢”~我们超合拍！](/user/profile/562e304df53ee03c5a3ff47c/6ad04b00000000001b02e549?xsec_token=ABIZBSQ3AsasJnBjanXdxY4tB3oyEsDSOjbcUs4dWGIjM=&xsec_source=pc_user) | 1530 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [HELLO，请签收！](/user/profile/562e304df53ee03c5a3ff47c/6acf20ae000000001a02a83b?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvdAyEYjq8ImJEFbS5LC9ifk=&xsec_source=pc_user) | 426 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [HELLO！内含剧透🎀](/user/profile/562e304df53ee03c5a3ff47c/6acf1b33000000001c00cd1c?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvZEkkiwnR3cyRhuSu5Q6bCo=&xsec_source=pc_user) | 247 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [HELLO ！把所有压力一键“卸”下](/user/profile/562e304df53ee03c5a3ff47c/6accbf1c000000001b02e08e?xsec_token=ABnv53kS6xMCN27KNnWIjwmc4dr3uWvm5TiHeX2xVBaEw=&xsec_source=pc_user) | 45 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [🎁哈“卢”~我们超合拍！](https://www.xiaohongshu.com/user/profile/562e304df53ee03c5a3ff47c/6ad04b00000000001b02e549?xsec_token=ABIZBSQ3AsasJnBjanXdxY4tB3oyEsDSOjbcUs4dWGIjM=&xsec_source=pc_user) | 1530 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [HELLO，请签收！](https://www.xiaohongshu.com/user/profile/562e304df53ee03c5a3ff47c/6acf20ae000000001a02a83b?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvdAyEYjq8ImJEFbS5LC9ifk=&xsec_source=pc_user) | 426 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [HELLO！内含剧透🎀](https://www.xiaohongshu.com/user/profile/562e304df53ee03c5a3ff47c/6acf1b33000000001c00cd1c?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvZEkkiwnR3cyRhuSu5Q6bCo=&xsec_source=pc_user) | 247 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [HELLO ！把所有压力一键“卸”下](https://www.xiaohongshu.com/user/profile/562e304df53ee03c5a3ff47c/6accbf1c000000001b02e08e?xsec_token=ABnv53kS6xMCN27KNnWIjwmc4dr3uWvm5TiHeX2xVBaEw=&xsec_source=pc_user) | 45 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -2045,16 +2045,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [鸿蒙生态一周更新速览 ／ 10月17日-10月23日](/user/profile/59ed510b4eacab77c80cff63/6adb3a29000000002c01f28e?xsec_token=ABOHjHfb6EKElMsFgRs0-rXYwk82m32KH-o4g_bdpJMBY=&xsec_source=pc_user) | 67 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [抽奖｜晒阔体验赢好礼！](/user/profile/59ed510b4eacab77c80cff63/6adafdcc000000003102564f?xsec_token=ABTIFRujOpmcVoiBN3DNQBhdSbGB36iJTaTxinqCouTYI=&xsec_source=pc_user) | 1814 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [安宇运球“满”帅的](/user/profile/59ed510b4eacab77c80cff63/6ad9bec20000000033012108?xsec_token=ABP4PNbYLvxHeE671GGrWoW7qGxUrEcmaYKdJdqOWTYx0=&xsec_source=pc_user) | 1062 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [比奇堡居民同款主题上新啦！太可爱了~](/user/profile/59ed510b4eacab77c80cff63/6ada1a4d000000002a028cea?xsec_token=ABTIFRujOpmcVoiBN3DNQBhaE1pygleWHqr2U4zQuyCi0=&xsec_source=pc_user) | 116 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [撞色小星球✨一副耳机能有多少种色彩搭配？](/user/profile/59ed510b4eacab77c80cff63/6ad827ee000000003303634a?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WorqKTGIW82rCX88PbiNufe0=&xsec_source=pc_user) | 347 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [华为双十一，焕新好时机！](/user/profile/59ed510b4eacab77c80cff63/6ad89551000000002c011656?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WojsNQQPFD1C5DLCdxQ7jWzo=&xsec_source=pc_user) | 181 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [安娜“满”酷的](/user/profile/59ed510b4eacab77c80cff63/6ad86d200000000031027a5b?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoiQkg06eT58V0SRDq8FCFNA=&xsec_source=pc_user) | 167 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [启航日｜点亮屏幕，和Hirono小野一起去远航](/user/profile/59ed510b4eacab77c80cff63/6ad8242c00000000240369e5?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WopFmPHglkJvRMWUFKZLdpvg=&xsec_source=pc_user) | 66 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [朵朵向你发出组队邀请](/user/profile/59ed510b4eacab77c80cff63/6ad612b9000000003003e981?xsec_token=AB2VMklUc7m7lTuZUSNNfgXQCM0Q7G7QnKi5BEug_0nko=&xsec_source=pc_user) | 129 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [和nova小野一下，开启自由航行](/user/profile/59ed510b4eacab77c80cff63/6ad824b3000000002c01130c?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoqXrC6uE2PmCDQdpsCPyvDk=&xsec_source=pc_user) | 64 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [鸿蒙生态一周更新速览 ／ 10月17日-10月23日](https://www.xiaohongshu.com/user/profile/59ed510b4eacab77c80cff63/6adb3a29000000002c01f28e?xsec_token=ABOHjHfb6EKElMsFgRs0-rXYwk82m32KH-o4g_bdpJMBY=&xsec_source=pc_user) | 67 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [抽奖｜晒阔体验赢好礼！](https://www.xiaohongshu.com/user/profile/59ed510b4eacab77c80cff63/6adafdcc000000003102564f?xsec_token=ABTIFRujOpmcVoiBN3DNQBhdSbGB36iJTaTxinqCouTYI=&xsec_source=pc_user) | 1814 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [安宇运球“满”帅的](https://www.xiaohongshu.com/user/profile/59ed510b4eacab77c80cff63/6ad9bec20000000033012108?xsec_token=ABP4PNbYLvxHeE671GGrWoW7qGxUrEcmaYKdJdqOWTYx0=&xsec_source=pc_user) | 1062 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [比奇堡居民同款主题上新啦！太可爱了~](https://www.xiaohongshu.com/user/profile/59ed510b4eacab77c80cff63/6ada1a4d000000002a028cea?xsec_token=ABTIFRujOpmcVoiBN3DNQBhaE1pygleWHqr2U4zQuyCi0=&xsec_source=pc_user) | 116 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [撞色小星球✨一副耳机能有多少种色彩搭配？](https://www.xiaohongshu.com/user/profile/59ed510b4eacab77c80cff63/6ad827ee000000003303634a?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WorqKTGIW82rCX88PbiNufe0=&xsec_source=pc_user) | 347 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [华为双十一，焕新好时机！](https://www.xiaohongshu.com/user/profile/59ed510b4eacab77c80cff63/6ad89551000000002c011656?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WojsNQQPFD1C5DLCdxQ7jWzo=&xsec_source=pc_user) | 181 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [安娜“满”酷的](https://www.xiaohongshu.com/user/profile/59ed510b4eacab77c80cff63/6ad86d200000000031027a5b?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoiQkg06eT58V0SRDq8FCFNA=&xsec_source=pc_user) | 167 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [启航日｜点亮屏幕，和Hirono小野一起去远航](https://www.xiaohongshu.com/user/profile/59ed510b4eacab77c80cff63/6ad8242c00000000240369e5?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WopFmPHglkJvRMWUFKZLdpvg=&xsec_source=pc_user) | 66 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [朵朵向你发出组队邀请](https://www.xiaohongshu.com/user/profile/59ed510b4eacab77c80cff63/6ad612b9000000003003e981?xsec_token=AB2VMklUc7m7lTuZUSNNfgXQCM0Q7G7QnKi5BEug_0nko=&xsec_source=pc_user) | 129 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [和nova小野一下，开启自由航行](https://www.xiaohongshu.com/user/profile/59ed510b4eacab77c80cff63/6ad824b3000000002c01130c?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoqXrC6uE2PmCDQdpsCPyvDk=&xsec_source=pc_user) | 64 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -2066,16 +2066,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [一床好被，从100%桑蚕长丝开始](/user/profile/602135f400000000010069be/6adb506f000000003301fa49?xsec_token=ABOHjHfb6EKElMsFgRs0-rXQE-rNzZGcy447lNEACP4I8=&xsec_source=pc_user) | 121 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [金秋已至，是时候给家里添暖了](/user/profile/602135f400000000010069be/6adb2cc8000000002c0279dd?xsec_token=ABOHjHfb6EKElMsFgRs0-rXSzorpe2apMT0DuI0kbns54=&xsec_source=pc_user) | 222 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [秋天吃应季果鲜，山姆有哪些值得尝？](/user/profile/602135f400000000010069be/6adb251f000000002c01e06d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTN5d_H_AyJuAfkr-qTj2so=&xsec_source=pc_user) | 496 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [山姆火锅季上新 给经典番茄味型添新味](/user/profile/602135f400000000010069be/6ad1f860000000000202aa4d?xsec_token=ABHrEnlCngvviMdYbCbvUXFWQvKk802X_m2JkB12ToCQE=&xsec_source=pc_user) | 803 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [山姆火锅季上新 没起筷就闻到牛油香了](/user/profile/602135f400000000010069be/6ad1ccff0000000015002ef3?xsec_token=ABHrEnlCngvviMdYbCbvUXFTX-WKcWzefmDOQY_84Q-4I=&xsec_source=pc_user) | 878 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [山姆时令甄选，秋收好味上桌啦](/user/profile/602135f400000000010069be/6ad1ad0e0000000015000b3d?xsec_token=ABHrEnlCngvviMdYbCbvUXFXNlGzAsm9APGV1i_WRwjCs=&xsec_source=pc_user) | 606 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [没在山姆用过全球购？附大牌好价攻略](/user/profile/602135f400000000010069be/6ad0b268000000001b01edae?xsec_token=ABIZBSQ3AsasJnBjanXdxY4nxUUUYhapIljH09avrKJkI=&xsec_source=pc_user) | 299 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [南瓜灯、糖果与欢趣派对🎉](/user/profile/602135f400000000010069be/6aca00cd000000001a0328d7?xsec_token=ABlMUfWD2WP_ZhwbJA6vmyRE3UVRciyZMQr_cLu9BY-jA=&xsec_source=pc_user) | 1417 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [一床好被，藏着100%桑蚕长丝的底气](/user/profile/602135f400000000010069be/6ac9c53a000000000a01d758?xsec_token=ABh4tbhavef8bzCjfEpYZ_aBkeacBNaxi4D6CYjLpv5bc=&xsec_source=pc_user) | 417 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [山姆餐吧上新了！咸蛋黄小龙虾披萨](/user/profile/602135f400000000010069be/6ac8a2a2000000001c01f05b?xsec_token=ABOlTPWHXPakDw0n8qsJysMM5RMHd-VMspsbWxwgZYhiw=&xsec_source=pc_user) | 2496 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [一床好被，从100%桑蚕长丝开始](https://www.xiaohongshu.com/user/profile/602135f400000000010069be/6adb506f000000003301fa49?xsec_token=ABOHjHfb6EKElMsFgRs0-rXQE-rNzZGcy447lNEACP4I8=&xsec_source=pc_user) | 121 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [金秋已至，是时候给家里添暖了](https://www.xiaohongshu.com/user/profile/602135f400000000010069be/6adb2cc8000000002c0279dd?xsec_token=ABOHjHfb6EKElMsFgRs0-rXSzorpe2apMT0DuI0kbns54=&xsec_source=pc_user) | 222 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [秋天吃应季果鲜，山姆有哪些值得尝？](https://www.xiaohongshu.com/user/profile/602135f400000000010069be/6adb251f000000002c01e06d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTN5d_H_AyJuAfkr-qTj2so=&xsec_source=pc_user) | 496 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [山姆火锅季上新 给经典番茄味型添新味](https://www.xiaohongshu.com/user/profile/602135f400000000010069be/6ad1f860000000000202aa4d?xsec_token=ABHrEnlCngvviMdYbCbvUXFWQvKk802X_m2JkB12ToCQE=&xsec_source=pc_user) | 803 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [山姆火锅季上新 没起筷就闻到牛油香了](https://www.xiaohongshu.com/user/profile/602135f400000000010069be/6ad1ccff0000000015002ef3?xsec_token=ABHrEnlCngvviMdYbCbvUXFTX-WKcWzefmDOQY_84Q-4I=&xsec_source=pc_user) | 878 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [山姆时令甄选，秋收好味上桌啦](https://www.xiaohongshu.com/user/profile/602135f400000000010069be/6ad1ad0e0000000015000b3d?xsec_token=ABHrEnlCngvviMdYbCbvUXFXNlGzAsm9APGV1i_WRwjCs=&xsec_source=pc_user) | 606 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [没在山姆用过全球购？附大牌好价攻略](https://www.xiaohongshu.com/user/profile/602135f400000000010069be/6ad0b268000000001b01edae?xsec_token=ABIZBSQ3AsasJnBjanXdxY4nxUUUYhapIljH09avrKJkI=&xsec_source=pc_user) | 299 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [南瓜灯、糖果与欢趣派对🎉](https://www.xiaohongshu.com/user/profile/602135f400000000010069be/6aca00cd000000001a0328d7?xsec_token=ABlMUfWD2WP_ZhwbJA6vmyRE3UVRciyZMQr_cLu9BY-jA=&xsec_source=pc_user) | 1417 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [一床好被，藏着100%桑蚕长丝的底气](https://www.xiaohongshu.com/user/profile/602135f400000000010069be/6ac9c53a000000000a01d758?xsec_token=ABh4tbhavef8bzCjfEpYZ_aBkeacBNaxi4D6CYjLpv5bc=&xsec_source=pc_user) | 417 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [山姆餐吧上新了！咸蛋黄小龙虾披萨](https://www.xiaohongshu.com/user/profile/602135f400000000010069be/6ac8a2a2000000001c01f05b?xsec_token=ABOlTPWHXPakDw0n8qsJysMM5RMHd-VMspsbWxwgZYhiw=&xsec_source=pc_user) | 2496 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -2087,16 +2087,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [🏆大喜日子！我们送！！！](/user/profile/5d499e66000000001000ce18/6adc978e000000002403827b?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOVpBXDVV9fI8kO0AZJp03us=&xsec_source=pc_user) | 99 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [你来猜冠军，我们只负责送送送！](/user/profile/5d499e66000000001000ce18/6ad9c582000000002a0326f5?xsec_token=ABP4PNbYLvxHeE671GGrWoW3LqgTwFajjTl8-ks-LP484=&xsec_source=pc_user) | 136 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [🏆大喜日子！我们送！！！](https://www.xiaohongshu.com/user/profile/5d499e66000000001000ce18/6adc978e000000002403827b?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOVpBXDVV9fI8kO0AZJp03us=&xsec_source=pc_user) | 99 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [你来猜冠军，我们只负责送送送！](https://www.xiaohongshu.com/user/profile/5d499e66000000001000ce18/6ad9c582000000002a0326f5?xsec_token=ABP4PNbYLvxHeE671GGrWoW3LqgTwFajjTl8-ks-LP484=&xsec_source=pc_user) | 136 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 3 | [p385 · 元气森林｜裸眼3D｜严肃学习·大x理论](https://www.xiaohongshu.com/explore/6ad7317b00000000270160e7?xsec_token=ABpKnkYJs1kgWNR5HTNWpY46U3AEHU_YD8pvyGJQsq3hM=&xsec_source=pc_search) | 114 | 未核／未核／未核 | 4天前 北京；详情或局部已读 | #元气森林、#元气森林家族、#大水时代、#大水理论、#热梗、#喝水、#裸眼3D |
-| 4 | [10秒，对号入座——你是元气森林哪个TA？](/user/profile/5d499e66000000001000ce18/6ad2ea8d00000000140010f7?xsec_token=ABafwMDzzk59aTQuHDEZTF21Hajm2pTOHx3f8QOz_Ik1M=&xsec_source=pc_user) | 98 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [10秒，填一个空](/user/profile/5d499e66000000001000ce18/6ad1ce0000000000180121be?xsec_token=ABHrEnlCngvviMdYbCbvUXFd1Pr4_TxnGrSwSr6ClT6wY=&xsec_source=pc_user) | 117 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [10秒，选一个名字](/user/profile/5d499e66000000001000ce18/6ad1a18a0000000012038472?xsec_token=ABHrEnlCngvviMdYbCbvUXFaO81pgLqug8fzW55tuWa4g=&xsec_source=pc_user) | 133 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [元气森林第六届宇宙大赛，来了！](/user/profile/5d499e66000000001000ce18/6ad0896f0000000012034c9e?xsec_token=ABIZBSQ3AsasJnBjanXdxY4oQ47G5Ww1477Wo7J5PaTW0=&xsec_source=pc_user) | 415 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [我有个想法，藏了几个月没敢说](/user/profile/5d499e66000000001000ce18/6acdbf09000000001203d3a7?xsec_token=ABsaDzKuoCuGLYLqqKwfmdauK_yX1BQJTMzTrU506K_2M=&xsec_source=pc_user) | 97 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [不会耍星人集合！我摇人做了个耍起工具📋](/user/profile/5d499e66000000001000ce18/6acc6c350000000015013883?xsec_token=ABnv53kS6xMCN27KNnWIjwmYuG6Y_dU-bnBsC3PqfO_lM=&xsec_source=pc_user) | 227 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [🎁「组队炫冰茶」金钞获奖名单出炉！](/user/profile/5d499e66000000001000ce18/6ac8c543000000001402e40d?xsec_token=ABOlTPWHXPakDw0n8qsJysMCO5kFp0WZRLhyVFXXsLcVM=&xsec_source=pc_user) | 33 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [10秒，对号入座——你是元气森林哪个TA？](https://www.xiaohongshu.com/user/profile/5d499e66000000001000ce18/6ad2ea8d00000000140010f7?xsec_token=ABafwMDzzk59aTQuHDEZTF21Hajm2pTOHx3f8QOz_Ik1M=&xsec_source=pc_user) | 98 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [10秒，填一个空](https://www.xiaohongshu.com/user/profile/5d499e66000000001000ce18/6ad1ce0000000000180121be?xsec_token=ABHrEnlCngvviMdYbCbvUXFd1Pr4_TxnGrSwSr6ClT6wY=&xsec_source=pc_user) | 117 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [10秒，选一个名字](https://www.xiaohongshu.com/user/profile/5d499e66000000001000ce18/6ad1a18a0000000012038472?xsec_token=ABHrEnlCngvviMdYbCbvUXFaO81pgLqug8fzW55tuWa4g=&xsec_source=pc_user) | 133 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [元气森林第六届宇宙大赛，来了！](https://www.xiaohongshu.com/user/profile/5d499e66000000001000ce18/6ad0896f0000000012034c9e?xsec_token=ABIZBSQ3AsasJnBjanXdxY4oQ47G5Ww1477Wo7J5PaTW0=&xsec_source=pc_user) | 415 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [我有个想法，藏了几个月没敢说](https://www.xiaohongshu.com/user/profile/5d499e66000000001000ce18/6acdbf09000000001203d3a7?xsec_token=ABsaDzKuoCuGLYLqqKwfmdauK_yX1BQJTMzTrU506K_2M=&xsec_source=pc_user) | 97 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [不会耍星人集合！我摇人做了个耍起工具📋](https://www.xiaohongshu.com/user/profile/5d499e66000000001000ce18/6acc6c350000000015013883?xsec_token=ABnv53kS6xMCN27KNnWIjwmYuG6Y_dU-bnBsC3PqfO_lM=&xsec_source=pc_user) | 227 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [🎁「组队炫冰茶」金钞获奖名单出炉！](https://www.xiaohongshu.com/user/profile/5d499e66000000001000ce18/6ac8c543000000001402e40d?xsec_token=ABOlTPWHXPakDw0n8qsJysMCO5kFp0WZRLhyVFXXsLcVM=&xsec_source=pc_user) | 33 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -2108,16 +2108,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [高光回顾 ／ C咖油皮科学沙龙成都站](/user/profile/5bd16167ba903d0001f83dab/6adb2a340000000033032d4d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXWBu1aOZwA7Eqh4BdItqRXc=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [C咖油皮科学沙龙成都站圆满落幕！](/user/profile/5bd16167ba903d0001f83dab/6adb297c000000003301eb83?xsec_token=ABOHjHfb6EKElMsFgRs0-rXb8A4_f7xbKfn-WVdtyLTqU=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [祝罗正生日快乐！](/user/profile/5bd16167ba903d0001f83dab/6adac564000000002403e4de?xsec_token=ABTIFRujOpmcVoiBN3DNQBhQ7g7rWrk-zHeFgIRuayo7A=&xsec_source=pc_user) | 50 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [C咖限定小羊壁纸已送达](/user/profile/5bd16167ba903d0001f83dab/6ad1ec6e000000000a0206c6?xsec_token=ABHrEnlCngvviMdYbCbvUXFWKYw4bHplwC0Yi4Wax619w=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [崔佳楠溯源C咖香港实验室](/user/profile/5bd16167ba903d0001f83dab/6ad19b8e0000000014039f78?xsec_token=ABHrEnlCngvviMdYbCbvUXFTdBVXiacCWzQtcq86ilJoI=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [立足香港，放眼全球。跟随美妆自媒体博主@崔佳楠 溯源中国香港，C咖全球油皮科研中](/user/profile/5bd16167ba903d0001f83dab/6ad1935c0000000015010ff1?xsec_token=ABHrEnlCngvviMdYbCbvUXFQbeDdJ2O3rTSWX1SlRAO2I=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [高温、高湿、临海多雨——油皮的出油、闷痘、脱妆问题，在这里真实地、每天都在发生。](/user/profile/5bd16167ba903d0001f83dab/6ad0afc50000000018005bf2?xsec_token=ABIZBSQ3AsasJnBjanXdxY4trhRKlmIBbEywU0IIq7yfI=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [高温高湿环境下，出油其实是皮肤的一种自我保护功能。用吸油纸硬吸、疯狂清洁硬控，都](/user/profile/5bd16167ba903d0001f83dab/6ad0aef3000000001400140f?xsec_token=ABIZBSQ3AsasJnBjanXdxY4nl-3Rv37X19ZGP0QSkgI6M=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [在湿热的香港，出油、长痘、脱妆轮番上阵，但广东人的解法是先从"内"下手：逛百年药](/user/profile/5bd16167ba903d0001f83dab/6ad0ad140000000018004b3f?xsec_token=ABIZBSQ3AsasJnBjanXdxY4gou8xw0xdi004H489LMGQA=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [香港地处低纬度地区，高温潮湿且多雨——在这样的环境里生活，出油会变得格外明显。平](/user/profile/5bd16167ba903d0001f83dab/6ad0aa18000000001800789a?xsec_token=ABIZBSQ3AsasJnBjanXdxY4hzbtpMVPFBoIaByalUx6eQ=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [高光回顾 ／ C咖油皮科学沙龙成都站](https://www.xiaohongshu.com/user/profile/5bd16167ba903d0001f83dab/6adb2a340000000033032d4d?xsec_token=ABOHjHfb6EKElMsFgRs0-rXWBu1aOZwA7Eqh4BdItqRXc=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [C咖油皮科学沙龙成都站圆满落幕！](https://www.xiaohongshu.com/user/profile/5bd16167ba903d0001f83dab/6adb297c000000003301eb83?xsec_token=ABOHjHfb6EKElMsFgRs0-rXb8A4_f7xbKfn-WVdtyLTqU=&xsec_source=pc_user) | 2 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [祝罗正生日快乐！](https://www.xiaohongshu.com/user/profile/5bd16167ba903d0001f83dab/6adac564000000002403e4de?xsec_token=ABTIFRujOpmcVoiBN3DNQBhQ7g7rWrk-zHeFgIRuayo7A=&xsec_source=pc_user) | 50 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [C咖限定小羊壁纸已送达](https://www.xiaohongshu.com/user/profile/5bd16167ba903d0001f83dab/6ad1ec6e000000000a0206c6?xsec_token=ABHrEnlCngvviMdYbCbvUXFWKYw4bHplwC0Yi4Wax619w=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [崔佳楠溯源C咖香港实验室](https://www.xiaohongshu.com/user/profile/5bd16167ba903d0001f83dab/6ad19b8e0000000014039f78?xsec_token=ABHrEnlCngvviMdYbCbvUXFTdBVXiacCWzQtcq86ilJoI=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [立足香港，放眼全球。跟随美妆自媒体博主@崔佳楠 溯源中国香港，C咖全球油皮科研中](https://www.xiaohongshu.com/user/profile/5bd16167ba903d0001f83dab/6ad1935c0000000015010ff1?xsec_token=ABHrEnlCngvviMdYbCbvUXFQbeDdJ2O3rTSWX1SlRAO2I=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [高温、高湿、临海多雨——油皮的出油、闷痘、脱妆问题，在这里真实地、每天都在发生。](https://www.xiaohongshu.com/user/profile/5bd16167ba903d0001f83dab/6ad0afc50000000018005bf2?xsec_token=ABIZBSQ3AsasJnBjanXdxY4trhRKlmIBbEywU0IIq7yfI=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [高温高湿环境下，出油其实是皮肤的一种自我保护功能。用吸油纸硬吸、疯狂清洁硬控，都](https://www.xiaohongshu.com/user/profile/5bd16167ba903d0001f83dab/6ad0aef3000000001400140f?xsec_token=ABIZBSQ3AsasJnBjanXdxY4nl-3Rv37X19ZGP0QSkgI6M=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [在湿热的香港，出油、长痘、脱妆轮番上阵，但广东人的解法是先从"内"下手：逛百年药](https://www.xiaohongshu.com/user/profile/5bd16167ba903d0001f83dab/6ad0ad140000000018004b3f?xsec_token=ABIZBSQ3AsasJnBjanXdxY4gou8xw0xdi004H489LMGQA=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [香港地处低纬度地区，高温潮湿且多雨——在这样的环境里生活，出油会变得格外明显。平](https://www.xiaohongshu.com/user/profile/5bd16167ba903d0001f83dab/6ad0aa18000000001800789a?xsec_token=ABIZBSQ3AsasJnBjanXdxY4hzbtpMVPFBoIaByalUx6eQ=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -2129,16 +2129,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [EOS R50拍良渚，帧帧电影感！🎬](/user/profile/557f095ee58d131c18686581/6adb18e3000000002c01f2aa?xsec_token=ABOHjHfb6EKElMsFgRs0-rXUyaTpRLDrzlPl3d6IJwfhE=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [旷野之上，自由为名](/user/profile/557f095ee58d131c18686581/6ad86a57000000002c0239b0?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Wou02eoqDzQuOiCJE_emUEkM=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [佳能RV CAMP｜9月月榜速递📮](/user/profile/557f095ee58d131c18686581/6ad82888000000003303655e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WopKkSsTWCpH9JYdEUeGWcDE=&xsec_source=pc_user) | 10 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [行走的画报丨你就是这一期PHOTOGIRL！](/user/profile/557f095ee58d131c18686581/6ad59544000000002f038c2c?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp36qW9nVzlQ5JNPkFt5jaso=&xsec_source=pc_user) | 82 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [随时随地浪漫一下 获奖揭晓🎉](/user/profile/557f095ee58d131c18686581/6ad5c9bb0000000028002df8?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpzvxG9AnP80R3SCcfE3RRA4=&xsec_source=pc_user) | 26 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [✨佳能V1遇见探店，优质榜单新鲜出炉！](/user/profile/557f095ee58d131c18686581/6ad2083d000000001b02d339?xsec_token=ABafwMDzzk59aTQuHDEZTF26B8O94w7-wNxtTz8IL5Dvw=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [青年学院「影像训练营」证书+好礼等你解锁](/user/profile/557f095ee58d131c18686581/6ad1ebe700000000140334dc?xsec_token=ABHrEnlCngvviMdYbCbvUXFZKXkX2riobtnznTD5ajTVc=&xsec_source=pc_user) | 10 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [女摄进化论丨当我学会用色彩讲故事](/user/profile/557f095ee58d131c18686581/6acf5d220000000002011d24?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvZVpO_gGhvO-knSnRQQVap4=&xsec_source=pc_user) | 414 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [六大摄影主题关卡等你挑战！通关领限定徽章](/user/profile/557f095ee58d131c18686581/6ad03f7d000000001802996a?xsec_token=ABIZBSQ3AsasJnBjanXdxY4mOFt5LG-x7fxxdjsMCF75k=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [秋日私语，每一帧都是故事🍂](/user/profile/557f095ee58d131c18686581/6acf5bce000000000a01d0b7?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvZrFyR6Lkw8zERJ-DYjLpJg=&xsec_source=pc_user) | 249 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [EOS R50拍良渚，帧帧电影感！🎬](https://www.xiaohongshu.com/user/profile/557f095ee58d131c18686581/6adb18e3000000002c01f2aa?xsec_token=ABOHjHfb6EKElMsFgRs0-rXUyaTpRLDrzlPl3d6IJwfhE=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [旷野之上，自由为名](https://www.xiaohongshu.com/user/profile/557f095ee58d131c18686581/6ad86a57000000002c0239b0?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Wou02eoqDzQuOiCJE_emUEkM=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [佳能RV CAMP｜9月月榜速递📮](https://www.xiaohongshu.com/user/profile/557f095ee58d131c18686581/6ad82888000000003303655e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WopKkSsTWCpH9JYdEUeGWcDE=&xsec_source=pc_user) | 10 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [行走的画报丨你就是这一期PHOTOGIRL！](https://www.xiaohongshu.com/user/profile/557f095ee58d131c18686581/6ad59544000000002f038c2c?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp36qW9nVzlQ5JNPkFt5jaso=&xsec_source=pc_user) | 82 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [随时随地浪漫一下 获奖揭晓🎉](https://www.xiaohongshu.com/user/profile/557f095ee58d131c18686581/6ad5c9bb0000000028002df8?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpzvxG9AnP80R3SCcfE3RRA4=&xsec_source=pc_user) | 26 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [✨佳能V1遇见探店，优质榜单新鲜出炉！](https://www.xiaohongshu.com/user/profile/557f095ee58d131c18686581/6ad2083d000000001b02d339?xsec_token=ABafwMDzzk59aTQuHDEZTF26B8O94w7-wNxtTz8IL5Dvw=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [青年学院「影像训练营」证书+好礼等你解锁](https://www.xiaohongshu.com/user/profile/557f095ee58d131c18686581/6ad1ebe700000000140334dc?xsec_token=ABHrEnlCngvviMdYbCbvUXFZKXkX2riobtnznTD5ajTVc=&xsec_source=pc_user) | 10 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [女摄进化论丨当我学会用色彩讲故事](https://www.xiaohongshu.com/user/profile/557f095ee58d131c18686581/6acf5d220000000002011d24?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvZVpO_gGhvO-knSnRQQVap4=&xsec_source=pc_user) | 414 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [六大摄影主题关卡等你挑战！通关领限定徽章](https://www.xiaohongshu.com/user/profile/557f095ee58d131c18686581/6ad03f7d000000001802996a?xsec_token=ABIZBSQ3AsasJnBjanXdxY4mOFt5LG-x7fxxdjsMCF75k=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [秋日私语，每一帧都是故事🍂](https://www.xiaohongshu.com/user/profile/557f095ee58d131c18686581/6acf5bce000000000a01d0b7?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvZrFyR6Lkw8zERJ-DYjLpJg=&xsec_source=pc_user) | 249 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -2150,16 +2150,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [新来的同事太会来事儿了！](/user/profile/5c70156a0000000012003acc/6adb849b000000002b00f0b8?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTJiXHxU6Dh2k9E9oCHq6pM=&xsec_source=pc_user) | 59 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [新来的同事太会来事儿了！](https://www.xiaohongshu.com/user/profile/5c70156a0000000012003acc/6adb849b000000002b00f0b8?xsec_token=ABOHjHfb6EKElMsFgRs0-rXTJiXHxU6Dh2k9E9oCHq6pM=&xsec_source=pc_user) | 59 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 2 | [p386 · 伊利｜小奶人版神之8秒](https://www.xiaohongshu.com/explore/6adb70da000000002c011868?xsec_token=ABOHjHfb6EKElMsFgRs0-rXds4A2seTqTO9YcnnbS9eTg=&xsec_source=pc_search) | 99 | 未核／未核／未核 | 1天前 北京；详情或局部已读 | #KDA、#神之八秒、#小奶人、#卡莎 |
 | 3 | [p387 · 伊利｜这视频里到底加了什么](https://www.xiaohongshu.com/explore/6adb707200000000240370ea?xsec_token=ABOHjHfb6EKElMsFgRs0-rXVMs5mnpqGQqn2yAxGKbJAc=&xsec_source=pc_search) | 91 | 未核／未核／未核 | 1天前 北京；详情或局部已读 | #大长今、#废话文学、#小奶人、#抽象 |
-| 4 | [🥛祝伊利品牌代言人沈腾生日快乐🎂](/user/profile/5c70156a0000000012003acc/6adb658a000000002b00c7bc?xsec_token=ABOHjHfb6EKElMsFgRs0-rXdC2pvNpd37OakarsHd5ooM=&xsec_source=pc_user) | 161 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [🥛祝伊利品牌代言人沈腾生日快乐🎂](https://www.xiaohongshu.com/user/profile/5c70156a0000000012003acc/6adb658a000000002b00c7bc?xsec_token=ABOHjHfb6EKElMsFgRs0-rXdC2pvNpd37OakarsHd5ooM=&xsec_source=pc_user) | 161 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 5 | [p388 · 伊利｜一曲Neon能不能让你爱上](https://www.xiaohongshu.com/explore/6ad977e3000000002c01cef7?xsec_token=ABP4PNbYLvxHeE671GGrWoW_6cOeqm2m388rT-XF1mGE0=&xsec_source=pc_search) | 247 | 未核／未核／未核 | 3天前 北京；详情或局部已读 | #neon、#翻跳、#小奶人、#NEON翻跳火速来袭 |
-| 6 | [好戏搭伊利，小城得良方！](/user/profile/5c70156a0000000012003acc/6ad63e1f0000000025037f4f?xsec_token=AB2VMklUc7m7lTuZUSNNfgXYU4IwYeqMuo2YJbxO4lBik=&xsec_source=pc_user) | 2255 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [看剧搭子伊利陪你开启小城良方！](/user/profile/5c70156a0000000012003acc/6ad63e1e0000000028021aff?xsec_token=AB2VMklUc7m7lTuZUSNNfgXd7N1NMqOQGkUmWeKM5_zCE=&xsec_source=pc_user) | 1566 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [发帖赢李现亲签！李现生日限定活动招募中](/user/profile/5c70156a0000000012003acc/6ad4e2c6000000002902e197?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZlAIKD3PIHHaeQKf0iO6wqQ=&xsec_source=pc_user) | 2115 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [今日大事🎂祝伊利品牌代言人李现生日快乐！](/user/profile/5c70156a0000000012003acc/6ad4cf0800000000280278ed?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZq-Pi58e_nNJut473XagXo4=&xsec_source=pc_user) | 2551 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [跟腾叔组成"俺俩"了](/user/profile/5c70156a0000000012003acc/6ad4ca99000000002702041f?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZsPZyb3BEZc6o-8eqMQxYC0=&xsec_source=pc_user) | 99 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [好戏搭伊利，小城得良方！](https://www.xiaohongshu.com/user/profile/5c70156a0000000012003acc/6ad63e1f0000000025037f4f?xsec_token=AB2VMklUc7m7lTuZUSNNfgXYU4IwYeqMuo2YJbxO4lBik=&xsec_source=pc_user) | 2255 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [看剧搭子伊利陪你开启小城良方！](https://www.xiaohongshu.com/user/profile/5c70156a0000000012003acc/6ad63e1e0000000028021aff?xsec_token=AB2VMklUc7m7lTuZUSNNfgXd7N1NMqOQGkUmWeKM5_zCE=&xsec_source=pc_user) | 1566 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [发帖赢李现亲签！李现生日限定活动招募中](https://www.xiaohongshu.com/user/profile/5c70156a0000000012003acc/6ad4e2c6000000002902e197?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZlAIKD3PIHHaeQKf0iO6wqQ=&xsec_source=pc_user) | 2115 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [今日大事🎂祝伊利品牌代言人李现生日快乐！](https://www.xiaohongshu.com/user/profile/5c70156a0000000012003acc/6ad4cf0800000000280278ed?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZq-Pi58e_nNJut473XagXo4=&xsec_source=pc_user) | 2551 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [跟腾叔组成"俺俩"了](https://www.xiaohongshu.com/user/profile/5c70156a0000000012003acc/6ad4ca99000000002702041f?xsec_token=AB4j6bsFTRfVE7GYyh6B_zZsPZyb3BEZc6o-8eqMQxYC0=&xsec_source=pc_user) | 99 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -2171,14 +2171,14 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [蒙牛×Keep自律+修复，练出好身材～](/user/profile/619209c0000000001000a574/6adb2e67000000003301feea?xsec_token=ABOHjHfb6EKElMsFgRs0-rXe3u281HAp5WJFWHGHPy69c=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [软牛奶｜千年食养，自有柔软答案](/user/profile/619209c0000000001000a574/6ada0d91000000002a02a43e?xsec_token=ABTIFRujOpmcVoiBN3DNQBhYZmyLmjKtFNFLqHk_497rQ=&xsec_source=pc_user) | 59 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [蒙牛×Keep力量训练的福音，就在这儿👆](/user/profile/619209c0000000001000a574/6ad5f1060000000026017dc4?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp7UYX6jYjwlB0dnUy-2NTeI=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [今天有件大事要抓紧！](/user/profile/619209c0000000001000a574/6ad08ab0000000001c01e518?xsec_token=ABIZBSQ3AsasJnBjanXdxY4lkL2FHJ3fQniEwf87mgKbg=&xsec_source=pc_user) | 29 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [牛奶这么多，想喝不能喝？](/user/profile/619209c0000000001000a574/6acf18ee000000000a023d0b?xsec_token=ABIhs8vl4tWt8uvCguX2ZXveOTeBtX5_M1ziyx3T6924w=&xsec_source=pc_user) | 54 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [这就是「北马」／ 好戏上演，乳钙续航本色出场](/user/profile/619209c0000000001000a574/6ad22b050000000015000812?xsec_token=ABafwMDzzk59aTQuHDEZTF24WwgLomSlbTXibnfNGwJZs=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [蒙牛×Keep 快来码住，新手友好无痛跟练✅](/user/profile/619209c0000000001000a574/6ad089ee000000000200d5ce?xsec_token=ABIZBSQ3AsasJnBjanXdxY4md15vxGnQHe1KQJozq1Xis=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [大家的碎碎念全都收到啦💌](/user/profile/619209c0000000001000a574/6ad0661d000000000201150d?xsec_token=ABIZBSQ3AsasJnBjanXdxY4kCLAc3BjPVnvtZ_Xzgtlbk=&xsec_source=pc_user) | 161 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [蒙牛×Keep自律+修复，练出好身材～](https://www.xiaohongshu.com/user/profile/619209c0000000001000a574/6adb2e67000000003301feea?xsec_token=ABOHjHfb6EKElMsFgRs0-rXe3u281HAp5WJFWHGHPy69c=&xsec_source=pc_user) | 3 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [软牛奶｜千年食养，自有柔软答案](https://www.xiaohongshu.com/user/profile/619209c0000000001000a574/6ada0d91000000002a02a43e?xsec_token=ABTIFRujOpmcVoiBN3DNQBhYZmyLmjKtFNFLqHk_497rQ=&xsec_source=pc_user) | 59 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [蒙牛×Keep力量训练的福音，就在这儿👆](https://www.xiaohongshu.com/user/profile/619209c0000000001000a574/6ad5f1060000000026017dc4?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp7UYX6jYjwlB0dnUy-2NTeI=&xsec_source=pc_user) | 5 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [今天有件大事要抓紧！](https://www.xiaohongshu.com/user/profile/619209c0000000001000a574/6ad08ab0000000001c01e518?xsec_token=ABIZBSQ3AsasJnBjanXdxY4lkL2FHJ3fQniEwf87mgKbg=&xsec_source=pc_user) | 29 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [牛奶这么多，想喝不能喝？](https://www.xiaohongshu.com/user/profile/619209c0000000001000a574/6acf18ee000000000a023d0b?xsec_token=ABIhs8vl4tWt8uvCguX2ZXveOTeBtX5_M1ziyx3T6924w=&xsec_source=pc_user) | 54 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [这就是「北马」／ 好戏上演，乳钙续航本色出场](https://www.xiaohongshu.com/user/profile/619209c0000000001000a574/6ad22b050000000015000812?xsec_token=ABafwMDzzk59aTQuHDEZTF24WwgLomSlbTXibnfNGwJZs=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [蒙牛×Keep 快来码住，新手友好无痛跟练✅](https://www.xiaohongshu.com/user/profile/619209c0000000001000a574/6ad089ee000000000200d5ce?xsec_token=ABIZBSQ3AsasJnBjanXdxY4md15vxGnQHe1KQJozq1Xis=&xsec_source=pc_user) | 4 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [大家的碎碎念全都收到啦💌](https://www.xiaohongshu.com/user/profile/619209c0000000001000a574/6ad0661d000000000201150d?xsec_token=ABIZBSQ3AsasJnBjanXdxY4kCLAc3BjPVnvtZ_Xzgtlbk=&xsec_source=pc_user) | 161 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 9 | [今天也辛苦啦，进来我给你扫扫🧹](https://www.xiaohongshu.com/explore/6acf42ad0000000018018883?xsec_token=ABIhs8vl4tWt8uvCguX2ZXvWh_Xf4xZuCNWJc_2ozstXs=&xsec_source=pc_search) | 165 | 未核 | 10-14 北京；超窗仅核日期 | 未核 |
 | 10 | [所有人！严肃讨论出门带什么？](https://www.xiaohongshu.com/explore/6acefb770000000014030ab4?xsec_token=AB5vde3dKnnHCqaY2b53H6aIVDZBII1Kg7gLeNP_jRRSg=&xsec_source=pc_search) | 130 | 未核 | 10-14 北京；超窗仅核日期 | 未核 |
 
@@ -2193,15 +2193,15 @@
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
 | 1 | [p391 · 农夫山泉｜大水时代开启💧揪 30 位大水人整箱抱走](https://www.xiaohongshu.com/explore/6ad86b8b0000000031036229?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Woi1ul1c8WOEgiNM1a7KlZAI=&xsec_source=pc_search) | 638 | 未核／未核／未核 | 编辑于 3天前 浙江；详情或局部已读 | #喝大水、#农夫山泉、#天然水、#大水时代、#大水理论 |
-| 2 | [关于酸枣仁玫瑰汤本草饮料包装文字的说明](/user/profile/565677159eb5784e8e955e55/6acb29ec000000000100a87c?xsec_token=ABt1MsGUtQEVxFa8uaLN51_Mx0lyTR6TCqNrW4oC-DtzY=&xsec_source=pc_user) | 57 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [10金全包🏅中国跳水队完美收官！](/user/profile/565677159eb5784e8e955e55/6abcd8510000000018019f4e?xsec_token=ABKekNW-wYLtJDCraCSp-tK20DKCprFs-Bctggl17fHGc=&xsec_source=pc_user) | 39 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [中国游泳队30金圆满收官！](/user/profile/565677159eb5784e8e955e55/6ab64e050000000015003bcc?xsec_token=ABlt3J2GoqbLXzvFgmlmMeKHy37Pgst_sKZFlnsIuXWAo=&xsec_source=pc_user) | 246 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [“泳潘”高峰，少年破浪成光](/user/profile/565677159eb5784e8e955e55/6aafb0ad000000002a007b64?xsec_token=AB-H7Hg_z6-YhPmg7gGh7XZUSI_mn2bCw6UFmlHBfR5BA=&xsec_source=pc_user) | 245 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [中国足球小将，登顶夺冠！](/user/profile/565677159eb5784e8e955e55/6aa7e02f000000002b024b0a?xsec_token=ABqM5GxLiT09f8YMeuATQNbeScDUYOh_YQloZlFvuA9u4=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [滴——生日卡！祝潘展乐22岁生日快乐！](/user/profile/565677159eb5784e8e955e55/6a715d510000000035017529?xsec_token=ABO25rR1Hrdl0w3F_C6q1Bvg6EITgZyITqCbRE-jCjjqc=&xsec_source=pc_user) | 388 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [不怕输，就是赢的开始！](/user/profile/565677159eb5784e8e955e55/6a6dbb0c0000000025014a75?xsec_token=ABzaWjWgpVDitfyYFBTdML_aQkGLAcNyzwqgMhCAf62Is=&xsec_source=pc_user) | 44 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [风雨同舟！农夫山泉捐赠现金1000万元，调拨应急饮用水驰援广西！](/user/profile/565677159eb5784e8e955e55/6a4c7f9e0000000006023fa6?xsec_token=ABIJk8ojb-aD131RYccLYUon-BzGVQYeCzEP1dqa3A4Uc=&xsec_source=pc_user) | 10万+ | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [喝农夫山泉，看超燃足球赛！⚽️](/user/profile/565677159eb5784e8e955e55/6a433b160000000007012a57?xsec_token=ABiC2YKoMBw7Ya3dNDsAYkLAjDCErjHOMqIjNDl25UMog=&xsec_source=pc_user) | 40 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [关于酸枣仁玫瑰汤本草饮料包装文字的说明](https://www.xiaohongshu.com/user/profile/565677159eb5784e8e955e55/6acb29ec000000000100a87c?xsec_token=ABt1MsGUtQEVxFa8uaLN51_Mx0lyTR6TCqNrW4oC-DtzY=&xsec_source=pc_user) | 57 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [10金全包🏅中国跳水队完美收官！](https://www.xiaohongshu.com/user/profile/565677159eb5784e8e955e55/6abcd8510000000018019f4e?xsec_token=ABKekNW-wYLtJDCraCSp-tK20DKCprFs-Bctggl17fHGc=&xsec_source=pc_user) | 39 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [中国游泳队30金圆满收官！](https://www.xiaohongshu.com/user/profile/565677159eb5784e8e955e55/6ab64e050000000015003bcc?xsec_token=ABlt3J2GoqbLXzvFgmlmMeKHy37Pgst_sKZFlnsIuXWAo=&xsec_source=pc_user) | 246 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [“泳潘”高峰，少年破浪成光](https://www.xiaohongshu.com/user/profile/565677159eb5784e8e955e55/6aafb0ad000000002a007b64?xsec_token=AB-H7Hg_z6-YhPmg7gGh7XZUSI_mn2bCw6UFmlHBfR5BA=&xsec_source=pc_user) | 245 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [中国足球小将，登顶夺冠！](https://www.xiaohongshu.com/user/profile/565677159eb5784e8e955e55/6aa7e02f000000002b024b0a?xsec_token=ABqM5GxLiT09f8YMeuATQNbeScDUYOh_YQloZlFvuA9u4=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [滴——生日卡！祝潘展乐22岁生日快乐！](https://www.xiaohongshu.com/user/profile/565677159eb5784e8e955e55/6a715d510000000035017529?xsec_token=ABO25rR1Hrdl0w3F_C6q1Bvg6EITgZyITqCbRE-jCjjqc=&xsec_source=pc_user) | 388 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [不怕输，就是赢的开始！](https://www.xiaohongshu.com/user/profile/565677159eb5784e8e955e55/6a6dbb0c0000000025014a75?xsec_token=ABzaWjWgpVDitfyYFBTdML_aQkGLAcNyzwqgMhCAf62Is=&xsec_source=pc_user) | 44 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [风雨同舟！农夫山泉捐赠现金1000万元，调拨应急饮用水驰援广西！](https://www.xiaohongshu.com/user/profile/565677159eb5784e8e955e55/6a4c7f9e0000000006023fa6?xsec_token=ABIJk8ojb-aD131RYccLYUon-BzGVQYeCzEP1dqa3A4Uc=&xsec_source=pc_user) | 10万+ | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [喝农夫山泉，看超燃足球赛！⚽️](https://www.xiaohongshu.com/user/profile/565677159eb5784e8e955e55/6a433b160000000007012a57?xsec_token=ABiC2YKoMBw7Ya3dNDsAYkLAjDCErjHOMqIjNDl25UMog=&xsec_source=pc_user) | 40 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -2213,15 +2213,15 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [何为天资 ⩌ ֊ ⩌](/user/profile/5bacac2c2d66950001d88005/6adaec7b000000002c018705?xsec_token=ABTIFRujOpmcVoiBN3DNQBhQ0ZMoBBfgylu8vcDH07l9I=&xsec_source=pc_user) | 81 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [家人们觉得五个小时这瓶魔芋爽够吃吗？](/user/profile/5bacac2c2d66950001d88005/6adb014c0000000025005fa5?xsec_token=ABOHjHfb6EKElMsFgRs0-rXcf1W2g-FO-2ByEhcw2ZibA=&xsec_source=pc_user) | 1517 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [何为天资 ⩌ ֊ ⩌](https://www.xiaohongshu.com/user/profile/5bacac2c2d66950001d88005/6adaec7b000000002c018705?xsec_token=ABTIFRujOpmcVoiBN3DNQBhQ0ZMoBBfgylu8vcDH07l9I=&xsec_source=pc_user) | 81 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [家人们觉得五个小时这瓶魔芋爽够吃吗？](https://www.xiaohongshu.com/user/profile/5bacac2c2d66950001d88005/6adb014c0000000025005fa5?xsec_token=ABOHjHfb6EKElMsFgRs0-rXcf1W2g-FO-2ByEhcw2ZibA=&xsec_source=pc_user) | 1517 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 3 | [p392 · 卫龙｜吃大爽时代，享超爽人生！](https://www.xiaohongshu.com/explore/6ad9db2b000000002c01142d?xsec_token=ABP4PNbYLvxHeE671GGrWoWzJd09ExunKtkbg5zYhCb3E=&xsec_source=pc_search) | 35 | 35／8／17 | 1天前 上海；详情或局部已读 | #喝大水、#魔芋爽旅行装、#卫龙、#卫龙魔芋爽、#抽象 |
-| 4 | [耍起！👁️卫龙偷吃大赛已解锁！](/user/profile/5bacac2c2d66950001d88005/6ad9db9a000000002403741e?xsec_token=ABP4PNbYLvxHeE671GGrWoW_nG6rDHVexh1d2Yz5QL9cs=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [啦啦啦啦啦啦~](/user/profile/5bacac2c2d66950001d88005/6ad9bb7e000000002c0174c0?xsec_token=ABP4PNbYLvxHeE671GGrWoW0_MzOKxoxpHSeQsjGVJOBQ=&xsec_source=pc_user) | 250 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [卫龙偷吃大赛，没有不参加的义务！](/user/profile/5bacac2c2d66950001d88005/6ad8266b000000002c011d79?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Wou0k7XAzNbTLzziRHrHhZEg=&xsec_source=pc_user) | 54 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [耍起！👁️卫龙偷吃大赛已解锁！](https://www.xiaohongshu.com/user/profile/5bacac2c2d66950001d88005/6ad9db9a000000002403741e?xsec_token=ABP4PNbYLvxHeE671GGrWoW_nG6rDHVexh1d2Yz5QL9cs=&xsec_source=pc_user) | 36 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [啦啦啦啦啦啦~](https://www.xiaohongshu.com/user/profile/5bacac2c2d66950001d88005/6ad9bb7e000000002c0174c0?xsec_token=ABP4PNbYLvxHeE671GGrWoW0_MzOKxoxpHSeQsjGVJOBQ=&xsec_source=pc_user) | 250 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [卫龙偷吃大赛，没有不参加的义务！](https://www.xiaohongshu.com/user/profile/5bacac2c2d66950001d88005/6ad8266b000000002c011d79?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Wou0k7XAzNbTLzziRHrHhZEg=&xsec_source=pc_user) | 54 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 7 | [p393 · 卫龙｜刷到龙龙就去喝大水！](https://www.xiaohongshu.com/explore/6ad88b51000000002c0111d7?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Woh9PZHk5-tP5_cdoLg9c2Ik=&xsec_source=pc_search) | 52 | 52／9／18 | 3天前 上海；详情或局部已读 | #喝大水、#卫龙何阿婆多汁臭豆腐、#大水理论、#卫龙 |
-| 8 | [邱瑞说泡沫会散🫧本龙想说...](/user/profile/5bacac2c2d66950001d88005/6ad72d16000000000c00c0ce?xsec_token=ABpKnkYJs1kgWNR5HTNWpY485yIErUELvI1dvW2PsyUq8=&xsec_source=pc_user) | 33 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [请你吃拿魔无油雪魔芋啦🎁](/user/profile/5bacac2c2d66950001d88005/6ad5cd1e000000000c0092dd?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp_IP9m1-0qnZNvXRTuLORJo=&xsec_source=pc_user) | 209 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [邱瑞说泡沫会散🫧本龙想说...](https://www.xiaohongshu.com/user/profile/5bacac2c2d66950001d88005/6ad72d16000000000c00c0ce?xsec_token=ABpKnkYJs1kgWNR5HTNWpY485yIErUELvI1dvW2PsyUq8=&xsec_source=pc_user) | 33 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [请你吃拿魔无油雪魔芋啦🎁](https://www.xiaohongshu.com/user/profile/5bacac2c2d66950001d88005/6ad5cd1e000000000c0092dd?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp_IP9m1-0qnZNvXRTuLORJo=&xsec_source=pc_user) | 209 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 10 | [p394 · 卫龙｜卫龙团魔辣小队（拿魔&外星哥）能出道吗？](https://www.xiaohongshu.com/explore/6ad5d443000000002600a1a6?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp3pNlIaJnXb7Aj9xmpHfpjw=&xsec_source=pc_search) | 97 | 97／13／23 | 5天前 上海；详情或局部已读 | #卫龙拿魔雪魔芋、#卫龙麻辣外星哥、#kpop、#李秀满、#A20 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
@@ -2234,16 +2234,16 @@
 
 | 位置 | 卡片／原帖 | 卡片赞 | 详情赞／藏／评 | 日期／读取范围 | 实际# |
 | ---: | --- | ---: | --- | --- | --- |
-| 1 | [48小时新鲜倒计时开启！](/user/profile/5bd2db9838d3db0001218631/6adc3a41000000002c00f9f4?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOagTsGJrp3n6-M_siPKQGoE=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 2 | [🍂霜降寒潮来袭｜把温补留给家人❤️](/user/profile/5bd2db9838d3db0001218631/6adac9b7000000002a039b6b?xsec_token=ABTIFRujOpmcVoiBN3DNQBhfWdkDTJK7QvUP-KVWuUzb8=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 3 | [良品铺子烘焙师的一天！](/user/profile/5bd2db9838d3db0001218631/6ad9fcb4000000002d006324?xsec_token=ABP4PNbYLvxHeE671GGrWoW4OjH4svetrnKnsMm9tNTWQ=&xsec_source=pc_user) | 24 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [早晨脑子还没醒？扛饿CP已就位！👇](/user/profile/5bd2db9838d3db0001218631/6ad8806c000000003102e60f?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoudbB6DkZFQkuz2HkHmOW6s=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [下午三四点，嘴馋又不想吃太撑👇](/user/profile/5bd2db9838d3db0001218631/6ad86b33000000002b001374?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WotX4UrmGYl1a7hkm80aHOmg=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 6 | [孩子爱吃零食，家长怎么选才更放心？](/user/profile/5bd2db9838d3db0001218631/6ad5f314000000001e034a44?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp3ovVnyT2eZpCUwz5sEplFk=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 7 | [🍂重阳至｜秋意渐浓，相伴家人岁岁安](/user/profile/5bd2db9838d3db0001218631/6ad02a470000000015008cd2?xsec_token=ABIZBSQ3AsasJnBjanXdxY4p1CBSKf-xeSCKRGLQD98GY=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [武汉试吃体验官招募 ／ 新鲜等你来探！](/user/profile/5bd2db9838d3db0001218631/6ad3014e000000001500cae1?xsec_token=ABEpy5U4CWHv0fVYXHUJV7buXDJQ5mWPMkhP75yREes4g=&xsec_source=pc_user) | 119 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [当网球挥拍的利落，遇上零食的治愈香气✨](/user/profile/5bd2db9838d3db0001218631/6ad2014b000000001802cfd4?xsec_token=ABafwMDzzk59aTQuHDEZTF27iOqHcUdBhy0FgCb6kNC6o=&xsec_source=pc_user) | 33 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [配料表看不懂，怎么选才更安心？](/user/profile/5bd2db9838d3db0001218631/6accb3f20000000015009289?xsec_token=ABnv53kS6xMCN27KNnWIjwmchnxpPryjkx7mPWej0MJS4=&xsec_source=pc_user) | 15 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 1 | [48小时新鲜倒计时开启！](https://www.xiaohongshu.com/user/profile/5bd2db9838d3db0001218631/6adc3a41000000002c00f9f4?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOagTsGJrp3n6-M_siPKQGoE=&xsec_source=pc_user) | 13 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 2 | [🍂霜降寒潮来袭｜把温补留给家人❤️](https://www.xiaohongshu.com/user/profile/5bd2db9838d3db0001218631/6adac9b7000000002a039b6b?xsec_token=ABTIFRujOpmcVoiBN3DNQBhfWdkDTJK7QvUP-KVWuUzb8=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [良品铺子烘焙师的一天！](https://www.xiaohongshu.com/user/profile/5bd2db9838d3db0001218631/6ad9fcb4000000002d006324?xsec_token=ABP4PNbYLvxHeE671GGrWoW4OjH4svetrnKnsMm9tNTWQ=&xsec_source=pc_user) | 24 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [早晨脑子还没醒？扛饿CP已就位！👇](https://www.xiaohongshu.com/user/profile/5bd2db9838d3db0001218631/6ad8806c000000003102e60f?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WoudbB6DkZFQkuz2HkHmOW6s=&xsec_source=pc_user) | 7 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [下午三四点，嘴馋又不想吃太撑👇](https://www.xiaohongshu.com/user/profile/5bd2db9838d3db0001218631/6ad86b33000000002b001374?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WotX4UrmGYl1a7hkm80aHOmg=&xsec_source=pc_user) | 8 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 6 | [孩子爱吃零食，家长怎么选才更放心？](https://www.xiaohongshu.com/user/profile/5bd2db9838d3db0001218631/6ad5f314000000001e034a44?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp3ovVnyT2eZpCUwz5sEplFk=&xsec_source=pc_user) | 12 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [🍂重阳至｜秋意渐浓，相伴家人岁岁安](https://www.xiaohongshu.com/user/profile/5bd2db9838d3db0001218631/6ad02a470000000015008cd2?xsec_token=ABIZBSQ3AsasJnBjanXdxY4p1CBSKf-xeSCKRGLQD98GY=&xsec_source=pc_user) | 6 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [武汉试吃体验官招募 ／ 新鲜等你来探！](https://www.xiaohongshu.com/user/profile/5bd2db9838d3db0001218631/6ad3014e000000001500cae1?xsec_token=ABEpy5U4CWHv0fVYXHUJV7buXDJQ5mWPMkhP75yREes4g=&xsec_source=pc_user) | 119 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [当网球挥拍的利落，遇上零食的治愈香气✨](https://www.xiaohongshu.com/user/profile/5bd2db9838d3db0001218631/6ad2014b000000001802cfd4?xsec_token=ABafwMDzzk59aTQuHDEZTF27iOqHcUdBhy0FgCb6kNC6o=&xsec_source=pc_user) | 33 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [配料表看不懂，怎么选才更安心？](https://www.xiaohongshu.com/user/profile/5bd2db9838d3db0001218631/6accb3f20000000015009289?xsec_token=ABnv53kS6xMCN27KNnWIjwmchnxpPryjkx7mPWej0MJS4=&xsec_source=pc_user) | 15 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
@@ -2257,14 +2257,14 @@
 | ---: | --- | ---: | --- | --- | --- |
 | 1 | [p395 · 三只松鼠｜严肃进入喝大水时代](https://www.xiaohongshu.com/explore/6adb0a79000000003300db18?xsec_token=ABOHjHfb6EKElMsFgRs0-rXWHKQbdf1_Ia7sd59HaY_KE=&xsec_source=pc_search) | 33 | 33／9／7 | 1天前 安徽；详情或局部已读 | #三只松鼠、#喝水有腔调、#喝大水、#规矩立住了、#ai短剧 |
 | 2 | [p396 · 三只松鼠｜阿鼠炒的瓜子吃着不烧心](https://www.xiaohongshu.com/explore/6ad816dc000000002b01c32e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WolGIcxqBE_KPcOMRvZY9WzQ=&xsec_source=pc_search) | 18 | 18／3／9 | 编辑于 4天前 安徽；详情或局部已读 | #三只松鼠、#不烧心、#规矩立住、#三只松鼠瓜子 |
-| 3 | [大声告诉我！周一喝什么！](/user/profile/5bce77978f5d1e000170a407/6ad574c8000000002f033d73?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp-sLywuHsismwlTJikmUlNA=&xsec_source=pc_user) | 50 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 4 | [川大到底有谁在！📢](/user/profile/5bce77978f5d1e000170a407/6ad32472000000001500b64f?xsec_token=ABEpy5U4CWHv0fVYXHUJV7bmFgqDGxhy7feRSUi3ewVlw=&xsec_source=pc_user) | 30 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 5 | [揪3位！免费看回春丹石家庄演出！](/user/profile/5bce77978f5d1e000170a407/6acee02b000000001303ff1a?xsec_token=AB5vde3dKnnHCqaY2b53H6aOZgsUicde8bXazp4V3Sx9w=&xsec_source=pc_user) | 368 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 3 | [大声告诉我！周一喝什么！](https://www.xiaohongshu.com/user/profile/5bce77978f5d1e000170a407/6ad574c8000000002f033d73?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp-sLywuHsismwlTJikmUlNA=&xsec_source=pc_user) | 50 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 4 | [川大到底有谁在！📢](https://www.xiaohongshu.com/user/profile/5bce77978f5d1e000170a407/6ad32472000000001500b64f?xsec_token=ABEpy5U4CWHv0fVYXHUJV7bmFgqDGxhy7feRSUi3ewVlw=&xsec_source=pc_user) | 30 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 5 | [揪3位！免费看回春丹石家庄演出！](https://www.xiaohongshu.com/user/profile/5bce77978f5d1e000170a407/6acee02b000000001303ff1a?xsec_token=AB5vde3dKnnHCqaY2b53H6aOZgsUicde8bXazp4V3Sx9w=&xsec_source=pc_user) | 368 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 | 6 | [整栋出租处处都给你~](https://www.xiaohongshu.com/explore/6acdf6d2000000000b0074af?xsec_token=ABsaDzKuoCuGLYLqqKwfmdajH0dywA_w96kUhGtAnaRF8=&xsec_source=pc_search) | 271 | 未核 | 10-13 安徽；超窗仅核日期 | 未核 |
-| 7 | [大声告诉我！周一喝什么！](/user/profile/5bce77978f5d1e000170a407/6ad574c8000000002f033d73?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp-sLywuHsismwlTJikmUlNA=&xsec_source=pc_user) | 73 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 8 | [上班第一天早上好（真的好吗？）！](/user/profile/5bce77978f5d1e000170a407/6ac6f4e1000000000b007434?xsec_token=AByVBH1IYNhkcat1NIeMIpplE-Qu2MDOzNHh_sbK5DoG0=&xsec_source=pc_user) | 40 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 9 | [@所有人 ，速来领取你的十一假期大礼包！](/user/profile/5bce77978f5d1e000170a407/6abcc260000000000a02196e?xsec_token=ABKekNW-wYLtJDCraCSp-tK6tRJl67d04cfcyyOtt0VXI=&xsec_source=pc_user) | 292 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
-| 10 | [主人，阿鼠邀你一起出游啦~](/user/profile/5bce77978f5d1e000170a407/6abcc0bc000000001801062e?xsec_token=ABKekNW-wYLtJDCraCSp-tKxD6aX9WS_cxB91zjCgSy9E=&xsec_source=pc_user) | 255 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 7 | [大声告诉我！周一喝什么！](https://www.xiaohongshu.com/user/profile/5bce77978f5d1e000170a407/6ad574c8000000002f033d73?xsec_token=AB0pW1LoRLZOfIM2Q5Kuwcp-sLywuHsismwlTJikmUlNA=&xsec_source=pc_user) | 73 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 8 | [上班第一天早上好（真的好吗？）！](https://www.xiaohongshu.com/user/profile/5bce77978f5d1e000170a407/6ac6f4e1000000000b007434?xsec_token=AByVBH1IYNhkcat1NIeMIpplE-Qu2MDOzNHh_sbK5DoG0=&xsec_source=pc_user) | 40 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 9 | [@所有人 ，速来领取你的十一假期大礼包！](https://www.xiaohongshu.com/user/profile/5bce77978f5d1e000170a407/6abcc260000000000a02196e?xsec_token=ABKekNW-wYLtJDCraCSp-tK6tRJl67d04cfcyyOtt0VXI=&xsec_source=pc_user) | 292 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
+| 10 | [主人，阿鼠邀你一起出游啦~](https://www.xiaohongshu.com/user/profile/5bce77978f5d1e000170a407/6abcc0bc000000001801062e?xsec_token=ABKekNW-wYLtJDCraCSp-tKxD6aX9WS_cxB91zjCgSy9E=&xsec_source=pc_user) | 255 | 未核 | 仅前台；日期/标签/收藏未核 | 未核 |
 
 预筛限制：这是前台判断，不是全部详情编码；营销正文也可能嵌有热点，未读不当零跟进。
 
