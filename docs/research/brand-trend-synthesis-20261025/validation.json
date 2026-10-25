@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "auditPosts": 6,
+  "auditReadings": 28,
+  "postsWithRepeatedCompleteDetails": 5,
+  "markdownLinksStructurallyChecked": 45,
+  "localSourceHashesMatched": 43,
+  "indexedSourceFiles": 43,
+  "linkBoundary": "Checks canonical URL structure and local report targets; does not claim refreshed social-site availability or counts.",
+  "sourceBoundary": "Full source files remain in the local research archive; published audit is a bounded derivative with exact paths and pointers."
+}
