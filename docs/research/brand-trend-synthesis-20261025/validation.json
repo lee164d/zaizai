@@ -3,7 +3,7 @@
   "auditPosts": 6,
   "auditReadings": 28,
   "postsWithRepeatedCompleteDetails": 5,
-  "markdownLinksStructurallyChecked": 45,
+  "markdownLinksStructurallyChecked": 48,
   "localSourceHashesMatched": 43,
   "indexedSourceFiles": 43,
   "linkBoundary": "Checks canonical URL structure and local report targets; does not claim refreshed social-site availability or counts.",
