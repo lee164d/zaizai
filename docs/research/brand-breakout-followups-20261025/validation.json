@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-10-25T12:10:59.842998+00:00",
+  "brands": 6,
+  "mainBrandCases": [
+    "MINISO名创优品",
+    "淘小宝",
+    "JOY京东打工日记"
+  ],
+  "distinctPosts": 15,
+  "markdownLinksStructurallyChecked": 37,
+  "urlParametersExported": false,
+  "unreadSavesKeptNull": true,
+  "scope": "本次可见公开页面结构化摘录；计数不当曝光或因果增量，未声称原始全片与全部评论留存。"
+}
