@@ -1,0 +1,24 @@
+{
+  "checkedAt": "2026-10-25T14:10:09.188120+00:00",
+  "passed": true,
+  "errors": [],
+  "includedAccounts": 5,
+  "includedPostDetails": 14,
+  "tagTrails": 8,
+  "screenedOutAccounts": 16,
+  "distinctIncludedPostIds": 14,
+  "checks": [
+    "5W–30W range",
+    "unique account/post IDs",
+    "canonical source links match IDs",
+    "observation times not in future",
+    "missing counts remain null",
+    "rounded likes remain display values",
+    "brand references resolve",
+    "no xsec tokens or irrelevant contact information"
+  ],
+  "remoteLinkBoundary": "结构与来源ID检查通过不等于逐个无令牌链接可匿名打开；登录和平台签名可能影响回访。未对小红书批量抓取。",
+  "samplingBoundary": "便利/目的抽样，不是随机样本；无曝光、投放、发布首刻和完整评论数据。",
+  "casesSha256": "5a3d487bfc3da1aea006f6e4a13434798288bd64ccc886546f0efdc2f3bcab23",
+  "sessionStatus": "research_complete"
+}

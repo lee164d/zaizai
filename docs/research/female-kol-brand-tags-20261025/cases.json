@@ -1,0 +1,1132 @@
+{
+  "schemaVersion": 2,
+  "cases": [
+    {
+      "id": "tangyuan-neon",
+      "account": "汤圆圆圆周🦋",
+      "accountId": "5bbcd1633c2ad90001ab0ed3",
+      "followersDisplay": "10.7万",
+      "followersApprox": 107000,
+      "eligibilityBasis": "主页粉丝量实读；舞蹈博主，作品中本人女性出镜与男舞者搭档，不推受众人口。",
+      "profileObservedAt": "2026-10-25T12:25:00Z",
+      "timePrecision": "approximate minute",
+      "tag": "NEON",
+      "brandReferenceIds": [
+        "jd-joy-neon",
+        "taoxiaobao-neon"
+      ],
+      "post": {
+        "nativeId": "6ad2fcdd0000000018039660",
+        "url": "https://www.xiaohongshu.com/explore/6ad2fcdd0000000018039660",
+        "title": "连夜赶高铁拍的开头～来a2olite",
+        "observedAt": "2026-10-25T12:26:00Z",
+        "timePrecision": "approximate minute",
+        "dateDisplay": "编辑于7天前广东；置顶与高赞评论10-17",
+        "likes": null,
+        "likesDisplay": "3.4万",
+        "saves": 2026,
+        "comments": 555,
+        "durationSeconds": 24,
+        "tags": [
+          "kpop",
+          "翻跳",
+          "李秀满",
+          "a2olite",
+          "neon",
+          "这舞有使不完的NEON劲",
+          "NEON"
+        ],
+        "bodySummary": "作者称这遍不是跳得最好，但两人状态好、笑得开心。",
+        "visualObserved": "女舞者与男搭档、白色宽松服装、红褐背景舞室；实读00:21/00:24抬腿动作画面。未独立核音轨逐拍。",
+        "audienceComments": [
+          {
+            "text": "终于等到开头了，翻跳里面踢腿最好看",
+            "likes": 2641
+          },
+          {
+            "text": "有滞空感",
+            "likes": 167,
+            "level": 2
+          },
+          {
+            "text": "男生跃起轻盈、有滞空感",
+            "likes": 689
+          },
+          {
+            "text": "侧身踢腿下盘稳才有掷地感",
+            "likes": 1151
+          },
+          {
+            "text": "腿踢得更高、空中控腿时间更久",
+            "likes": 27
+          }
+        ],
+        "authorComments": [
+          {
+            "text": "每次在xhs发出来都抢拍，其他平台不这样",
+            "likes": 842,
+            "boundary": "作者自述；未实测平台转码差异"
+          }
+        ],
+        "readingScope": "默认可见首层与已显示部分二层，画面抽看，未读555条全量。"
+      },
+      "profileFirstTenNonPinnedLikes": [
+        6173,
+        2148,
+        635,
+        "3.4万",
+        7580,
+        1352,
+        1034,
+        534,
+        3984,
+        3324
+      ],
+      "comparators": [
+        {
+          "nativeId": "6ad5b779000000002901a959",
+          "url": "https://www.xiaohongshu.com/explore/6ad5b779000000002901a959",
+          "title": "和你的好闺蜜拍这个简单的moonride",
+          "observedAt": "2026-10-25T12:29:00Z",
+          "timePrecision": "approximate minute",
+          "dateDisplay": "6天前 广东",
+          "likes": 635,
+          "saves": 51,
+          "comments": 7,
+          "tags": [
+            "dance",
+            "翻跳",
+            "kpop",
+            "闺蜜",
+            "hearts2hearts",
+            "moonride",
+            "女团",
+            "双人舞"
+          ],
+          "format": "同一舞室、双人舞、蓝色带帽套装",
+          "classification": "另一具名舞曲翻跳，不是纯非跟进",
+          "commentSummary": "7条读到THE END：好萌、这个也好看、前排等；作者置顶提MOF少女百货穿搭，商业关系未核。",
+          "boundary": "与NEON相近帖龄且均双人舞；舞曲、服装、表演难度和可能商业安排不同。"
+        },
+        {
+          "nativeId": "6adca47e000000003300d494",
+          "url": "https://www.xiaohongshu.com/explore/6adca47e000000003300d494",
+          "title": "NEON全曲翻跳来了 好歹毒的全曲",
+          "observedAt": "2026-10-25T12:31:00Z",
+          "timePrecision": "approximate minute",
+          "dateDisplay": "昨天20:28 宁夏",
+          "likes": 6178,
+          "saves": 455,
+          "comments": 197,
+          "durationSeconds": 219,
+          "tags": [
+            "dance",
+            "翻跳",
+            "NEON",
+            "kpop",
+            "这舞有使不完的NEON劲",
+            "a2olite",
+            "李秀满",
+            "女团"
+          ],
+          "classification": "同趋势另一版本：全曲群舞，非同等长度或帖龄对照",
+          "visualObserved": "00:45/03:39，紫蓝舞室光、多人白衣整齐群舞，画面中有镜面竖向缝隙。",
+          "commentSummary": "评论仍夸开头、滞空高度与质感；130赞评论要求直拍、认为对镜缝隙影响观感，作者置顶说夜晚通宵排练。",
+          "boundary": "发布不足1天、3分39秒全曲群舞，对照7天前24秒双人开头不能把当前赞数差当剪短即增益。"
+        }
+      ],
+      "interpretation": [
+        "同标签借用明确表演任务，个人版本的高赞评论把评价落在真实身体技术与控制力。",
+        "京东JOY评论更偏毛绒外形与丝滑转圈反差，淘小宝偏换装和表情；不是所有NEON高表现版本的同一看点。"
+      ],
+      "limits": [
+        "榜首作品有选择偏差；同号其他舞曲也属于表演内容，不能全称非趋势。",
+        "原帖编辑时间与最早可见评论有差异，不推首发时刻。"
+      ]
+    },
+    {
+      "id": "wing-neon",
+      "account": "Wing雯清",
+      "accountId": "594014615e87e772b57cab4f",
+      "followersDisplay": "18.7万",
+      "followersApprox": 187000,
+      "profileObservedAt": "2026-10-25T12:30:00Z",
+      "timePrecision": "approximate minute",
+      "eligibilityBasis": "主页粉丝实读；女性舞者出镜，主页自述舞室创始人、舞编、导师。",
+      "tag": "NEON",
+      "brandReferenceIds": [
+        "jd-joy-neon",
+        "taoxiaobao-neon"
+      ],
+      "post": {
+        "nativeId": "6ad5871d000000001d02df5d",
+        "url": "https://www.xiaohongshu.com/explore/6ad5871d000000001d02df5d",
+        "title": "不得不说这歌很魔性，感受到了当年Kpop的味道",
+        "observedAt": "2026-10-25T12:31:00Z",
+        "timePrecision": "approximate minute",
+        "dateDisplay": "6天前 广东",
+        "likes": null,
+        "likesDisplay": "5.1万",
+        "saves": 1988,
+        "comments": 1009,
+        "durationSeconds": 25,
+        "tags": [
+          "这舞有使不完的NEON劲",
+          "小红书舞蹈专辑",
+          "neon",
+          "Kpop",
+          "A2O",
+          "a2olite"
+        ],
+        "visualObserved": "家庭客厅、地砖、吊灯、电视；三名女性日常衣着，前方灰T黑裤、粉拖鞋，实际00:14/00:25连贯舞姿。",
+        "audienceComments": [
+          {
+            "text": "能跳开头两人那段不",
+            "likes": 6715
+          },
+          {
+            "text": "对拖鞋的掌控力强得可怕",
+            "likes": 6225
+          },
+          {
+            "text": "他们真的是财务么，太强了",
+            "likes": 1242,
+            "boundary": "评论角色玩笑或误认，不是实际职业证据"
+          },
+          {
+            "text": "本来以为搞笑视频，没想到是高手",
+            "likes": null
+          },
+          {
+            "text": "终于看清动作，人少更容易看清",
+            "likes": 202
+          }
+        ],
+        "replySummary": "可见二层附议跳开头、讨论舞者职业与群舞人数；主页自述专业创作者，不把财务等观众玩笑当职业事实。",
+        "readingScope": "默认评论与部分显示二层；抽看视频00:14，未核完整音轨。"
+      },
+      "profileFirstTenNonPinnedLikes": [
+        "1万",
+        "5.1万",
+        "1.4万",
+        167,
+        "2.2万",
+        1396,
+        2154,
+        1176,
+        927,
+        1434
+      ],
+      "comparators": [
+        {
+          "nativeId": "6ad9e41a000000002d004733",
+          "url": "https://www.xiaohongshu.com/explore/6ad9e41a000000002d004733",
+          "title": "被小娟翻牌啦！必须再来一回这迷人的状态",
+          "observedAt": "2026-10-25T12:32:00Z",
+          "timePrecision": "approximate minute",
+          "dateDisplay": "3天前 广东",
+          "likes": null,
+          "likesDisplay": "1万",
+          "saves": 297,
+          "comments": 92,
+          "durationSeconds": 41,
+          "tags": [
+            "翻跳",
+            "SO浪漫的辞职舞",
+            "田小娟",
+            "idle",
+            "kpop"
+          ],
+          "classification": "另一热点辞职舞及作者声称获原艺人翻牌，非不跟进",
+          "visualObserved": "电梯厅走廊，三位女性、前方黑裤黑衣戴工牌，与NEON客厅拖鞋不完全同形式。",
+          "commentSummary": "135赞评论问是否同公司、回复145赞解释部分是专业舞者；303赞评论问原艺人真看二创，作者肯定；34赞谈班味与工牌；末尾有甩掉工牌的建议。",
+          "boundary": "作者声称获田小娟回应，本轮未独立打开艺人原互动验证。两帖年龄3天与6天、地点服装不同；不能用NEON5.1倍当前赞判歌或模板的因果价值。"
+        }
+      ],
+      "interpretation": [
+        "日常客厅/拖鞋与专业动作能力反差，评论直接识别，不是高赞即认定为专业灯光服装。",
+        "与JOY重外形做丝滑动作有结构相似；个人账号调用本人长期风格，品牌调用IP身体和旧认知。",
+        "6715赞评论指定开头双人段，提供下一条具体内容需求；不能推全部观众需求或实际已续拍。"
+      ],
+      "limits": [
+        "同号大量其他帖子也有具名舞曲和话题，不作纯非趋势基线。",
+        "近10天发帖较少，前十横跨更久，只作主页背景。"
+      ]
+    },
+    {
+      "id": "nala-neon",
+      "account": "三岁娜拉",
+      "accountId": "66f26206000000001d0215da",
+      "followersDisplay": "18.2万",
+      "followersApprox": 182000,
+      "profileObservedAt": "2026-10-25T12:34:00Z",
+      "timePrecision": "approximate minute",
+      "eligibilityBasis": "主页粉丝实读；公开自述五旬、自学舞蹈，作品本人女性出镜。年龄为作者表达，不独立核验。",
+      "tag": "NEON",
+      "brandReferenceIds": [
+        "naobaijin-neon"
+      ],
+      "post": {
+        "nativeId": "6adb2d6e000000002c011c38",
+        "url": "https://www.xiaohongshu.com/explore/6adb2d6e000000002c011c38",
+        "title": "51岁小姑娘速翻新女团A2OLITE出道曲NEON",
+        "observedAt": "2026-10-25T12:35:00Z",
+        "timePrecision": "approximate minute",
+        "dateDisplay": "2天前 四川",
+        "likes": 3384,
+        "saves": 107,
+        "comments": 113,
+        "tags": [
+          "A2OLITE",
+          "NEON",
+          "李秀满",
+          "kpop"
+        ],
+        "visualObserved": "户外砖楼前，灰白发本人，深绿上衣、灰长裤；读取时缓冲，只核到静止画面，不声明动作/音轨完整看过。",
+        "audienceComments": [
+          {
+            "text": "怕她把医保卡突然甩出来",
+            "likes": 185,
+            "boundary": "年龄玩笑，不是个人医疗事实"
+          },
+          {
+            "text": "上不如老下不如小",
+            "likes": 91
+          },
+          {
+            "text": "与同龄人还有话题吗",
+            "likes": 13
+          },
+          {
+            "text": "她就是同龄人的话题",
+            "likes": 6,
+            "level": 2
+          },
+          {
+            "text": "前排跳得好棒",
+            "likes": 36
+          }
+        ],
+        "readingScope": "默认可见评论与显示二层，视频缓冲保留画面边界。"
+      },
+      "profileFirstTenNonPinnedLikes": [
+        147,
+        1590,
+        3383,
+        1832,
+        1172,
+        665,
+        3289,
+        1123,
+        704,
+        280
+      ],
+      "comparators": [
+        {
+          "nativeId": "6ad89a5b000000002403b4be",
+          "url": "https://www.xiaohongshu.com/explore/6ad89a5b000000002403b4be",
+          "title": "闪身步 狗熊哆嗦毛",
+          "observedAt": "2026-10-25T12:37:00Z",
+          "timePrecision": "approximate minute",
+          "dateDisplay": "4天前 四川",
+          "likes": 1172,
+          "saves": 163,
+          "comments": 81,
+          "durationSeconds": 26,
+          "tags": [
+            "闪身步",
+            "狗熊哆嗦毛",
+            "闪身步还能这样玩"
+          ],
+          "classification": "另一近期动作梗跟进，不是非趋势",
+          "visualObserved": "户外建筑前，红色短袖、灰裤，画内标动作招式；视频到00:24/00:26时仍有缓冲。",
+          "commentSummary": "同样回应年龄和身体活力，也有不在审美内的批评；可见二层围绕舞者与地点、笑谈接话。",
+          "boundary": "NEON当前赞较高、藏反而低，不把赞藏合称全面提升；帖子分别2天和4天。"
+        },
+        {
+          "nativeId": "6ad20d32000000000a0250f6",
+          "url": "https://www.xiaohongshu.com/explore/6ad20d32000000000a0250f6",
+          "title": "学功夫练武术师傅教我闪身步",
+          "observedAt": "2026-10-25T12:39:00Z",
+          "timePrecision": "approximate minute",
+          "dateDisplay": "10-16 浙江",
+          "likes": 3291,
+          "saves": 1316,
+          "comments": 87,
+          "tags": [
+            "学功夫练武术",
+            "闪身步",
+            "内向社恐腼腆文静小女生",
+            "大宋舞王",
+            "清明上河园"
+          ],
+          "classification": "另一个动作梗跟进，9天前，在近10天边界内",
+          "visualObserved": "播放读取缓冲，未核完整动作；不依据标题断定特定舞种。",
+          "commentSummary": "观众讨论真人或AI、像芭蕾或拉丁、表情俏皮，也有对画面诡异的保留意见。未从评论建立高收藏的唯一原因。",
+          "boundary": "NEON3384/107与此3291/1316点赞近似，收藏不同；帖子2天与9天，不能将收藏差异因果归于题材。"
+        }
+      ],
+      "interpretation": [
+        "与脑白金爷奶的旧身份进入新流行在结构上相似，但此处是本人年长身份与真实参与，不是AI老年IP。",
+        "NEON并不在赞藏所有维度胜出；该账号近期多条就是不同流行舞曲和动作梗。"
+      ],
+      "limits": [
+        "年长女性创作者不等于受众年龄较大，评论人口未核；仅作为女性KOL范围内的身份反差样本。",
+        "视频缓冲，未判断复刻精准度。"
+      ]
+    },
+    {
+      "id": "zhenzhen-water",
+      "account": "真真爱吃甜",
+      "accountId": "59bdec9e44363b78bff7d68f",
+      "followersDisplay": "5.5万",
+      "followersApprox": 55000,
+      "profileObservedAt": "2026-10-25T12:59:44Z",
+      "timePrecision": "记录时点，主页和详情在此前数分钟读取",
+      "eligibilityBasis": "主页粉丝量实读，日常/穿搭时尚博主，本人女性出镜。",
+      "tag": "大水时代/大水理论",
+      "brandReferenceIds": [
+        "88vip-water"
+      ],
+      "post": {
+        "nativeId": "6ad3504c000000001801080d",
+        "url": "https://www.xiaohongshu.com/explore/6ad3504c000000001801080d",
+        "title": "严肃进入大水时代",
+        "observedAt": "2026-10-25T12:59:44Z",
+        "timePrecision": "记录时点，详情此前数分钟实读",
+        "dateDisplay": "10-17 浙江",
+        "likes": 725,
+        "saves": 118,
+        "comments": 3,
+        "tags": [
+          "来拍照了",
+          "每日穿搭",
+          "时代不同了",
+          "大水时代是什么梗",
+          "ootd",
+          "类型不重要感觉才是王道",
+          "御姐",
+          "正常穿搭可出门",
+          "身材",
+          "黑色系"
+        ],
+        "visualObserved": "详情播放器黑屏缓冲；主页封面可见黑色短裙长靴女性在便利店门口，手中物品未辨清。未核完整内容，不判断是否真正演出大水动作。",
+        "audienceComments": [
+          {
+            "text": "美到爆炸",
+            "likes": null,
+            "identity": "业务账号"
+          },
+          {
+            "text": "年纪轻轻就只能喝白开水了",
+            "likes": null
+          }
+        ],
+        "readingScope": "3条读到THE END，其中一条无文字；画面仅封面，动态内容未核。"
+      },
+      "profileFirstTenNonPinnedLikes": [
+        151,
+        136,
+        24,
+        127,
+        576,
+        107,
+        725,
+        256,
+        406,
+        109
+      ],
+      "comparators": [
+        {
+          "nativeId": "6ad5ed99000000000c00af13",
+          "url": "https://www.xiaohongshu.com/explore/6ad5ed99000000000c00af13",
+          "title": "白衬衣牛仔裤yyds",
+          "observedAt": "2026-10-25T13:00:47Z",
+          "timePrecision": "记录时点，详情刚读取",
+          "dateDisplay": "6天前 浙江",
+          "likes": 576,
+          "saves": 157,
+          "comments": 4,
+          "tags": [
+            "来拍照了",
+            "每日穿搭",
+            "类型不重要感觉才是王道",
+            "氛围感",
+            "白衬衫",
+            "ootd",
+            "白衬衫穿搭",
+            "御姐",
+            "辣妹风",
+            "辣妹穿搭"
+          ],
+          "classification": "自身常规穿搭标签，未见具名大水或歌舞模板；其他流行表达未排除",
+          "visualObserved": "主页封面白色衬衣、牛仔短裤、夜景护栏；详情视频缓冲未核完整。",
+          "commentSummary": "4条读到THE END，主要好看、想谈等；不归为喝水或大水梗特定回应。",
+          "boundary": "大水725/118，穿搭576/157；赞略高而藏较低，两帖分别10-17与6天前。"
+        },
+        {
+          "nativeId": "6ad8976b000000002c0123e8",
+          "url": "https://www.xiaohongshu.com/explore/6ad8976b000000002c0123e8",
+          "title": "来首尔街头建设一下金主训进行曲",
+          "observedAt": "2026-10-25T13:01:27Z",
+          "timePrecision": "记录时点，详情刚读取",
+          "dateDisplay": "4天前 浙江",
+          "likes": 127,
+          "saves": 23,
+          "comments": 2,
+          "tags": [
+            "来拍照了",
+            "金主训",
+            "金主训进行曲",
+            "入秋穿搭",
+            "皮衣",
+            "御姐",
+            "类型不重要感觉才是王道",
+            "街头氛围感",
+            "定格2000s",
+            "随地大小拍"
+          ],
+          "classification": "另一个具名流行参与，仍保留穿搭标签；不是非趋势",
+          "visualObserved": "主页封面黑色皮衣女性在夜间街头，视频缓冲，动态未核。",
+          "commentSummary": "2条读到THE END，一条安全提示，一条夸外观；无足够评论支持观众关注该舞曲或具体动作。",
+          "boundary": "不能由同号大水725对该帖127估算趋势选择效果，帖龄与内容不同。"
+        }
+      ],
+      "interpretation": [
+        "标题与一个实际标签借用大水语汇，同时保留自身穿搭定位；尚不足以确认完整改编同一画面玩法。",
+        "相对同号其他帖不必呈现品牌式吉祥物动作；评论稀少，不能判断高赞主要由梗还是本人形象带来。"
+      ],
+      "limits": [
+        "视频缓冲未核内容，只能作词汇接续候选，不作为已证实的视觉模板适配。",
+        "近10天多条比它更年轻，不能用725对24直接估计跟趋势收益。"
+      ]
+    },
+    {
+      "id": "peiyao-fan",
+      "account": "Peiyao",
+      "accountId": "59e3275cd7c6fa5cd0079e36",
+      "followersDisplay": "9.6万",
+      "followersApprox": 96000,
+      "profileObservedAt": "2026-10-25T13:32:10Z",
+      "timePrecision": "记录时点，主页与风扇详情刚读取",
+      "eligibilityBasis": "主页9.6万，时尚/户外博主，女性本人出镜；职业资质为自述，本研究不核验。",
+      "tag": "风扇变装",
+      "brandReferenceIds": [
+        "musemarry-fan"
+      ],
+      "discovery": "前轮已知账号，本轮从品牌标签分支回访",
+      "profileFirstTenNonPinnedLikes": [
+        172,
+        317,
+        244,
+        701,
+        229,
+        416,
+        380,
+        553,
+        650,
+        328
+      ],
+      "post": {
+        "nativeId": "6ad74ec9000000002902c78c",
+        "url": "https://www.xiaohongshu.com/explore/6ad74ec9000000002902c78c",
+        "title": "MY 4 OUTFITS｜风扇变装｜AIGC",
+        "observedAt": "2026-10-25T13:32:10Z",
+        "timePrecision": "记录时点，详情刚读取",
+        "dateDisplay": "5天前 四川",
+        "likes": 416,
+        "saves": 26,
+        "comments": 12,
+        "tags": [
+          "aigc",
+          "风扇变装",
+          "ai",
+          "ootd",
+          "穿搭",
+          "穿搭视频",
+          "时尚时尚",
+          "时尚视频",
+          "ai换装",
+          "创意视频"
+        ],
+        "visualObserved": "上方大吊扇，女性站在叶片下穿红色外套、宽松牛仔裤及帽子；播放器缓冲，未核完整四套转场。页面标注可能含AI生成内容。",
+        "audienceComments": [
+          {
+            "text": "好新奇的变装！",
+            "likes": 1
+          },
+          {
+            "text": "好好看，表情可以再松弛一点",
+            "likes": null
+          },
+          {
+            "text": "哇 这效果也太棒了！",
+            "likes": 1
+          },
+          {
+            "text": "想法真的很有创意啊",
+            "likes": null
+          },
+          {
+            "text": "封面这套我要打call，好看好看",
+            "likes": null
+          },
+          {
+            "text": "我好喜欢你的穿搭",
+            "likes": 2
+          }
+        ],
+        "readingScope": "12条读到THE END，包含作者回复；不是12个独立观众。"
+      },
+      "comparators": [
+        {
+          "nativeId": "6adac2c1000000003102c8ab",
+          "url": "https://www.xiaohongshu.com/explore/6adac2c1000000003102c8ab",
+          "title": "Outfit of the day💡过冬",
+          "observedAt": "2026-10-25T13:33:25Z",
+          "timePrecision": "记录时点，详情刚读取",
+          "dateDisplay": "2天前 四川",
+          "likes": 244,
+          "saves": 48,
+          "comments": 7,
+          "tags": [
+            "ootd",
+            "穿搭",
+            "创意穿搭",
+            "时尚",
+            "创意剪辑",
+            "秋冬穿搭",
+            "穿搭视频",
+            "小个子穿搭",
+            "冬天穿什么"
+          ],
+          "classification": "自身常规穿搭/创意剪辑，未见本帖具名风扇模板；不是已证实完全无趋势",
+          "visualObserved": "分割拼贴画面，灰色针织、绿色包、黑靴等单品；视频缓冲未核完整。",
+          "audienceComments": [
+            {
+              "text": "这套穿搭的单品有链接吗，太喜欢了",
+              "likes": null
+            },
+            {
+              "text": "小个子也能穿的秋冬穿搭，狠狠学到了",
+              "likes": null
+            }
+          ],
+          "readingScope": "7条读到THE END；评论真实性或互推关系未独立核验。",
+          "boundary": "风扇416赞/26藏，常规244赞/48藏，不能由较高赞推出更高收藏价值；5天对2天帖龄。"
+        },
+        {
+          "nativeId": "6ada0a8c000000003300c3a2",
+          "url": "https://www.xiaohongshu.com/explore/6ada0a8c000000003300c3a2",
+          "title": "在Phuket，夏日永不谢幕",
+          "observedAt": "2026-10-25T13:34:37Z",
+          "timePrecision": "记录时点，详情刚读取",
+          "dateDisplay": "3天前 四川",
+          "likes": 701,
+          "saves": 95,
+          "comments": 17,
+          "tags": [
+            "普吉岛",
+            "日常",
+            "旅行",
+            "旅行pov",
+            "ootd",
+            "穿搭",
+            "海边穿搭",
+            "普吉岛旅行",
+            "海岛",
+            "生活碎片"
+          ],
+          "classification": "旅行/穿搭图集，未见风扇等具名玩法；不能排除其他流行审美",
+          "visualObserved": "4张图中看了第1张，上下拼接海边人物全身与托腮侧脸。",
+          "commentSummary": "前部已加载13个评论/回复条目，未读到结束；主要外貌、侧颜、想旅行的互动，含同一账号重复及作者回复。",
+          "boundary": "比风扇帖更年轻（3天/5天）而赞701/416、藏95/26更高，构成跟进非必胜的同号反例；未控曝光、选图与受众。"
+        }
+      ],
+      "interpretation": [
+        "具体空间结构标签的接续更容易由封面辨认，观众也直接评价变装效果与服装。",
+        "用户对表情松弛度的反馈提醒，模板之外仍在评价本人表现。",
+        "同期旅行穿搭701赞95藏，高于风扇416赞26藏；不能把套用形式等同本号收益提升。"
+      ],
+      "limits": [
+        "动态内容缓冲，只核静态画面和评论。",
+        "本轮为回访案例，不属于全新账号发现。"
+      ]
+    }
+  ],
+  "screenedOutAccounts": [
+    {
+      "account": "JINSUNSAENG 陈老师",
+      "accountId": "66ed121f000000001d032029",
+      "followersDisplay": "89",
+      "reason": "低于5万，不纳入范围。",
+      "note": "NEON搜索卡片5881赞，不以帖子点赞数替代粉丝量。",
+      "observedAt": "2026-10-25T12:23:00Z"
+    },
+    {
+      "account": "SERA 韩国美人鱼",
+      "accountId": "660f721e000000000600f58c",
+      "followersDisplay": "1893",
+      "reason": "低于5万，不纳入范围。",
+      "note": "NEON搜索卡8.8万、主页8.9万赞，仍不满足粉丝范围；两个界面不当增长时间序列。",
+      "observedAt": "2026-10-25T12:24:00Z"
+    },
+    {
+      "account": "是Stella呀",
+      "accountId": "646f64bc0000000011003472",
+      "followersDisplay": "820",
+      "reason": "低于5万，不纳入女性KOL比较。",
+      "note": "VOGUE仿妆4294赞；作品已置顶，不能混作最新非置顶十帖。",
+      "observedAt": "2026-10-25T12:44:00Z",
+      "timePrecision": "approximate minute"
+    },
+    {
+      "account": "慧玲Lin～",
+      "accountId": "664c08520000000003031ec5",
+      "followersDisplay": "884",
+      "reason": "低于5万且主页以新娘跟妆服务为主，不纳入。",
+      "note": "VOGUE复刻搜索/主页1.1万赞，其他卡片多个位数，仍不以高赞替代粉丝条件。",
+      "observedAt": "2026-10-25T12:45:00Z",
+      "timePrecision": "approximate minute"
+    },
+    {
+      "account": "爱折腾荣RONG",
+      "accountId": "69341ae7000000000300d9f1",
+      "followersDisplay": "14",
+      "reason": "低于5万。",
+      "observedAt": "2026-10-25T12:47:00Z",
+      "timePrecision": "approximate minute"
+    },
+    {
+      "account": "张译文Zoey_Z",
+      "accountId": "5b02e4574eacab040a56c2a8",
+      "followersDisplay": "7271",
+      "reason": "低于5万；当前作品为给原艺人化妆的生产方记录，不等同第三方跟进仿妆。",
+      "observedAt": "2026-10-25T12:48:00Z",
+      "timePrecision": "approximate minute"
+    },
+    {
+      "account": "Thalia倪倪",
+      "accountId": "5f60dd0b0000000001007a51",
+      "followersDisplay": "1.1万",
+      "reason": "低于5万；主页个人妆造职业记录，未进一步确认这条是否外部跟进。",
+      "observedAt": "2026-10-25T12:48:00Z",
+      "timePrecision": "approximate minute"
+    },
+    {
+      "account": "原野酒桃",
+      "accountId": "5adc2e5711be104236a78344",
+      "followersDisplay": "3621",
+      "reason": "低于5万；大结果作品搜索卡4.2万赞不替代账号粉丝门槛。",
+      "observedAt": "2026-10-25T13:08:55Z",
+      "timePrecision": "记录时点，主页在此前数分钟读取"
+    },
+    {
+      "account": "郭郭郭郭郭",
+      "accountId": "5ab87aca4eacab43bf380fc5",
+      "followersDisplay": "8.7万",
+      "reason": "公开自述男性，不符合本轮女性账号条件。",
+      "observedAt": "2026-10-25T13:12:00Z",
+      "timePrecision": "approximate minute"
+    },
+    {
+      "account": "北京王姨的半退休daily",
+      "accountId": "58383e407fc5b827fdb09a9f",
+      "followersDisplay": "1.5万",
+      "reason": "低于5万。",
+      "note": "近期大结果穿搭428赞，主页核验后不纳入。",
+      "observedAt": "2026-10-25T13:14:52Z",
+      "timePrecision": "记录时点，主页刚读取"
+    },
+    {
+      "name": "小水Echo",
+      "profileId": "59b8f9bd5e87e71d680a6158",
+      "followersDisplay": "1411",
+      "reason": "本轮风扇变装分支实读主页，低于5W下限；不是合格KOL样本",
+      "postLikesDisplay": "1275",
+      "source": "本轮前台读取"
+    },
+    {
+      "name": "小汤师傅",
+      "profileId": "5bd8d4358358240001e84421",
+      "followersDisplay": "15.5万",
+      "reason": "主页公开男性标记及本人出镜，不符合本轮女性KOL范围；粉丝量本身达标",
+      "source": "本轮前台主页读取与截图"
+    },
+    {
+      "name": "-Aashleyy",
+      "profileId": "5d2d734900000000100258cb",
+      "followersDisplay": "1350",
+      "reason": "低于5W，且公开说明拌匀/部分个人产出，当前搜索命中为粉丝转载，不作本人演绎配对",
+      "source": "本轮前台主页读取"
+    },
+    {
+      "name": "Gaga005",
+      "profileId": "5b9c1259be73b9000189b245",
+      "followersDisplay": "11.1万",
+      "reason": "粉丝量达标，但本轮主页未核女性公开标记或自述；不凭昵称与外观硬归女性，不纳入女性配对样本",
+      "source": "本轮前台主页与封面读取"
+    },
+    {
+      "name": "dayeon_you（柳多恋）",
+      "profileId": "678a5e1d000000000d00928b",
+      "followersDisplay": "36.9万",
+      "reason": "本轮主页超过30W上限；歌手官方个人账号，不纳入5W–30W样本",
+      "source": "本轮前台主页读取"
+    },
+    {
+      "name": "7Gieon",
+      "profileId": "604a376c000000000101f8b1",
+      "followersDisplay": "211",
+      "reason": "单独大结果补搜命中，主页粉丝低于5W，不能把816点赞替代粉丝量；未据标题推定本人穿搭",
+      "observedAt": "2026-10-25T14:06:45Z"
+    }
+  ],
+  "tagTrails": [
+    {
+      "tag": "NEON",
+      "seedBrand": "京东JOY",
+      "seedPostId": "6ad5adb1000000002f0336c6",
+      "actualTagClicked": "NEON",
+      "queries": [
+        {
+          "query": "NEON",
+          "why": "从实际标签点入",
+          "result": "混合品牌、AI、舞台转载"
+        },
+        {
+          "query": "NEON 翻跳",
+          "why": "找本人演绎",
+          "result": "找到汤圆圆圆周等个人舞者"
+        },
+        {
+          "query": "NEON 女生",
+          "why": "补充女性本人演绎",
+          "result": "找到Wing雯清、三岁娜拉；不以此词证明作者或评论者人口"
+        }
+      ],
+      "qualifiedCaseIds": [
+        "tangyuan-neon",
+        "wing-neon",
+        "nala-neon"
+      ],
+      "seedUrl": "https://www.xiaohongshu.com/explore/6ad5adb1000000002f0336c6"
+    },
+    {
+      "tag": "vogue/近期红毯仿妆",
+      "seedBrand": "BOP",
+      "seedPostId": "6adb5c4f000000002a029430",
+      "actualTagClicked": "vogue",
+      "queries": [
+        {
+          "query": "以雨为纱 如钻石般闪耀",
+          "why": "找回原品牌帖并核实际标签",
+          "result": "原帖确认vogue，而非假定挂具体盛典长标签"
+        },
+        {
+          "query": "vogue",
+          "why": "由品牌实际标签进入",
+          "result": "首屏多明星资讯和官方后台"
+        },
+        {
+          "query": "vogue 仿妆",
+          "why": "把近期事件筛向个人自身妆造/教程",
+          "result": "已有合适作品方向；先核粉丝，Stella820、慧玲884不达标"
+        }
+      ],
+      "qualifiedCaseIds": [],
+      "status": "本轮查询样本中未得到符合粉丝范围的个人配对",
+      "screenedOut": [
+        "是Stella呀820粉",
+        "慧玲Lin～884粉",
+        "爱折腾荣RONG14粉",
+        "张译文Zoey_Z7271粉",
+        "Thalia倪倪1.1万粉"
+      ],
+      "boundary": "仅说明这些搜索候选未达本轮门槛；不推整个VOGUE趋势不存在中腰部女性参与。",
+      "seedUrl": "https://www.xiaohongshu.com/explore/6adb5c4f000000002a029430"
+    },
+    {
+      "tag": "大水时代/大水理论",
+      "seedBrand": "88VIP",
+      "seedPostId": "6ad83642000000002a011875",
+      "actualTagClicked": "大水时代",
+      "queries": [
+        {
+          "query": "8总已严肃进入大水时代",
+          "why": "找回已观察品牌原帖",
+          "result": "确认大水时代、大水理论等实际标签；原帖当前329赞197藏42评"
+        },
+        {
+          "query": "大水时代",
+          "why": "点击品牌标签",
+          "result": "默认高赞混入10-05至10-14旧帖，继续用一周内筛选，不据旧高赞判正在起势"
+        },
+        {
+          "query": "大水理论",
+          "why": "扩展品牌同用词",
+          "result": "默认仍多10月上旬，未由旧高赞作当前集中跟进结论"
+        },
+        {
+          "query": "真真爱吃甜",
+          "why": "大水时代标签中发现10-17作品后回查作者，保留8至10天候选避免一周筛选漏掉",
+          "result": "确认5.5万粉，核原帖725/118/3与两条近期对照"
+        }
+      ],
+      "qualifiedCaseIds": [
+        "zhenzhen-water"
+      ],
+      "brandCurrent": {
+        "observedAt": "2026-10-25T12:53:26Z",
+        "likes": 329,
+        "saves": 197,
+        "comments": 42,
+        "dateDisplay": "3天前 上海",
+        "format": "4图，只看首图：西装8总单手举超大蓝水桶",
+        "commentSummary": "已读前排多为喝水执行、角色有趣等短回应，一处品牌账号接秋季梨汤；未全读。"
+      },
+      "status": "仅得到词汇接续候选，完整视觉玩法未核",
+      "seedUrl": "https://www.xiaohongshu.com/explore/6ad83642000000002a011875"
+    },
+    {
+      "tag": "大结果",
+      "seedBrand": "天猫",
+      "seedPostId": "6ad6ec170000000029012963",
+      "actualTagClicked": "大结果",
+      "priorityCorrection": "用户指出应优先追承载关键画面或记忆点的标签，不按同帖共现标签等权扩展；本轮由拟追纯过日子改为大结果。",
+      "queries": [
+        {
+          "query": "许愿大结果重重降临本纯过日子猫爪心",
+          "why": "找回品牌原帖并核实际画面和标签",
+          "result": "11图；实读1、2、3、4、6、8、11图：膨胀券、大耳机、鱼缸喝水、大粉扑、沙发、大手速等，大结果贯穿标题和利益诉求，不把单一图误认全帖"
+        },
+        {
+          "query": "大结果",
+          "why": "点击品牌核心候选标签",
+          "result": "混合旧梗解释、明星现场获得互动和私人结果展示；原野酒桃3621粉排除"
+        },
+        {
+          "query": "大结果 搞笑",
+          "why": "减少明星素材、筛向个人演绎",
+          "result": "结果以旧梗评论、泛搞笑、旧转场居多，未由此形成合格近期样本"
+        },
+        {
+          "query": "大结果 大后果",
+          "why": "沿已显示联想中实际反转句式找个人演绎",
+          "result": "有近期表情包和个人作者；郭郭郭郭郭8.7万粉但男性排除"
+        },
+        {
+          "query": "大结果 变装",
+          "why": "筛向本人视觉呈现",
+          "result": "北京王姨1.5万粉排除；其他多旧帖/宽泛推荐，不能把搜索命中当同一内核"
+        },
+        {
+          "query": "大结果（末段补核，单独核心词）",
+          "why": "按用户纠正避免共现词串搜索；排除站内AI摘要，把原帖画面与表达作为证据",
+          "result": "原帖结果仍混合梗解释、明星互动、穿搭等。7Gieon当前仅211粉，排除；未读取该帖完整内容，不再称本人穿搭案例。站内AI摘要未作为来源。"
+        }
+      ],
+      "qualifiedCaseIds": [],
+      "brandCurrent": {
+        "observedAt": "2026-10-25T13:08:55Z",
+        "likes": 293,
+        "saves": 51,
+        "comments": 472,
+        "dateDisplay": "编辑于5天前 浙江",
+        "format": "11图，实际看7张",
+        "commentSummary": "默认可见前排：券、亲签、抽奖诉求，以及将普通生活重说为大结果的长句式和大苹果玩笑；商业激励与语梗回应分开。"
+      },
+      "status": "未形成符合资格的个人配对",
+      "seedUrl": "https://www.xiaohongshu.com/explore/6ad6ec170000000029012963"
+    },
+    {
+      "tag": "慢卧鱼挑战",
+      "seedBrand": "京东JOY",
+      "seedPostId": "6ad8af9d000000002c013f9e",
+      "actualTagClicked": "慢卧鱼挑战",
+      "queries": [
+        {
+          "query": "在苟师面前挑战卧鱼",
+          "why": "从上一轮品牌近期帖恢复原帖",
+          "result": "确认实际标签慢卧鱼挑战；源帖编辑于3天前、评论3天前"
+        },
+        {
+          "query": "慢卧鱼挑战",
+          "why": "点击动作核心标签",
+          "result": "默认首屏多5月、6月旧帖；不纳入当前KOL对照，继续一周内筛选"
+        },
+        {
+          "query": "慢卧鱼挑战，一周内筛选",
+          "why": "排除5月至6月旧热门",
+          "result": "首屏主要JOY、戏曲现场、品牌IP和零散记录；未形成符合5万至30万女性个人样本的配对，不据此断言全平台没有。"
+        }
+      ],
+      "qualifiedCaseIds": [],
+      "brandCurrent": {
+        "observedAt": "2026-10-25T13:18:00Z",
+        "timePrecision": "approximate minute",
+        "likes": 442,
+        "saves": 13,
+        "comments": 37,
+        "dateDisplay": "编辑于3天前 北京",
+        "visualObserved": "详情视频缓冲；搜索封面JOY大头白毛绒角色与苟师站在室外地面，动作未完整核。",
+        "commentSummary": "角色能力、柔软弹簧、希望下次吹火，以及京东相关账号互评；不把互评当普通独立观众。"
+      },
+      "status": "近期筛选未形成符合资格的个人配对",
+      "seedUrl": "https://www.xiaohongshu.com/explore/6ad8af9d000000002c013f9e"
+    },
+    {
+      "tag": "风扇变装",
+      "seedBrand": "MUSEMARRY（品类品牌补充，不作为大众知名品牌判断）",
+      "seedPostId": "6ad829eb000000003101c616",
+      "actualTagClicked": "风扇变装",
+      "queries": [
+        "风扇变装 品牌",
+        "风扇变装（点击标签）",
+        "Peiyao（回访旧轮已发现账号）"
+      ],
+      "qualifiedCaseIds": [
+        "peiyao-fan"
+      ],
+      "brandCurrent": {
+        "observedAt": "2026-10-25T13:32:10Z",
+        "timePrecision": "记录时点，品牌详情此前数分钟读取",
+        "title": "ins爆火风扇变装get✔️快来pick你的梦中情裙",
+        "likes": 21,
+        "saves": 9,
+        "comments": null,
+        "commentsDisplay": "这是一片荒地",
+        "dateDisplay": "4天前 广东",
+        "visualObserved": "上方大型吊扇，下方礼服女性；详情视频缓冲，未核完整转场。",
+        "tags": [
+          "风扇变装"
+        ],
+        "boundary": "品牌本帖自述ins爆火不是独立热度证据；Peiyao为明确回访，不能称本轮标签链新发现。"
+      },
+      "seedUrl": "https://www.xiaohongshu.com/explore/6ad829eb000000003101c616"
+    },
+    {
+      "tag": "斜构图",
+      "seedBrand": null,
+      "seedPostId": null,
+      "actualTagClicked": null,
+      "queries": [
+        "斜构图 品牌",
+        "斜构图 官方"
+      ],
+      "qualifiedCaseIds": [],
+      "status": "品牌入口未成立，本轮停止该支",
+      "boundary": "首批返回主要个人拍照/摄影内容；没有把标题中的官方检索词或多个同标题当成品牌参与证据。未据此对女性KOL作品牌配对结论。"
+    },
+    {
+      "tag": "闪身步/狗熊哆嗦毛",
+      "seedBrand": "佳能官方旗舰店",
+      "seedPostId": "6ad9ac0f00000000240341f5",
+      "actualTagClicked": "闪身步",
+      "queries": [
+        "佳能 闪身步（未返回原帖，转回访已存原帖）",
+        "闪身步（点击实际标签）",
+        "近一周筛选",
+        "闪身步 女生"
+      ],
+      "qualifiedCaseIds": [
+        "nala-neon"
+      ],
+      "brandCurrent": {
+        "observedAt": "2026-10-25T13:39:19Z",
+        "timePrecision": "记录时点，详情刚读取",
+        "title": "请欣赏阿咔100，狗熊哆嗦毛抽象教学",
+        "dateDisplay": "3天前 上海",
+        "likes": null,
+        "saves": null,
+        "comments": 12,
+        "visualObserved": "本轮播放器黑屏，未核完整动作；不由标题判断动画角色形态。",
+        "audienceComments": [
+          {
+            "text": "小猫背的相机一眼就看到了",
+            "likes": null
+          },
+          {
+            "text": "还以为这个是测对焦的视频",
+            "likes": null
+          },
+          {
+            "text": "好魔性",
+            "likes": null
+          }
+        ],
+        "readingScope": "12条界面评论读到THE END，含作者回复，另一个回复折叠未展开；赞藏数当前UI未读到。"
+      },
+      "boundary": "三岁娜拉两条闪身步已在NEON案例中作为对照实读；同账号跨标签，不重复计为新账号。",
+      "status": "近一周/女生补搜未新增符合资格的个人配对；保留三岁娜拉同号两条已读闪身步",
+      "seedUrl": "https://www.xiaohongshu.com/explore/6ad9ac0f00000000240341f5"
+    }
+  ],
+  "brandReferences": [
+    {
+      "id": "jd-joy-neon",
+      "brand": "JOY京东打工日记",
+      "url": "https://www.xiaohongshu.com/explore/6ad5adb1000000002f0336c6",
+      "observedAt": "2026-10-25T12:04:11.144Z",
+      "sourceRound": "brand-breakout-followups-20261025；提交2f4de7e9d9b15932c89ed77e1dfd219d38ae5f52",
+      "summary": "前轮实见大头白JOY与粉大湾鸡同框、转身；2104赞111藏178评。可见评论描述丝滑转圈、运镜、真假。未核实际制作工具。"
+    },
+    {
+      "id": "taoxiaobao-neon",
+      "brand": "淘小宝",
+      "url": "https://www.xiaohongshu.com/explore/6ad734eb000000000c00f713",
+      "observedAt": "2026-10-25T11:24:34.42Z",
+      "sourceRound": "brand-breakout-followups-20261025；提交2f4de7e9d9b15932c89ed77e1dfd219d38ae5f52",
+      "summary": "前轮见两只淘小宝造型反差、wink/张嘴笑和扭身；2027赞77藏63评。夸表情管理的189赞评论来自品牌号，不当普通独立观众；另有普通账号跨区支持、团建及推广质疑。"
+    },
+    {
+      "id": "naobaijin-neon",
+      "brand": "脑白金",
+      "url": "https://www.xiaohongshu.com/explore/6ad068a5000000000b006ae8",
+      "observedAt": "2026-10-25T11:49:10.253Z",
+      "sourceRound": "brand-breakout-followups-20261025；提交2f4de7e9d9b15932c89ed77e1dfd219d38ae5f52",
+      "summary": "前轮见经典爷奶IP进入新舞，4963赞214藏623评。可见评论谈从小看到现在、身体仍好、连脑白金也来跳；身份反差与旧记忆为解释，不当因果证实。编辑于10-16、可见评论10-15，首发未核，不计本轮新发趋势证据。"
+    },
+    {
+      "id": "88vip-water",
+      "brand": "88VIP",
+      "url": "https://www.xiaohongshu.com/explore/6ad83642000000002a011875",
+      "observedAt": "2026-10-25T12:53:26Z",
+      "sourceRound": "本轮",
+      "summary": "329赞197藏42评；4图只看首图：西装8总举超大蓝水桶。可见回应喝水执行、角色有趣；不把品牌梨汤接话当普通观众需求。"
+    },
+    {
+      "id": "musemarry-fan",
+      "brand": "MUSEMARRY",
+      "url": "https://www.xiaohongshu.com/explore/6ad829eb000000003101c616",
+      "observedAt": "2026-10-25T13:32:10Z",
+      "sourceRound": "本轮，记录时点；实际详情此前数分钟",
+      "summary": "21赞9藏；评论数未显示数值，界面这是一片荒地。看见上方大风扇和下方礼服女性；视频缓冲。品类品牌补充，不充当大众知名品牌。"
+    }
+  ],
+  "findings": [
+    "同一标签不等于同一传播单元。先由画面、动作或一句核心表达辨认具体跟进，再把标签当入口。",
+    "NEON三位女性创作者的评论焦点不同：身体控制、日常反差、年龄身份；品牌则呈现IP身体、造型和旧记忆。",
+    "跟进不保证赞藏双升。Peiyao风扇比常规穿搭赞高而藏低，且同期旅行图集赞藏均更高；三岁娜拉闪身步收藏明显高于NEON。",
+    "大水候选目前只能证实词汇接续，动态内容未核；大结果未形成合格个人配对，不能强收敛。",
+    "对照多是其他具名趋势，未得到充分的纯非跟进对照组；本轮不能估计跟进的因果收益。"
+  ],
+  "caseSummaries": {
+    "tangyuan-neon": "踢腿高度、滞空与落地控制；高赞评论指向真实技术。同号moonride也是另一具名舞曲，全曲NEON则更长且更新。",
+    "wing-neon": "客厅、拖鞋与专业能力的反差；6715赞评论指定想看开头双人段。财务是观众玩笑，不是真实职业。",
+    "nala-neon": "本人年龄身份与新女团歌形成反差；NEON赞略高于10-16闪身步，但收藏107对1316明显较低。",
+    "zhenzhen-water": "大水词汇进入穿搭标题；只有3条评论且视频未核完整。相比白衬衣，赞高而藏低，不能确认大水视觉玩法。",
+    "peiyao-fan": "评论明确谈创意、效果、表情及具体服装；风扇416/26低于同期旅行图集701/95，常规穿搭244/48又是赞低藏高。"
+  },
+  "researchWindow": {
+    "startedAt": "2026-10-25T12:19:10Z",
+    "browsingCompletedAt": "2026-10-25T14:06:45Z",
+    "timezone": "Asia/Shanghai",
+    "recordingAndVerification": "浏览结束后继续核对报告、链接、数据并发布；未把全部用时声称为视频播放观看。"
+  },
+  "deliveryBoundary": {
+    "localHtmlPreview": "浏览器文件协议被限制，未声称完成HTML视觉预览；同内容Markdown已用客户端文件面板打开。",
+    "sourceLinks": "保存不带访问令牌的原帖与主页链接；平台可能要求登录或重新获取签名。"
+  }
+}
+
