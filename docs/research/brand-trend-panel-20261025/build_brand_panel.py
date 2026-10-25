@@ -360,7 +360,7 @@ def render(d):
     top=d.get('familyReviews',[])[:4]
     readme=['# 小红书100品牌快筛', '',
        f"**已完成{st['completedBrands']}个消费品牌／服务品牌、{st['screenedPositions']}个非置顶前台位置。不是1000条详情全部读完。**",'',
-       '[先看复用线索](FAMILIES.md) · [账号入口与100品牌表](BRANDS.md) · [原始标签交集](TAGS.md) · [事实JSON](observations.json)','',
+       '[行业侧面理解](INDUSTRY_REVIEW.md) · [先看复用线索](FAMILIES.md) · [账号入口与100品牌表](BRANDS.md) · [原始标签交集](TAGS.md) · [事实JSON](observations.json)','',
        '## 最值得保留的结果','',
        '| 复用线索 | 主面板已见品牌 | 非编辑标记日期／仅编辑日期 | 具体怎样接回品牌 |',
        '| --- | ---: | ---: | --- |']
@@ -442,7 +442,7 @@ def render(d):
     page=['<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>100品牌快筛</title><style>'+css+'</style>',
           '<h1>100品牌快筛：看到了什么</h1><p>品牌／服务品牌合并矩阵计数。观察入口，不是全站榜、速度榜或ROI报告。</p><div class="metrics">',
           f'<div class="metric"><div class="num">{st["completedBrands"]}</div>品牌入口完成</div><div class="metric"><div class="num">{st["screenedPositions"]}</div>非置顶前台位置</div><div class="metric"><div class="num">{st["previousDetailDesignBrands"]} / {st["selectiveDesignBrands"]}</div>逐条查看 / 快筛选读品牌</div></div>',
-          '<nav><a href="README.md">结果说明</a> · <a href="FAMILIES.md">形式与时间证据</a> · <a href="BRANDS.md">完整原帖索引</a> · <a href="TAGS.md">实际标签</a> · <a href="observations.json">事实JSON</a></nav>',
+          '<nav><a href="README.md">结果说明</a> · <a href="INDUSTRY_REVIEW.md">行业侧面理解</a> · <a href="FAMILIES.md">形式与时间证据</a> · <a href="BRANDS.md">完整原帖索引</a> · <a href="TAGS.md">实际标签</a> · <a href="observations.json">事实JSON</a></nav>',
           f'<p class="warning">不是1000条详情全部读完。后{st["selectiveDesignBrands"]}个品牌按用户新规则跳过明显自家营销，只打开{st["selectedDetailAttempts"]}个候选位置，另{st["targetedFollowupAttempts"]}次定向补证。未读日期与标签不记0；编辑日不当首发。</p>',
           '<h2>四条清楚的复用线索</h2><div class="forms">']
     for f in top:

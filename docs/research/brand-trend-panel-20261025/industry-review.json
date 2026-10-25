@@ -1,0 +1,918 @@
+{
+  "schemaVersion": 1,
+  "title": "100品牌跟进模式的行业侧面理解",
+  "startedAt": "2026-10-25T04:10:05Z",
+  "contentReviewedThrough": "2026-10-25T04:33:41.229Z",
+  "dateCutoff": "2026-10-25",
+  "timezone": "Asia/Shanghai",
+  "panelDataCommit": "cfcfde9f828c6da8dde4426e984914d487849dd0",
+  "panelScope": {
+    "brands": 100,
+    "frontendPositions": 1000,
+    "priorDetailDesignBrands": 33,
+    "selectiveDesignBrands": 67,
+    "selectedDetails": 43,
+    "targetedFollowup": 1,
+    "newMarketPostSamplesThisReview": 0
+  },
+  "status": "exploratory_interpretation_not_method_revision",
+  "centralConclusion": "品牌接续可理解为：在稳定品牌角色、口吻和业务任务下，选择并改写已能被识别的公共表达。标签是入口，实际转译和受众反应才决定怎样解释。",
+  "sources": [
+    {
+      "id": "s01",
+      "title": "How Closely Should You Follow a Trend? Atypicality and Engagement on Social Media",
+      "url": "https://journals.sagepub.com/doi/10.1177/00222429261466668",
+      "publishedAt": "2026-06-29",
+      "sourceType": "原始同行评审研究，Journal of Marketing",
+      "readAt": "2026-10-25T04:14:05.502Z",
+      "quality": "原始开放论文；观察数据加实验。TikTok舞蹈任务，不能直接推广到全体小红书品牌、销量或初主升发现。",
+      "readingScope": "已读摘要、趋势分组方法、互动口径、两项在线实验、38创作者现场实验与限制；未运行其模型/下载数据",
+      "notes": [
+        "86,244舞蹈视频按音乐片段聚为1,548组；不是直接按标签归组",
+        "在线高暴露条件的非典型内容选择更高，低暴露无显著差异；与既有可识别模板的适配相容",
+        "现场38创作者各2条，点赞/播放模型，优势约为点赞赔率10%，不是销量或播放量翻倍",
+        "偏离发生在后段的关联尚需实验，作者未证明趋势初起机制或其他平台泛化",
+        "现场实验结果约为看后点赞赔率提高10%；没有把它写成播放/销量提高10%或翻倍。"
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "How a 23-year-old graduate helped transform Duolingo’s social media marketing",
+      "url": "https://www.contagious.com/en/article/news-and-views/duolingo-social-media-marketing",
+      "publishedAt": "2023-11-23",
+      "sourceType": "从业者直接访谈；非独立效果实验",
+      "readAt": "2026-10-25T04:16:32.079Z",
+      "quality": "采访当时品牌社媒负责人；成功案例选择与回忆偏差存在；2023方法不能冒充2026团队现行流程",
+      "readingScope": "正文访谈已读，未观看嵌入视频",
+      "notes": [
+        "从评论参与和平台文化出发，逐步形成角色内容，团队承认早期低成本试错",
+        "强调小步迭代、授权与平台原生制作；不能据商业品牌身份推出每条都来自严密预测模型",
+        "角色本身可变成持续内容入口，能侧面解释传播人格号与产品主号的任务差异"
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "The TikTok Trends Digest: Your guide to creating on-trend content",
+      "url": "https://ads.tiktok.com/business/en/blog/tiktok-trends-digest",
+      "publishedAt": "2024-02-26",
+      "sourceType": "平台对品牌的公开方法说明",
+      "readAt": "2026-10-25T04:17:07.119Z",
+      "quality": "TikTok官方方法，具有促进广告/创作使用的商业立场；不是独立效果证明或小红书官方方法",
+      "readingScope": "完整文字方法与示例说明；嵌入媒体显示无法播放，未称已看",
+      "notes": [
+        "区分短期Trend Moments与更宽的Trend Signals；共同大词不能等同一个即时玩法",
+        "将message、hashtag、sound、visual narrative并列，支持标签作索引、具体表达作核验",
+        "其示例建议保留一部分识别元素再替换品牌表达，不能推广为机械固定改两项规则"
+      ]
+    },
+    {
+      "id": "s04",
+      "title": "TikTok Next 2026",
+      "url": "https://ads.tiktok.com/business/en/next",
+      "publishedAt": null,
+      "dateBoundary": "2026年度报告，页面未给精确发布日期",
+      "sourceType": "平台年度预测与品牌案例",
+      "readAt": "2026-10-25T04:18:04.692Z",
+      "quality": "平台商业预测，有工具推广与成功案例选择；未读到独立抽样或收益审计，不能转为小红书用户当前事实",
+      "readingScope": "三信号完整文字，展开Duracell案例文字；未完整播放媒体",
+      "notes": [
+        "明确建议尝试不同口吻/形式甚至副账号来展示不同人格",
+        "对话、评论、关联搜索与自然品牌提及均可作输入；没有说明本次100品牌实际用了这些工具",
+        "Duracell官方案例称由搜索路径发现K-pop应援棒的用电关联，说明品牌接回可来自使用场景而非仅换logo",
+        "Emotional ROI是年度营销主题，既非财务ROI指标，也非本项目目标用户已核情绪排名"
+      ]
+    },
+    {
+      "id": "s05",
+      "title": "Improvised Marketing Interventions in Social Media",
+      "url": "https://journals.sagepub.com/doi/10.1177/0022242919899383",
+      "publishedAt": "2020-01-28",
+      "sourceType": "原始同行评审研究，较早机制证据",
+      "readAt": "2026-10-25T04:19:31.026Z",
+      "quality": "五项多方法研究，主要Twitter/外部事件；不是2026小红书采用率或每条跟热点的销售效应",
+      "readingScope": "摘要、引言、研究概览表与限制/讨论分段；未复算数据",
+      "notes": [
+        "幽默与时机/意外性组合支持即时品牌响应的价值，不能缩成速度唯一论",
+        "包含转发、意愿和异常股价收益，非本轮赞藏=财务ROI",
+        "事件发生时间被明确记录；我们的编辑日期和十卡截断不能复制这种速度识别"
+      ]
+    },
+    {
+      "id": "s06",
+      "title": "AMEC Barcelona Principles 4.0",
+      "url": "https://amecorg.com/amec-resources-centre-communication-measurement-evaluation-tools/barcelona-principles-4-0/",
+      "publishedAt": null,
+      "dateBoundary": "2025版；官网资源路径2025/06，未将路径日当发布日期",
+      "sourceType": "专业协会测量规范",
+      "readAt": "2026-10-25T04:21:48.498Z",
+      "quality": "专业测量原则而非具体平台效果实验；用于解释能由哪些指标下结论",
+      "readingScope": "官网引言与官方原则总图实际查看；未读27页电子书",
+      "notes": [
+        "要求明确目标、理解受众，并兼用定量与定性",
+        "原则6明确报告产出、结果与影响；赞藏不能自动换算品牌偏好或销售",
+        "官方总图已实际看，未订阅、未提交个人资料"
+      ],
+      "supportingUrls": [
+        "https://amecorg.com/wp-content/uploads/2025/06/Final-BP-Visual-11.06-for-website.png"
+      ]
+    },
+    {
+      "id": "s07",
+      "title": "Full Social Media Measurement Framework - User Guide",
+      "url": "https://amecorg.com/social-media-measurement-framework-user-guide/full-smmf-guide/",
+      "publishedAt": null,
+      "dateBoundary": "网页未给准确日期，含2014及2022等历史资源，不能称2025新指南",
+      "sourceType": "同一专业协会的社媒测量说明，不计为独立第二机构",
+      "readAt": "2026-10-25T04:21:48.498Z",
+      "quality": "解释曝光、参与、偏好、影响、倡导的不同目的；属于行业指南",
+      "readingScope": "全文文字及表格；未观看嵌入视频/下载演示文稿",
+      "notes": [
+        "不同目标需要不同指标，无单一总分",
+        "对照同一账号也要看时间、目的、付费/自有/赢得媒体，频道计数不能直接当业务结果"
+      ]
+    },
+    {
+      "id": "s08",
+      "title": "e.l.f. Cosmetics Cracks the Case on Vanity Vandals",
+      "url": "https://www.elfbeauty.com/articles/e-l-f-cosmetics-cracks-the-case-on-vanity-vandals-the-second-chapter-in-its-cosmetic-criminals-series",
+      "publishedAt": "2026-03-31",
+      "sourceType": "品牌方当季创作与选题说明",
+      "readAt": "2026-10-25T04:23:35.238Z",
+      "quality": "品牌新闻稿，自述社区洞察与创作，不是独立市场成功验证；历史调查与累计浏览不能证明当季增速",
+      "readingScope": "完整文章文字；未观看10分钟影片/未读受众评论",
+      "notes": [
+        "自述由共享浴室/美妆台讨论出发，借真实犯罪伪纪录片体裁做品牌系列第二章",
+        "说明品牌除跟即时玩法，也可把社区情境转为自有内容IP；不作为100品牌新增成员",
+        "稿中浴室习惯调查引2020来源，#MessySink累计浏览没有同口径曲线，因此不把文案growing conversation升级为已证实初升",
+        "未取得效果结果或ROI"
+      ]
+    },
+    {
+      "id": "s09",
+      "title": "Compound Creativity",
+      "url": "https://system1group.com/compound-creativity-system1-ipa",
+      "publishedAt": null,
+      "dateBoundary": "当前网页汇总，未核精确首发日；不把2026页面版权当发布日期",
+      "sourceType": "广告测试供应商与行业案例库的研究摘要",
+      "readAt": "2026-10-25T04:25:12.586Z",
+      "quality": "供应商有销售测试服务立场；UK/US广告与获奖案例库，相关性与选择偏差不能视为自然帖因果",
+      "readingScope": "公开研究摘要、限制问答；完整报告需表单，未填未取",
+      "notes": [
+        "关注多年稳定创意基础与执行，能帮助解释品牌角色/人格不随每条热点重做",
+        "不能据报告利润相关说我们跟趋势必然盈利，也不能把媒体预算和时长的作用抹掉"
+      ]
+    },
+    {
+      "id": "s10",
+      "title": "Why Consistency Wins the (Big) Game",
+      "url": "https://system1group.com/blog/why-consistency-wins-the-big-game",
+      "publishedAt": "2026-02-09",
+      "sourceType": "同一供应商的2026案例解读；不计独立研究复制",
+      "readAt": "2026-10-25T04:25:12.586Z",
+      "quality": "超级碗广告测试/案例，不是小红书自然流量；预测评分不直接当实际销售",
+      "readingScope": "公开正文与例子，未完整看所有广告",
+      "notes": [
+        "角色、代言人、长期主题保持识别，具体笑话与场景变化",
+        "与舞蹈趋势研究的差异化不是直接矛盾：不同层级可以分别保持与变化",
+        "不取报告品牌数80/136/139拼成一套稳定样本，网页版本/数据库口径不同"
+      ]
+    },
+    {
+      "id": "s11",
+      "title": "2026「十大热词」洞察数据报告（小红书平台）",
+      "url": "https://www.qian-gua.com/information/detail/3318",
+      "publishedAt": "2026-03-11",
+      "sourceType": "国内数据供应商自有报告公开节选",
+      "readAt": "2026-10-25T04:27:08.203Z",
+      "quality": "有报告/服务获客立场；公开节选未见完整样本分母/热词增量口径，不当小红书官方结论或当前趋势榜",
+      "readingScope": "公开文字与可读图，完整版40页需联系/分享领取，未索取未分享",
+      "notes": [
+        "明确从过去一年热点提炼年度方向，适合长期表达/人群线索，不是近10天具名玩法的增幅榜",
+        "抽象、主体性等概念与NEON等具体作品处于不同尺度，解释前期搜泛词容易偏离当期跟进需求",
+        "其心理解释保留为供应商观点，没有据此填本项目目标女性的情绪已验证"
+      ]
+    }
+  ],
+  "searches": [
+    {
+      "id": "q01",
+      "query": "\"00222429261466668\"",
+      "purpose": "核实此前相关原始研究，避免二手营销文章循环引用",
+      "at": "2026-10-25T04:13:24.578Z"
+    },
+    {
+      "id": "q02",
+      "query": "site:blog.duolingo.com TikTok trends social media strategy Duo",
+      "purpose": "找品牌团队自述而非成功学总结；核查稳定角色与短期趋势如何同时存在",
+      "at": "2026-10-25T04:14:41.750Z"
+    },
+    {
+      "id": "q03",
+      "query": "Duolingo Zaria Parvez TikTok trend strategy interview",
+      "purpose": "品牌执行者原话：怎样发现/筛选趋势、如何衡量，不采纳二手声誉数据",
+      "at": "2026-10-25T04:15:05.246Z"
+    },
+    {
+      "id": "q04",
+      "query": "site:ads.tiktok.com trends moments signals forces brands",
+      "purpose": "平台怎样分短期玩法与长期文化需求，核实趋势分类而非混用标签热度",
+      "at": "2026-10-25T04:16:33.694Z"
+    },
+    {
+      "id": "q05",
+      "query": "小红书 官方 品牌 热点营销 趋势 洞察 灵犀",
+      "purpose": "核中国平台的商业选题/人群洞察说明，防止用TikTok经验直接代小红书",
+      "at": "2026-10-25T04:18:05.905Z"
+    },
+    {
+      "id": "q06",
+      "query": "site:ad.xiaohongshu.com 灵犀 洞察 趋势",
+      "purpose": "寻找小红书自己的产品/帮助页，仅验证公开能力，不把媒介通稿算一手方法",
+      "at": "2026-10-25T04:18:25.821Z"
+    },
+    {
+      "id": "q07",
+      "query": "Improvised Marketing Interventions in Social Media Borah 2020",
+      "purpose": "研究反应速度、幽默和营销效果是否有条件，而非品牌越快跟越好",
+      "at": "2026-10-25T04:18:48.416Z"
+    },
+    {
+      "id": "q08",
+      "query": "site:amecorg.com Barcelona Principles 4.0 2025 outputs outcomes impact social media",
+      "purpose": "核最新专业测量原则，检查赞藏、品牌影响、商业回报三者如何分层",
+      "at": "2026-10-25T04:19:33.050Z"
+    },
+    {
+      "id": "q09",
+      "query": "\"小红书灵犀\" \"官网\"",
+      "purpose": "再找一手公开入口，若登录则只登记权限边界，不将功能存在当本次品牌实际调用",
+      "at": "2026-10-25T04:21:50.133Z"
+    },
+    {
+      "id": "q10",
+      "query": "site:elfbeauty.com social listening TikTok community 2025",
+      "purpose": "找品牌方怎样用社区对话与趋势做选题，并核有无自己的主动造题而非被动追热点",
+      "at": "2026-10-25T04:22:28.340Z"
+    },
+    {
+      "id": "q11",
+      "query": "site:system1group.com fluent devices creative consistency 2025",
+      "purpose": "核稳定角色与反复变化形式如何并存：行业实际测量与失败边界，避免只追每一期新标签",
+      "at": "2026-10-25T04:23:36.940Z"
+    },
+    {
+      "id": "q12",
+      "query": "小红书 商业动态 热点 趋势 官方 品牌 2026",
+      "purpose": "最后核查国内一手商业方法来源，若仍是转述则保留缺口，不靠凑来源收敛",
+      "at": "2026-10-25T04:25:14.303Z"
+    },
+    {
+      "id": "q13",
+      "query": "site:qian-gua.com \"热点内容解读\" \"2026年第3季度\"",
+      "purpose": "核供应商最新报告的数据时间与选样口径，不把近期发布的季度总结当当前初升",
+      "at": "2026-10-25T04:25:32.525Z"
+    }
+  ],
+  "toolBoundary": "Exa四次查询均返回额度耗尽，未得到搜索结果；依用户既有右侧浏览器指示用Google前台检索，不充值",
+  "comparisons": [
+    {
+      "id": "c01",
+      "finding": "标签是发现入口，核验单位要包括声音/句式/动作/视觉关系",
+      "panelRefs": [
+        "p94",
+        "p194",
+        "p236",
+        "p365",
+        "p372"
+      ],
+      "sourceRefs": [
+        "s01",
+        "s03"
+      ],
+      "interpretation": "同一标签可能异义，缺标签仍可借完整句式；先识别表达，再分组",
+      "notProven": "没有建立自动多模态聚类，也没有证明每条相同音源"
+    },
+    {
+      "id": "c02",
+      "finding": "稳定角色/口吻可以承载持续更换的公共玩法",
+      "panelRefs": [
+        "p24",
+        "p101",
+        "p102",
+        "p94",
+        "p07"
+      ],
+      "sourceRefs": [
+        "s02",
+        "s04",
+        "s09",
+        "s10"
+      ],
+      "interpretation": "观察落在具体账号的任务；同品牌主号和副号可以有不同内容分工。",
+      "notProven": "不能证明各品牌具体内部组织或稳定角色的本轮因果收益"
+    },
+    {
+      "id": "c03",
+      "finding": "已有玩法里的变化是值得检验的方向，不等于改动越大越好",
+      "panelRefs": [
+        "p24",
+        "p33",
+        "p102",
+        "p385"
+      ],
+      "sourceRefs": [
+        "s01",
+        "s03",
+        "s05"
+      ],
+      "interpretation": "保留可被识别的关联，变化角色、业务对象或使用场景；跟进是一项再表达任务",
+      "notProven": "不证明本轮已命中目标女性、猫版必胜，或完全复刻/偏离一方普遍正确"
+    },
+    {
+      "id": "c04",
+      "finding": "品牌共同采用提供商业复用证据，互动结果另核",
+      "panelRefs": [
+        "p07",
+        "p94",
+        "p170",
+        "p395",
+        "p396",
+        "p204",
+        "p206"
+      ],
+      "sourceRefs": [
+        "s06",
+        "s07"
+      ],
+      "interpretation": "小号飞车/大水/规矩低显示值与自有IP开箱高显示值同时存在；不能将采用数当成功率",
+      "notProven": "不是同帖龄/同投放/同曝光实验，不能算提升倍数或ROI"
+    },
+    {
+      "id": "c05",
+      "finding": "速度是有条件的价值，公开发布时间不等于内部发现速度",
+      "panelRefs": [
+        "p24",
+        "p26",
+        "p102"
+      ],
+      "sourceRefs": [
+        "s05",
+        "s02"
+      ],
+      "interpretation": "需要事件锚、精确发布时间和持续记录；多品牌确认能增强复用判断，但会牺牲部分提前量",
+      "notProven": "本轮没有初主升证明、最早品牌排行或跟进时间最优点"
+    },
+    {
+      "id": "c06",
+      "finding": "长周期人群/文化方向与短周期作品玩法分别使用",
+      "panelRefs": [
+        "p24",
+        "p27",
+        "p33",
+        "p102"
+      ],
+      "sourceRefs": [
+        "s03",
+        "s04",
+        "s08",
+        "s11"
+      ],
+      "interpretation": "年度热词解释较宽表达背景，近10天作品才用于本轮具体跟进链；品牌也会创造自己的题目",
+      "notProven": "不能由2026报告标题或品牌自述growing判断当前用户需求增幅"
+    }
+  ],
+  "caseExamples": [
+    {
+      "id": "p07",
+      "brand": "花洛莉亚美妆手帐本",
+      "title": "让一让，花花也能飞！",
+      "url": "https://www.xiaohongshu.com/explore/6ad88e41000000002c01e829?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4Wor1mf36rcnl5rMAQWAm-M2k=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad88e41000000002c01e829",
+      "observedAt": "2026-10-24T18:20:47.976Z",
+      "dateDisplay": "3天前",
+      "countsDisplay": {
+        "likes": "10",
+        "saves": "2",
+        "comments": "7"
+      },
+      "cardLikesDisplay": null,
+      "tags": [
+        "花洛莉亚",
+        "万物皆可飞",
+        "特斯拉会飞",
+        "高光粉",
+        "抽象",
+        "中国人能飞"
+      ],
+      "readScope": "25秒视频，作者声明含AI",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p24",
+      "brand": "JOY京东打工日记",
+      "title": "JOY和跳舞的NEON来啦！",
+      "url": "https://www.xiaohongshu.com/explore/6ad5adb1000000002f0336c6?xsec_token=AB0pW1LoRLZOfIM2Q5KuwcpzzRwzhbx6AN4VwKUJVZpFg=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad5adb1000000002f0336c6",
+      "observedAt": "2026-10-24T18:52:23.183Z",
+      "dateDisplay": "编辑于1天前；评论5天前，非1天前首发",
+      "countsDisplay": {
+        "likes": "2081",
+        "saves": "111",
+        "comments": "178"
+      },
+      "cardLikesDisplay": null,
+      "tags": [
+        "JOY的打工日记",
+        "JOY大王",
+        "跳舞鸡",
+        "大湾鸡",
+        "NEON",
+        "NEON翻跳",
+        "NEON翻跳火速来袭",
+        "谁能拒绝大湾鸡的NEON舞蹈挑战"
+      ],
+      "readScope": "23秒视频，部分帧",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p26",
+      "brand": "我是瑞幸lucky",
+      "title": "大水理论受害者＋1",
+      "url": "https://www.xiaohongshu.com/explore/6ad1a14700000000150029c3?xsec_token=ABHrEnlCngvviMdYbCbvUXFUw9ur5gjbCG6weFM_JvXfU=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad1a14700000000150029c3",
+      "observedAt": "2026-10-24T18:55:36.395Z",
+      "dateDisplay": "编辑于10-16；非首发",
+      "countsDisplay": {
+        "likes": "112",
+        "saves": "11",
+        "comments": "29"
+      },
+      "cardLikesDisplay": null,
+      "tags": [
+        "瑞幸lucky",
+        "抽象",
+        "大水理论",
+        "大水时代",
+        "严肃进入喝大水时代",
+        "厕所在哪里"
+      ],
+      "readScope": "12秒视频，未完整观看",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p27",
+      "brand": "88VIP",
+      "title": "8总已严肃进入大水时代🫡",
+      "url": "https://www.xiaohongshu.com/explore/6ad83642000000002a011875?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WokAQrg8Rgu0i0FB5E_w_JLs=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad83642000000002a011875",
+      "observedAt": "2026-10-24T19:01:09.086Z",
+      "dateDisplay": "2天前",
+      "countsDisplay": {
+        "likes": "332",
+        "saves": "199",
+        "comments": "39"
+      },
+      "cardLikesDisplay": null,
+      "tags": [
+        "88VIP",
+        "88VIP会员权益",
+        "大水时代",
+        "爱上喝水",
+        "大水理论",
+        "抽象"
+      ],
+      "readScope": "4图，实际看首图",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p33",
+      "brand": "88VIP",
+      "title": "规矩不能坏 看剧不烧心！",
+      "url": "https://www.xiaohongshu.com/explore/6ad1bfe6000000001b030e4f?xsec_token=ABHrEnlCngvviMdYbCbvUXFTKms0STQ34uGC1s9wW99As=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad1bfe6000000001b030e4f",
+      "observedAt": "2026-10-24T19:05:52.370Z",
+      "dateDisplay": "5天前",
+      "countsDisplay": {
+        "likes": "444",
+        "saves": "154",
+        "comments": "24"
+      },
+      "cardLikesDisplay": null,
+      "tags": [
+        "88VIP",
+        "88VIP会员权益",
+        "不烧心",
+        "抽象",
+        "规矩不能坏"
+      ],
+      "readScope": "视频缓冲，仅看可见床上看剧画面与字幕",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p94",
+      "brand": "淘小宝",
+      "title": "🎁这样的宝盒抽了不烧心！",
+      "url": "https://www.xiaohongshu.com/explore/6adc5fb3000000003101db16?xsec_token=ABDs6XTUuQjZM-p8qe1u7lOf2jO59ZY1dmYaxij4Elqps=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6adc5fb3000000003101db16",
+      "observedAt": "2026-10-24T19:50:38.262Z",
+      "dateDisplay": "编辑于 昨天 16:19 浙江",
+      "countsDisplay": {
+        "likes": "217",
+        "saves": "139",
+        "comments": "255"
+      },
+      "cardLikesDisplay": "217",
+      "tags": [
+        "淘小宝",
+        "社交悍匪淘小宝",
+        "抽象只是我的宝护色",
+        "淘气宝盒",
+        "淘小宝周边",
+        "淘小宝小卖部",
+        "宠粉福利",
+        "抽奖",
+        "盲盒",
+        "好运"
+      ],
+      "readScope": "正文、标签、公开日期与计数、当前画面快照；不声称完整播放或全评论",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p101",
+      "brand": "淘小宝",
+      "title": "宝的NEON翻跳💃练习时长1h",
+      "url": "https://www.xiaohongshu.com/explore/6ad734eb000000000c00f713?xsec_token=ABpKnkYJs1kgWNR5HTNWpY4_MS_IT1MTxQkUsXX0Ti4Oc=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad734eb000000000c00f713",
+      "observedAt": "2026-10-24T19:50:50.378Z",
+      "dateDisplay": "4天前 浙江",
+      "countsDisplay": {
+        "likes": "1769",
+        "saves": "69",
+        "comments": "63"
+      },
+      "cardLikesDisplay": "1769",
+      "tags": [
+        "社交悍匪淘小宝",
+        "抽象只是我的宝护色",
+        "淘小宝",
+        "neon",
+        "翻跳",
+        "neon翻跳",
+        "kpop",
+        "cover翻跳"
+      ],
+      "readScope": "正文、标签、公开日期与计数、当前画面快照；不声称完整播放或全评论",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p102",
+      "brand": "淘小宝",
+      "title": "购物车能飞🛒！",
+      "url": "https://www.xiaohongshu.com/explore/6ad6125e000000002f03366c?xsec_token=AB2VMklUc7m7lTuZUSNNfgXacOuiQel5TWjozs5KUuMFg=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad6125e000000002f03366c",
+      "observedAt": "2026-10-24T19:50:52.229Z",
+      "dateDisplay": "编辑于 4天前 浙江",
+      "countsDisplay": {
+        "likes": "1246",
+        "saves": "95",
+        "comments": "82"
+      },
+      "cardLikesDisplay": "1246",
+      "tags": [
+        "社交悍匪淘小宝",
+        "抽象只是我的宝护色",
+        "淘小宝",
+        "抽象",
+        "搞笑",
+        "飞行汽车",
+        "马斯克",
+        "SpaceX"
+      ],
+      "readScope": "正文、标签、公开日期与计数、当前画面快照；不声称完整播放或全评论",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p170",
+      "brand": "美的Midea",
+      "title": "全民进入 “大理论时代”！🥤",
+      "url": "https://www.xiaohongshu.com/explore/6ad89685000000003101f2d2?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WogR62JaABeJnNdVgQU63gRk=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad89685000000003101f2d2",
+      "observedAt": "2026-10-24T20:01:34.188Z",
+      "dateDisplay": "2天前 广东",
+      "countsDisplay": {
+        "likes": "39",
+        "saves": "26",
+        "comments": "39"
+      },
+      "cardLikesDisplay": "39",
+      "tags": [
+        "美的美享家",
+        "美的换新品牌日",
+        "美的全屋智能",
+        "一声小美生活更美",
+        "喝大水",
+        "大水理论",
+        "抽象",
+        "严肃进入喝大水时代"
+      ],
+      "readScope": "正文、标签、公开日期与计数、当前画面快照；不声称完整播放或全评论",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p194",
+      "brand": "Judydoll橘朵",
+      "title": "高修图鉴｜选对色号 用着不烧心❤️‍🔥",
+      "url": "https://www.xiaohongshu.com/explore/6ad1c611000000001b02fa8b?xsec_token=ABHrEnlCngvviMdYbCbvUXFcHFAc98jp4QiEAp4nhaRl0=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad1c611000000001b02fa8b",
+      "observedAt": "2026-10-24T20:03:39.487Z",
+      "dateDisplay": "7天前 上海",
+      "countsDisplay": {
+        "likes": "44",
+        "saves": "13",
+        "comments": "7"
+      },
+      "cardLikesDisplay": "44",
+      "tags": [
+        "橘朵蓝色高修",
+        "橘朵修容盘",
+        "橘朵高修盘",
+        "选色攻略",
+        "彩妆盘点",
+        "妈生感轮廓",
+        "不烧心"
+      ],
+      "readScope": "词语/标签借用；未确认完整规矩模板",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p204",
+      "brand": "POP MART 泡泡玛特",
+      "title": "可动｜🧃LABUBU，这次我保证你是萌神！",
+      "url": "https://www.xiaohongshu.com/explore/6aca18b40000000015014144?xsec_token=ABlMUfWD2WP_ZhwbJA6vmyRMJuR--JuCcAy0Cjf4ZPOZ8=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6aca18b40000000015014144",
+      "observedAt": "2026-10-24T20:04:24.968Z",
+      "dateDisplay": "编辑于 10-16 北京",
+      "countsDisplay": {
+        "likes": "1590",
+        "saves": "373",
+        "comments": "152"
+      },
+      "cardLikesDisplay": "1590",
+      "tags": [
+        "泡泡玛特",
+        "潮玩手办",
+        "玩具开箱",
+        "LABUBU搪胶",
+        "大人也要玩玩具",
+        "1年1度购物狂欢",
+        "LABUBU搪胶毛绒公仔",
+        "小红书市集年度之作",
+        "DANCEWITHWIND"
+      ],
+      "readScope": "正文、标签、公开日期与计数、当前画面快照；不声称完整播放或全评论",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p206",
+      "brand": "POP MART 泡泡玛特",
+      "title": "搪胶开箱｜🐱咪在这里开箱的天！萌乎乎的天！",
+      "url": "https://www.xiaohongshu.com/explore/6ac8c1cc000000001b02efec?xsec_token=ABOlTPWHXPakDw0n8qsJysMLkHcnJwAH7_WzZgpa8KmOc=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ac8c1cc000000001b02efec",
+      "observedAt": "2026-10-24T20:04:28.593Z",
+      "dateDisplay": "编辑于 10-16 北京",
+      "countsDisplay": {
+        "likes": "2317",
+        "saves": "455",
+        "comments": "425"
+      },
+      "cardLikesDisplay": "2317",
+      "tags": [
+        "泡泡玛特",
+        "潮玩手办",
+        "大人也要玩玩具",
+        "搪胶",
+        "日常拆盲盒",
+        "THEMONSTERS",
+        "THEMONSTERS一喵变猫系列",
+        "1年1度购物狂欢",
+        "小红书市集年度之作"
+      ],
+      "readScope": "正文、标签、公开日期与计数、当前画面快照；不声称完整播放或全评论",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p236",
+      "brand": "珀莱雅PROYA",
+      "title": "看了这篇，选珀莱雅面膜不烧心",
+      "url": "https://www.xiaohongshu.com/explore/6adaef00000000002b002587?xsec_token=ABTIFRujOpmcVoiBN3DNQBhR0DU11RTKCpu_DKNuPU7Dk=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6adaef00000000002b002587",
+      "observedAt": "2026-10-24T20:08:56.486Z",
+      "dateDisplay": "1天前 浙江",
+      "countsDisplay": {
+        "likes": "15",
+        "saves": "3",
+        "comments": "2"
+      },
+      "cardLikesDisplay": "15",
+      "tags": [
+        "珀莱雅双抗面膜",
+        "珀莱雅红宝石面膜",
+        "珀莱雅源力面膜",
+        "珀莱雅",
+        "面膜测评",
+        "面膜"
+      ],
+      "readScope": "标题借用；未确认完整规矩模板",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p365",
+      "brand": "QQ音乐",
+      "title": "这歌作了「不烧心」❤‍🔥",
+      "url": "https://www.xiaohongshu.com/explore/6adb00d6000000002c025da7?xsec_token=ABOHjHfb6EKElMsFgRs0-rXRfomFLyNgium3zuNnRtMBs=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6adb00d6000000002c025da7",
+      "observedAt": "2026-10-25T02:41:09.855Z",
+      "dateDisplay": "昨天 11:00 浙江",
+      "countsDisplay": {
+        "likes": "4",
+        "saves": "2",
+        "comments": "1"
+      },
+      "cardLikesDisplay": "4",
+      "tags": [
+        "搞笑",
+        "抽象",
+        "短剧",
+        "好一个乖乖女",
+        "重生复仇",
+        "不烧心"
+      ],
+      "readScope": "正文、标签、日期、公开计数及画面快照；非全片/全评论",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p372",
+      "brand": "淘宝闪购",
+      "title": "这冰淇淋吃着不烧心",
+      "url": "https://www.xiaohongshu.com/explore/6ad6cd6f000000000c00c037?xsec_token=AB2VMklUc7m7lTuZUSNNfgXa25XAY4FZ9FwJmuwr50XJE=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad6cd6f000000000c00c037",
+      "observedAt": "2026-10-25T02:49:36.922Z",
+      "dateDisplay": "5天前 上海",
+      "countsDisplay": {
+        "likes": "1405",
+        "saves": "298",
+        "comments": "451"
+      },
+      "cardLikesDisplay": "1405",
+      "tags": [
+        "美人余",
+        "李一桐",
+        "乔振宇",
+        "余梦",
+        "狄立人",
+        "冰激凌",
+        "烧心",
+        "对话框",
+        "整活"
+      ],
+      "readScope": "正文、标签、日期、公开计数及画面快照；非全片/全评论",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p385",
+      "brand": "元气森林",
+      "title": "裸眼3D｜严肃学习·大x理论",
+      "url": "https://www.xiaohongshu.com/explore/6ad7317b00000000270160e7?xsec_token=ABpKnkYJs1kgWNR5HTNWpY46U3AEHU_YD8pvyGJQsq3hM=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad7317b00000000270160e7",
+      "observedAt": "2026-10-25T03:31:08.691Z",
+      "dateDisplay": "4天前 北京",
+      "countsDisplay": {
+        "likes": null,
+        "saves": null,
+        "comments": null
+      },
+      "cardLikesDisplay": "114",
+      "tags": [
+        "元气森林",
+        "元气森林家族",
+        "大水时代",
+        "大水理论",
+        "热梗",
+        "喝水",
+        "裸眼3D"
+      ],
+      "readScope": "正文、标签、日期、公开计数及画面快照；非全片/全评论",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p395",
+      "brand": "三只松鼠",
+      "title": "严肃进入喝大水时代",
+      "url": "https://www.xiaohongshu.com/explore/6adb0a79000000003300db18?xsec_token=ABOHjHfb6EKElMsFgRs0-rXWHKQbdf1_Ia7sd59HaY_KE=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6adb0a79000000003300db18",
+      "observedAt": "2026-10-25T03:45:08.302Z",
+      "dateDisplay": "1天前 安徽",
+      "countsDisplay": {
+        "likes": "33",
+        "saves": "9",
+        "comments": "7"
+      },
+      "cardLikesDisplay": "33",
+      "tags": [
+        "三只松鼠",
+        "喝水有腔调",
+        "喝大水",
+        "规矩立住了",
+        "ai短剧"
+      ],
+      "readScope": "正文、标签、日期、公开计数及画面快照；非全片/全评论",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    },
+    {
+      "id": "p396",
+      "brand": "三只松鼠",
+      "title": "阿鼠炒的瓜子吃着不烧心",
+      "url": "https://www.xiaohongshu.com/explore/6ad816dc000000002b01c32e?xsec_token=ABv8OWsCVzYQ2SlWO7wJ4WolGIcxqBE_KPcOMRvZY9WzQ=&xsec_source=pc_search",
+      "canonicalUrl": "https://www.xiaohongshu.com/explore/6ad816dc000000002b01c32e",
+      "observedAt": "2026-10-25T03:45:10.589Z",
+      "dateDisplay": "编辑于 4天前 安徽",
+      "countsDisplay": {
+        "likes": "18",
+        "saves": "3",
+        "comments": "9"
+      },
+      "cardLikesDisplay": "18",
+      "tags": [
+        "三只松鼠",
+        "不烧心",
+        "规矩立住",
+        "三只松鼠瓜子"
+      ],
+      "readScope": "正文、标签、日期、公开计数及画面快照；非全片/全评论",
+      "postOrigin": "沿用既有面板事实，不是本轮实时刷新"
+    }
+  ],
+  "interpretationHypothesis": [
+    "选题输入可以来自社区、搜索、平台内容和行业监测，不能仅由本轮前台推断品牌用了哪种工具。",
+    "选择能够接回自家角色、产品/服务场景或社区关系的公共表达。",
+    "保持可辨认的玩法关联，同时用稳定品牌识别与当期变体构成作品。",
+    "围绕这条内容的目标复盘；互动、品牌反应和业务效果分别解释。"
+  ],
+  "industrySupportBoundary": "这是跨来源形成的解释性工作假设，不声称100家品牌内部都照此执行，也不改写MARKET_RESEARCH.md。",
+  "boundaries": [
+    "国内平台公开一手方法未核到，检索结果多为媒体转述/代理文章；没有将灵犀入口或第三方功能存在当作100品牌实际工作流。",
+    "本轮无新增社媒原帖采样，计数沿用2026-10-25既有观察，不冒充12:xx实时刷新。",
+    "所有业内成效都保留研究/访谈/供应商/平台预测的证据等级；未购买、登录新服务、填写线索表单、索取报告或部署新工具。"
+  ],
+  "unresolved": [
+    "各品牌发现源、内部审核和制作工序未取得。",
+    "初主升与长期谁更早需要同面板新增记录、事件锚及精确公开发布时间。",
+    "品牌共同采用不直接证明本项目目标女性的情绪需求；原帖评论仍需按原研究路径核。",
+    "自有内容可能嵌入未识别文化表达，未识别不当无趋势；不同帖龄/曝光/投放不作因果提升比较。"
+  ],
+  "permissionsSkipped": [
+    "Exa额度耗尽未充值",
+    "千瓜完整版索取/分享未做",
+    "System1表单下载未做",
+    "平台工具未开户、未购买或授权访问"
+  ],
+  "familyInterpretation": [
+    {
+      "name": "大水",
+      "grouping": "话题和语义引用簇",
+      "refs": [
+        "p27",
+        "p170",
+        "p395"
+      ],
+      "boundary": "同话题下角色日常、产品容量和短剧等可不同，未证成同一情绪或完整模板"
+    },
+    {
+      "name": "规矩／不烧心",
+      "grouping": "句式与叙事骨架",
+      "refs": [
+        "p33",
+        "p94"
+      ],
+      "boundary": "正文可无共同#；仅借一个词的产品指南不等同完整骨架"
+    },
+    {
+      "name": "NEON",
+      "grouping": "具名作品与翻跳引用",
+      "refs": [
+        "p24",
+        "p101"
+      ],
+      "boundary": "具名作品相同仍需另核音乐片段和动作；本轮未逐条完成同音源验证"
+    },
+    {
+      "name": "飞车",
+      "grouping": "视觉模板与相关触发引用",
+      "refs": [
+        "p102",
+        "p07"
+      ],
+      "boundary": "同曲面飞行关系可以更换品牌对象；卫星新闻不并入模板"
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 **已完成100个消费品牌／服务品牌、1000个非置顶前台位置。不是1000条详情全部读完。**
 
-[先看复用线索](FAMILIES.md) · [账号入口与100品牌表](BRANDS.md) · [原始标签交集](TAGS.md) · [事实JSON](observations.json)
+[行业侧面理解](INDUSTRY_REVIEW.md) · [先看复用线索](FAMILIES.md) · [账号入口与100品牌表](BRANDS.md) · [原始标签交集](TAGS.md) · [事实JSON](observations.json)
 
 ## 最值得保留的结果
 
