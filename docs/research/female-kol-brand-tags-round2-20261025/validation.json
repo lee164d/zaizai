@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-10-25T15:59:34.310305+00:00",
+  "passed": true,
+  "errors": [],
+  "qualifiedXhsAccountsRevisited": 1,
+  "newAccountDiscoveries": 0,
+  "postDetails": 6,
+  "xhsPersonalPostDetails": 2,
+  "insPersonalPostDetails": 2,
+  "brandPostDetails": 2,
+  "tagTrails": 3,
+  "factsSha256": "93ff85dd811158d03fe2b3aea0838fc8fe1e86bc970dd22a5b7b1b5a92efbdf0",
+  "checks": [
+    "qualified XHS follower range",
+    "cross-platform follower boundary retained",
+    "distinct source links",
+    "URL matches source ID/shortcode",
+    "no future observation time",
+    "missing counts remain null",
+    "no access tokens or irrelevant contact information"
+  ],
+  "remoteLinkBoundary": "检查链接结构和来源身份，不等于可匿名回访。小红书安全验证后未继续验证该站。"
+}

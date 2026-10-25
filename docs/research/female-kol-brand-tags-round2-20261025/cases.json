@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "roundId": "female-kol-brand-tags-round2-20261025",
+  "startedAt": "2026-10-25T14:17:59Z",
+  "plannedEndAt": "2026-10-25T15:17:59Z",
+  "timezone": "Asia/Shanghai",
+  "status": "research_complete",
+  "scope": "继续一小时，沿品牌原帖的核心画面/表达标签，寻找5W–30W女性KOL近期非置顶演绎、评论与同号对照。",
+  "sourceRound": {
+    "path": "docs/research/female-kol-brand-tags-20261025",
+    "commit": "bb0c79c4191b0a46fe91e2c8116e1c34ac173c5b"
+  },
+  "cases": [
+    {
+      "id": "asya-vs",
+      "account": "Asya夏夏",
+      "accountId": "61a8df41000000001000c8b6",
+      "followersDisplay": "14.8万",
+      "followersApprox": 148000,
+      "profileObservedAt": "2026-10-25T14:44:01Z",
+      "timePrecision": "记录时点，主页及接续帖详情刚读",
+      "eligibilityBasis": "主页当前14.8万，模特自述、本人女性出镜及女孩自指；不核验观众性别/年龄。",
+      "discovery": "前轮已知账号回访，非本轮新发现。",
+      "tag": "维密相关走秀语境",
+      "tagTrailId": "victoria",
+      "profileFirstTenNonPinnedLikes": [
+        429,
+        424,
+        628,
+        247,
+        141,
+        1453,
+        573,
+        612,
+        396,
+        455
+      ],
+      "profileBoundary": "最新十条跨越多周；本轮效果对照只用近10天实际读取的帖，不把旧628等卡片放进近期比较。",
+      "post": {
+        "nativeId": "6ad894f1000000002c0214e3",
+        "url": "https://www.xiaohongshu.com/explore/6ad894f1000000002c0214e3",
+        "title": "哪个女孩没有一个维秘梦🪽💗",
+        "observedAt": "2026-10-25T14:44:01Z",
+        "dateDisplay": "4天前 浙江",
+        "likes": 424,
+        "saves": 50,
+        "comments": 10,
+        "tags": [
+          "kendal肯豆",
+          "维密天使",
+          "天使女孩",
+          "victoriassecret",
+          "走秀"
+        ],
+        "visualObserved": "当前静态帧为本人穿粉色睡袍式服装站在室内走道，未见翅膀。播放器缓冲，不能由标签补写完整换装或走秀。",
+        "audienceComments": [
+          {
+            "text": "好高级",
+            "likes": null
+          },
+          {
+            "text": "说你笑的咋这么好看",
+            "likes": null
+          },
+          {
+            "text": "比维密还美！！",
+            "likes": null
+          },
+          {
+            "text": "夏夏天生超模",
+            "likes": null
+          },
+          {
+            "text": "动态的夏夏搞不成",
+            "likes": null,
+            "stance": "保留/负向，具体含义未追问"
+          }
+        ],
+        "readingScope": "界面10条均已显示，包含一条无文本；未核视频完整动态或音轨。"
+      },
+      "comparators": [
+        {
+          "nativeId": "6adc1c7200000000330300dc",
+          "url": "https://www.xiaohongshu.com/explore/6adc1c7200000000330300dc",
+          "title": "今天的快乐是小狗给的 🐶",
+          "observedAt": "2026-10-25T14:46:23Z",
+          "dateDisplay": "昨天10:48 上海",
+          "likes": 429,
+          "saves": 36,
+          "comments": 20,
+          "tags": [
+            "生活碎片",
+            "日常记录",
+            "浪漫生活",
+            "幸福瞬间",
+            "松弛感",
+            "随手拍",
+            "数码相机",
+            "小狗日常",
+            "周末日常"
+          ],
+          "classification": "自身生活/穿搭图集，未见维密等具名走秀模板；其他审美流行关系未排除。",
+          "visualObserved": "10图，实际看第1、2、3张：米色服装女性在店外抱白色小狗，近景/侧身/全身变化，主体均为本人抱狗。未将其余7张补写为相同。",
+          "audienceComments": [
+            {
+              "text": "问问墨镜",
+              "likes": null
+            },
+            {
+              "text": "姐姐这是什么相机拍的好漂亮",
+              "likes": null
+            },
+            {
+              "text": "这是哪里",
+              "likes": null
+            },
+            {
+              "text": "好漂亮的姐姐，礼貌问问可以画嘛",
+              "likes": null
+            }
+          ],
+          "readingScope": "前部约11个已加载评论/回复条目，未读到结束，不代表20条全量。",
+          "boundary": "1天前对4天前，日常429/36与维密424/50仅作累计计数描述；不估计话题带来的自然流量。"
+        }
+      ],
+      "interpretation": [
+        "当前评论多在评价本人外貌、笑容和模特感；与品牌圆润熊猫+金翅膀的画面反差不同。",
+        "只能建立同一事件/走秀语境的比较，尚不能证明二者复刻同一具体动作或关键帧。",
+        "同号最新日常帖赞429与维密424接近，维密收藏50高于日常36；帖龄不同，不能认定趋势导致收益。",
+        "日常标题小狗与评论主要评价本人/器材之间存在差异，不能单凭标题把内容情绪作用归为宠物陪伴。",
+        "INS抽看的实际动作含字幕台词与表情模仿，不能仅由#runway/走秀把整帖定义为纯走秀；这进一步支持逐段识别标签功能。",
+        "INS同号日常图集7093赞，高于维密帖2598赞；这一方向与小红书近似持平不同，但两个平台粉丝、帖龄、形式均不匹配，不做倍率或平台优劣判断。"
+      ],
+      "limits": [
+        "本轮14.8万与前轮14.7万是取整表显，不估精确涨粉。",
+        "当前视频缓冲；先前口述戴翅膀不准确，已明确更正，事实记录以当前帧为准。"
+      ],
+      "crossPlatform": [
+        {
+          "platform": "Instagram",
+          "accountUrl": "https://www.instagram.com/asyayvn/",
+          "followersDisplay": "34.1万",
+          "profileObservedAt": "2026-10-25T14:54:50Z",
+          "rangeBoundary": "此处不是新增5W–30W的INS账号，而是已合格小红书作者的跨平台旁证；INS粉丝超过30W，不能混入同一规模统计。",
+          "post": {
+            "url": "https://www.instagram.com/asyayvn/reel/DewUTuACl7-/",
+            "shortcode": "DewUTuACl7-",
+            "title": "What girl hasn’t dreamed of being a Victoria’s Secret angel?",
+            "observedAt": "2026-10-25T14:54:50Z",
+            "dateDisplay": "4天前",
+            "likes": 2598,
+            "saves": null,
+            "comments": null,
+            "tags": [
+              "victoriassecret",
+              "explore",
+              "vsangel",
+              "runway"
+            ],
+            "visualObserved": "INS可播放；抽看到粉色背心长裤，抱臂笑、手势和行走的不同运动帧，画内字幕包括I DON'T KNOW HER、IS THERE VICTORIA。至少存在台词/表情模仿段落；未核全片段落次序、时长及音轨。",
+            "audienceComments": [
+              {
+                "text": "Perfectionnn",
+                "likes": null
+              },
+              {
+                "text": "A real angel",
+                "likes": 2
+              },
+              {
+                "text": "Our turkish german bombshell angel",
+                "likes": 4
+              },
+              {
+                "text": "簡直美神",
+                "likes": null
+              }
+            ],
+            "readingScope": "默认首批约14条评论及回复入口，未读全量；收藏总数和评论总数未读到，不填零。",
+            "versionBoundary": "同作者、维密主题及标题对应；未逐秒核对完整剪辑版本一致性，不把2598/424当同视频跨平台效果倍率。",
+            "authorReplySummary": "展开首条Perfectionnn下1条回复，作者回爱心；没有据此补写对动作的具体认可。"
+          },
+          "comparator": {
+            "url": "https://www.instagram.com/asyayvn/p/De1KP7OG-Ev/",
+            "shortcode": "De1KP7OG-Ev",
+            "title": "he is part of the outfit",
+            "observedAt": "2026-10-25T14:59:12Z",
+            "dateDisplay": "2天前",
+            "likes": 7093,
+            "saves": null,
+            "comments": null,
+            "tags": [],
+            "visualObserved": "首图与小红书抱白狗、米色服装、店外背景画面一致；未核所有轮播图的顺序和一致性。",
+            "audienceComments": [
+              {
+                "text": "i think im obssesed with the bag and everything",
+                "likes": 1
+              },
+              {
+                "text": "Omggg queen",
+                "likes": 2
+              }
+            ],
+            "readingScope": "默认加载约15条，主要emoji/泛赞；展开包袋评论的两条回复入口后继续核读，未读全量。",
+            "boundary": "打开时7090、随后7093为界面刷新读数，不当增长时间序列。与维密4天前对比本帖2天前；无曝光/投放/保存数据。",
+            "replySummary": "已展开包袋评论的两条二层回复：作者称它可爱；原评论者再说可爱且chic并追问来源（from where?）。未见品牌/链接回答，不推定购买或成交。"
+          },
+          "interpretation": "同一抱狗首图在XHS强调小狗给快乐，INS强调服装搭配；当前评论落点也涉及本人和单品。标题语境不同不等于已证明平台文化需求差异或标题因果效果。",
+          "audioFollowup": {
+            "url": "https://www.instagram.com/reels/audio/29319882964306897/",
+            "status": "opened_not_verified",
+            "boundary": "页面已通过作品音频链接打开，但结果尚未读取；不推使用量、首创或共享模板。"
+          }
+        }
+      ]
+    }
+  ],
+  "screenedOutAccounts": [],
+  "tagTrails": [
+    {
+      "id": "boots",
+      "tag": "长靴皇后舞蹈挑战",
+      "seedBrand": "多邻国 Duolingo",
+      "seedPostId": "6adc81c70000000031035b30",
+      "seedUrl": "https://www.xiaohongshu.com/explore/6adc81c70000000031035b30",
+      "actualTagClicked": "长靴皇后舞蹈挑战",
+      "queries": [
+        {
+          "query": "长靴皇后舞蹈挑战（点击实际标签）",
+          "why": "先保留完整具名挑战，不扩到泛舞蹈",
+          "result": "默认首批结果除品牌、音乐剧官方外，多为9月的教学/路演/观看记录，近期个人演绎未形成合格配对。"
+        },
+        {
+          "query": "近一周筛选",
+          "why": "避免用9月参与解释10月末的趋势",
+          "result": "明确相关前排为多邻国、音乐剧官方及巡演内容；另混入闪身步、IVE、latata等其他舞曲推荐。搜索结果不是该标签严格全集，不把它们当同标签跟进。"
+        }
+      ],
+      "brandPost": {
+        "observedAt": "2026-10-25T14:23:44Z",
+        "timePrecision": "记录时点，详情及截图刚读取",
+        "dateDisplay": "昨天18:00 上海",
+        "likes": 875,
+        "saves": 41,
+        "comments": 80,
+        "tags": [
+          "多邻国",
+          "音乐剧长靴皇后",
+          "长靴皇后舞蹈挑战",
+          "英语学习",
+          "剧女"
+        ],
+        "visualObserved": "绿鸟玩偶在音乐剧背景板前穿红靴，眼部加了明显睫毛；视频缓冲，只核静态帧。",
+        "audienceComments": [
+          {
+            "text": "多儿为什么不穿高跟鞋",
+            "likes": null
+          },
+          {
+            "text": "女明星真注重形象管理，还给自己接了假睫毛",
+            "likes": 45
+          },
+          {
+            "text": "长靴皇后来巡演了吗",
+            "likes": 6
+          }
+        ],
+        "officialComments": [
+          {
+            "identity": "音乐剧官方",
+            "text": "欢迎来剧场看长靴皇后，和多儿一起红得漂亮",
+            "likes": 56
+          },
+          {
+            "identity": "作者",
+            "text": "靴靴送我的新鞋，太漂亮了",
+            "likes": 24
+          }
+        ],
+        "readingScope": "默认可见首层及已展开回复，未读80条全量；无完整动态/音轨核验。",
+        "additionalCoverObserved": "标签结果页封面见绿鸟与两位表演者同框举手；音乐剧背景板与红色长靴明显。只作为联动画面，不核演员身份。"
+      },
+      "interpretation": "品牌角色与红靴、睫毛构成视觉接续；音乐剧官方欢迎及作者称送鞋，支持联动线索。是否付费及推广安排未核，不当自然扩散证明。",
+      "qualifiedCaseIds": [],
+      "status": "首批结果未得到近期合格个人配对，停止该支"
+    },
+    {
+      "id": "victoria",
+      "tag": "维密大会/维密秀",
+      "seedBrand": "美的空调",
+      "seedPostId": "6ad5ea250000000028039022",
+      "seedUrl": "https://www.xiaohongshu.com/explore/6ad5ea250000000028039022",
+      "actualTagClicked": "维密大会",
+      "queries": [
+        {
+          "query": "维密大会（点击实际标签）",
+          "why": "从品牌画面中最直接的具名走秀语境进入",
+          "result": "前排以品牌吉祥物、秀场转载、明星资讯为主；不能把这些当女性个人复刻。"
+        },
+        {
+          "query": "维密 模仿",
+          "why": "追加具体参与方式，减少只看秀场的资讯/转载",
+          "result": "结果仍大量为秀场、明星及旧帖转载；本轮未把标题含模仿认定为本人。"
+        },
+        {
+          "query": "Asya夏夏（明确回访）",
+          "why": "前轮已实际读到5W–30W女性模型本人戴翅膀走秀，沿同表现形式回访更有效；不是新发现",
+          "result": "当前14.8万，维密帖4天前424赞50藏10评；画面为粉色睡袍式造型，评论多评价本人；实际标签为维密天使/走秀等，不是维密大会。"
+        }
+      ],
+      "brandPost": {
+        "observedAt": "2026-10-25T14:29:17Z",
+        "dateDisplay": "6天前 广东",
+        "likes": 48,
+        "saves": 5,
+        "comments": 8,
+        "tags": [
+          "美的空调",
+          "维密大会",
+          "渝可渝爱",
+          "维密秀",
+          "繁荣主义",
+          "维秘秀",
+          "2026维密大秀",
+          "天使秀场穿搭",
+          "大熊猫渝可渝爱",
+          "官号整活"
+        ],
+        "visualObserved": "竖向画面：舞台中央圆润熊猫张开金色大翅膀，左下另一只熊猫举荧光棒。只核该画面，未判断动态走秀；作者声明含AI生成内容。",
+        "bodySummary": "正文自述一只走秀、一只打call，末段连接空调舒适感；是作者文案，不当已看见动作。",
+        "audienceComments": [
+          {
+            "text": "胖嘟嘟的维密天使",
+            "likes": 2
+          },
+          {
+            "text": "如此闪亮的登场",
+            "likes": 2
+          },
+          {
+            "text": "我可可爱爱天下第一可爱",
+            "likes": 1
+          }
+        ],
+        "readingScope": "8条读到THE END，约一半为作者回复；不是8个独立观众。"
+      },
+      "interpretation": "当前画面最直接的是金翅膀与圆润熊猫的体态反差；品牌自我连接舒适感在正文末段。48赞5藏，使用热门标签并未表现为高互动。",
+      "qualifiedCaseIds": [
+        "asya-vs"
+      ],
+      "status": "完成Asya同事件语境回访及同号日常对照；不是同一关键帧复刻配对"
+    },
+    {
+      "id": "neon-extension",
+      "tag": "NEON翻跳",
+      "seedBrand": "JOY京东打工日记",
+      "seedPostId": "6ad5adb1000000002f0336c6",
+      "seedUrl": "https://www.xiaohongshu.com/explore/6ad5adb1000000002f0336c6",
+      "sourceRound": "上一轮提交bb0c79c4191b0a46fe91e2c8116e1c34ac173c5b中引用的已核品牌标签",
+      "actualTagClicked": null,
+      "queries": [
+        {
+          "query": "回访品牌裸链接，再拟搜索NEON 翻跳",
+          "why": "用同一高数据品牌标签扩展其他女性个人样本",
+          "result": "原帖裸链接显示300031，随后页面出现滑块安全验证；未完成搜索、未新增样本、未刷新品牌计数。"
+        }
+      ],
+      "qualifiedCaseIds": [],
+      "status": "平台安全验证后停止"
+    }
+  ],
+  "process": [
+    {
+      "observedAt": "2026-10-25T14:23:44Z",
+      "action": "开始新分支",
+      "why": "区别上一轮NEON和泛词，选择可由具体造型/动作辨认且仅1天的品牌接续。"
+    },
+    {
+      "observedAt": "2026-10-25T14:27:01Z",
+      "action": "停止长靴皇后分支",
+      "why": "日期与形式不符合当前比较，不深挖老帖；注意一周内搜索回填其他舞曲，逐帖核标签而不按结果列表归类。"
+    },
+    {
+      "observedAt": "2026-10-25T14:46:23Z",
+      "action": "完成Asya本人接续与同号对照",
+      "why": "本轮重新核粉丝、具体静态帧及可见评论；只用近10天日常帖对照，不复用10-11旧帖。"
+    },
+    {
+      "observedAt": "2026-10-25T14:49:50Z",
+      "action": "小红书安全验证后停止该平台",
+      "why": "不自动解验证码、不通过其他入口绕过；改读独立INS公开页面，结果单列。"
+    },
+    {
+      "observedAt": "2026-10-25T14:54:50Z",
+      "action": "INS独立旁证",
+      "why": "XHS安全验证后不再操作；只核同作者主题内容与可见动态、评论，不计新增XHS样本。"
+    },
+    {
+      "observedAt": "2026-10-25T15:01:04Z",
+      "action": "收束新增证据并整理报告",
+      "why": "保留1组有效回访与2个平台共4条个人作品；两个品牌原帖分别提供具体包装及联动线索，不凑新账号榜。"
+    },
+    {
+      "observedAt": "2026-10-25T15:58:36Z",
+      "action": "停止浏览并收尾",
+      "why": "本轮已超出原定1小时，保留实际时点；最后打开了INS原创音频入口，但尚未读取其结果，不据此声称存在跨作者音频接续。"
+    }
+  ],
+  "blockers": [
+    {
+      "observedAt": "2026-10-25T14:49:50Z",
+      "platform": "小红书",
+      "type": "滑块安全验证",
+      "scope": "当前右侧页面",
+      "action": "停止平台操作，不解验证码，不要求用户立即处理；在其他公开平台继续独立研究。"
+    }
+  ],
+  "findings": [
+    "按具体段落核标签，比把整帖归入一个标签更可靠。Asya的INS实际片段含字幕台词与表情模仿，#runway不能概括全部表演。",
+    "同事件不等于同一玩法。美的借圆润熊猫+金翅膀造型；Asya当前评论更偏本人外貌、笑容和模特感，未建立同一关键帧复刻关系。",
+    "跟进不保证同号更高互动。小红书维密424赞50藏对最新日常429赞36藏；INS维密2598赞对日常7093赞，但帖龄、形式和曝光均未控制。",
+    "同一抱狗首图在两边用了不同标题：小红书强调快乐，INS称狗也是穿搭的一部分；评论涉及本人、器材和单品。不能由单一样本断定平台文化差异。",
+    "长靴皇后有明确品牌/音乐剧联动线索，但本轮首批近期结果未形成合格个人配对；标签搜索会混入其他舞曲，不能按搜索命中直接认定跟进。"
+  ],
+  "limitations": [
+    "本轮只有1个已知小红书账号的回访，不是新增账号发现；不能据此排名哪个规模或哪种策略胜率更高。",
+    "约14:49 UTC小红书出现滑块验证，停止该平台操作；随后独立浏览INS。未绕过验证，未把INS记录计作新增小红书样本。",
+    "INS作者34.1万粉，超出5W–30W；仅作同一小红书合格作者的跨平台旁证，不能纳入同规模INS样本。",
+    "视频抽看、评论目的抽样，非全量；没有曝光、投放、完整评论人口和购买数据。",
+    "小红书与INS的维密帖虽同作者同主题，完整剪辑版本未逐秒比对，不算严格同片实验。",
+    "实际运行超过用户原定一小时；没有把额外时间换算成新增有效样本或连续观看时间。"
+  ],
+  "finishedAt": "2026-10-25T15:58:36Z",
+  "timingBoundary": "用户要求续查1小时；原定15:17:59 UTC结束，实际结束记录15:58:36 UTC，超过原定时长。包含浏览、记录、整理与工具等待，不声称全程连续观看。"
+}
+
