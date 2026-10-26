@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "updated_at": "2026-10-19T02:08:49Z",
+  "updated_at": "2026-10-26T02:27:24Z",
   "scope": {
     "title": "Opus 5.5 视觉作品与制作流程证据库",
     "primary_window": "2026-09-25 至 2026-10-12",
@@ -21,7 +21,7 @@
       "method_history": 3
     },
     "related_model_references": "少量明确标记的非 5.5 工程参考用于理解路线和边界，不计作 5.5 创作案例。",
-    "engineering_maintenance_through": "2026-10-19"
+    "engineering_maintenance_through": "2026-10-26"
   },
   "method": {
     "collection": "多轮检索只用于找线索，再回作者原帖、第一手文章、仓库和实际代码核对。",
@@ -2873,16 +2873,18 @@
       "urls": {
         "original_post": null,
         "source": [
-          "https://github.com/Leonxlnx/cinetic/tree/bee5d7807205d5543472c38312507f9bf366cbbf"
+          "https://github.com/Leonxlnx/cinetic/tree/bee5d7807205d5543472c38312507f9bf366cbbf",
+          "https://github.com/Leonxlnx/cinetic/tree/ecfa6605de1adb9345ce937724810dc32267d068"
         ],
         "live": [],
         "disclosures": [
           "https://github.com/Leonxlnx/cinetic/blob/bee5d7807205d5543472c38312507f9bf366cbbf/docs/evaluation.md",
-          "https://github.com/Leonxlnx/cinetic/blob/bee5d7807205d5543472c38312507f9bf366cbbf/evals/evals.json"
+          "https://github.com/Leonxlnx/cinetic/blob/bee5d7807205d5543472c38312507f9bf366cbbf/evals/evals.json",
+          "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/docs/evaluation.md"
         ]
       },
       "source_audit": {
-        "level": "evaluation_documents_inspected",
+        "level": "evaluation_documents_and_later_code_inspected",
         "commit": "bee5d7807205d5543472c38312507f9bf366cbbf",
         "modules": [
           {
@@ -2899,7 +2901,117 @@
           }
         ],
         "execution_status": "未运行或重现实验",
-        "source_snapshot_date": "2026-10-09"
+        "source_snapshot_date": "2026-10-09",
+        "incremental_review": {
+          "previous_commit": "bee5d7807205d5543472c38312507f9bf366cbbf",
+          "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+          "observed_at": "2026-10-26T02:27:24Z",
+          "commit_date": "2026-10-18T00:18:57Z",
+          "comparison_url": "https://github.com/Leonxlnx/cinetic/compare/bee5d7807205d5543472c38312507f9bf366cbbf...ecfa6605de1adb9345ce937724810dc32267d068",
+          "release": "1.1.0（2026-10-18）；发布日期早于本次观察，不称作本周新发布",
+          "audit_scope": "后继节奏、文案阅读窗口、声音对齐与可选听觉检查的静态增量；原评估仍固定旧快照，不将新版能力倒填早期实验或 Tessel。",
+          "findings": [
+            {
+              "id": "shared-reading-windows",
+              "finding": "calm/crisp 参数、COPY 与 READ 把文案出现、可读停留和画面接续分开。readingWindows 对前一碎片限于自身停留／下一碎片进入前，build 链还计算整句收束窗口；export-cues 把 read 区间随 cue 导出。",
+              "evidence": [
+                {
+                  "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/assets/remotion-starter/src/lib/pace.ts#L53",
+                  "repository": "Leonxlnx/cinetic",
+                  "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+                  "path": "skills/cinetic/assets/remotion-starter/src/lib/pace.ts",
+                  "lines": [
+                    53,
+                    81
+                  ]
+                },
+                {
+                  "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/assets/remotion-starter/src/lib/pace.ts#L130",
+                  "repository": "Leonxlnx/cinetic",
+                  "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+                  "path": "skills/cinetic/assets/remotion-starter/src/lib/pace.ts",
+                  "lines": [
+                    130,
+                    170
+                  ]
+                },
+                {
+                  "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/export-cues.ts#L177",
+                  "repository": "Leonxlnx/cinetic",
+                  "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+                  "path": "skills/cinetic/scripts/export-cues.ts",
+                  "lines": [
+                    177,
+                    199
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "effects-and-real-listening-state",
+              "finding": "score.py 依据声音 take 的实测 onset／peak／end 抵消预卷，将听觉事件落到 cue；stack_guard 报告重叠声音。listen.py 在未找到 earshot、模型失败等情形可能记录未听而返回0，必须读取 listened、errors 与具体报告，不能把进程成功当作听觉验收。",
+              "evidence": [
+                {
+                  "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/audio/score.py#L1016",
+                  "repository": "Leonxlnx/cinetic",
+                  "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+                  "path": "skills/cinetic/scripts/audio/score.py",
+                  "lines": [
+                    1016,
+                    1024
+                  ]
+                },
+                {
+                  "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/audio/score.py#L1710",
+                  "repository": "Leonxlnx/cinetic",
+                  "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+                  "path": "skills/cinetic/scripts/audio/score.py",
+                  "lines": [
+                    1710,
+                    1761
+                  ]
+                },
+                {
+                  "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/audio/listen.py#L53",
+                  "repository": "Leonxlnx/cinetic",
+                  "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+                  "path": "skills/cinetic/scripts/audio/listen.py",
+                  "lines": [
+                    53,
+                    57
+                  ]
+                },
+                {
+                  "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/audio/listen.py#L195",
+                  "repository": "Leonxlnx/cinetic",
+                  "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+                  "path": "skills/cinetic/scripts/audio/listen.py",
+                  "lines": [
+                    195,
+                    236
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "new-brief-not-new-win-rate",
+              "finding": "作者现有评估文档明确第5个 calm brief 在1.1新增且尚未经评判轮；7/23等既有结果不能移作该版效果证明。",
+              "evidence": [
+                {
+                  "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/docs/evaluation.md#L1",
+                  "repository": "Leonxlnx/cinetic",
+                  "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+                  "path": "docs/evaluation.md",
+                  "lines": [
+                    1,
+                    24
+                  ]
+                }
+              ]
+            }
+          ],
+          "execution_status": "static_code_and_test_sources_only; not_installed_not_executed_not_auditioned"
+        }
       },
       "workflow": {
         "route": "同代理技能消融，多轮复用基线",
@@ -2923,7 +3035,7 @@
             "baseline": 231000
           }
         },
-        "boundary": "中立评判者是语言模型，不是独立人类创意总监。"
+        "boundary": "中立评判者是语言模型，不是独立人类创意总监。 Oct26 补核1.1后继源码：阅读窗口与音效对齐可配置，但新增 calm brief 未经评判，既有7/23不验证新版。"
       },
       "human_involvement": {
         "disclosed": [
@@ -2936,11 +3048,13 @@
       "known_failures": [
         "中立偏好只胜 7/23；更多规格不保证更好看。",
         "同一基线跨轮分数波动最多七分。",
-        "部分期望仅技能组接收，偏向技能。"
+        "部分期望仅技能组接收，偏向技能。",
+        "1.1 的 read-quiet 与声音堆叠有警告型检查；listen.py 未听／部分分析失败也可能返回0，不能把零退出视为全部检查通过。"
       ],
       "unknowns": [
         "确切 agent/judge 模型 ID。",
-        "少量任务、单次生成、未估计方差。"
+        "少量任务、单次生成、未估计方差。",
+        "未独立生成或试听1.1影片；默认低密度参数的审美效果与中文适用性未验证（源码 wordCount 按空白分词）。"
       ],
       "zaizai_relevance": "规格验收与人类感官偏好需分开，不宜以更多 QA 或算力代替审美。",
       "metrics_snapshots": [],
@@ -3773,7 +3887,8 @@
       "urls": {
         "original_post": null,
         "source": [
-          "https://github.com/lemomo-ai/lemo-opuscar/tree/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/halftone-dossier"
+          "https://github.com/lemomo-ai/lemo-opuscar/tree/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/halftone-dossier",
+          "https://github.com/lemomo-ai/lemo-opuscar/tree/413a6bd6d78ebd3bdd5abaec9538a26867f890df"
         ],
         "live": [
           "https://lemomo-ai.github.io/lemo-opuscar/"
@@ -3804,7 +3919,48 @@
             "finding": "逐片素材、版本与修订说明。"
           }
         ],
-        "execution_status": "未运行源码"
+        "execution_status": "未运行源码",
+        "incremental_review": {
+          "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+          "observed_at": "2026-10-26T02:27:24Z",
+          "commit_date": "2026-10-24T09:36:30Z",
+          "audit_scope": "只补共享 readcheck 与当前授权说明；本片造型、声音、cue 和制作事实仍固定原a75e快照，未用新版重渲本片。",
+          "findings": [
+            {
+              "id": "film-end-reading-cap",
+              "finding": "共享readcheck将最后采样格的可读时长限制到window.DUR：Math.min(t + STEP, window.DUR) - t0，避免把片尾以外的时间算进停留。无TEXTS／无有效DUR／全片无文本退出2，不能算通过。它依赖页面声明的TEXTS与边框，不是独立OCR或观众可读性实测。",
+              "evidence": [
+                {
+                  "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/413a6bd6d78ebd3bdd5abaec9538a26867f890df/core/render/readcheck.mjs#L17",
+                  "repository": "lemomo-ai/lemo-opuscar",
+                  "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+                  "path": "core/render/readcheck.mjs",
+                  "lines": [
+                    17,
+                    44
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "separate-code-and-film-rights",
+              "finding": "当前README区分代码及文档MIT、演示影片及静帧CC BY4.0、第三方资产原许可；有三种声音的明确排除。后续授权声明独立于早期本片工作流，不扩大为所有素材自动可复用。",
+              "evidence": [
+                {
+                  "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/413a6bd6d78ebd3bdd5abaec9538a26867f890df/README.md#L363",
+                  "repository": "lemomo-ai/lemo-opuscar",
+                  "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+                  "path": "README.md",
+                  "lines": [
+                    363,
+                    373
+                  ]
+                }
+              ]
+            }
+          ],
+          "execution_status": "read_only; no_demo_rerender_no_new_audio_or_visual_validation"
+        }
       },
       "workflow": {
         "route": "三十秒猫型程序表演",
@@ -3839,7 +3995,26 @@
         "status": "未独立播放",
         "scope": "不将源码或指南当作已完成全片观看"
       },
-      "publication_date_basis": "未找到可靠精确首发日；不以仓库修订日冒充影片发布日期。"
+      "publication_date_basis": "未找到可靠精确首发日；不以仓库修订日冒充影片发布日期。",
+      "rights": {
+        "observed_at": "2026-10-26T02:27:24Z",
+        "source_commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+        "code": "MIT",
+        "demo_films_and_stills": "README声明CC BY4.0；转载／改编需署名LemoLab、链接仓库并注明修改。",
+        "boundary": "当前库授权说明把演示影片及静帧列为CC BY4.0；第三方素材各守原许可，全库另排除三种声音。未逐项审计授权或重渲本片。",
+        "evidence": [
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/413a6bd6d78ebd3bdd5abaec9538a26867f890df/README.md#L363",
+            "repository": "lemomo-ai/lemo-opuscar",
+            "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+            "path": "README.md",
+            "lines": [
+              363,
+              373
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "lemomo-moon-cant-sleep",
@@ -3867,7 +4042,8 @@
       "urls": {
         "original_post": null,
         "source": [
-          "https://github.com/lemomo-ai/lemo-opuscar/tree/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/crayon-book"
+          "https://github.com/lemomo-ai/lemo-opuscar/tree/a75e2b3384cded87955c8743b5a59db06ea491a8/styles/crayon-book",
+          "https://github.com/lemomo-ai/lemo-opuscar/tree/413a6bd6d78ebd3bdd5abaec9538a26867f890df"
         ],
         "live": [
           "https://lemomo-ai.github.io/lemo-opuscar/"
@@ -3898,7 +4074,48 @@
             "finding": "CC0 乐器采样、Kokoro 及不同声音版本。"
           }
         ],
-        "execution_status": "未运行源码"
+        "execution_status": "未运行源码",
+        "incremental_review": {
+          "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+          "observed_at": "2026-10-26T02:27:24Z",
+          "commit_date": "2026-10-24T09:36:30Z",
+          "audit_scope": "只补共享 readcheck 与当前授权说明；本片造型、声音、cue 和制作事实仍固定原a75e快照，未用新版重渲本片。",
+          "findings": [
+            {
+              "id": "film-end-reading-cap",
+              "finding": "共享readcheck将最后采样格的可读时长限制到window.DUR：Math.min(t + STEP, window.DUR) - t0，避免把片尾以外的时间算进停留。无TEXTS／无有效DUR／全片无文本退出2，不能算通过。它依赖页面声明的TEXTS与边框，不是独立OCR或观众可读性实测。",
+              "evidence": [
+                {
+                  "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/413a6bd6d78ebd3bdd5abaec9538a26867f890df/core/render/readcheck.mjs#L17",
+                  "repository": "lemomo-ai/lemo-opuscar",
+                  "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+                  "path": "core/render/readcheck.mjs",
+                  "lines": [
+                    17,
+                    44
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "separate-code-and-film-rights",
+              "finding": "当前README区分代码及文档MIT、演示影片及静帧CC BY4.0、第三方资产原许可；有三种声音的明确排除。后续授权声明独立于早期本片工作流，不扩大为所有素材自动可复用。",
+              "evidence": [
+                {
+                  "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/413a6bd6d78ebd3bdd5abaec9538a26867f890df/README.md#L363",
+                  "repository": "lemomo-ai/lemo-opuscar",
+                  "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+                  "path": "README.md",
+                  "lines": [
+                    363,
+                    373
+                  ]
+                }
+              ]
+            }
+          ],
+          "execution_status": "read_only; no_demo_rerender_no_new_audio_or_visual_validation"
+        }
       },
       "workflow": {
         "route": "五十二秒蜡笔水彩角色片",
@@ -3936,7 +4153,26 @@
         "status": "未独立播放",
         "scope": "不将源码或指南当作已完成全片观看"
       },
-      "publication_date_basis": "未找到可靠精确首发日；不以仓库修订日冒充影片发布日期。"
+      "publication_date_basis": "未找到可靠精确首发日；不以仓库修订日冒充影片发布日期。",
+      "rights": {
+        "observed_at": "2026-10-26T02:27:24Z",
+        "source_commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+        "code": "MIT",
+        "demo_films_and_stills": "README声明CC BY4.0；转载／改编需署名LemoLab、链接仓库并注明修改。",
+        "boundary": "当前库授权说明把演示影片及静帧列为CC BY4.0；第三方素材各守原许可，全库另排除三种声音。未逐项审计授权或重渲本片。",
+        "evidence": [
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/413a6bd6d78ebd3bdd5abaec9538a26867f890df/README.md#L363",
+            "repository": "lemomo-ai/lemo-opuscar",
+            "commit": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+            "path": "README.md",
+            "lines": [
+              363,
+              373
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "anabology-prior-film",
@@ -4776,16 +5012,33 @@
     }
   ],
   "maintenance": {
-    "last_observed_at": "2026-10-19T02:08:49Z",
-    "change_kind": "existing_engineering_reference_failure_repairs",
+    "last_observed_at": "2026-10-26T02:27:24Z",
+    "change_kind": "later_template_reading_sound_and_rights_audit",
     "changed_case_ids": [
-      "anatomy-mechanism-and-audit"
+      "cinetic-skill-ablation",
+      "lemomo-chubby-case",
+      "lemomo-moon-cant-sleep"
     ],
     "added_case_count": 0,
+    "added_module_ids": [
+      "cinetic-fragment-reading-sound"
+    ],
     "counts_refreshed": false,
     "visual_review_refreshed": false,
     "professional_reception_changed": false,
-    "search_boundary": "本轮多组近期 X 文本检索没有取得可新增核验的原帖；不等于 X 没有新作品。未新增原站计数、专业回应或完整视听评价。",
+    "search_window": "2026-10-19 至 2026-10-26",
+    "search_boundary": "本轮沿用已登录IAB读取X搜索Top／Latest及一个候选原帖与作者回复。新线索存在，但未取得足以纳入完整制作流程的原始工程；不将近期搜索无合格入库结果解释为平台没有新作品。",
+    "candidate_exclusions": [
+      {
+        "original_post": "https://x.com/NEXUS_TO_NOVA/status/2113564231065124894",
+        "disclosure": "https://x.com/NEXUS_TO_NOVA/status/2113738978952409121",
+        "reason": "作者称Opus教其动画、对话产生previz artifact；未交代成片渲染器和完整工具链，不能改写为Opus直接生成该龙战短片。仅看原站片段，不计作全片视听验收。"
+      },
+      {
+        "original_post": "https://x.com/umbranvm/status/2113228601349046651",
+        "reason": "搜索文本声称纸切狐狸全JS，但可见链接为另一作者Oct2课程；原片与源码尚未核实，未按宣传文本入库。"
+      }
+    ],
     "unchanged_repositories": [
       {
         "repository": "ishuagrawal/skills",
@@ -4806,8 +5059,47 @@
       {
         "repository": "Leonxlnx/motion-recreation",
         "head": "0c9c37c784bee4923ecc56b8d5e8791420e06bee"
+      },
+      {
+        "repository": "wheresryan22/anatomy",
+        "head": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80"
       }
     ],
-    "boundary": "五个仓库默认分支最新提交与已审快照相同，仅说明这些分支未见代码增量；不代表作者的其他分支、私人项目或制作能力未变化。"
+    "boundary": "六个默认分支未见增量，不代表所有分支或私有工作未变化。Cinetic和Lemo的本次新增核查针对后继源码与授权文本，不追认为旧片原始实现，不更新原有互动／专业回应，不报告独立复现。",
+    "previous_run": {
+      "last_observed_at": "2026-10-19T02:08:49Z",
+      "change_kind": "existing_engineering_reference_failure_repairs",
+      "changed_case_ids": [
+        "anatomy-mechanism-and-audit"
+      ],
+      "added_case_count": 0,
+      "counts_refreshed": false,
+      "visual_review_refreshed": false,
+      "professional_reception_changed": false,
+      "search_boundary": "本轮多组近期 X 文本检索没有取得可新增核验的原帖；不等于 X 没有新作品。未新增原站计数、专业回应或完整视听评价。",
+      "unchanged_repositories": [
+        {
+          "repository": "ishuagrawal/skills",
+          "head": "63278582cf758794ad2f42aad015f8a88c6cbdca"
+        },
+        {
+          "repository": "majidmanzarpour/threejs-procedural-animals",
+          "head": "c95ae49346aa8e140a924376cec6cf0073d99512"
+        },
+        {
+          "repository": "Leonxlnx/claude-launchvideo",
+          "head": "f0906e8629fa524c7cedc1ac959bf987005ee846"
+        },
+        {
+          "repository": "howseen-ai/claude-motion-design",
+          "head": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f"
+        },
+        {
+          "repository": "Leonxlnx/motion-recreation",
+          "head": "0c9c37c784bee4923ecc56b8d5e8791420e06bee"
+        }
+      ],
+      "boundary": "五个仓库默认分支最新提交与已审快照相同，仅说明这些分支未见代码增量；不代表作者的其他分支、私人项目或制作能力未变化。"
+    }
   }
 }

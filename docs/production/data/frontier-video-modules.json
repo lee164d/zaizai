@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1.0",
-  "updated_at": "2026-10-19T02:08:49Z",
-  "scope": "Tessel、Howseen、Ishu 与 Anatomy 四组公开工具链的模块；静态核查，不安装或运行。Anatomy 的精确模型版本未核。",
+  "updated_at": "2026-10-26T02:27:24Z",
+  "scope": "Tessel、Howseen、Ishu、Anatomy与Cinetic五组公开工具链的模块；静态核查，不安装或运行。Anatomy的精确模型版本未核，后继模板与原片版本分别记录。",
   "provenance_policy": [
     "源码存在只证明该快照实现了某机制，不证明已成功导出或原片使用了完全相同版本。",
     "作者对模型、迭代次数、耗时和费用的描述单独归为 author_report。",
@@ -1153,6 +1153,251 @@
         }
       ],
       "audit_scope": "本轮增量静态审查驱动器、动作终点采样、管体支撑和截图边界；未重审当前快照全部文件。原有模块证据保留其旧提交。"
+    },
+    {
+      "id": "cinetic-fragment-reading-sound",
+      "repository": "Leonxlnx/cinetic",
+      "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+      "observed_at": "2026-10-26T02:27:24Z",
+      "source_snapshot_type": "author_repository_later_template_1_1_0",
+      "license": {
+        "code": "MIT，copyright 2026 Leonxlnx；保留许可通知。",
+        "boundary": "不覆盖输入参考片、字体、第三方音频及所有依赖的权利。",
+        "evidence": [
+          {
+            "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/LICENSE#L1",
+            "repository": "Leonxlnx/cinetic",
+            "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+            "path": "LICENSE",
+            "lines": [
+              1,
+              21
+            ]
+          }
+        ]
+      },
+      "dependencies": {
+        "documented": [
+          "Node22+、Remotion4或HyperFrames、FFmpeg6+、Python3.11及音频/视觉库",
+          "可选earshot0.3+、独立环境及听觉模型；本轮未安装或下载"
+        ],
+        "evidence": [
+          {
+            "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/SKILL.md#L1",
+            "repository": "Leonxlnx/cinetic",
+            "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+            "path": "skills/cinetic/SKILL.md",
+            "lines": [
+              1,
+              19
+            ]
+          }
+        ]
+      },
+      "attribution_boundary": "后继1.1模板，不是Tessel原始工程；原消融7/23等结果来自更早快照。作者说第5个calm brief尚未经过评判轮。",
+      "actual_mechanism": [
+        {
+          "claim": "PACE.calm/crisp、COPY和readingWindows共用阅读区间；前后文字与画面动作轮流占据注意窗口，export-cues同时输出copy.read与音画事件。",
+          "level": "code_inspected",
+          "evidence": [
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/assets/remotion-starter/src/lib/pace.ts#L53",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/assets/remotion-starter/src/lib/pace.ts",
+              "lines": [
+                53,
+                81
+              ]
+            },
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/assets/remotion-starter/src/lib/pace.ts#L130",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/assets/remotion-starter/src/lib/pace.ts",
+              "lines": [
+                130,
+                170
+              ]
+            },
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/export-cues.ts#L177",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/scripts/export-cues.ts",
+              "lines": [
+                177,
+                199
+              ]
+            }
+          ]
+        },
+        {
+          "claim": "kit_voice按take的onset／peak／end时间偏移安排声音起点；stack_guard在payoff／lockup附近±3帧及其他重音堆叠处写入警告与报告。",
+          "level": "code_inspected",
+          "evidence": [
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/audio/score.py#L1016",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/scripts/audio/score.py",
+              "lines": [
+                1016,
+                1024
+              ]
+            },
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/audio/score.py#L1710",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/scripts/audio/score.py",
+              "lines": [
+                1710,
+                1761
+              ]
+            }
+          ]
+        },
+        {
+          "claim": "grid测试源码包含已知违规fixture与两套starter检查；只证明存在可检查的预期，本轮未执行这些测试。",
+          "level": "test_sources_inspected_not_run",
+          "evidence": [
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/test/grid-check.test.mjs#L70",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/scripts/test/grid-check.test.mjs",
+              "lines": [
+                70,
+                84
+              ]
+            }
+          ]
+        }
+      ],
+      "inputs": [
+        "带fps、cue、COPY、READ的时间表",
+        "pace配置及文案碎片",
+        "score.json与已渲染声音kit／可用earshot环境"
+      ],
+      "outputs": [
+        "含阅读区间与声音事件的out/cues.json",
+        "带来源、堆叠警告的配乐报告",
+        "可选listen.json和sound_sheet.png（可能明确标记未听）"
+      ],
+      "gaps_and_failure_modes": [
+        {
+          "finding": "listen.py缺依赖或分析失败可返回0；报告也可能listened=true但errors非空。",
+          "evidence": [
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/audio/listen.py#L53",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/scripts/audio/listen.py",
+              "lines": [
+                53,
+                70
+              ]
+            },
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/audio/listen.py#L195",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/scripts/audio/listen.py",
+              "lines": [
+                195,
+                236
+              ]
+            }
+          ],
+          "action": "分别核listened、errors、timeline／critique结果；未检查和检查失败不能当作通过。"
+        },
+        {
+          "finding": "阅读期间新cue的read-quiet检查和stack_guard是警告，不能据零退出认定没有干扰。",
+          "evidence": [
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/grid-check.ts#L464",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/scripts/grid-check.ts",
+              "lines": [
+                464,
+                476
+              ]
+            },
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/scripts/audio/score.py#L1710",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/scripts/audio/score.py",
+              "lines": [
+                1710,
+                1761
+              ]
+            }
+          ],
+          "action": "人工复核警告，并检查预期事件与最终声音；cue元数据不会自动证明观众实际看得清。"
+        },
+        {
+          "finding": "wordCount以空白切词，calm数值以60fps基准定义；不是已验证的中文阅读模型或通用7秒情绪曲线。",
+          "evidence": [
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/assets/remotion-starter/src/lib/pace.ts#L1",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/assets/remotion-starter/src/lib/pace.ts",
+              "lines": [
+                1,
+                11
+              ]
+            },
+            {
+              "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/skills/cinetic/assets/remotion-starter/src/lib/pace.ts#L130",
+              "repository": "Leonxlnx/cinetic",
+              "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+              "path": "skills/cinetic/assets/remotion-starter/src/lib/pace.ts",
+              "lines": [
+                130,
+                137
+              ]
+            }
+          ],
+          "action": "跨语言和帧率先另做小样校准，不直接搬用英文词数阈值。"
+        }
+      ],
+      "zaizai_transfer": {
+        "reuse_now": [
+          "把注意停留窗口与声音cue写入同一时间数据",
+          "用实测声音起点抵消预卷",
+          "显式保留未检查、警告和失败状态"
+        ],
+        "required_changes": [
+          "只借时间与检查机制；猫体、表情、角色身份和故事另行制作。",
+          "无文字的片段不强行添加英文文案碎片；按动作可读性重新定义窗口。"
+        ],
+        "not_supported": [
+          "新增calm默认已证明优于旧版或已提高模型胜率。",
+          "已运行新模块或用在在实际影片通过验收。"
+        ]
+      },
+      "minimum_acceptance": [
+        "模块试验需检查导出的阅读区间、cue和最终画面/音频是否一致。",
+        "缺earshot或子分析失败必须以未检查呈现，不能以返回0结案。",
+        "只作为工程试验建议，不改变AGENTS或市场验收标准。"
+      ],
+      "execution_status": "not_installed_not_executed_not_rendered_not_auditioned",
+      "evidence": [
+        {
+          "url": "https://github.com/Leonxlnx/cinetic/blob/ecfa6605de1adb9345ce937724810dc32267d068/docs/evaluation.md#L1",
+          "repository": "Leonxlnx/cinetic",
+          "commit": "ecfa6605de1adb9345ce937724810dc32267d068",
+          "path": "docs/evaluation.md",
+          "lines": [
+            1,
+            24
+          ]
+        }
+      ]
     }
   ],
   "common_migration_principle": {
@@ -1173,11 +1418,19 @@
   },
   "execution_status": "静态读取，未安装或执行第三方代码",
   "maintenance": {
-    "last_observed_at": "2026-10-19T02:08:49Z",
+    "last_observed_at": "2026-10-26T02:27:24Z",
     "changed_module_ids": [
-      "anatomy-state-occlusion-audit"
+      "cinetic-fragment-reading-sound"
     ],
-    "added_module_count": 0,
-    "boundary": "保留基线逐条固定来源；本轮只补读取到的实现差异和回归源码，不执行第三方工程。"
+    "added_module_count": 1,
+    "boundary": "新增阅读窗口与声音对齐模块仅据固定源码；未运行、未试听，不改其他四组快照。",
+    "previous_run": {
+      "last_observed_at": "2026-10-19T02:08:49Z",
+      "changed_module_ids": [
+        "anatomy-state-occlusion-audit"
+      ],
+      "added_module_count": 0,
+      "boundary": "保留基线逐条固定来源；本轮只补读取到的实现差异和回归源码，不执行第三方工程。"
+    }
   }
 }
