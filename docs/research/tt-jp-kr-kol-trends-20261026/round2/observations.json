@@ -1,0 +1,1119 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-10-26T10:17:02Z",
+  "planned_end_at": "2026-10-26T11:17:02Z",
+  "status": "completed",
+  "window": {
+    "from": "2026-10-17",
+    "to": "2026-10-26"
+  },
+  "scope": "延续日韩TikTok女性个人KOL，5万～30万粉丝为主；概述后立即下一个。跨境与本地分开。保留外部趋势、季节题材、自有系列与商业内容的区别。",
+  "accounts": [
+    {
+      "id": "R2-JP01",
+      "handle": "@kiri_asmr1",
+      "name": "きり",
+      "followers": "183.7K",
+      "url": "https://www.tiktok.com/@kiri_asmr1",
+      "identity": "日语女性呈现个人试吃账号；未核国籍",
+      "eligibility": "5万～30万主档",
+      "latest10_likes": [
+        "522",
+        "3604",
+        "876",
+        "3261",
+        "8241",
+        "4341",
+        "1338",
+        "2319",
+        "4570",
+        "2029"
+      ],
+      "report": {
+        "follow": "新奇食物/触感商品，跨作者趋势未证",
+        "expression": "口部与食物近景、食感展示；多个帖子有购物指引",
+        "keep": "保留 · 感官/商品发现"
+      }
+    },
+    {
+      "id": "R2-JP02",
+      "name": "KARUNA",
+      "handle": "@karu_star",
+      "url": "https://www.tiktok.com/@karu_star",
+      "followers": "66.1K",
+      "identity": "日语个人女舞蹈/模特/创作者自述",
+      "eligibility": "主档；近10卡片6条ILLIT同歌",
+      "latest10_likes": [
+        "5117",
+        "98",
+        "1655",
+        "150",
+        "350",
+        "436",
+        "943",
+        "7131",
+        "191",
+        "203"
+      ],
+      "report": {
+        "follow": "ILLIT You're Under Arrest；H2H新曲",
+        "expression": "镜面/慢速/全身/段落拆分，一首歌多次发布",
+        "keep": "保留 · 高频跟舞"
+      }
+    },
+    {
+      "id": "R2-KR01",
+      "handle": "@eu_ni0212",
+      "name": "Euni",
+      "url": "https://www.tiktok.com/@eu_ni0212",
+      "followers": "154.1K",
+      "identity": "韩语姓名、内容、原帖首尔位置；未额外确认国籍",
+      "eligibility": "女性呈现个人舞蹈账号，主档",
+      "latest10_likes": [
+        "4283",
+        "1761",
+        "1713",
+        "10.3K",
+        "26.6K",
+        "1504",
+        "1478",
+        "1435",
+        "2838",
+        "1316"
+      ],
+      "report": {
+        "follow": "K/DA FIRESTARTER、IVE、NEON等",
+        "expression": "同歌原速＋慢速镜面，教学优先；部分服装赠品披露",
+        "keep": "保留 · 韩语舞蹈跟进"
+      }
+    },
+    {
+      "id": "R2-KR02",
+      "handle": "@chrr_iim",
+      "name": "Darin主号",
+      "url": "https://www.tiktok.com/@chrr_iim",
+      "followers": "194.5K",
+      "identity": "自述born🇰🇿 live🇰🇷；在韩跨境女创作者，不当韩国籍样本",
+      "eligibility": "主档，最新个体演绎已核",
+      "latest10_likes": [
+        "194",
+        "2575",
+        "731",
+        "189",
+        "650",
+        "413",
+        "866",
+        "853",
+        "972",
+        "507"
+      ],
+      "report": {
+        "follow": "IVE Looks Can Kill／YUJIN动作段落",
+        "expression": "近景个人表演、唇形/表情与手部动作；主副号区分",
+        "keep": "保留 · 在韩跨境单列"
+      }
+    },
+    {
+      "id": "R2-JP03",
+      "handle": "@nemuu.__zzz",
+      "name": "nemuu",
+      "url": "https://www.tiktok.com/@nemuu.__zzz",
+      "followers": "116.3K",
+      "identity": "日语女性美妆/夫妻互动公开呈现",
+      "eligibility": "主档，近窗关系互动已核",
+      "latest10_likes": [
+        "983",
+        "12.4K",
+        "58.6K",
+        "50K",
+        "25.6K",
+        "13K",
+        "12.7K",
+        "21K",
+        "36.3K",
+        "6409"
+      ],
+      "report": {
+        "follow": "夫妻比魅力／搞怪滤镜，另有猫妆与变装",
+        "expression": "双人日常场景＋滤镜反差；不少内容不写标签",
+        "keep": "保留 · 关系互动与视觉模板"
+      }
+    },
+    {
+      "id": "R2-JP04",
+      "name": "みお",
+      "handle": "@m03279io",
+      "url": "https://www.tiktok.com/@m03279io",
+      "followers": "257K",
+      "identity": "日语女性呈现生活/美妆作者",
+      "eligibility": "主档，近窗日常帖已核",
+      "latest10_likes": [
+        "576",
+        "3772",
+        "72.7K",
+        "18.9K",
+        "90.8K",
+        "39.3K",
+        "10.5K",
+        "22.2K",
+        "30.7K",
+        "22.8K"
+      ],
+      "report": {
+        "follow": "日常小动作/朋友关系，外部模板待核",
+        "expression": "近景美妆/双人猫耳展示＋关系文案；不能只凭标题判为情景剧",
+        "keep": "保留 · 日常幽默对照"
+      }
+    },
+    {
+      "id": "R2-JP05",
+      "handle": "@highheelshighhopes",
+      "name": "Nina Utashiro",
+      "url": "https://www.tiktok.com/@highheelshighhopes",
+      "followers": "147.1K",
+      "identity": "日语女性呈现时尚美妆作者；主页多国旗帜不作国籍结论",
+      "eligibility": "主档，近窗季节穿搭已核",
+      "latest10_likes": [
+        "14.9K",
+        "99.6K",
+        "12.4K",
+        "15.9K",
+        "8916",
+        "13.6K",
+        "5342",
+        "11K",
+        "11.6K",
+        "17.7K"
+      ],
+      "report": {
+        "follow": "迪士尼万圣节／个人哥特审美",
+        "expression": "妆容→穿搭→DIY包袋→回复，多种形式扩写同主题",
+        "keep": "保留 · 审美与季节题材"
+      }
+    },
+    {
+      "id": "R2-JP06",
+      "handle": "@s2.oxx__",
+      "name": "こちゃん",
+      "url": "https://www.tiktok.com/@s2.oxx__",
+      "followers": "183.7K",
+      "identity": "主页福冈→东京、melt所属、2007(19)，女性呈现美妆/发型KOL",
+      "eligibility": "主档；猫妆近窗已核",
+      "latest10_likes": [
+        "10K",
+        "13.2K",
+        "14.2K",
+        "14.1K",
+        "25.6K",
+        "24.9K",
+        "17.4K",
+        "46.5K",
+        "21.9K",
+        "43.7K"
+      ],
+      "report": {
+        "follow": "猫メイク／gomanan同音源",
+        "expression": "猫系眼神、下睫毛、短表情与手势，13秒",
+        "keep": "保留 · 美妆表情模板"
+      }
+    },
+    {
+      "id": "R2-JP07",
+      "handle": "@lovejasmine_08_tt",
+      "name": "Airi",
+      "url": "https://www.tiktok.com/@lovejasmine_08_tt",
+      "followers": "218.9K",
+      "identity": "日语美妆个人作者，上一轮保留，本轮回访新的猫妆",
+      "eligibility": "主档；2天前猫妆",
+      "latest10_likes": [
+        "105",
+        "21K",
+        "8801",
+        "11K",
+        "95K",
+        "99.6K",
+        "14.8K",
+        "107.2K",
+        "11.7K",
+        "178.7K"
+      ],
+      "report": {
+        "follow": "冷色猫妆／gomanan同音源",
+        "expression": "近景猫眼妆与微表情；评论识别成妆后的气质变化，未逐帧核完整过渡",
+        "keep": "保留 · 猫妆跨作者辅证"
+      }
+    },
+    {
+      "id": "R2-JP08",
+      "handle": "@wendy.injapan",
+      "name": "Wendy",
+      "url": "https://www.tiktok.com/@wendy.injapan",
+      "followers": "120.1K",
+      "identity": "自述新西兰出身、3孩妈妈；日语日本生活市场，非据此推定国籍或观众分布",
+      "eligibility": "粉丝主档，作为自有日常系列对照；母婴人群与核心目标有距离",
+      "latest10_likes": [
+        "7798",
+        "2959",
+        "18.4K",
+        "6622",
+        "52.3K",
+        "57.3K",
+        "19.2K",
+        "41.7K",
+        "64.4K",
+        "55.9K"
+      ],
+      "report": {
+        "follow": "家庭日常系列；未核实跨作者趋势",
+        "expression": "给孩子梳头时说话，真实家庭场景+连续日常",
+        "keep": "低频对照 · 不列为趋势节点"
+      }
+    },
+    {
+      "id": "R2-KR03",
+      "handle": "@kimkayul",
+      "name": "가율",
+      "url": "https://www.tiktok.com/@kimkayul",
+      "followers": "115K",
+      "identity": "韩语美妆/表演个人作者，国籍和观众分布未核",
+      "eligibility": "主档，猫妆5天前",
+      "latest10_likes": [
+        "3663",
+        "19.4K",
+        "4096",
+        "5742",
+        "25.8K",
+        "6709",
+        "62.6K",
+        "13.6K",
+        "38.6K",
+        "38K"
+      ],
+      "report": {
+        "follow": "猫妆／gomanan同音源",
+        "expression": "13秒近景妆容与眼神展示，略侧转；使用同一猫妆音源",
+        "keep": "保留 · 韩语同形式交叉证据"
+      }
+    }
+  ],
+  "posts": [
+    {
+      "id": "R2-JP01-P01",
+      "account": "R2-JP01",
+      "url": "https://www.tiktok.com/@kiri_asmr1/video/7700476725578239239",
+      "date_display": "1天前",
+      "likes": "8241",
+      "comments": "57",
+      "caption": "念願の中国のサクサク青りんご食べてみた",
+      "classification": "作者试吃新奇食物；未验证外部趋势",
+      "tags": [
+        "asmr",
+        "青りんご",
+        "フリーズドライ",
+        "greenapple",
+        "fruit"
+      ],
+      "visual": "直接观察咬冻干青苹果圆片近景；未完整观看",
+      "observed_at": "2026-10-26T10:20:00Z"
+    },
+    {
+      "id": "R2-JP02-P01",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@karu_star/video/7698292661823851797",
+      "date_display": "1周前",
+      "likes": "7131",
+      "comments": "55",
+      "caption": "체포하겠어チャレンジ",
+      "classification": "镜面舞蹈展示",
+      "tags": [
+        "BREAK_EVEN",
+        "You_re_Under_Arrest",
+        "ILLIT",
+        "아일릿",
+        "체포하겠어"
+      ],
+      "visual": "亲见室外全身跳舞，画面写Mirror Dance和L/R，短片段观察"
+    },
+    {
+      "id": "R2-JP02-P02",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@karu_star/video/7698709013881703700",
+      "date_display": "5天前",
+      "likes": "943",
+      "comments": "24",
+      "caption": "체포하겠어 SLOW VERSION",
+      "classification": "同歌慢速教学",
+      "tags": [
+        "BREAK_EVEN",
+        "You_re_Under_Arrest",
+        "ILLIT",
+        "아일릿",
+        "체포하겠어"
+      ],
+      "evidence_depth": "标题/日期/计数；未完整观看"
+    },
+    {
+      "id": "R2-KR01-P01",
+      "account": "R2-KR01",
+      "url": "https://www.tiktok.com/@eu_ni0212/video/7700574591730666759",
+      "date_display": "22小时前",
+      "likes": "4283",
+      "comments": "6",
+      "caption": "FIRESTARTER",
+      "tags": [
+        "kda",
+        "firestarter",
+        "riotgames",
+        "LCK",
+        "fyp"
+      ],
+      "classification": "新曲镜面舞蹈",
+      "visual": "亲见镜室背面本人+镜中正面、L/R与歌名覆盖；只看短片段"
+    },
+    {
+      "id": "R2-KR01-P02",
+      "account": "R2-KR01",
+      "url": "https://www.tiktok.com/@eu_ni0212/video/7697579598397099271",
+      "date_display": "10-17",
+      "likes": "26.6K",
+      "comments": "38",
+      "caption": "NEON",
+      "classification": "歌曲舞蹈展示",
+      "tags": [
+        "a2o",
+        "a2olite",
+        "neon",
+        "kpop",
+        "tutorial"
+      ]
+    },
+    {
+      "id": "R2-KR01-P03",
+      "account": "R2-KR01",
+      "url": "https://www.tiktok.com/@eu_ni0212/video/7697983465404304656",
+      "date_display": "1周前",
+      "likes": "10.3K",
+      "comments": "44",
+      "caption": "NEON 0.60X Mirrored",
+      "classification": "同歌慢速镜面",
+      "tags": [
+        "a2o",
+        "a2olite",
+        "neon",
+        "kpop",
+        "tutorial"
+      ]
+    },
+    {
+      "id": "R2-KR02-P01",
+      "account": "R2-KR02",
+      "url": "https://www.tiktok.com/@chrr_iim/video/7700616012227546388",
+      "date_display": "19小时前",
+      "likes": "2575",
+      "comments": "22",
+      "caption": "@IVE.official #yujin #ive #kpop",
+      "tags": [
+        "yujin",
+        "ive",
+        "kpop"
+      ],
+      "classification": "作者标This YUJIN trend，个人动作跟进",
+      "visual": "亲见本人室内半身动作与表情，画面This YUJIN trend；未看全"
+    },
+    {
+      "id": "R2-JP03-P01",
+      "account": "R2-JP03",
+      "url": "https://www.tiktok.com/@nemuu.__zzz/video/7699060045476154632",
+      "date_display": "5天前",
+      "likes": "50K",
+      "comments": "446",
+      "caption": "どっちがメロ男っぽいかバトルしました",
+      "classification": "夫妻魅力对比＋搞怪滤镜；跨作者同构暂未核",
+      "visual": "亲见夜间街头两人并站，女方使用巨大眼嘴滤镜；只观察片段",
+      "audio": "Wyw my sweetie #JerseyClub - Slowed",
+      "tags": []
+    },
+    {
+      "id": "R2-JP04-P01",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@m03279io/video/7699412992403852551",
+      "date_display": "4天前",
+      "likes": "90.8K",
+      "comments": "174",
+      "caption": "くしゃみ出そうな人必見；明るい所を見る等作者说法",
+      "classification": "打喷嚏日常内容；不把作者健康说法当建议",
+      "audio": "オリジナル楽曲 - Filix王／Wang",
+      "visual": "亲见本人室内面部近景，手指靠近额头；未完整观看，暂不细解表演"
+    },
+    {
+      "id": "R2-JP04-P02",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@m03279io/video/7700159005561310471",
+      "date_display": "2天前",
+      "likes": "72.7K",
+      "comments": "159",
+      "caption": "失恋爆美女インフルエンサーひなこの話を会う度何時間もきいてます（嬉しい）",
+      "classification": "文案关系叙述＋双人妆容展示，不是已核倾诉情景剧",
+      "visual": "亲见两位女性同妆猫耳对镜，横向人物构图；仅片段",
+      "audio": "オリジナル楽曲 - 🪷"
+    },
+    {
+      "id": "R2-JP05-P01",
+      "account": "R2-JP05",
+      "url": "https://www.tiktok.com/@highheelshighhopes/video/7699782292515917077",
+      "date_display": "3天前",
+      "likes": "99.6K",
+      "comments": "299",
+      "caption": "ディズニーハロウィンコーデ",
+      "classification": "季节/目的地穿搭展示，非已证新的全网形式",
+      "visual": "亲见黑衣、双辫、暗红唇妆人物近景；未完整观看"
+    },
+    {
+      "id": "R2-JP06-P01",
+      "account_id": "R2-JP06",
+      "url": "https://www.tiktok.com/@s2.oxx__/video/7700543061100662024",
+      "date_display": "1天前",
+      "likes": "10K",
+      "comments_count": "232",
+      "saves": "504",
+      "observed_at": "2026-10-26T10:48:00Z",
+      "caption": "茶トラ猫メイク⦮ ⦯ ⟆",
+      "hashtags": [
+        "makeup",
+        "make",
+        "メイク",
+        "fyp",
+        "fypシ"
+      ],
+      "audio": "오리지널 사운드 - 고마난 gomanan",
+      "visual": "13秒；近景长发女性、猫眼线与下睫毛、直视镜头，双手短促仿猫手势；未逐帧验舞蹈",
+      "limits": "标题说猫妆、标签未写猫メイク；搜索通过语义找到。10K非账号近10条最高，也不能因近1天直接与更老作品定因果"
+    },
+    {
+      "id": "R2-JP03-P02",
+      "account_id": "R2-JP03",
+      "url": "https://www.tiktok.com/@nemuu.__zzz/video/7698687767051586834",
+      "date_display": "6天前",
+      "likes": "25.6K",
+      "comments_count": "141",
+      "saves": "824",
+      "caption": "Cat makeup🐈‍⬛#makeup",
+      "hashtags": [
+        "makeup"
+      ],
+      "audio": "오리지널 사운드 - 고마난 gomanan",
+      "visual": "11秒；前景戴格纹帽漂亮妆容者，后景人物夸张大眼大嘴滤镜抢镜；不能仅按猫妆标题归为美容教程",
+      "observed_at": "2026-10-26T10:50:00Z"
+    },
+    {
+      "id": "R2-JP07-P01",
+      "account_id": "R2-JP07",
+      "url": "https://www.tiktok.com/@lovejasmine_08_tt/video/7700180940647091474",
+      "date_display": "2天前",
+      "likes": "21K",
+      "comments_count": "91",
+      "saves": "1413",
+      "observed_at": "2026-10-26T10:53:00Z",
+      "caption": "ブルベ大優勝メイクキターーー！！！！🐈‍⬛💜",
+      "hashtags": [
+        "makeuptransformation",
+        "makeup",
+        "transition",
+        "メイク",
+        "変身"
+      ],
+      "audio": "오리지널 사운드 - 고마난 gomanan",
+      "visual": "冷紫色近景眼妆、头部略侧转、目光侧看，黑衣室内棕色门背景；过渡前后画面尚未逐帧读",
+      "limits": "标题未写猫妆但emoji/次条讲解标签猫顔与catmakeup对应；评论同时赞外貌和锁骨，不能等同模板效果",
+      "snapshots": [
+        {
+          "at": "2026-10-26T10:53:00Z",
+          "likes": "21K"
+        },
+        {
+          "at": "2026-10-26T11:16:27Z",
+          "likes": "21.2K",
+          "source": "主页卡片，取整显示；不用于精确增幅计算"
+        }
+      ]
+    },
+    {
+      "id": "R2-JP08-P01",
+      "account_id": "R2-JP08",
+      "url": "https://www.tiktok.com/@wendy.injapan/video/7699017175113272577",
+      "date_display": "5天前",
+      "likes": "52.3K",
+      "comments_count": "121",
+      "saves": "1956",
+      "observed_at": "2026-10-26T11:06:00Z",
+      "caption": "運動会前のカオス",
+      "hashtags": [],
+      "audio": "The Nutcracker Dance of the Reed Flute(845258) - ogsogs",
+      "visual": "日常室内，母亲给孩子梳头时说话；观看片段字幕为みんなに信頼されてること/so proud of you，未看完",
+      "limits": "本帖未见趋势标签；自己的连续日常不作为热点跟进；对象为亲子家庭，不能直接替代核心年轻女性偏好"
+    },
+    {
+      "id": "R2-KR03-P01",
+      "account_id": "R2-KR03",
+      "url": "https://www.tiktok.com/@kimkayul/video/7698708688390999317",
+      "date_display": "5天前",
+      "likes": "19.4K",
+      "comments_count": "67",
+      "saves": "2023",
+      "observed_at": "2026-10-26T11:10:14Z",
+      "caption": "고양이 메이크업",
+      "hashtags": [],
+      "audio": "오리지널 사운드 - 고마난 gomanan",
+      "visual": "13秒，0:07截图冷色猫眼妆、黑上衣、头部微转，直视镜头；主页封面含妆容参考小图。非逐帧完整核验",
+      "limits": "高于邻近3663/4096，但低于更旧25.8K/62.6K/38.6K；不同发布时间不可推出趋势净增益。"
+    }
+  ],
+  "comments": [
+    {
+      "post_id": "R2-JP01-P01",
+      "observed_at": "2026-10-26T10:44:00Z",
+      "text": "食べなくても味が想像できるうまい",
+      "likes": "89",
+      "interpretation": "观众直接说不吃也能想象味道；支持代入式感官满足，非统计代表性"
+    },
+    {
+      "post_id": "R2-JP01-P01",
+      "text": "美味しそう！ノーカットバージョンもあげて欲しいです🙇",
+      "likes": "2",
+      "interpretation": "请求未剪辑版本，个别观众希望延长观看体验"
+    },
+    {
+      "post_id": "R2-JP06-P01",
+      "text": "やばいかわいい😭うさぎから猫になった感じする！",
+      "author_reply": "猫になれてる？(˶' ᵕ ' ˶)",
+      "interpretation": "观众识别到气质改变，作者接话确认猫系目标；不等于全部受众"
+    },
+    {
+      "post_id": "R2-JP03-P02",
+      "text": "後ろのゆさ姉にしか目がいかない…旦那さんもお美しいです",
+      "interpretation": "观众被后景抢镜吸引，同时称赞丈夫美貌；支持双人反差的阅读而非仅猫妆"
+    },
+    {
+      "post_id": "R2-JP07-P01",
+      "text": "ペルシャ猫",
+      "likes": "0",
+      "interpretation": "一位观众联想到波斯猫，提供形态方向不作主要群体结论"
+    },
+    {
+      "post_id": "R2-JP07-P01",
+      "text": "まじで唯一無二の顔で可愛い",
+      "likes": "497",
+      "interpretation": "明确作者独特外貌效应"
+    },
+    {
+      "post_id": "R2-JP07-P01",
+      "text": "メイクした途端色っぽくなる👄",
+      "likes": "0",
+      "interpretation": "一位观众识别到化妆后的气质转变"
+    },
+    {
+      "post_id": "R2-JP08-P01",
+      "text": "お母さんの考え方、めっちゃ尊敬できる",
+      "likes": "667",
+      "interpretation": "尊敬母亲的想法"
+    },
+    {
+      "post_id": "R2-JP08-P01",
+      "text": "めっちゃお母さんいいこと言う😿😿😿",
+      "likes": "1967",
+      "interpretation": "认同她说的话"
+    },
+    {
+      "post_id": "R2-JP08-P01",
+      "text": "お母さん心強すぎる笑",
+      "likes": "817",
+      "interpretation": "感到母亲很让人安心"
+    },
+    {
+      "post_id": "R2-KR03-P01",
+      "text": "可愛いそのリップはなに⁉️",
+      "likes": "57",
+      "interpretation": "审美认可并询问唇妆产品"
+    },
+    {
+      "post_id": "R2-KR03-P01",
+      "text": "제발 튜토리얼 올려주세요 ㅠㅠㅠ. 🥺🥺🥺🥺",
+      "likes": "0",
+      "interpretation": "请求教程，显示表达之外还有复现需求"
+    },
+    {
+      "post_id": "R2-KR03-P01",
+      "text": "이 메이크업 왱케 잘 어울려용 공주님 👸🤍",
+      "likes": "1",
+      "interpretation": "赞妆容适合个人；人物适配不能排除"
+    }
+  ],
+  "chains": [
+    {
+      "from": "Rorudoll主页推荐",
+      "to": "きり",
+      "reason": "从美妆跳到食物感官方向，扩大内容范围"
+    },
+    {
+      "from": "前轮Loopy/ILLIT品牌线索",
+      "query": "체포하겠어 챌린지",
+      "to": "@karu_star",
+      "finding": "同歌进入个人舞蹈作者，多版本拆分；慢速不必然比原速高赞"
+    },
+    {
+      "from": "KARUNA关联推荐",
+      "to": "@eu_ni0212",
+      "overlap": "同为新曲舞蹈，原速/慢速多版本；与前轮Kakao FIRESTARTER品牌题材接上",
+      "limit": "不以该单对照判断教学增益"
+    },
+    {
+      "from": "きり #青りんご",
+      "via": "#青りんご→フリーズドライ 青りんご（零结果）→误追加关键词后搜索有结果",
+      "finding": "近期结果仍主要きり本人，其他冻干苹果结果为2024-1-28/9-24/8-25等旧帖；未验证多个近窗KOL。已有代入味觉评论，但不进入生成闭环。",
+      "decision": "证据不足，转猫妆"
+    },
+    {
+      "from": "nemuu/mio近期猫系外观",
+      "via": "猫メイク",
+      "finding": "搜索出现多位近窗作者采用同一gomanan音源：こちゃん1天10K、ゼト1天756、ANSA1小时19、なごみ1天12；同时出现mmminjoo粉猫5天4688。只证明同题材/音源重复，需看画面是否同结构。",
+      "decision": "继续核两位画面与作者"
+    },
+    {
+      "from": "猫メイク",
+      "via": "고양이 메이크업",
+      "finding": "同音源来源作者gomanan10-6已有182.6K猫妆、10-8教程59.4K；本轮近10天只能称延续/扩散，不能称初始上升",
+      "source_posts": [
+        "https://www.tiktok.com/@gomanan054/video/7693504035915091220",
+        "https://www.tiktok.com/@gomanan054/video/7694244563086511380"
+      ],
+      "decision": "旧帖只作时间边界，不计近窗样本"
+    },
+    {
+      "from": "猫妆日本多作者",
+      "via": "고양이 메이크업→가율",
+      "finding": "115K韩语作者，5天前19.4K点赞2023收藏，13秒，使用同gomanan音源；评论求唇妆与教程。和日本侧构成跨语言同形式扩散证据，非独立观众或初主升证明。",
+      "decision": "补充到猫妆闭环；不为同一内核重复凑生成"
+    }
+  ],
+  "exclusions": [
+    {
+      "handle": "@nonochidechi_0226",
+      "url": "https://www.tiktok.com/@nonochidechi_0226",
+      "followers": "590.8K",
+      "reason": "超过主档；仅外围快速参照",
+      "card_observation": "最近10卡片为万圣节合作换装/角色互动/变装/教程，5920～71.6K；未逐条核日期",
+      "latest10_likes": [
+        "29K",
+        "31.3K",
+        "47.8K",
+        "35.4K",
+        "49.4K",
+        "71.6K",
+        "5920",
+        "7364",
+        "13.8K",
+        "12.2K"
+      ],
+      "example": "https://www.tiktok.com/@nonochidechi_0226/video/7699803545360436498"
+    },
+    {
+      "handle": "@sono7na",
+      "followers": "899.9K",
+      "url": "https://www.tiktok.com/@sono7na",
+      "reason": "超过主档，仅核主页规模；WEGO出演者入口"
+    },
+    {
+      "handle": "@fuuuuu_ri",
+      "followers": "920.2K",
+      "url": "https://www.tiktok.com/@fuuuuu_ri",
+      "reason": "超过主档，仅核主页规模"
+    },
+    {
+      "handle": "@zirazyo_",
+      "followers": "73.6K",
+      "url": "https://www.tiktok.com/@zirazyo_",
+      "reason": "最新10卡片主要圈内事件/争议评论，偏离形式适配比较，降频",
+      "latest10_likes": [
+        "6814",
+        "849",
+        "1925",
+        "6437",
+        "6197",
+        "808",
+        "1819",
+        "1888",
+        "1201",
+        "1668"
+      ]
+    },
+    {
+      "handle": "@augustsai_",
+      "followers": "1.9M",
+      "url": "https://www.tiktok.com/@augustsai_",
+      "reason": "超主档且男性呈现；Loopy具名源作者线索保留"
+    },
+    {
+      "handle": "@luna.kiimm",
+      "url": "https://www.tiktok.com/@luna.kiimm",
+      "followers": "27.4K",
+      "reason": "低于主档；韩语cozy居家长期风格，未证明新趋势",
+      "example": "https://www.tiktok.com/@luna.kiimm/video/7699856423034866952",
+      "date_display": "2天前",
+      "likes": "1793"
+    },
+    {
+      "handle": "@seullog._",
+      "url": "https://www.tiktok.com/@seullog._",
+      "followers": "249.4K",
+      "reason": "最新非置顶原帖为10-1，超10天窗口，停止深看",
+      "example": "https://www.tiktok.com/@seullog._/video/7691387241503018292",
+      "date_display": "10-1",
+      "likes": "11.4K",
+      "comments": "30"
+    },
+    {
+      "handle": "@mo_o.z",
+      "followers": "9452",
+      "url": "https://www.tiktok.com/@mo_o.z",
+      "reason": "低于主档；同歌两个版本确认有跟进，但只作边缘传播线索"
+    },
+    {
+      "handle": "@yoorabbidesu",
+      "followers": "1566",
+      "url": "https://www.tiktok.com/@yoorabbidesu",
+      "reason": "低于主档"
+    },
+    {
+      "handle": "@darin_dance",
+      "url": "https://www.tiktok.com/@darin_dance",
+      "followers": "119.4K",
+      "reason": "副号最新10-11，超窗；继续检查其具名主号",
+      "example": "https://www.tiktok.com/@darin_dance/video/7695423268999810325",
+      "date_display": "10-11",
+      "likes": "27.5K"
+    },
+    {
+      "handle": "@waku._.doki",
+      "followers": "656.4K",
+      "url": "https://www.tiktok.com/@waku._.doki",
+      "reason": "超主档，个人双人日常短剧团队"
+    },
+    {
+      "handle": "@this_is_haron_speaking",
+      "url": "https://www.tiktok.com/@this_is_haron_speaking",
+      "followers": "45K",
+      "reason": "低于主档，女性身份未核；生活幽默/旅行，不深入"
+    },
+    {
+      "handle": "@yome.__.ck",
+      "url": "https://www.tiktok.com/@yome.__.ck",
+      "followers": "346.4K",
+      "reason": "超过主档，夫妻家庭创作者，留外围入口"
+    },
+    {
+      "handle": "@motokodomo",
+      "url": "https://www.tiktok.com/@motokodomo",
+      "followers": "24.3K",
+      "reason": "低于主档、插画账号身份未核；自有社会情景系列，活动标签不等于外部流行形式",
+      "example": "https://www.tiktok.com/@motokodomo/video/7699128146427251976"
+    },
+    {
+      "handle": "@just_maesil",
+      "followers": "21.9K",
+      "reason": "低于本轮50K下限；日常情景剧，未据此确认为近期趋势",
+      "url": "https://www.tiktok.com/@just_maesil",
+      "latest10_likes": [
+        "1602",
+        "521",
+        "3584",
+        "132",
+        "750",
+        "886",
+        "1736",
+        "2477",
+        "484",
+        "1404"
+      ]
+    },
+    {
+      "handle": "@beauty.fo_ol",
+      "followers": "356.7K",
+      "url": "https://www.tiktok.com/@beauty.fo_ol",
+      "reason": "超过300K上限，近作是自有情景喜剧与广告；不能把共鸣泛标签当近期模板趋势",
+      "latest10_likes": [
+        "319",
+        "6650",
+        "6255",
+        "1208",
+        "2778",
+        "1508",
+        "7759",
+        "2840",
+        "2812",
+        "2577"
+      ]
+    },
+    {
+      "handle": "@_.yxuxkxi",
+      "followers": "21K",
+      "url": "https://www.tiktok.com/@_.yxuxkxi",
+      "reason": "低于主档，可作为猫妆形式辅证，不计核心账号"
+    },
+    {
+      "handle": "@asmr_achaki",
+      "followers": "26.2K",
+      "url": "https://www.tiktok.com/@asmr_achaki",
+      "reason": "低于主档；手部内容性别未核，可作形式辅证",
+      "latest10_likes": [
+        "2342",
+        "1750",
+        "1321",
+        "468",
+        "3258",
+        "1762",
+        "2111",
+        "725",
+        "1760",
+        "3260"
+      ]
+    },
+    {
+      "handle": "@pakipakicat",
+      "followers": "3822",
+      "url": "https://www.tiktok.com/@pakipakicat",
+      "reason": "低于主档；手部内容性别未核；近1天1482赞脆壳捏捏搜索卡片"
+    },
+    {
+      "handle": "@nemi7612",
+      "followers": 957,
+      "reason": "低于主档，身份未核实；层数对比为形式辅证，不作为日韩女性50K–300K趋势样本",
+      "profile_url": "https://www.tiktok.com/@nemi7612",
+      "latest_ten_likes": [
+        529,
+        426,
+        650,
+        231,
+        254,
+        44,
+        403,
+        828,
+        815,
+        422
+      ],
+      "date_verification": "仅当前卡片观察，未逐条核日期"
+    },
+    {
+      "handle": "@emi_0621",
+      "followers": 10000,
+      "reason": "低于主档，快速跳过",
+      "profile_url": "https://www.tiktok.com/@emi_0621"
+    },
+    {
+      "handle": "@hibiki3i",
+      "followers": 17300,
+      "reason": "低于主档，主页夫妻日常，未继续核身份和日期",
+      "profile_url": "https://www.tiktok.com/@hibiki3i"
+    },
+    {
+      "handle": "@fa_la_lara",
+      "followers": 41200,
+      "reason": "低于主档，快速跳过",
+      "profile_url": "https://www.tiktok.com/@fa_la_lara"
+    },
+    {
+      "handle": "@anohina_10314",
+      "followers": 220300,
+      "reason": "情侣共同账号，不作为女性单人KOL；用于关系日常对照，非跨作者趋势证据",
+      "profile_url": "https://www.tiktok.com/@anohina_10314",
+      "latest10_likes": [
+        3272,
+        7328,
+        "10.9K",
+        "17.7K",
+        "62.1K",
+        9378,
+        7046,
+        4886,
+        "38.1K",
+        "18.9K"
+      ],
+      "observed_post": {
+        "url": "https://www.tiktok.com/@anohina_10314/video/7700444921420975381",
+        "date_display": "1天前",
+        "likes": 3272,
+        "comments": 10,
+        "saves": 134,
+        "caption": "フランスでニキビができてテンションダダ下がりなひなちゃん...😱元気になってよかったよ‼️",
+        "tags": [
+          "カップル",
+          "ニキビ",
+          "カップルの日常",
+          "パリ",
+          "フランス旅行"
+        ],
+        "comments_sample": [
+          {
+            "text": "治らないオチじゃなかった！笑",
+            "likes": 65
+          },
+          {
+            "text": "なに使ったのか知りたい！\n知ってる人教えてー！",
+            "likes": 0
+          }
+        ],
+        "finding": "评论部分关注结尾和使用何物，不能只看标题元気就归为被安慰内核；未见具体近期模板标签。"
+      }
+    },
+    {
+      "handle": "@mmminjoo",
+      "followers": 9632,
+      "reason": "低于主档；韩语猫妆变体与教程的辅助证据",
+      "profile_url": "https://www.tiktok.com/@mmminjoo",
+      "latest10_likes": [
+        868,
+        747,
+        1615,
+        4695,
+        567,
+        772,
+        3887,
+        2026,
+        488,
+        188
+      ],
+      "observed_posts": [
+        {
+          "url": "https://www.tiktok.com/@mmminjoo/video/7698989386683256084",
+          "date_display": "5天前",
+          "likes": 4695,
+          "caption": "핑크 고양이 메이크업 🐈‍⬛ 튜토리얼 궁금해?🩷"
+        },
+        {
+          "url": "https://www.tiktok.com/@mmminjoo/video/7699341552786885909",
+          "date_display": "4天前",
+          "likes": 1615,
+          "caption": "약속했던 핑크 고양이 메이크업 튜토리얼",
+          "audio": "NEON"
+        },
+        {
+          "url": "https://www.tiktok.com/@mmminjoo/video/7699756453871258901",
+          "date_display": "3天前",
+          "likes": 747,
+          "caption": "고양이상 메이크업 몇 단계가 최애야?"
+        }
+      ],
+      "finding": "同题材扩为粉色妆容→教程→阶段比较；不同音源仍可同核，NEON在此是教程BGM而不是跟舞。"
+    }
+  ],
+  "iterations": [
+    {
+      "at": "2026-10-26T10:23:00Z",
+      "query": "퇴근 후 루틴",
+      "reason": "补生活场景方向，关键词用于找新作者而非先判趋势"
+    },
+    {
+      "at": "2026-10-26T10:25:00Z",
+      "query": "체포하겠어 챌린지",
+      "reason": "从上轮品牌ILLIT接续链找个人作者，保留同一作品可比性，避免宽泛生活词旧帖过多"
+    },
+    {
+      "at": "2026-10-26T10:32:50Z",
+      "reason": "用户再次要求不局限舞蹈；保持人物关系、妆容视觉、日常幽默、感官等入口平衡，不用音乐挑战代表全部跟进"
+    },
+    {
+      "at": "2026-10-26T10:42:00Z",
+      "change": "用户恢复完整闭环：适合标签下多个KOL→适合账号情绪内核→选一条参考复刻→吊牌级适配；不能只记录账号"
+    },
+    {
+      "at": "2026-10-26T10:44:00Z",
+      "query": "フリーズドライ 青りんご",
+      "why": "从作者实际#青りんご出发，标签混杂绘画/糖果/捏捏，补充冻干限定检查跨KOL同形式"
+    },
+    {
+      "at": "2026-10-26T10:46:00Z",
+      "query": "猫メイク",
+      "why": "从已观察nemuu猫妆、mio双人猫耳和Nina季节妆容交叉核对具体视觉形式"
+    },
+    {
+      "at": "2026-10-26T10:55:00Z",
+      "query": "パキパキスクイーズ",
+      "why": "从きり实际标签链发现，单帧的硬壳裂开/软内芯反差可能保留感官满足",
+      "finding": "搜索有大量7–9月旧高赞及近1天的新作，不能把旧高赞当新趋势；继续查个人KOL最新"
+    },
+    {
+      "at": "2026-10-26T11:01:00Z",
+      "query": "タオニニ",
+      "why": "沿パキパキスクイーズ作者实际出现的具体玩具词，检查是否有近期跨创作者表达",
+      "finding": "首屏大多6–9月旧内容、购物/商家，多作者近期同形式证据不足，结束这一支。"
+    },
+    {
+      "at": "2026-10-26T11:08:00Z",
+      "query": "고양이 메이크업",
+      "why": "已核日本猫妆近期跨作者同音源，使用韩语同概念检查是否有韩语侧证据，不能由音源名称推定作者国籍",
+      "finding": "近窗韩语：가율5天19.4K同gomanan音源；mmminjoo5天4695粉猫、4天1615教程、3天747分级；여진2天19.5K从豆腐相到猫相。另看到gomanan本人10-6猫妆182.6K、10-8教程59.4K，超出窗口，仅来源时间辅证。"
+    },
+    {
+      "at": "2026-10-26T11:12:00Z",
+      "query": "已发现作者快速跳转",
+      "why": "用户不限定舞蹈，检查生活/关系是否有同样近期跨作者形式",
+      "finding": "Wendy与AnoHina可见自有日常及评论反馈，不能误写成共同趋势；添加为对照或辅助，未做图。"
+    }
+  ],
+  "failures": [
+    {
+      "url": "https://www.tiktok.com/@45sde72",
+      "reason": "页面显示找不到此账号，不把历史链接当当前作者"
+    },
+    {
+      "url": "https://www.tiktok.com/@kiri_asmr1/video/7700476725578239239",
+      "message": "回访直链ERR_HTTP_RESPONSE_CODE_FAILURE；此前已核内容仍保留，改通过UI搜索"
+    },
+    {
+      "at": "2026-10-26T11:16:27Z",
+      "service": "本地HTML浏览器预览",
+      "reason": "file协议被浏览器安全策略阻止；未绕过，未宣称完成视觉预览；本地生成、数据关系和链接存在性已校验。"
+    }
+  ],
+  "limitations": [
+    "主页最新10条不等于近10天，原帖日期单独记录。",
+    "卡片点赞为原站累计快照；无曝光、投放、成本或同等发布时龄控制，不作因果收益。",
+    "作者国籍自述、语言市场、观众所在地分别处理；不从外观推断观众性别国籍。",
+    "本轮以标题、封面、短片段和日期为主；未完整观看者不宣称完整观看。"
+  ],
+  "adaptations": [
+    {
+      "id": "loop01",
+      "topic": "猫妆／gomanan音源",
+      "support": [
+        "R2-JP06-P01",
+        "R2-JP07-P01",
+        "R2-JP03-P02",
+        "R2-KR03-P01"
+      ],
+      "kernel": "猫系气质的突然显现；审美愉悦与目光魅力（工作推断）",
+      "reference": "R2-JP07-P01",
+      "exclude_from_kernel": "nemuu双人后景抢镜归为幽默变体，不混入单人魅力内核",
+      "replicate": "Airi室内棕门背景、头肩近景、微侧头与冷色目光；主体替换为真实猫体在在",
+      "adapt": "保留同一目光瞬间，收紧取景、眼神接触、紫色天然毛色对比；无衣物、无文字、无额外剧情",
+      "status": "two_images_generated_not_accepted",
+      "limits": "跨作者近期同音源/同题材成立；来源作者10月6日已有帖，只能说明仍在扩散，初主升和在在适配胜率未证。",
+      "evaluation": "B眼神/裁切稍强化但仍是漂亮猫脸；原作妆前后改变与人格外貌效应未被单帧保留，不判为吊牌达标。非用户验收。",
+      "images": [
+        "keyframes/loop01/reference-replica-a.png",
+        "keyframes/loop01/tag-frame-b.png"
+      ],
+      "additional_evidence": [
+        "https://www.tiktok.com/@kimkayul/video/7698708688390999317"
+      ]
+    }
+  ],
+  "summary": [
+    "猫妆是本轮较明确的跨语言同形式线索：こちゃん、Airi、가율在1–5天内使用gomanan同音源；nemuu是双人幽默变体，单列。",
+    "时间边界已修正：gomanan本人10月6日已有同题材帖，本轮只能确认近期延续/扩散，不能证明初主升。",
+    "已补回最终环节：选Airi原帖→在在复刻A→吊牌适配B。两张均已生成；评价为单帧丢失变化感，尚未通过，不代表用户验收。",
+    "冻干青苹果/脆壳捏捏未补齐近期同档多作者证据；家庭和情侣日常作为对照，不强行归为趋势。"
+  ],
+  "workflow_rule": "标签/音源发现→多位KOL核同内核（不是同TAG就算）→选择其中一帖→先用在在复刻关键画面→吊牌级适配→评估是否保住原帖情绪作用→进入下个标签。证据不足记缺口，不硬生成。",
+  "completed_at": "2026-10-26T11:16:27Z",
+  "elapsed_note": "约一小时，含前台观察、两次关键帧生成与归档；不是连续视频观看时间。"
+}
