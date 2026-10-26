@@ -1,6 +1,6 @@
 # 日韩 TikTok KOL 快览
 
-[第三轮进行中：当前观察](round3/README.md) · [已获用户肯定：みお微表情→在在四帧案例](round3/MIO_MICROEXPRESSION_CASE.md)
+[第三轮：标签链与两个适配测试](round3/README.md) · [微表情四帧案例](round3/MIO_MICROEXPRESSION_CASE.md) · [同款美甲案例](round3/BAMBI_MANICURE_CASE.md)
 
 [第二轮：非舞蹈扩展、猫妆跨语言证据与在在关键帧闭环](round2/README.md) · [第二轮网页](round2/index.html)
 

@@ -64,6 +64,8 @@ def normalized_records(data):
         p["account"] = first_field(p, "account", "account_id")
         p["comments"] = first_field(p, "comments", "comments_count")
         p["tags"] = first_field(p, "tags", "hashtags", default=[])
+        p["date_display"] = first_field(p, "date_display", "published_display")
+        p["visual"] = first_field(p, "visual", "visual_observation", "observation", default="")
         posts.append(p)
     comments = []
     for original in data.get("comments", []):
@@ -192,7 +194,7 @@ def account_details(a, posts, comments):
         for key, label in (("visual", "画面"), ("duration", "时长"), ("evidence_depth", "观察深度"),
                            ("sound", "音轨"), ("audio", "音轨记录"), ("brand_mention", "品牌提及"),
                            ("commercial_evidence", "商业证据"), ("promotional_disclosure", "页面披露"),
-                           ("limits", "本帖边界")):
+                           ("limits", "本帖边界"), ("decision", "本帖决策")):
             if p.get(key):
                 rows.append(f'<p class="{"commercial" if key == "commercial_evidence" else "muted"}">{label}：{e(as_text(p[key]))}</p>')
         if p.get("tags"):
@@ -257,7 +259,7 @@ def adaptation_block(item, posts_by_id):
     if not isinstance(support, list):
         support = [support]
     matched = [posts_by_id[str(value)] for value in support if str(value) in posts_by_id]
-    support_accounts = {p.get("account") for p in matched if p.get("account")}
+    support_accounts = {p.get("account") or p.get("account_id") for p in matched if p.get("account") or p.get("account_id")}
     fields = [
         ("标签 / 题材", e(item.get("topic") or item.get("tag") or "待记录")),
         ("支持帖子 support", "；".join(post_ref(x) for x in support) or "尚未记录"),
@@ -269,9 +271,12 @@ def adaptation_block(item, posts_by_id):
     ]
     parts = [f'<article class="adaptation"><p><strong>适配闭环 · {e(item.get("id", "未编号"))}</strong></p>',
              f'<p class="adapt-status {status_class}"><strong>{e(status_label)}</strong></p>',
-             '<p class="muted">标签 → 多KOL证据 → 内核 → 选参照 → 复刻 / 适配 → 评价</p>',
+             '<p class="muted">标签 / 指定参考 → 支持证据 → 内核 → 选参照 → 复刻 / 适配 → 评价</p>',
              f'<p class="muted">支持项在本轮匹配到{len(matched)}条帖子、{len(support_accounts)}个账号；数量本身不证明同一内核。</p>']
     parts += [f'<p><strong>{label}：</strong>{value}</p>' for label, value in fields]
+    for field, label in (("case_file", "完整案例记录"), ("prompt_file", "生成提示词")):
+        if item.get(field):
+            parts.append(f'<p>{link(label, item[field])}</p>')
     if item.get("exclude_from_kernel"):
         parts.append(f'<p class="muted">不纳入核心：{e(as_text(item["exclude_from_kernel"]))}</p>')
     if item.get("limits"):
@@ -342,7 +347,8 @@ def build(data, source_hash):
     posts_by_id = {p["id"]: p for p in posts}
     adaptation_blocks = [adaptation_block(item, posts_by_id) for item in data.get("adaptations", [])]
 
-    md_lines = ["# 日韩 TikTok 女性KOL快览 · 第三轮", "", f"目标50K–300K粉丝 · 近10天 {dates} · {status}", "", timing, "", "**本轮实际观察**", ""]
+    gate = "50K–300K为优先入口，可按内容放宽；近期主升证据仍是入选硬门槛。两次用户指定视觉测试不计为趋势验证通过。"
+    md_lines = ["# 日韩 TikTok 女性KOL快览 · 第三轮", "", f"近10天 {dates} · {status}", "", gate, "", timing, "", "**本轮实际观察**", ""]
     md_lines.extend(f"- {line}" for line in leads)
     md_lines += ["", counts + "。这不是同等深度或全部近期的样本。", "", "| 账号 | 粉丝 | 跟什么 | 怎么表达 | 本次数据 | 是否保留 |", "|---|---:|---|---|---|---|"]
     table_rows = []
@@ -386,7 +392,7 @@ def build(data, source_hash):
     md_lines += ["", "[原始记录](observations.json) · [网页快览](index.html) · [生成脚本](build_report.py)", "", f"生成：{updated}。来源SHA256：`{source_hash}`。运行 `python build_report.py` 可更新两份报告；观察数据不被修改。", ""]
     readme = "\n".join(md_lines)
 
-    header = f'<div class="top"><div><div class="eyebrow">TIKTOK · CREATOR SCAN · ROUND 3</div><h1>看跟什么，再看下一个</h1><p class="meta">日韩女性KOL · 目标50K–300K粉丝 · 近10天 {e(dates)} · {status}</p><p class="meta">{e(timing)}</p></div><nav class="links"><a href="observations.json">原始记录</a> / <a href="README.md">文字版</a></nav></div>'
+    header = f'<div class="top"><div><div class="eyebrow">TIKTOK · CREATOR SCAN · ROUND 3</div><h1>看跟什么，再看下一个</h1><p class="meta">日韩女性KOL · 近10天 {e(dates)} · {status}</p><p class="meta">{e(gate)}</p><p class="meta">{e(timing)}</p></div><nav class="links"><a href="observations.json">原始记录</a> / <a href="README.md">文字版</a></nav></div>'
     intro = '<div class="intro">' + ''.join(f'<p class="{"lead" if i == 0 else ""}">{e(x)}</p>' for i, x in enumerate(leads)) + '</div>'
     table = '<div class="table-wrap"><table><thead><tr>' + ''.join(f'<th>{x}</th>' for x in ["账号", "粉丝", "跟什么", "怎么表达", "本次数据", "是否保留"]) + '</tr></thead><tbody>' + ''.join(table_rows) + '</tbody></table></div>'
     body = header + intro + '<p><strong>本轮实际观察</strong></p>' + f'<p class="meta">{e(counts)}；不表示全部在窗口内或同等深度。</p>' + table + '<p class="note">“跟什么”包含待核线索、自有系列和季节题材，不默认都是外部趋势；保留是快扫建议。表中为累计赞/评，点击数字打开原帖。</p>'
