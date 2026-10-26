@@ -1,0 +1,801 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-10-26T13:31:28Z",
+  "planned_end_at": "2026-10-26T14:31:28Z",
+  "status": "completed",
+  "scope": "INS；日韩入口，粉丝5万～30万优先但可放宽。近期主升为硬门槛；最近10天。具体标签/同款形式链；大众可读、目标用户亦可满足。快广浅，短概述即下一个；符合多作者近期主升且同内核才做在在适配。用户指定单条视觉测试为例外，市场验证分开。 本轮窗口按当地日历日2026-10-17—2026-10-26（含首尾）筛选，不等于严格滚动240小时。",
+  "accounts": [
+    {
+      "handle": "sekootohachan",
+      "url": "https://www.instagram.com/sekootohachan/",
+      "followers": "20.3万",
+      "reason": "#youreunderarrest同标签找到；主页自述Japan、daily/fashion/dance，近期混合舞蹈、发型、自身表情和PR；继续作为标签入口，不把全部作品计作趋势",
+      "observed_at": "2026-10-26T13:36:00Z"
+    },
+    {
+      "handle": "caratbubu_2ga09",
+      "url": "https://www.instagram.com/caratbubu_2ga09/",
+      "followers": "3.3万",
+      "reason": "旧夫妻互动入口回访；粉丝放宽纳入辅助，近期同时有自有节目/猜职业活动与商业合作。",
+      "observed_at": "2026-10-26T13:40:00Z"
+    },
+    {
+      "handle": "milmen9396",
+      "url": "https://www.instagram.com/milmen9396/",
+      "followers": "4.9万",
+      "reason": "旧情侣生活喜剧节点回访；最新一条原创日语对话，未发现具体外部标签",
+      "observed_at": "2026-10-26T13:39:00Z"
+    },
+    {
+      "handle": "som_sisters",
+      "url": "https://www.instagram.com/som_sisters/",
+      "followers": "8359",
+      "reason": "宠物AI主页，作为形式链辅助入口，不计作女性KOL。最近内容含NEON、复印机复制、日常拟人。",
+      "observed_at": "2026-10-26T13:51:00Z"
+    },
+    {
+      "handle": "m03279io",
+      "url": "https://www.instagram.com/m03279io/",
+      "followers": "8.3万",
+      "reason": "前轮TT微表情参考作者；主页直接挂同名TT链接，身份对应可核。INS近帖主要照片/妆容/万圣节拉拉·克劳馥装扮，需核Reels是否同步。",
+      "observed_at": "2026-10-26T13:55:00Z"
+    },
+    {
+      "handle": "hlnak06",
+      "url": "https://www.instagram.com/hlnak06/",
+      "followers": "47.1万",
+      "reason": "由Mio合作帖接到；放宽粉丝量，近期朋友互动/女友视角/装扮。",
+      "observed_at": "2026-10-26T14:00:00Z"
+    },
+    {
+      "handle": "veryong_ee",
+      "url": "https://www.instagram.com/veryong_ee/",
+      "followers": 4958,
+      "reason": "前轮TT同名入口，INS近帖大量品牌新品、赠品和促销说明，当前不继续追营销标签。",
+      "observed_at": "2026-10-26T14:03:00Z"
+    },
+    {
+      "handle": "sw.__.ivw76",
+      "url": "https://www.instagram.com/sw.__.ivw76/",
+      "followers": 1566,
+      "reason": "#체포하겠어接到普通创作者；标题和评论互相接梗，有价值但不混算5万—30万KOL。",
+      "observed_at": "2026-10-26T14:20:40Z"
+    },
+    {
+      "handle": "illit_official",
+      "url": "https://www.instagram.com/illit_official/",
+      "followers": "830.3万",
+      "reason": "仅作为作品正式发布/预热时间线证据，非普通KOL样本。",
+      "observed_at": "2026-10-26T14:22:00Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "De89IJdzY-c",
+      "account": "korean_insider_tips",
+      "url": "https://www.instagram.com/p/De89IJdzY-c/",
+      "date_display": "4小时前",
+      "likes": 31,
+      "comments": null,
+      "tags": [
+        "chiikawa",
+        "ちいかわ",
+        "吉伊卡哇",
+        "먼작귀",
+        "momonga",
+        "モモンガ",
+        "usagi",
+        "うさぎ",
+        "ILLIT",
+        "아일릿",
+        "체포하겠어",
+        "YoureUnderArrest",
+        "kpopdance",
+        "dancechallenge"
+      ],
+      "visual": "两只吉伊卡哇角色，白底与户外背景，警哨/爪部手势；页面标AI内容。",
+      "decision": "近期角色适配实例，数据低且无法仅凭该帖确认主升；不推断具体生成工具。",
+      "observed_at": "2026-10-26T13:34:15Z"
+    },
+    {
+      "id": "Deq853oRxLQ",
+      "account": "sekootohachan",
+      "url": "https://www.instagram.com/p/Deq853oRxLQ/",
+      "date_display": "4天前",
+      "likes": 4178,
+      "comments": null,
+      "tags": [
+        "illit",
+        "youreunderarrest"
+      ],
+      "visual": "普通室内、宽松浅绿上衣和帽子，近中景指向/触唇等手势配合嘴型；并非舞台环境。",
+      "decision": "同期真人采用；评论称官方快拍转载，官方放大是可能混杂，尚未直接核官方快拍。",
+      "observed_at": "2026-10-26T13:35:21Z"
+    },
+    {
+      "id": "DetOFkZBVOf",
+      "account": "hebi_kekke",
+      "url": "https://www.instagram.com/p/DetOFkZBVOf/",
+      "date_display": "6天前",
+      "likes": 903,
+      "comments": 1,
+      "reposts": 44,
+      "tags": [
+        "illit",
+        "youreunderarrest",
+        "dance",
+        "fyp"
+      ],
+      "visual": "封面及标题显示镜面舞蹈教程；专业舞蹈源节点，非女性主档。",
+      "decision": "另一个近期采用节点；只作趋势旁证。",
+      "observed_at": "2026-10-26T13:36:00Z"
+    },
+    {
+      "id": "De9YzW_B8Es",
+      "account": "hebi_kekke",
+      "url": "https://www.instagram.com/hebi_kekke/reel/De9YzW_B8Es/",
+      "date_display": "8—9分钟前",
+      "likes": 27,
+      "comments": 1,
+      "reposts": 1,
+      "tags": [
+        "bts",
+        "straykids",
+        "dance",
+        "fyp"
+      ],
+      "visual": "两位男舞者并排，全身镜面教程；画面标BTS×SKZ，音源显示n2.beats原创音频。",
+      "decision": "刚发布不等于主升；只有团体大标签，记录具体命名混搭候选，未加深。",
+      "observed_at": "2026-10-26T13:37:00Z"
+    },
+    {
+      "id": "DewkQCHSTRt",
+      "account": "caratbubu_2ga09",
+      "url": "https://www.instagram.com/caratbubu_2ga09/reel/DewkQCHSTRt/",
+      "date_display": "4天前",
+      "likes": 6486,
+      "tags": [
+        "육퇴",
+        "무반주댄스",
+        "캐럿부부",
+        "직업맞추기"
+      ],
+      "visual": "丈夫独自跳舞，叠加既有观众询问职业的评论；文案发起猜职业并抽送5份咖啡券。",
+      "decision": "账号人物悬念+抽奖，不能视为纯模板自然传播。",
+      "observed_at": "2026-10-26T13:39:00Z"
+    },
+    {
+      "id": "De9UC5SJXRo",
+      "account": "milmen9396",
+      "url": "https://www.instagram.com/milmen9396/reel/De9UC5SJXRo/",
+      "date_display": "54分钟前",
+      "likes": 138,
+      "tags": [],
+      "visual": "横屏情侣对话嵌竖屏黑边，依赖日语字幕与互动，标题说若被甩会发报告。",
+      "decision": "原创人物关系段子；未见近期跨作者模板，不追原创音频。",
+      "observed_at": "2026-10-26T13:40:00Z"
+    },
+    {
+      "id": "De0cN4-KPmc",
+      "account": "hanyoungju_love",
+      "url": "https://www.instagram.com/hanyoungju_love/reel/De0cN4-KPmc/",
+      "date_display": "3天前",
+      "likes": 15,
+      "tags": [
+        "요즘유행",
+        "초딩맘",
+        "워킹맘",
+        "엄마표영어",
+        "길고양이"
+      ],
+      "visual": "居家儿童表演片段叠大字，页面标AI内容；标题自述近期反复刷到后模仿。",
+      "sound_url": "https://www.instagram.com/reels/audio/28613566811599367/",
+      "decision": "作者自述跟进；音源页仅1条Reel、227次播放，无法向多作者采用延伸，止于线索。",
+      "observed_at": "2026-10-26T13:46:00Z"
+    },
+    {
+      "id": "DewCdq3hEQ5",
+      "account": "som_sisters",
+      "url": "https://www.instagram.com/p/DewCdq3hEQ5/",
+      "date_display": "5天前",
+      "likes": 752,
+      "comments_count": 25,
+      "reposts": 18,
+      "tags": [
+        "아기말티즈",
+        "귀염뽀짝",
+        "cute",
+        "요즘유행",
+        "밈"
+      ],
+      "visual": "两只白色小狗穿同款短上衣和宽裤，以双足舞蹈跟NEON；页面AI标识。",
+      "sound_url": "https://www.instagram.com/reels/audio/39195021146813126/",
+      "decision": "已知NEON的后续宠物适配，不作为新一轮初主升证据。",
+      "observed_at": "2026-10-26T13:48:00Z"
+    },
+    {
+      "id": "De6IKB8BgzR",
+      "account": "som_sisters",
+      "url": "https://www.instagram.com/som_sisters/reel/De6IKB8BgzR/",
+      "date_display": "1天前",
+      "likes": 380,
+      "tags": [
+        "아기말티즈",
+        "귀염뽀짝",
+        "cute",
+        "puppy",
+        "fyp"
+      ],
+      "visual": "复印机输出一排穿同款衣服的迷你白狗，把复制转成可爱增量。",
+      "sound_url": "https://www.instagram.com/reels/audio/39321117584202630/",
+      "decision": "具体形式线索；检索复印机形式，尚无近期多作者采用证据。",
+      "observed_at": "2026-10-26T13:51:40Z"
+    },
+    {
+      "id": "DegfcMeSA2z",
+      "account": "m03279io",
+      "url": "https://www.instagram.com/m03279io/reel/DegfcMeSA2z/",
+      "date_display": "10月15日",
+      "likes": "1万",
+      "views": "32.5万",
+      "sound_url": "https://www.instagram.com/reels/audio/28552271094465062/",
+      "visual": "发型变化展示，横向片段置于竖屏黑边中；标题谈AND误写END及换中长发。",
+      "decision": "超出近10天，排除当前样本；仅音源作接续入口。",
+      "observed_at": "2026-10-26T13:56:00Z"
+    },
+    {
+      "id": "De1p_qJPh6T",
+      "account": "arswym._.1023",
+      "url": "https://www.instagram.com/p/De1p_qJPh6T/",
+      "date_display": "3天前（标题标已编辑2天）",
+      "likes": 126,
+      "comments_count": 2,
+      "reposts": 8,
+      "views": "2597（发现页）",
+      "tags": [
+        "upsidedown",
+        "roundandround",
+        "birthday",
+        "dance",
+        "fypppppppppp"
+      ],
+      "visual": "居家人物向镜头伸掌，按歌词字幕UPSiDE等做翻转/手势，横片加竖屏黑边；属于同曲剪辑线索。",
+      "sound_url": "https://www.instagram.com/reels/audio/29127100840309584/",
+      "decision": "从Mio音源页进入，但帖子音源ID不同；不能把所有音源页卡片当严格同一音源。日期符合，地域未核。",
+      "observed_at": "2026-10-26T13:58:00Z"
+    },
+    {
+      "id": "Den9sBNzrH0",
+      "account": "tty._.115 × y_y._.na",
+      "url": "https://www.instagram.com/p/Den9sBNzrH0/",
+      "date_display": "10月18日",
+      "likes": null,
+      "comments_count": 0,
+      "views": 4339,
+      "sound_url": "https://www.instagram.com/reels/audio/28938544859121563/",
+      "visual": "室内双人同款发夹，前景手势，横向素材上下黑边；截图未覆盖全部歌词翻转过程。",
+      "decision": "进入同音源结果的跨作者候选；单独音源ID不同，尚未完整确认同剪辑模板。",
+      "observed_at": "2026-10-26T13:58:50Z"
+    },
+    {
+      "id": "Deyh1kdT3ti",
+      "account": "hlnak06",
+      "url": "https://www.instagram.com/p/Deyh1kdT3ti/",
+      "date_display": "4天前",
+      "likes": "4.2万",
+      "views": "96.8万",
+      "tags": [],
+      "caption": "如果我成为你的女友，虽然任性、话题跳跃，但会每天让你开心、一起去很多地方（译述）",
+      "visual": "他人镜头中日常互动笑脸的合集；人物靠近镜头，关系视角鲜明。",
+      "decision": "当前高赞表达参考；无明确同款标签/可追音源，未证实趋势。",
+      "observed_at": "2026-10-26T14:01:00Z"
+    },
+    {
+      "id": "De0feHkSXrg",
+      "account": "jjashley_j",
+      "url": "https://www.instagram.com/p/De0feHkSXrg/",
+      "date_display": "3天前",
+      "likes": 27,
+      "comments_count": 0,
+      "reposts": 3,
+      "tags": [
+        "라면말려먹기",
+        "라면",
+        "먹방",
+        "mukbang",
+        "reels"
+      ],
+      "visual": "真人近景吃已沥出晾过的泡面，比较口感；非新产品广告标签。",
+      "decision": "同一作者跨平台接续已核；本条INS数据低，不据TT候选推INS也爆。",
+      "observed_at": "2026-10-26T14:10:00Z"
+    },
+    {
+      "id": "De5_0HrvL08",
+      "account": "hamtti_eats",
+      "url": "https://www.instagram.com/p/De5_0HrvL08/",
+      "date_display": "1天前",
+      "likes": 3247,
+      "comments_count": 34,
+      "reposts": 71,
+      "tags": [],
+      "caption": "作者称因许多influencer尝试而跟做，归因喜剧演员유영우；归因未独立核验",
+      "visual": "把沥出的面在大平盘摊开，比较泡菜/鱿鱼酱/蛋黄配料，吃播评测。",
+      "decision": "同一具体吃法有跨作者近帖；评论显示既有口味探索也有旧习惯重命名，不代表起始就在这10天。",
+      "observed_at": "2026-10-26T14:11:00Z"
+    },
+    {
+      "id": "De8ItbRSiuF",
+      "account": "jjashley_j",
+      "url": "https://www.instagram.com/p/De8ItbRSiuF/",
+      "date_display": "12小时前",
+      "likes": 15,
+      "comments_count": 0,
+      "reposts": 2,
+      "tags": [
+        "闪身步",
+        "shanshenbu",
+        "샨션부",
+        "POV",
+        "Reels"
+      ],
+      "visual": "乱房间+抱衣服+快速移动，标题设定妈妈突然要进房间；用同款动作表达急忙收拾/应对。",
+      "decision": "情境适配已经出现但数据低，不把可理解等同受众验证；继续查同标签他人。",
+      "observed_at": "2026-10-26T14:12:00Z"
+    },
+    {
+      "id": "DewptSzzZxR",
+      "account": "_gaga005_",
+      "url": "https://www.instagram.com/p/DewptSzzZxR/",
+      "date_display": "4天前",
+      "likes": 5643,
+      "comments_count": 66,
+      "reposts": 160,
+      "tags": [
+        "闪身步",
+        "閃身步",
+        "kungfu",
+        "chinese"
+      ],
+      "caption": "DAY 2 of me practicing ShanShenBu",
+      "visual": "户外单人练习，非女性KOL主样本；地域未核。",
+      "decision": "用于跨作者传播对照，不延伸为日韩女性主样本。",
+      "observed_at": "2026-10-26T14:14:00Z"
+    },
+    {
+      "id": "De6nVZ_hLaR",
+      "account": "couragetaekwondokk",
+      "url": "https://www.instagram.com/p/De6nVZ_hLaR/",
+      "date_display": "1天前",
+      "likes": 86,
+      "comments_count": 1,
+      "reposts": 4,
+      "tags": [
+        "shanshenbu",
+        "courageiscontagious",
+        "funny",
+        "taekwondo",
+        "trend"
+      ],
+      "decision": "跆拳道账号、主页相关帖标Sabah/KotaKinabalu，非日韩女性KOL；只记接续，不深入。",
+      "observed_at": "2026-10-26T14:14:20Z"
+    },
+    {
+      "id": "De2wAfZytPU",
+      "account": "jjashley_j",
+      "url": "https://www.instagram.com/p/De2wAfZytPU/",
+      "date_display": "2天前",
+      "likes": 48,
+      "comments_count": 1,
+      "reposts": 7,
+      "tags": [
+        "물만난광어",
+        "물만난상어",
+        "jjashley",
+        "재슬리",
+        "reels"
+      ],
+      "visual": "海底游戏样式背景、分值字样、把人物变成游动生物；标题“如鱼得水的鲨鱼”变体。",
+      "decision": "跨语言价值尚不清楚，查看标签后判断是否需本土梗知识。",
+      "observed_at": "2026-10-26T14:15:00Z"
+    },
+    {
+      "id": "DesiFyCy2TT",
+      "account": "mrjo_music",
+      "url": "https://www.instagram.com/mrjo_music/reel/DesiFyCy2TT/",
+      "date_display": "6天前",
+      "likes": 6270,
+      "tags": [
+        "물만난광어",
+        "조충현",
+        "챌린지",
+        "밈",
+        "higgsfield"
+      ],
+      "visual": "人脸鱼体在电梯/卡拉OK等场景中游动；页面标AI内容，作者标签higgsfield。",
+      "decision": "明确AI改写形式，工具仅作者标签自述；不据此确认具体工作流。非女性KOL主样本。",
+      "observed_at": "2026-10-26T14:17:00Z"
+    },
+    {
+      "id": "DewkP76IDf1",
+      "account": "sw.__.ivw76",
+      "url": "https://www.instagram.com/sw.__.ivw76/reel/DewkP76IDf1/",
+      "date_display": "5天前",
+      "likes": 414,
+      "tags": [
+        "체포하겠어",
+        "reels",
+        "dance",
+        "fyp",
+        "시험기간"
+      ],
+      "caption": "期中考试，我要逮捕你（译述）",
+      "visual": "夜间室外全身跟拍，用标题把歌句对象换成期中考试。",
+      "decision": "新近表达改写+评论跟梗成立；账号规模待核，不直接称成熟KOL。",
+      "observed_at": "2026-10-26T14:20:00Z"
+    },
+    {
+      "id": "De89v1Bz3rh",
+      "account": "illit_official",
+      "url": "https://www.instagram.com/illit_official/reel/De89v1Bz3rh/",
+      "date_display": "4小时前",
+      "likes": "22.6万",
+      "tags": [
+        "체포하겠어",
+        "You_re_Under_Arrest",
+        "ILLIT",
+        "아일릿"
+      ],
+      "caption": "#체포하겠어 is OUT NOW",
+      "decision": "官方发布节点，不能与普通创作者数据混算或直接推出初主升。",
+      "observed_at": "2026-10-26T14:22:00Z",
+      "metric_snapshots": [
+        {
+          "at": "2026-10-26T14:22:00Z",
+          "likes_display": "22.6万"
+        },
+        {
+          "at": "2026-10-26T14:29:14Z",
+          "likes_display": "23.1万",
+          "comments_display": "710",
+          "reposts_display": "1.9万"
+        }
+      ],
+      "metric_note": "两次页面显示的四舍五入累计数；只证明该官方帖短时计数上升，不代表独立观众、自然传播或普通作者采用增长。"
+    },
+    {
+      "id": "De1nbdkzKCb",
+      "account": "illit_official",
+      "url": "https://www.instagram.com/illit_official/reel/De1nbdkzKCb/",
+      "date_display": null,
+      "likes": null,
+      "tags": [
+        "ILLIT",
+        "아일릿",
+        "BREAK_EVEN",
+        "체포하겠어",
+        "You_re_Under_Arrest"
+      ],
+      "caption": "Official Teaser 1：2026.10.26 6PM (KST)",
+      "decision": "只读主页非置顶预告卡片，确认预告指定上线时间；未打开计数/发帖日期。",
+      "observed_at": "2026-10-26T14:22:00Z"
+    },
+    {
+      "id": "DexwMzlvt1k",
+      "account": "incheon_girls_high_school",
+      "url": "https://www.instagram.com/incheon_girls_high_school/reel/DexwMzlvt1k/",
+      "date_display": "4天前",
+      "likes": 119,
+      "tags": [
+        "인천여고",
+        "인천여자고등학교",
+        "학생회",
+        "교복캠페인",
+        "체포하겠어"
+      ],
+      "caption": "没穿校服的你！我要逮捕你。学生会说明10月21日至11月4日校服活动（译述）。",
+      "visual": "两人穿熊形象服、戴警帽，在学校门口跟拍；非AI猫视频。",
+      "decision": "学生会/校园活动辅助样本；证明可将歌句改成具体生活规则，不计为女性KOL或大众品牌。",
+      "observed_at": "2026-10-26T14:27:30Z"
+    }
+  ],
+  "comments": [
+    {
+      "post": "Deq853oRxLQ",
+      "text": "两条评论的合并概述：称被ILLIT官方账号放入快拍；各自115、46赞。",
+      "likes": null,
+      "meaning": "观众把被官方看见作为事件；不能将留言当作已直接核验的转载事实。",
+      "comment_count": 2,
+      "individual_likes": [
+        115,
+        46
+      ],
+      "is_summary": true
+    },
+    {
+      "post": "DewkQCHSTRt",
+      "text": "와이프힐링맨❤️🔥",
+      "likes": 26,
+      "meaning": "把丈夫表现理解成让妻子开心的人，存在关系价值反馈。",
+      "source": "https://www.instagram.com/p/DewkQCHSTRt/c/18639541933011393/"
+    },
+    {
+      "post_id": "DewCdq3hEQ5",
+      "account": "vozestudio",
+      "url": "https://www.instagram.com/p/DewCdq3hEQ5/c/18082240811383669/",
+      "text": "우와~ 크롭탑 까지 ❤️ 😍",
+      "translation": "哇，连短上衣也有",
+      "reading": "评论关注服装模仿的细节；不能代表全体受众。",
+      "likes": null
+    },
+    {
+      "post_id": "Deyh1kdT3ti",
+      "text": "ワシ目線じゃん",
+      "translation": "这就是我的视角啊",
+      "likes": 127,
+      "url": "https://www.instagram.com/p/Deyh1kdT3ti/c/18112608215129774/",
+      "reading": "直接把镜头读成关系中的自己；单条评论，不代表全体。"
+    },
+    {
+      "post_id": "Deyh1kdT3ti",
+      "text": "ちなみに可愛すぎて助かったりとかはしてる⸝⸝ᴗ ̫ ᴗ⸝⸝",
+      "translation": "顺便说，可爱到有被拯救",
+      "likes": 131,
+      "url": "https://www.instagram.com/p/Deyh1kdT3ti/c/17988085617064443/",
+      "reading": "可爱/舒缓反馈，同时可能含作者粉丝效应。"
+    },
+    {
+      "post_id": "De5_0HrvL08",
+      "text": "초딩때 동생이 저렇게 말려 먹던게.... 지금 유행이라니",
+      "translation": "小学时弟弟就那样晾着吃，现在竟流行起来了",
+      "likes": null,
+      "reading": "旧日常行为被重新命名/展示的反馈；不是历史起源证据。"
+    },
+    {
+      "post_id": "De5_0HrvL08",
+      "text": "마요네즈가 찐인데………………….",
+      "translation": "加蛋黄酱才是真的",
+      "likes": 15,
+      "reading": "参与式补充吃法，而非单纯夸作者。"
+    },
+    {
+      "post_id": "De5_0HrvL08",
+      "text": "ㅋㅋㅋㅋㅋ 맛있는 국물로 촉촉하게 먹기루❤️",
+      "translation": "哈哈，还是用美味的汤汁湿润着吃吧",
+      "likes": 9,
+      "reading": "存在不跟做/偏好原吃法的反馈，不能只收正向。"
+    },
+    {
+      "post_id": "DewkP76IDf1",
+      "text": "언니 제 중간고사도 좀 체포해주세욥,,💘",
+      "translation": "姐姐，请把我的期中考试也逮捕吧",
+      "likes": null,
+      "url": "https://www.instagram.com/p/DewkP76IDf1/c/18121608508985564/",
+      "reading": "评论沿作者设定接出共同烦恼，支持该条情绪改写被理解。"
+    },
+    {
+      "post_id": "DewkP76IDf1",
+      "text": "공부 안하고 릴스찍어서 체포",
+      "translation": "不学习拍Reels，所以逮捕",
+      "likes": 1,
+      "url": "https://www.instagram.com/p/DewkP76IDf1/c/18189364060420405/",
+      "reading": "在同一抓捕语义内反向打趣作者。"
+    },
+    {
+      "post_id": "De89v1Bz3rh",
+      "url": "https://www.instagram.com/p/De89v1Bz3rh/c/18171865507466620/",
+      "text": "i think this dance must be difficult, so i need iroha dance tutorial 😭😭",
+      "likes": 1829,
+      "interpretation": "明确请求舞蹈教程，说明部分观众有模仿参与需求；不等于已经跟拍。",
+      "observed_at": "2026-10-26T14:29:14Z"
+    },
+    {
+      "post_id": "De89v1Bz3rh",
+      "url": "https://www.instagram.com/p/De89v1Bz3rh/c/18104676680640099/",
+      "text": "Make dance with Song Kang‼️",
+      "likes": 111,
+      "interpretation": "给官方递合作跟拍选题；属于请求，不能计作已发生合作。",
+      "observed_at": "2026-10-26T14:29:14Z"
+    }
+  ],
+  "chains": [
+    {
+      "topic": "#youreunderarrest",
+      "from": "TT近期候选跨平台核验",
+      "via": "INS具体标签→真人世古乙羽→近帖；另核教程作者与角色动画",
+      "source_posts": [
+        "DetOFkZBVOf",
+        "Deq853oRxLQ",
+        "De89IJdzY-c",
+        "DewkP76IDf1",
+        "De89v1Bz3rh",
+        "De1nbdkzKCb",
+        "DexwMzlvt1k"
+      ],
+      "finding": "6天前镜面教程、4天前真人版本、4小时前角色动画；同名标签含动漫等旧内容。近期跨作者采用成立，缺此前每日采用基线。 韩语标签补核5天前“逮捕考试”普通作者版，评论跟梗，但初主升未证。 官方主页预告指定2026-10-26 18:00 KST，OUT NOW详情为4小时前/22.6万赞。因此前几天跟拍属于正式发行前预热采用，今天进入正式发布；自然/合作传播未全核。 另见4天前学生会熊形象版/119赞，将歌句改成“逮捕没穿校服的人”；作为机构辅助样本，不混算女性KOL。 最后复查官方帖显示23.1万赞（前次22.6万），并见1829赞评论索要舞蹈教程、111赞评论请求与Song Kang跟拍；官方计数增长与参与意向单列，不充当普通作者采用曲线。",
+      "decision": "主升候选，未达到确认门槛；先不生成适配"
+    },
+    {
+      "topic": "#무반주댄스（无伴奏舞）",
+      "from": "夫妻账号最近猜职业帖",
+      "via": "原帖标签→标签页→另一条8小时前育儿记录",
+      "source_posts": [
+        "DewkQCHSTRt",
+        "https://www.instagram.com/bae__tree/reel/De8heOkPKg3/"
+      ],
+      "finding": "标签页混合自有夫妻系列、儿童随意舞蹈及旧内容；8小时前bae__tree新帖也是宝宝日常。未形成近期同模板集中采用证据。",
+      "decision": "跳过：宽泛常青动作标签，而非已确认近期主升形式"
+    },
+    {
+      "topic": "复印机复制宠物",
+      "from": "Som最近NEON→作者近帖",
+      "via": "1天前复制小狗→#복사기搜索→2月兔子幸运草旧作",
+      "source_posts": [
+        "De6IKB8BgzR",
+        "https://www.instagram.com/lucky_clo_official/reel/DVQMlMzgfVT/"
+      ],
+      "finding": "一眼可懂的可爱增量，但尚无近期多作者集中采用。",
+      "decision": "保留形式线索，不生成趋势适配"
+    },
+    {
+      "topic": "Upside Down / Round and Round 手势剪辑",
+      "from": "Mio INS最新Reels（10月15日，超窗入口）",
+      "via": "音源页→3天前个人版→10月18日双人版",
+      "source_posts": [
+        "DegfcMeSA2z",
+        "De1p_qJPh6T",
+        "Den9sBNzrH0"
+      ],
+      "finding": "同音源页显示3053条Reels，抽查各帖音频ID不同。3天前版本确认UpsideDown/roundandround标签；双人版本只确认近镜头手势，未完整核同剪辑。",
+      "decision": "近期采用线索，主升未证实；不进入生成"
+    },
+    {
+      "topic": "#라면말려먹기",
+      "from": "TT前轮两位不同作者→INS同名具体标签",
+      "via": "标签少于100篇→超窗10月16日lee_damdam→3天前jjashley_j→1天前hamtti_eats",
+      "source_posts": [
+        "De0feHkSXrg",
+        "De5_0HrvL08",
+        "https://www.instagram.com/lee_damdam/reel/DejUNrYyh9k/"
+      ],
+      "finding": "当前跨作者采用可见，INS两条分别27赞和3247赞。作者称跟做、评论有人视为旧习惯再流行；没有每日新增序列。",
+      "decision": "保留近期接续候选，未确认初主升；不跨平台移植热度"
+    },
+    {
+      "topic": "#闪身步 / #shanshenbu",
+      "from": "泡面吃法→jjashley_j近帖",
+      "via": "12小时前房间POV适配→标签→4天前户外练习→1天前跆拳道版本",
+      "source_posts": [
+        "De8ItbRSiuF",
+        "DewptSzzZxR",
+        "De6nVZ_hLaR"
+      ],
+      "finding": "跨情境/跨作者接续可见，但同时有10月8日旧真人版本；仅能说仍有人跟进。非日韩样本单列。",
+      "decision": "持续传播候选；初主升未证实，不进入适配"
+    },
+    {
+      "topic": "#물만난광어",
+      "from": "jjashley_j另一个近帖标签",
+      "via": "2天前鲨鱼变体→标签页真人扑腾/计分形式→6天前mrjo_music人脸鱼体AI版",
+      "source_posts": [
+        "De2wAfZytPU",
+        "DesiFyCy2TT"
+      ],
+      "finding": "近期不同作者变体可见；相同外壳为鱼/游动/游戏视效，现有样本偏荒诞猎奇。",
+      "decision": "低优先；目标情绪匹配和主升均未证实，不生成"
+    }
+  ],
+  "queries": [
+    {
+      "query": "#youreunderarrest",
+      "why": "承接TT刚发现的具体新歌挑战；检查INS是否有同窗采用",
+      "finding": "标签搜索5000+累计，混有同名动漫和其他内容；不能直接视为本次挑战体量",
+      "at": "2026-10-26T13:34:00Z"
+    },
+    {
+      "query": "요즘유행 → #요즘유행",
+      "why": "旧账号以自有系列为主，临时寻找近期具体玩法种子；非将此大词当趋势标签",
+      "finding": "无井号先返回同名账号，其中首个为带货；改话题入口，仍需逐条核日期"
+    },
+    {
+      "query": "#복사기",
+      "reason": "从Som复制宠物形式反查同款；原帖未挂此标签，所以是扩展核验",
+      "finding": "标签混合设备/职场/旧AI作品；兔子复印幸运草作品为2月27日，非近期采用。",
+      "observed_at": "2026-10-26T13:54:00Z"
+    },
+    {
+      "query": "#라면말려먹기",
+      "reason": "前轮TT已有不同账号近帖，核INS跨平台接续",
+      "finding": "标签提示少于100篇；网格多个同款动作，必须逐条核日期。",
+      "observed_at": "2026-10-26T14:06:20Z"
+    },
+    {
+      "query": "#체포하겠어",
+      "reason": "英文同名标签含旧动画，改用官方韩语歌名减少歧义",
+      "finding": "搜索提示1000+篇；页内官方/媒体/普通创作者混合，需分层。",
+      "observed_at": "2026-10-26T14:18:40Z"
+    }
+  ],
+  "exclusions": [
+    {
+      "topic": "#メロジョイダンス",
+      "source": "https://www.instagram.com/sekootohachan/reel/DelzSLdRNEL/",
+      "reason": "标题点名mellojoy与品牌账号；当前优先非营销标签，日期未核，不加深。"
+    },
+    {
+      "topic": "BTS×SKZ混搭",
+      "reason": "作者自称Trend，当前未核多作者近期新增采用；不从泛团体标签展开",
+      "source": "https://www.instagram.com/hebi_kekke/reel/De9YzW_B8Es/"
+    },
+    {
+      "account": "enduu_0828",
+      "url": "https://www.instagram.com/enduu_0828/",
+      "followers": 6158,
+      "reason": "旧资料重访入口：最新主页主要学校/日常自有喜剧和演出推广，没有从可见标题找到近期具体跟进标签；不深挖旧系列。",
+      "observed_at": "2026-10-26T13:37:30Z"
+    },
+    {
+      "topic": "无伴奏标签新帖",
+      "source": "https://www.instagram.com/bae__tree/reel/De8heOkPKg3/",
+      "date_display": "8小时前",
+      "reason": "宝宝日常记录，只有动作类型重叠，没有与夫妻猜职业相同模板；不进一步采集"
+    },
+    {
+      "account": "iamtwinkle_",
+      "url": "https://www.instagram.com/iamtwinkle_/",
+      "followers": "4.9万",
+      "reason": "最新主页仍是自身钩织品与生活；作者明确提到2019年前后创作的常青包款。未见近期外部具名形式，不再深挖。"
+    },
+    {
+      "account": "yozm.ige",
+      "url": "https://www.instagram.com/yozm.ige/",
+      "followers": 3253,
+      "reason": "名字声称最近流行，但主页以Coupang商品、评论索链接和促销为主；不作为自然玩法趋势节点。"
+    },
+    {
+      "url": "https://www.instagram.com/lucky_clo_official/reel/DVQMlMzgfVT/",
+      "account": "lucky_clo_official",
+      "reason": "2月27日旧作品，不能支持最近10天主升；复制的是四叶草而非宠物，内核类比非同模板。"
+    },
+    {
+      "account": "veryong_ee",
+      "url": "https://www.instagram.com/veryong_ee/",
+      "reason": "最近卡片集中Godiva麻薯、12层糯米巧克力快闪、蛋白粉等商业产品导向；不作为非营销趋势新入口。"
+    },
+    {
+      "url": "https://www.instagram.com/lee_damdam/reel/DejUNrYyh9k/",
+      "account": "lee_damdam",
+      "reason": "10月16日，超出本轮10月17日起窗口；自述用吹风机替代风扇、喜欢较硬面条。只作旧入口，不算近期样本。"
+    },
+    {
+      "url": "https://www.instagram.com/wyyelena_/reel/DeO2iVKy3ej/",
+      "reason": "10月8日中意情侣闪身步，超窗，且不是日韩；只用于防止误把成熟形式当新起点。"
+    }
+  ],
+  "adaptations": [],
+  "iterations": [
+    {
+      "at": "2026-10-26T13:37:30Z",
+      "reason": "当前具体标签链继续指向舞蹈教程，另一分支是品牌标签；避免只看舞蹈",
+      "change": "从此前核验生活互动节点重启一条非舞蹈探索，再回具体近期标签；旧账号仅作为入口。"
+    },
+    {
+      "at": "2026-10-26T13:41:00Z",
+      "reason": "旧生活/手作种子接续效率低，多为自有常青系列",
+      "change": "站内搜索‘요즘유행’仅作近期玩法入口；随后必须抽出具体标签并核日期，不将泛词当趋势。"
+    }
+  ],
+  "limitations": [
+    "大多数作品为单次累计计数，不能当作增长曲线；官方发布帖有两次短间隔快照，也不能替代普通作者每日新增采用序列。搜索排序不等于全平台规模。",
+    "Mio音源页3053条Reels为累计；抽查卡片跳入的作品音源ID不同，疑似归并或推荐混合，未确认机制，不按严格同一音源统计。",
+    "9个账号入口与24条帖子记录并非完整平台样本；包含官方、机构、男性作者、非日韩或超窗辅助证据，均在逐条决定中标注，不计为24条合格女性KOL新趋势。",
+    "本轮12条评论记录为可见抽样，其中一条为2条评论的合并译述；不用于估计整个平台受众偏好比例。"
+  ],
+  "summary": [
+    "优先回访“逮捕你”：预热期已有不同作者跟拍，官方注明10月26日18:00韩国时间上线，当前进入正式发布窗口；主升速度仍待复测。 普通作者“逮捕期中考试”的评论已跟着改写，比单纯夸颜值更接近可迁移的情绪证据。",
+    "泡面晾凉吃有跨作者、跨平台近期接续；INS同类两帖27赞和3247赞，说明采用同一趋势不保证同等效果。",
+    "“闪身步”出现快速收拾房间等日常改写，但已有较早传播；仍在跟进不等于刚主升。",
+    "复印机复制宠物、Upside Down剪辑保留形式线索；女友视角高赞仅作表达参考，均未硬凑趋势。",
+    "本轮未触发自动在在适配：尚无同时满足近期主升、跨作者复现与目标情绪匹配的已核组合。"
+  ],
+  "ended_at": "2026-10-26T14:31:38Z"
+}
