@@ -1,0 +1,613 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-10-26T15:24:35Z",
+  "status": "in_progress",
+  "target_count": 20,
+  "scope": "小红书具体近期标签与同款表达，近10天，原帖及评论收敛后各生成一张在在封面测试图。近期接续不等于已证初主升。",
+  "accepted_flow": "近期标签 → 多账号同款表达 → 共同被击中的变化 → 最清楚的参考作品 → 复刻测试",
+  "cases": [
+    {
+      "id": "01",
+      "tag": "NEON",
+      "status": "reference_converged",
+      "sources": [
+        {
+          "author": "淘小宝",
+          "url": "https://www.xiaohongshu.com/explore/6ad734eb000000000c00f713",
+          "date_display": "6天前",
+          "likes": 2028,
+          "saves": 77,
+          "comments": 63,
+          "scope": "正文、标签、可见视频片段和默认评论",
+          "tags": [
+            "neon",
+            "neon翻跳"
+          ],
+          "comment_evidence": [
+            {
+              "text": "表情管理完全是legend级别的啊",
+              "likes": 191,
+              "role": "显示品牌名雅迪电动车的账号，未补核主页认证"
+            }
+          ]
+        },
+        {
+          "author": "美团",
+          "url": "https://www.xiaohongshu.com/explore/6ad87b660000000024037a06",
+          "date_display": "5天前",
+          "likes": 2101,
+          "saves": 159,
+          "comments": 360,
+          "scope": "正文、标签、视频片段及默认评论",
+          "tags": [
+            "NEON",
+            "这舞有使不完的NEON劲"
+          ],
+          "comment_evidence": [
+            {
+              "text": "NEON狂魔来了，把每个视频都刷一遍哈哈哈哈 美团跳的真不赖",
+              "likes": null,
+              "role": "普通显示账号"
+            }
+          ],
+          "confound": "评论区同时含抽奖参与和无关品牌争议，未把总评论归为舞段反馈"
+        },
+        {
+          "author": "万能的淘宝",
+          "url": "https://www.xiaohongshu.com/explore/6ad4a5120000000031008b6a",
+          "date_display": "10-18",
+          "likes_display": "1.2万",
+          "scope": "搜索卡片、封面、日期；未进入评论"
+        }
+      ],
+      "core": "熟悉的小角色以认真、利落的表情和姿态完成熟悉舞段，反差让人想看不同版本",
+      "reference": "淘小宝双人前后站位；表情管理评论。画面不照搬其真人假发和服饰。",
+      "cover_plan": "白紫长毛在在前、圆润灰色英短后，家庭地面上NEON开场双人定格，视线准确直指镜头、短猫爪清楚；细节服从一个角色反差。无文案。",
+      "limits": [
+        "近期多账号接续已见，尚未证当前新增采用正在加速",
+        "封面不能证明舞段动作或节奏复刻"
+      ],
+      "cover_review": {
+        "status": "needs_emotion_refinement",
+        "retained": "前猫俯身与后猫腾空的动作反差比v1更清楚",
+        "limit": "未逐帧验证NEON编舞，仍属封面测试",
+        "previous_note": "前猫俯身与后猫腾空的动作反差比v1更清楚",
+        "emotion_gap": "已有动作反差，脸部仍偏普通可爱，原参考表情管理尚未迁移。"
+      },
+      "cover": "covers/01-neon-v2.png",
+      "observation_window": {
+        "from": "2026-10-26T15:24:35Z",
+        "to": "2026-10-26T16:09:48.958Z",
+        "precision": "本轮读取窗口；各帖原站相对日期原样保存，未伪设逐帖秒级时间"
+      }
+    },
+    {
+      "id": "02",
+      "tag": "骑士小猫／铠甲猫咪",
+      "status": "reference_converged",
+      "sources": [
+        {
+          "author": "Black TEA",
+          "url": "https://www.xiaohongshu.com/explore/6ad326dc000000001b023a18",
+          "date_display": "编辑于10-17",
+          "likes": 2006,
+          "saves": 700,
+          "comments": 131,
+          "scope": "已看数个视频片段、正文、标签与默认评论",
+          "comment_evidence": [
+            {
+              "text": "还整理了自己的小蝴蝶结！",
+              "likes": 115
+            },
+            {
+              "text": "她会赢的，就像那个一定会来的夏天一样",
+              "likes": 13
+            },
+            {
+              "text": "勇敢咪咪不怕困难",
+              "likes": 2
+            }
+          ],
+          "limits": "编辑日期不是首发，标题影响解释"
+        },
+        {
+          "author": "大胖橘猫乐乐",
+          "url": "https://www.xiaohongshu.com/explore/6add6ae8000000003300cdb5",
+          "date_display": "昨天10:35",
+          "likes": 268,
+          "saves": 96,
+          "comments": 14,
+          "scope": "正文与评论可读，视频报无法播放，不声称完整视觉核验",
+          "comment_evidence": [
+            {
+              "text": "我就是一个人，独自战斗",
+              "likes": 2
+            },
+            {
+              "text": "看的我又想玩怪物猎人了",
+              "likes": null
+            },
+            {
+              "text": "那声扑街把人笑的",
+              "likes": 9
+            }
+          ],
+          "limits": "部分观众明显在看狗队友和配音喜剧，未归入恐惧仍出战内核"
+        }
+      ],
+      "core": "小小的角色面对巨大威胁，认真整理自己后仍然出战；让人替它担心并希望它赢",
+      "reference": "Black TEA：小骑士与巨龙体量差、披风和小蝴蝶结细节",
+      "cover_plan": "真实猫形态在在作小骑士，粉色小蝴蝶结清楚、低机位小猫对巨龙，爪子握住小剑，巨龙只显巨大鳞片与眼，压倒性的尺度反差。单幅，无文案。",
+      "limits": [
+        "近期采用仍见但原始大热帖多在10月上旬，不能称新起点",
+        "此张是对已见巨龙镜头的静态适配，非逐帧复刻"
+      ],
+      "cover": "covers/02-knight-v1.png",
+      "cover_review": {
+        "status": "needs_emotion_refinement",
+        "retained": "小猫与巨龙体量差、粉蝴蝶结、坚定仰视清楚",
+        "limit": "奇幻场景静态适配，未证明传播",
+        "previous_note": "小猫与巨龙体量差、粉蝴蝶结、坚定仰视清楚",
+        "emotion_gap": "体量反差清楚，但小猫像平静摆拍，紧张与硬撑的类人表演不明确。"
+      },
+      "observation_window": {
+        "from": "2026-10-26T15:24:35Z",
+        "to": "2026-10-26T16:09:48.958Z",
+        "precision": "本轮读取窗口；各帖原站相对日期原样保存，未伪设逐帖秒级时间"
+      }
+    },
+    {
+      "id": "03",
+      "tag": "大水时代／大水理论",
+      "status": "reference_converged",
+      "sources": [
+        {
+          "author": "圆头圆长",
+          "url": "https://www.xiaohongshu.com/explore/6adb009000000000320166de",
+          "date_display": "3天前",
+          "likes": 3723,
+          "saves": 414,
+          "comments": 96,
+          "scope": "视频开头小黑猫左右持水瓶及正文、默认评论",
+          "comment_evidence": [
+            {
+              "text": "看完马上去拿水了 谢谢黑猫",
+              "likes": null
+            },
+            {
+              "text": "都是孩子的黑手颜色映在水里了",
+              "likes": 89
+            }
+          ],
+          "limits": "无实际大水标签，标题具名引用；部分评论觉得掉san或水不干净，不能统一为喜欢"
+        },
+        {
+          "author": "88VIP",
+          "url": "https://www.xiaohongshu.com/explore/6ad83642000000002a011875",
+          "scope": "复用10月23—25日已保存首图和评论，未刷新该帖计数",
+          "date_display": "存档曾显示2天前，依原观察日解释",
+          "tags": [
+            "大水时代",
+            "大水理论"
+          ],
+          "comment_evidence": [
+            {
+              "text": "正在喝",
+              "likes": null
+            },
+            {
+              "text": "严肃执行",
+              "likes": null
+            },
+            {
+              "text": "咕咚咕咚",
+              "likes": null
+            }
+          ]
+        }
+      ],
+      "core": "把喝水演成认真且可共同参与的小仪式，小角色递水让观众顺势加入",
+      "reference": "圆头圆长开头：俯拍、猫抬头、左右两瓶水，一瓶递向观众，一瓶自己喝；88VIP提供严肃日常仪式的跨账号读法",
+      "cover_plan": "在在于家门地垫上仰头认真递出一瓶大水，另一小瓶贴嘴边，主人鞋尖在画面下缘。保留瓶与猫的尺度反差，猫爪与短前肢真实，无人手、品牌、文案。",
+      "limits": [
+        "猫与88VIP并非同视频或同音轨，归为喝大水仪式分支",
+        "近期接续不等于新主升",
+        "借来的同一名字大象帖评论落在动物体量，未归入同一情绪内核"
+      ],
+      "cover": "covers/03-big-water-v1.png",
+      "cover_review": {
+        "status": "needs_emotion_refinement",
+        "retained": "俯视、抬头、递大水及自己喝小瓶的关系直接可见，角色身份保留",
+        "limit": "借用人的持瓶行为，未验证视频动作",
+        "previous_note": "俯视、抬头、递大水及自己喝小瓶的关系直接可见，角色身份保留",
+        "emotion_gap": "递水与喝水可读，但脸部像普通抬头猫，严肃执行的玩梗表情较弱。"
+      },
+      "observation_window": {
+        "from": "2026-10-26T15:24:35Z",
+        "to": "2026-10-26T16:09:48.958Z",
+        "precision": "本轮读取窗口；各帖原站相对日期原样保存，未伪设逐帖秒级时间"
+      }
+    },
+    {
+      "id": "04",
+      "tag": "宿命对视／无耻之徒舞池",
+      "status": "reference_converged",
+      "sources": [
+        {
+          "author": "烧仙草卷卷卷",
+          "url": "https://www.xiaohongshu.com/explore/6ad5fb420000000028038bd4",
+          "date_display": "7天前",
+          "likes": 4646,
+          "saves": 516,
+          "comments": 123,
+          "scope": "封面、正文、标签及默认评论；播放尝试缓冲，不声称全片",
+          "comment_evidence": [
+            {
+              "text": "真人去演这个，在这个世界上是没有什么在乎的人了嘛 哈哈哈",
+              "likes": 1298
+            },
+            {
+              "text": "在这个AI盛行的年代 还有老艺术家的坚持手搓",
+              "likes": 123
+            },
+            {
+              "text": "666，男生都快绷不住了",
+              "likes": 291
+            }
+          ]
+        },
+        {
+          "author": "小王（难道我不够迷人吗）",
+          "url": "https://www.xiaohongshu.com/explore/6adde16d0000000033034349",
+          "date_display": "昨天19:01",
+          "likes": 397,
+          "saves": 29,
+          "comments": 54,
+          "scope": "角色与真人封面、实际标签、默认评论",
+          "comment_evidence": [
+            {
+              "text": "还好带着头套，不然得多大的信念感才能扭出来",
+              "likes": 1
+            },
+            {
+              "text": "好会拍好会剪啊小王",
+              "likes": null
+            }
+          ]
+        }
+      ],
+      "core": "认得熟悉的舞池对视形式，看普通或意外角色一本正经表演命中注定的反差；不推成爱情需求",
+      "reference": "烧仙草店员前爪/双臂搭柜台、身体转侧、认真回看；小王为同模板近期采用旁证",
+      "cover_plan": "在在和圆灰猫分别搭厨房岛台两侧，小猫爪交叠搭台、身体向外却回眸对上另一猫的视线，借侧面镜头压出一眼可见的严肃对视与日常反差。",
+      "limits": [
+        "评论证实模板识别和表演反差，未证明所有观众在代入浪漫关系",
+        "源视频本轮缓冲，仅对可见封面姿态做静态适配"
+      ],
+      "cover": "covers/04-fateful-gaze-v2.png",
+      "cover_review": {
+        "status": "needs_emotion_refinement",
+        "retained": "两猫面部与交叉小爪放大，视线关系比v1明确",
+        "limit": "静帧仍无舞步，待用户检验表演反差是否成立",
+        "previous_note": "两猫面部与交叉小爪放大，视线关系比v1明确",
+        "emotion_gap": "视线交汇清楚，但容易读成普通猫对看；原作故作深情、快绷不住的表演未迁移。"
+      },
+      "observation_window": {
+        "from": "2026-10-26T15:24:35Z",
+        "to": "2026-10-26T16:09:48.958Z",
+        "precision": "本轮读取窗口；各帖原站相对日期原样保存，未伪设逐帖秒级时间"
+      }
+    },
+    {
+      "id": "05",
+      "tag": "风扇变装",
+      "status": "reference_converged",
+      "observed_at": "2026-10-26T16:08:31.894Z",
+      "sources": [
+        {
+          "author": "Peiyao",
+          "url": "https://www.xiaohongshu.com/explore/6ad74ec9000000002902c78c",
+          "date_display": "6天前",
+          "likes": 424,
+          "saves": 26,
+          "comments": 12,
+          "scope": "实际标签、封面、默认评论；未全片",
+          "comment_evidence": [
+            {
+              "text": "好新奇的变装！",
+              "likes": 1
+            },
+            {
+              "text": "我好喜欢你的穿搭",
+              "likes": 2
+            },
+            {
+              "text": "封面这套我要打call 好看好看",
+              "likes": null
+            },
+            {
+              "text": "好好看，表情可以再松弛一点",
+              "likes": null
+            }
+          ]
+        },
+        {
+          "author": "Wakanda Club",
+          "url": "https://www.xiaohongshu.com/explore/6ad8a865000000002b00d5a6",
+          "date_display": "编辑于5天前",
+          "likes": 493,
+          "saves": 107,
+          "comments": 9,
+          "scope": "实际标签、封面、正文、默认评论；未全片",
+          "comment_evidence": [
+            {
+              "text": "变装一下子长高了",
+              "likes": 2
+            },
+            {
+              "text": "得亏有ai不然假发经不起这么拍",
+              "likes": 5
+            },
+            {
+              "text": "都AI了脸能不能弄帅点",
+              "likes": 1
+            }
+          ],
+          "limits": "证明同款镜头和造型结构，审美回应有分歧；不代表统一正反馈"
+        }
+      ],
+      "core": "同一姿态被前景遮挡、俯拍和旋转组织成造型展示，让观众看一个具体好看的结果并期待下套；不是普通吹风毛发",
+      "reference": "Peiyao封面俯拍、前景手机、斜画面与酒红上装灰色阔腿裤；借女主身份加真实猫同框",
+      "cover_plan": "女主与在在同向躺在家中浅色地毯，前景手机与微虚风扇叶形成旋转遮挡提示，选一套完整造型。无分屏，单帧只保留期待，动态换装待测。",
+      "limits": [
+        "服饰与人脸好看同时贡献，不能把效果全归风扇",
+        "部分同名源早于10天；本项只计当前两位的近期采用",
+        "用户要求此项后改为从当前首页重新找新标签组"
+      ],
+      "cover": "covers/05-fan-outfit-v1.png",
+      "cover_review": {
+        "status": "needs_emotion_refinement",
+        "retained": "俯拍、斜画面、前景手机、女主造型与在在同框",
+        "limit": "只能提供造型和转场预期，单帧不验证转场",
+        "previous_note": "俯拍、斜画面、前景手机、女主造型与在在同框",
+        "emotion_gap": "俯拍造型明确，人猫表情较中性；单帧尚不能表达转场中的得意亮相。"
+      }
+    },
+    {
+      "id": "06",
+      "tag": "你被逮捕了／You’re Under Arrest",
+      "observed_at": "2026-10-26T16:31:48.436Z",
+      "discovery": "当前首页ILLIT两人版→实际#你被逮捕了→昨日KOL跟跳版",
+      "status": "reference_converged",
+      "sources": [
+        {
+          "author": "illit礼貌点爱吧",
+          "url": "https://www.xiaohongshu.com/explore/6adc7d7d000000002b00e473",
+          "date_display": "编辑于 2天前",
+          "likes": 837,
+          "saves": 43,
+          "comments": 17,
+          "tags": [
+            "你被逮捕了",
+            "illit",
+            "两天豆夜"
+          ],
+          "scope": "正文、实际标签、视频片段、默认评论",
+          "comment_evidence": [
+            {
+              "text": "提前找口哨太好笑了",
+              "likes": 1
+            },
+            {
+              "text": "跳这个舞给minju穿长裙啊？",
+              "likes": 60
+            }
+          ]
+        },
+        {
+          "author": "苏司喵susiemeoww",
+          "url": "https://www.xiaohongshu.com/explore/6addcd0d0000000024039247",
+          "date_display": "编辑于 昨天 00:57",
+          "likes": 293,
+          "saves": 10,
+          "comments": 9,
+          "tags": [
+            "You_re_Under_Arrest",
+            "你被逮捕了",
+            "youreunderarrest"
+          ],
+          "scope": "正文、封面定格、默认评论；未核实完整舞段",
+          "comment_evidence": [
+            {
+              "text": "希望官方版也去掉夹腿动作 舒服多了",
+              "likes": 17
+            },
+            {
+              "text": "好可爱！！",
+              "likes": 1
+            }
+          ]
+        }
+      ],
+      "core": "俏皮但笃定地向镜头点名，前方指向与后方敬礼形成鲜明动作呼应",
+      "reference": "苏司喵三人前后队形封面：前中人物指镜头、后两人敬礼。",
+      "cover_plan": "保留球场三人关系和动作方向，用真实猫掌、直视镜头和微得意表情复刻，无抓捕剧情、无文案。",
+      "limits": [
+        "同一歌舞近期多账号采用已见；未证明新采用增速",
+        "评论还包含对原编舞的负面评价，不能概括一致喜爱",
+        "明星版本与KOL改编版不等于完全同一编舞"
+      ],
+      "cover": "covers/06-under-arrest-v2.png",
+      "cover_review": {
+        "status": "needs_emotion_refinement",
+        "retained": "眼睑压低、头部倾斜和口鼻变化比v1更有表演感",
+        "limit": "更像带不满的挑衅，俏皮笃定仍未准确；后方灰猫仍中性，不能判定已达标",
+        "versions": [
+          "covers/06-under-arrest-v1.png",
+          "covers/06-under-arrest-v2.png"
+        ]
+      }
+    }
+  ],
+  "candidates": [
+    {
+      "tag": "规矩不能坏／不烧心",
+      "status": "held_audio_dependent",
+      "sources": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6ad9ea46000000003102f0de",
+          "author": "_米三岁_",
+          "date_display": "3天前",
+          "likes": 3605,
+          "saves": 678,
+          "comments": 67,
+          "reason": "儿童奶粉推广；评论偏孩子可爱与教育，不计为本轮封面参考"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/explore/6adf0490000000001801a6f7",
+          "author": "富贵年年有饭饭",
+          "date_display": "6小时前",
+          "likes": 583,
+          "saves": 26,
+          "comments": 12,
+          "comment": "哈哈哈哈配音好好玩",
+          "reason": "明确宠物食品品牌标签；声音句式被点名，静帧目前只见猫脸，尚未找到脱离配音仍清楚的关键动作"
+        }
+      ],
+      "decision": "暂不计20项，继续寻找视觉变化明确的标签；既有88VIP松弛读法不直接补成这两帖内核"
+    },
+    {
+      "tag": "大结果",
+      "status": "held_semantic_only",
+      "sources": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6ad8ec9c00000000240381c8",
+          "author": "原野酒桃",
+          "date_display": "编辑于4天前",
+          "likes_display": "4.3万",
+          "saves": 1930,
+          "comments": 467,
+          "scope": "视频封面、正文、默认评论",
+          "comment_evidence": [
+            {
+              "text": "rei做这种夸张不日常的造型也能驾驭得很好",
+              "likes": 5950
+            },
+            {
+              "text": "好萌呀 她脑袋圆咕隆咚的",
+              "likes": 2430
+            }
+          ]
+        }
+      ],
+      "reason": "标题的大结果是追星经历叙述，实际标签与评论落在IVE造型和人物。尚无统一视觉模板，不与天猫大苹果接梗合并，暂不生成凑数封面。"
+    },
+    {
+      "tag": "和朋友的默契程度／闺蜜挑战",
+      "status": "held_expression_diverges",
+      "discovery": "当前情感首页新帖→原帖实际#和朋友的默契程度→标签结果中的另一近期作者",
+      "sources": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6adc8a51000000002b01e92e",
+          "author": "温鸽ee",
+          "date_display": "2天前",
+          "likes": 6152,
+          "saves": 764,
+          "comments": 73,
+          "read_at": "2026-10-26T16:17:31.218Z",
+          "comments_seen": [
+            "只是闺蜜吗",
+            "最后是给吓着了吧"
+          ],
+          "scope": "封面、正文、标签、默认评论，视频未完整观看"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/explore/6ad9e716000000002403e540",
+          "author": "萌随缘🍥",
+          "date_display": "4天前",
+          "likes": 813,
+          "saves": 116,
+          "comments": 138,
+          "read_at": "2026-10-26T16:21:03.465Z",
+          "comments_seen": [
+            "最后肯定已经捧腹大笑了",
+            "明明是两个互相为对方着想的小奶"
+          ],
+          "scope": "首尾可见画面、正文、默认评论；下载视频失败，未据此推断中间完整动作"
+        }
+      ],
+      "reason": "标签为关系主题，上述两版本一支是角色关系玩笑，一支是配合失败喜剧，尚无共同的具体动作变化，不出图。"
+    },
+    {
+      "tag": "真是让人笑幻",
+      "status": "held_generic_tag",
+      "discovery": "当前推荐首页",
+      "source": {
+        "url": "https://www.xiaohongshu.com/explore/6adce487000000002c020113",
+        "author": "煤准儿的碎碎念",
+        "date_display": "1天前",
+        "likes_display": "2.8万",
+        "saves": 1427,
+        "comments": 1656,
+        "read_at": "2026-10-26T16:13:44.224Z"
+      },
+      "reason": "家庭作息表单帖有大量接梗，但实际标签宽泛，尚无标签到同款表达链，不计趋势组。"
+    }
+  ],
+  "rejected": [
+    {
+      "tag": "刀盾狗",
+      "decision": "skip_this_screen",
+      "path": "骑士小猫第二作者原帖→实际#刀盾狗",
+      "reason": "当前结果主要为2—10月旧梗、真实宠物、教程；与目标表达不一致，没有在本屏找到足够近期接续。不是全站无此趋势的结论。",
+      "examples": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6a929fa20000000021031714",
+          "author": "老师好我叫何同学",
+          "date_display": "08-30"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/explore/69b6ad21000000001d01f8d5",
+          "date_display": "03-15"
+        }
+      ]
+    },
+    {
+      "tag": "大水理论中的大象版本",
+      "url": "https://www.xiaohongshu.com/explore/6adb25d1000000002c01e336",
+      "author": "Made My Day",
+      "date_display": "3天前",
+      "likes_display": "2.2万",
+      "saves": 1467,
+      "comments": 850,
+      "reason": "虽同#大水理论，默认评论主要在惊叹大象体量、讨论象牙及动物本身；不作为喝水仪式的共同情绪证据。原帖注明IG roma.in，非独立原创的证明。"
+    },
+    {
+      "tag": "你被逮捕了：同名短剧",
+      "url": "https://www.xiaohongshu.com/explore/6ad5e658000000002a0077aa",
+      "author": "惊雷一闪_稻妻小剧场",
+      "observed_at": "2026-10-26T16:31:26.403Z",
+      "reason": "标题同词，实际为日本搞笑短剧，无同款舞段；不计舞蹈接续"
+    }
+  ],
+  "browser_events": [
+    {
+      "at": "2026-10-26T15:25:00Z",
+      "event": "旧页滑块验证；用户当次允许处理。旧页截图宽度0；重新载入及新建可显示的同页后挑战消失，未执行滑块。"
+    },
+    {
+      "at": "2026-10-26T16:38:48.863Z",
+      "event": "切换穿搭首页时出现新滑块；未操作，已请求本次单独确认，等待回复。"
+    }
+  ],
+  "latest_user_constraint": "每个封面的人或物的表情、眼神、姿态细节必须共同服务于一眼可读的类人情绪；只复刻队形和手势不足。",
+  "phase": "fresh_discovery_after_fan",
+  "fresh_phase_started_at": "2026-10-26T16:11:57.477Z",
+  "cover_acceptance_note": "这是观察与封面测试，并非20个已验证达标作品。所有已出图需按新要求重审。",
+  "user_feedback": [
+    {
+      "recorded_at": "2026-10-26T16:36:12.675Z",
+      "text": "每次结构大体合适，但缺少所需类人情绪表达；封面中人或物各自的表情姿态细节需要配合吊牌级表达。",
+      "applies_to": "all_cover_tests"
+    }
+  ]
+}

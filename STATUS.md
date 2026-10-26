@@ -51,3 +51,8 @@
 本次不修改角色母本、AGENTS或商业路线。进入有限创作仍按[MARKET_RESEARCH.md](MARKET_RESEARCH.md)、[BUSINESS_MODEL.md](BUSINESS_MODEL.md)与[AGENTS.md](AGENTS.md)分别验收。
 
 
+
+
+## 2026-10-27 标签到封面探索中间记录
+
+本轮目标20组，当前6组已生成，均待按最新反馈修正类人情绪表达；不记作用户通过或市场通过。风扇后改从当前首页新作品及实际标签重新起链。下一步：完成新一次滑块验证所需的单独许可后继续新标签；每组先核多账号同款表达和评论，再选参考与封面测试。具体原帖、赞藏、评论与图像版本见[运行记录](docs/research/xhs-convergence-20-covers-20261026/README.md)。
