@@ -1,0 +1,1870 @@
+{
+  "schema_version": "1.0",
+  "round": 2,
+  "status": "completed",
+  "started_at": "2026-10-26T07:28:12Z",
+  "planned_end_at": "2026-10-26T08:28:12Z",
+  "time_zone": "Asia/Shanghai",
+  "scope": "继续日韩TikTok大众品牌跟进；非旧帖凑榜；广浅扫描后补日期/对照/评论",
+  "baseline_commit": "9277d0299e4d1c34543867ec21854994482a7142",
+  "accounts": [
+    {
+      "id": "R2-JP01",
+      "brand": "WEGO",
+      "url": "https://www.tiktok.com/@wego_official",
+      "market": "Japan",
+      "followers_display": "252.7K",
+      "official_source": "https://prtimes.jp/main/html/rd/p/000000174.000057274.html",
+      "observed_at": "2026-10-26T07:42:00Z",
+      "scope": "最新非置顶前10卡，3详情核日，扩展列表看到同系列但不计入10帖"
+    },
+    {
+      "id": "R2-KR01",
+      "brand": "fwee",
+      "url": "https://www.tiktok.com/@fwee_official",
+      "official_source": "https://fwee.kr/_sub/sub1.html",
+      "status": "原站找不到账号",
+      "market": "韩日官网共用入口，非观众地域标签",
+      "observed_at": "2026-10-26T07:45:00Z"
+    },
+    {
+      "id": "R2-KR02",
+      "brand": "Ryan & Choonsik / Kakao Friends",
+      "url": "https://www.tiktok.com/@ryan_kakao_official",
+      "official_source": "https://www.kakaocorp.com/page/detail/9760",
+      "followers_display": "968.3K",
+      "status": "最新10卡已读，1详情核日",
+      "observed_at": "2026-10-26T07:47:00Z"
+    },
+    {
+      "id": "R2-KR03",
+      "brand": "Zanmang Loopy",
+      "url": "https://www.tiktok.com/@zanmangloopyofficial",
+      "official_source": "https://newsroom.tiktok.com/zanmangloopy?lang=ko-KR",
+      "followers_display": "1.6M",
+      "status": "最新非置顶10卡，1详情核日",
+      "observed_at": "2026-10-26T07:49:00Z"
+    },
+    {
+      "id": "R2-JP02",
+      "brand": "San-X",
+      "url": "https://www.tiktok.com/@sanx.official",
+      "followers_display": "182K",
+      "official_source": "https://www.san-x.co.jp/release/26.04-01_2026Company_entrance_ceremony.pdf",
+      "observed_at": "2026-10-26T07:55:00Z",
+      "scope": "排除3条置顶，最新10卡"
+    },
+    {
+      "id": "R2-JP03",
+      "brand": "Greenland 熊本游乐园",
+      "url": "https://www.tiktok.com/@greenlandresort",
+      "official_source": "https://www.greenland.co.jp/park/",
+      "market": "Japan",
+      "scope": "最新非置顶10卡；区域品牌，非全国知名程度已证实",
+      "observed_at": "2026-10-26T08:01:00Z",
+      "followers_display": "43.8K",
+      "identity_status": "原站自称官方且主页链接官网；官网→TikTok直接反链未核，身份候选"
+    },
+    {
+      "id": "R2-KR04",
+      "brand": "GS25",
+      "url": "https://www.tiktok.com/@gs25_official",
+      "followers_display": "49.6K",
+      "official_source": null,
+      "identity_status": "原站自称官方；品牌官网直接反链待补",
+      "scope": "前10非置顶卡片；商品为主，抽查1条争议菜谱，其余不深点",
+      "observed_at": "2026-10-26T08:05:38Z"
+    },
+    {
+      "id": "R2-JP04",
+      "brand": "SPINNS",
+      "url": "https://www.tiktok.com/@spinns_official",
+      "followers_display": "119.1K",
+      "official_source": "https://www.spinns.com/topics/needygirloverdose/",
+      "scope": "非置顶前10卡，穿搭/商品为主，抽查1条高互动穿搭作为对照",
+      "observed_at": "2026-10-26T08:08:00Z"
+    },
+    {
+      "id": "R2-JP05",
+      "brand": "THANK YOU MART / サンキューマート",
+      "url": "https://www.tiktok.com/@thankyoumart",
+      "followers_display": "35.8K",
+      "official_source": "https://prtimes.jp/main/html/rd/p/000000839.000002319.html",
+      "market": "Japan",
+      "scope": "排除3置顶，最新10卡；明显商品上新，不深入详情",
+      "observed_at": "2026-10-26T08:13:00Z"
+    },
+    {
+      "id": "R2-KR05",
+      "brand": "eSpoir",
+      "url": "https://www.tiktok.com/@espoir_official_kr",
+      "followers_display": "24.9K",
+      "official_source": "https://stories.amorepacific.com/en/amorepacific-keyring-fandom-how-cuteness-might-save-the-world/",
+      "identity_status": "母公司官网明示TikTok账号",
+      "scope": "原站首屏含10卡已粗看，但仅1条核日写入辅助记录；不计入每账号10帖样本",
+      "status": "首条非置顶3-29，暂停当前趋势追踪",
+      "observed_at": "2026-10-26T08:16:00Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "WG01",
+      "account": "R2-JP01",
+      "url": "https://www.tiktok.com/@wego_official/video/7698713185087507730",
+      "title": "针织商品可直接购买",
+      "profile_display": "38",
+      "profile_metric": "赞：主页截图心形图标；WG04/05/07详情对应相同点赞值",
+      "likes_display": "38",
+      "published_display": null,
+      "classification": "商品",
+      "hashtags": null,
+      "observed_at": "2026-10-26T07:44:00Z",
+      "scope": "卡片",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "WG02",
+      "account": "R2-JP01",
+      "url": "https://www.tiktok.com/@wego_official/video/7700499368197082386",
+      "title": "万圣节租赁cos与门店拍贴",
+      "profile_display": "2582",
+      "profile_metric": "赞：主页截图心形图标；WG04/05/07详情对应相同点赞值",
+      "likes_display": "2582",
+      "published_display": null,
+      "classification": "季节服务/人物",
+      "hashtags": null,
+      "observed_at": "2026-10-26T07:44:00Z",
+      "scope": "卡片",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "WG03",
+      "account": "R2-JP01",
+      "url": "https://www.tiktok.com/@wego_official/video/7698709147457539334",
+      "title": "外套直接购买",
+      "profile_display": "92",
+      "profile_metric": "赞：主页截图心形图标；WG04/05/07详情对应相同点赞值",
+      "likes_display": "92",
+      "published_display": null,
+      "classification": "商品",
+      "hashtags": null,
+      "observed_at": "2026-10-26T07:44:00Z",
+      "scope": "卡片",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "WG04",
+      "account": "R2-JP01",
+      "url": "https://www.tiktok.com/@wego_official/video/7700206233596251410",
+      "title": "落叶catch穿搭挑战·時田音々",
+      "profile_display": "4912",
+      "profile_metric": "赞：主页截图心形图标；WG04/05/07详情对应相同点赞值",
+      "likes_display": "4912",
+      "published_display": "1天前",
+      "classification": "品牌重复挑战栏目，外部趋势源未核",
+      "hashtags": [
+        "WEGO",
+        "seju"
+      ],
+      "observed_at": "2026-10-26T07:44:00Z",
+      "scope": "卡片+详情",
+      "comments_display": "87",
+      "duration_display": "02:01",
+      "visual": "14秒截图：一人站梯子上持叶状纸，另一人拿到写camp的纸，门店衣架背景；未完整看两分钟",
+      "comments_scope": "首11根默认评论，其中首条作者名与出演者一致，单列关联身份",
+      "recent_window_status": "10天窗内"
+    },
+    {
+      "id": "WG05",
+      "account": "R2-JP01",
+      "url": "https://www.tiktok.com/@wego_official/video/7700172292512386322",
+      "title": "Megan分风格外套穿搭",
+      "profile_display": "375",
+      "profile_metric": "赞：主页截图心形图标；WG04/05/07详情对应相同点赞值",
+      "likes_display": "375",
+      "published_display": "1天前",
+      "classification": "人物穿搭/商品",
+      "hashtags": null,
+      "observed_at": "2026-10-26T07:44:00Z",
+      "scope": "卡片+详情",
+      "comments_display": "8",
+      "promotional_disclosure": "推广内容",
+      "recent_window_status": "10天窗内"
+    },
+    {
+      "id": "WG06",
+      "account": "R2-JP01",
+      "url": "https://www.tiktok.com/@wego_official/video/7698234284569660680",
+      "title": "毛衣塞入显臃肿如何解决",
+      "profile_display": "359",
+      "profile_metric": "赞：主页截图心形图标；WG04/05/07详情对应相同点赞值",
+      "likes_display": "359",
+      "published_display": null,
+      "classification": "实用技巧",
+      "hashtags": null,
+      "observed_at": "2026-10-26T07:44:00Z",
+      "scope": "卡片",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "WG07",
+      "account": "R2-JP01",
+      "url": "https://www.tiktok.com/@wego_official/video/7699832381259222280",
+      "title": "落叶catch穿搭挑战·Megan",
+      "profile_display": "2413",
+      "profile_metric": "赞：主页截图心形图标；WG04/05/07详情对应相同点赞值",
+      "likes_display": "2413",
+      "published_display": "2天前",
+      "classification": "同系列，外部源未核",
+      "hashtags": [
+        "WEGO",
+        "seju",
+        "夏川メガン"
+      ],
+      "observed_at": "2026-10-26T07:44:00Z",
+      "scope": "卡片+详情",
+      "comments_display": "33",
+      "promotional_disclosure": "推广内容",
+      "duration_display": "01:59",
+      "visual": "00:54截图为门店选衣过程；视频非7秒模板",
+      "comments_scope": "默认前11根评论，未展开回复",
+      "recent_window_status": "10天窗内"
+    },
+    {
+      "id": "WG08",
+      "account": "R2-JP01",
+      "url": "https://www.tiktok.com/@wego_official/video/7699352602760334613",
+      "title": "三人如何穿仿皮草夹克",
+      "profile_display": "436",
+      "profile_metric": "赞：主页截图心形图标；WG04/05/07详情对应相同点赞值",
+      "likes_display": "436",
+      "published_display": null,
+      "classification": "商品/人物",
+      "hashtags": null,
+      "observed_at": "2026-10-26T07:44:00Z",
+      "scope": "卡片",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "WG09",
+      "account": "R2-JP01",
+      "url": "https://www.tiktok.com/@wego_official/video/7699333481893072149",
+      "title": "秋冬推荐夹克购买",
+      "profile_display": "57",
+      "profile_metric": "赞：主页截图心形图标；WG04/05/07详情对应相同点赞值",
+      "likes_display": "57",
+      "published_display": null,
+      "classification": "商品",
+      "hashtags": null,
+      "observed_at": "2026-10-26T07:44:00Z",
+      "scope": "卡片",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "WG10",
+      "account": "R2-JP01",
+      "url": "https://www.tiktok.com/@wego_official/video/7698233925331717397",
+      "title": "11月4日推し日活动",
+      "profile_display": "95",
+      "profile_metric": "赞：主页截图心形图标；WG04/05/07详情对应相同点赞值",
+      "likes_display": "95",
+      "published_display": null,
+      "classification": "品牌自有活动",
+      "hashtags": null,
+      "observed_at": "2026-10-26T07:44:00Z",
+      "scope": "卡片",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "KA01",
+      "account": "R2-KR02",
+      "url": "https://www.tiktok.com/@ryan_kakao_official/video/7700038391810805012",
+      "title": "K/DA联动动态锁屏下载",
+      "profile_display": "63",
+      "profile_metric": "卡片显示，KA03详情同值为赞；其余仅保留卡片数不外推播放",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "联动/引导INS评论领资源",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:47:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "KA02",
+      "account": "R2-KR02",
+      "url": "https://www.tiktok.com/@ryan_kakao_official/video/7690767619049262344",
+      "title": "Bokshimi ASMR",
+      "profile_display": "82",
+      "profile_metric": "卡片显示，KA03详情同值为赞；其余仅保留卡片数不外推播放",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "角色日常",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:47:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "KA03",
+      "account": "R2-KR02",
+      "url": "https://www.tiktok.com/@ryan_kakao_official/video/7699486548240190728",
+      "title": "K/DA FIRE STARTER角色版MV",
+      "profile_display": "5248",
+      "profile_metric": "卡片显示，KA03详情同值为赞；其余仅保留卡片数不外推播放",
+      "published_display": "3天前",
+      "likes_display": "5248",
+      "comments_display": "25",
+      "classification": "明确联动",
+      "scope": "卡片+详情+播放截图",
+      "observed_at": "2026-10-26T07:47:00Z",
+      "duration_display": "01:00",
+      "visual": "00:38截图为Ryan猫耳装束舞台灯光特写，符合正文角色改编设定；未声称完整逐帧核验",
+      "comments_scope": "默认7根可见，摘录6条有文本者",
+      "recent_window_status": "10天窗内"
+    },
+    {
+      "id": "KA04",
+      "account": "R2-KR02",
+      "url": "https://www.tiktok.com/@ryan_kakao_official/photo/7699319069794716935",
+      "title": "Riot快闪：YouTube评论赞换钥匙扣",
+      "profile_display": "42",
+      "profile_metric": "卡片显示，KA03详情同值为赞；其余仅保留卡片数不外推播放",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "活动激励",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:47:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "KA05",
+      "account": "R2-KR02",
+      "url": "https://www.tiktok.com/@ryan_kakao_official/video/7699057298806803719",
+      "title": "10/23联动揭晓预告",
+      "profile_display": "1881",
+      "profile_metric": "卡片显示，KA03详情同值为赞；其余仅保留卡片数不外推播放",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "联动预告",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:47:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "KA06",
+      "account": "R2-KR02",
+      "url": "https://www.tiktok.com/@ryan_kakao_official/video/7690857626900516114",
+      "title": "炽热的视线/看看我的狗音轨",
+      "profile_display": "111",
+      "profile_metric": "卡片显示，KA03详情同值为赞；其余仅保留卡片数不外推播放",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "角色日常/外部音轨",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:47:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "KA07",
+      "account": "R2-KR02",
+      "url": "https://www.tiktok.com/@ryan_kakao_official/video/7690767269659479304",
+      "title": "舔舔疗愈",
+      "profile_display": "67",
+      "profile_metric": "卡片显示，KA03详情同值为赞；其余仅保留卡片数不外推播放",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "角色日常",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:47:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "KA08",
+      "account": "R2-KR02",
+      "url": "https://www.tiktok.com/@ryan_kakao_official/video/7690766873075453190",
+      "title": "뿡·How Cute音轨",
+      "profile_display": "101",
+      "profile_metric": "卡片显示，KA03详情同值为赞；其余仅保留卡片数不外推播放",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "角色日常",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:47:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "KA09",
+      "account": "R2-KR02",
+      "url": "https://www.tiktok.com/@ryan_kakao_official/video/7696101998839500039",
+      "title": "Know My Name03",
+      "profile_display": "639",
+      "profile_metric": "卡片显示，KA03详情同值为赞；其余仅保留卡片数不外推播放",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "明确世界赛联动",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:47:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "KA10",
+      "account": "R2-KR02",
+      "url": "https://www.tiktok.com/@ryan_kakao_official/video/7696072912486370568",
+      "title": "Know My Name02",
+      "profile_display": "3279",
+      "profile_metric": "卡片显示，KA03详情同值为赞；其余仅保留卡片数不外推播放",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "明确世界赛联动",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:47:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "LO01",
+      "account": "R2-KR03",
+      "url": "https://www.tiktok.com/@zanmangloopyofficial/video/7699396795431947540",
+      "title": "盐烤虾：看到最后起鸡皮疙瘩",
+      "profile_display": "1207",
+      "profile_metric": "卡片显示，LO04详情同值为赞；其余未逐条核单位",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "吃播",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:49:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "LO02",
+      "account": "R2-KR03",
+      "url": "https://www.tiktok.com/@zanmangloopyofficial/video/7698980089853234452",
+      "title": "喂Loopy",
+      "profile_display": "1523",
+      "profile_metric": "卡片显示，LO04详情同值为赞；其余未逐条核单位",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "吃播/互动",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:49:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "LO03",
+      "account": "R2-KR03",
+      "url": "https://www.tiktok.com/@zanmangloopyofficial/photo/7698925669752884500",
+      "title": "日本Prime Video上线",
+      "profile_display": "503",
+      "profile_metric": "卡片显示，LO04详情同值为赞；其余未逐条核单位",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "自有渠道宣传",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:49:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "LO04",
+      "account": "R2-KR03",
+      "url": "https://www.tiktok.com/@zanmangloopyofficial/video/7697078104157654292",
+      "title": "ILLIT逮捕/You're Under Arrest",
+      "profile_display": "6078",
+      "profile_metric": "卡片显示，LO04详情同值为赞；其余未逐条核单位",
+      "published_display": "10-17",
+      "likes_display": "6078",
+      "comments_display": "78",
+      "classification": "歌曲+角色扮演，商业合作未知",
+      "scope": "卡片+详情+播放截图+默认评论",
+      "observed_at": "2026-10-26T07:49:00Z",
+      "duration_display": "00:14",
+      "sound": "ILLIT - You're Under Arrest (Inst.)",
+      "hashtags": [
+        "체포하겠어",
+        "ILLIT",
+        "아일릿"
+      ],
+      "visual": "学校走廊，前景猫耳制服Loopy，两后排Loopy；结尾闭眼张口、双手摊，未据单帧声称逐帧同步复刻",
+      "recent_window_status": "10天窗内"
+    },
+    {
+      "id": "LO05",
+      "account": "R2-KR03",
+      "url": "https://www.tiktok.com/@zanmangloopyofficial/video/7695987962323995925",
+      "title": "SEOULCon冬季活动",
+      "profile_display": "2202",
+      "profile_metric": "卡片显示，LO04详情同值为赞；其余未逐条核单位",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "活动宣传",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:49:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "LO06",
+      "account": "R2-KR03",
+      "url": "https://www.tiktok.com/@zanmangloopyofficial/video/7694149896047316245",
+      "title": "能否不被发现吃完",
+      "profile_display": "1855",
+      "profile_metric": "卡片显示，LO04详情同值为赞；其余未逐条核单位",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "日常处境",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:49:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "LO07",
+      "account": "R2-KR03",
+      "url": "https://www.tiktok.com/@zanmangloopyofficial/video/7694116991354834196",
+      "title": "偷偷点外卖共鸣",
+      "profile_display": "3313",
+      "profile_metric": "卡片显示，LO04详情同值为赞；其余未逐条核单位",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "日常处境",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:49:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "LO08",
+      "account": "R2-KR03",
+      "url": "https://www.tiktok.com/@zanmangloopyofficial/video/7694112779107699974",
+      "title": "瞒妈妈吃播ASMR",
+      "profile_display": "3872",
+      "profile_metric": "卡片显示，LO04详情同值为赞；其余未逐条核单位",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "日常处境/ASMR",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:49:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "LO09",
+      "account": "R2-KR03",
+      "url": "https://www.tiktok.com/@zanmangloopyofficial/photo/7691939918364347668",
+      "title": "朋友拜托给我一份表情包",
+      "profile_display": "1405",
+      "profile_metric": "卡片显示，LO04详情同值为赞；其余未逐条核单位",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "产品宣传",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:49:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "LO10",
+      "account": "R2-KR03",
+      "url": "https://www.tiktok.com/@zanmangloopyofficial/video/7691935262963764501",
+      "title": "错过地铁，原作者@augustsai_",
+      "profile_display": "10.4K",
+      "profile_metric": "卡片显示，LO04详情同值为赞；其余未逐条核单位",
+      "published_display": null,
+      "likes_display": null,
+      "comments_display": null,
+      "classification": "明示来源适配，日期未核",
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:49:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SX01",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@sanx.official/video/7700782776668261650",
+      "title": "品牌商贸展后台",
+      "profile_display": "306",
+      "profile_metric": "主页卡片数，详情已核SX03为点赞；其他未独立核单位",
+      "published_display": null,
+      "classification": "自家活动",
+      "hashtags": [
+        "サンエックスユニバースフェア2026"
+      ],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:55:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SX02",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@sanx.official/video/7699289842554834196",
+      "title": "キイロイトリに何が…！？",
+      "profile_display": "740",
+      "profile_metric": "详情已核为点赞；其他卡片不由此推定",
+      "published_display": "1天前",
+      "classification": "小游戏候选",
+      "hashtags": [
+        "tiktokgame",
+        "コップの中身",
+        "クイズ"
+      ],
+      "scope": "详情+画面",
+      "observed_at": "2026-10-26T07:55:00Z",
+      "recent_window_status": "10天窗内",
+      "likes_display": "741",
+      "comments_display": "14",
+      "saves_display": "35",
+      "shares_display": "18",
+      "duration": "00:17",
+      "visual": "黄鸡吉祥物头顶两个绘制杯子和倒数10；屏上文字问东西在哪个杯中，前爪动作；未验证效果技术来源或全流程"
+    },
+    {
+      "id": "SX03",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@sanx.official/video/7698602207272291605",
+      "title": "おのおののスタイルでダンス",
+      "profile_display": "23.7K",
+      "profile_metric": "主页卡片数，详情已核SX03为点赞；其他未独立核单位",
+      "published_display": "4天前",
+      "classification": "外部歌曲跟跳；商务关系未知",
+      "hashtags": [
+        "EBiDAN",
+        "Yes_EBiDAN15th",
+        "Y東",
+        "踊ってみた",
+        "sanx"
+      ],
+      "scope": "详情+截图00:20附近+首屏11条根评论",
+      "observed_at": "2026-10-26T07:55:00Z",
+      "recent_window_status": "10天窗内",
+      "likes_display": "23.7K",
+      "comments_display": "234",
+      "duration": "00:45",
+      "visual": "体育馆内多个不同San-X吉祥物站位跳舞；背后懒懒熊姿态相对静止，前方虾尾角色与小白熊各有动作；仅画面观察，未做逐帧分析",
+      "interpretation": "同歌不同角色的动作熟练/懒散差异引发评论具体辨认",
+      "commercial_context": "San-X与EBiDAN既有15周年角色设计合作已官宣；本帖委托/付费未知"
+    },
+    {
+      "id": "SX04",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@sanx.official/video/7695954735702101268",
+      "title": "收藏卡第三弹商品",
+      "profile_display": "353",
+      "profile_metric": "主页卡片数，详情已核SX03为点赞；其他未独立核单位",
+      "published_display": null,
+      "classification": "商品",
+      "hashtags": [],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:55:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SX05",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@sanx.official/video/7696780184556555540",
+      "title": "すみっコたちがマスゲームにチャレンジ",
+      "profile_display": "2085",
+      "profile_metric": "主页卡片数，详情已核SX03为点赞；其他未独立核单位",
+      "published_display": null,
+      "classification": "运动会/团体操",
+      "hashtags": [
+        "マスゲーム",
+        "運動会",
+        "GUTS",
+        "嵐"
+      ],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:55:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SX06",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@sanx.official/video/7695973359779155220",
+      "title": "猜谁最先揭完便利贴",
+      "profile_display": "18.1K",
+      "profile_metric": "主页卡片数，详情已核SX03为点赞；其他未独立核单位",
+      "published_display": null,
+      "classification": "游戏挑战",
+      "hashtags": [
+        "ふせんはがし対決",
+        "運動会",
+        "tiktokchallenge",
+        "超特急_ガチ夢中"
+      ],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:55:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SX07",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@sanx.official/video/7694518053563862278",
+      "title": "运动会准备活动",
+      "profile_display": "3359",
+      "profile_metric": "主页卡片数，详情已核SX03为点赞；其他未独立核单位",
+      "published_display": null,
+      "classification": "季节/歌曲跟跳",
+      "hashtags": [
+        "エビカニクス",
+        "ケロポンズ",
+        "運動会",
+        "準備運動",
+        "踊ってみた"
+      ],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:55:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SX08",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@sanx.official/video/7693370785209060616",
+      "title": "角色日常vlog",
+      "profile_display": "1309",
+      "profile_metric": "主页卡片数，详情已核SX03为点赞；其他未独立核单位",
+      "published_display": null,
+      "classification": "自家日常",
+      "hashtags": [
+        "vlog",
+        "日常",
+        "すみっコvlog"
+      ],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:55:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SX09",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@sanx.official/video/7693366316593466632",
+      "title": "KRUNK角色合作跳舞",
+      "profile_display": "7216",
+      "profile_metric": "主页卡片数，详情已核SX03为点赞；其他未独立核单位",
+      "published_display": null,
+      "classification": "跨IP合作",
+      "hashtags": [
+        "KRUNK",
+        "Rilakkuma",
+        "Korilakkuma"
+      ],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:55:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SX10",
+      "account": "R2-JP02",
+      "url": "https://www.tiktok.com/@sanx.official/video/7693028179375590657",
+      "title": "自家コリコグダンシング音频",
+      "profile_display": "4115",
+      "profile_metric": "主页卡片数，详情已核SX03为点赞；其他未独立核单位",
+      "published_display": null,
+      "classification": "自家歌曲",
+      "hashtags": [],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T07:55:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GL01",
+      "account": "R2-JP03",
+      "url": "https://www.tiktok.com/@greenlandresort/video/7700523684129361173",
+      "title": "看图猜园内地点后篇",
+      "profile_display": "134",
+      "profile_metric": "主页卡片显示，单位待详情核对",
+      "published_display": null,
+      "classification": "自家场景栏目",
+      "hashtags": [],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T08:01:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GL02",
+      "account": "R2-JP03",
+      "url": "https://www.tiktok.com/@greenlandresort/video/7700075522872806677",
+      "title": "看图猜园内地点",
+      "profile_display": "474",
+      "profile_metric": "主页卡片显示，单位待详情核对",
+      "published_display": null,
+      "classification": "自家场景栏目",
+      "hashtags": [],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T08:01:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GL03",
+      "account": "R2-JP03",
+      "url": "https://www.tiktok.com/@greenlandresort/video/7699414687695375637",
+      "title": "只睡30分不宜坐的设施TOP3",
+      "profile_display": "1051",
+      "profile_metric": "主页卡片显示，单位待详情核对",
+      "published_display": null,
+      "classification": "设施情境",
+      "hashtags": [],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T08:01:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GL04",
+      "account": "R2-JP03",
+      "url": "https://www.tiktok.com/@greenlandresort/video/7698665372261600532",
+      "title": "グリランで、恋...したい园内播报",
+      "profile_display": "2660",
+      "profile_metric": "详情已核为点赞；其他卡片不由此推定",
+      "published_display": "5天前",
+      "classification": "外部句式/歌曲改写后续",
+      "hashtags": [
+        "一条ゆう",
+        "多摩川"
+      ],
+      "scope": "详情+截图+默认首屏6组评论及品牌回复",
+      "observed_at": "2026-10-26T08:01:41Z",
+      "recent_window_status": "10天窗内",
+      "likes_display": "2660",
+      "comments_display": "105",
+      "duration": "00:59",
+      "visual": "同位制服男员工在园内出入口旁对镜说话；文案称改词曲已园内播放，音频实际播报未独立核听"
+    },
+    {
+      "id": "GL05",
+      "account": "R2-JP03",
+      "url": "https://www.tiktok.com/@greenlandresort/video/7698292556374773013",
+      "title": "街拍遇见游乐园男友",
+      "profile_display": "317",
+      "profile_metric": "主页卡片显示，单位待详情核对",
+      "published_display": null,
+      "classification": "街拍形式",
+      "hashtags": [
+        "ストリートスナップ",
+        "streetsnap",
+        "sunset"
+      ],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T08:01:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GL06",
+      "account": "R2-JP03",
+      "url": "https://www.tiktok.com/@greenlandresort/video/7697968789387791617",
+      "title": "第2回宠物乘坐日预告",
+      "profile_display": "119",
+      "profile_metric": "主页卡片显示，单位待详情核对",
+      "published_display": null,
+      "classification": "自家活动",
+      "hashtags": [
+        "わんだーライドDAY",
+        "犬"
+      ],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T08:01:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GL07",
+      "account": "R2-JP03",
+      "url": "https://www.tiktok.com/@greenlandresort/video/7697961545388576021",
+      "title": "还来得及赶上流行吗 汝、星のごとく",
+      "profile_display": "305",
+      "profile_metric": "详情已核为点赞；其他卡片不由此推定",
+      "published_display": "1周前",
+      "classification": "自述跟流行但具体源待核",
+      "hashtags": [],
+      "scope": "详情+截图",
+      "observed_at": "2026-10-26T08:03:00Z",
+      "recent_window_status": "边界不确定：粗略相对日期未精确到天",
+      "likes_display": "305",
+      "comments_display": "19",
+      "visual": "工作人员坐高空旋转设施；画面叠卡拉OK音高条与RADWIMPS《スパークル》标题；文案自称赶流行"
+    },
+    {
+      "id": "GL08",
+      "account": "R2-JP03",
+      "url": "https://www.tiktok.com/@greenlandresort/video/7697193030066965767",
+      "title": "グリランで、恋..したい虚构出道单曲",
+      "profile_display": "41.5K",
+      "profile_metric": "详情已核为点赞；其他卡片不由此推定",
+      "published_display": "10-16",
+      "classification": "外部句式/歌曲改写",
+      "hashtags": [
+        "一条ゆう"
+      ],
+      "scope": "详情+截图+首屏评论",
+      "observed_at": "2026-10-26T08:01:41Z",
+      "recent_window_status": "窗口外，历史背景，不入近期",
+      "likes_display": "41.5K",
+      "comments_display": "329",
+      "duration": "00:31",
+      "visual": "男员工在游乐园摩天轮前张手演出，横画面置于竖屏中，地名改写歌曲文案；未完整音轨核对"
+    },
+    {
+      "id": "GL09",
+      "account": "R2-JP03",
+      "url": "https://www.tiktok.com/@greenlandresort/video/7695706230425275669",
+      "title": "工作人员忙的时候",
+      "profile_display": "330",
+      "profile_metric": "主页卡片显示，单位待详情核对",
+      "published_display": null,
+      "classification": "员工情境",
+      "hashtags": [],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T08:01:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GL10",
+      "account": "R2-JP03",
+      "url": "https://www.tiktok.com/@greenlandresort/video/7695334186663546118",
+      "title": "宠物日自夸大赛报名",
+      "profile_display": "203",
+      "profile_metric": "主页卡片显示，单位待详情核对",
+      "published_display": null,
+      "classification": "自家活动",
+      "hashtags": [
+        "犬",
+        "ダルメシアン"
+      ],
+      "scope": "卡片",
+      "observed_at": "2026-10-26T08:01:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GS01",
+      "account": "R2-KR04",
+      "url": "https://www.tiktok.com/@gs25_official/video/7700098644246007060",
+      "title": "春植酸奶键帽",
+      "profile_display": "25",
+      "profile_metric": "原站卡片数，GS02详情确认为赞；其余未逐项核单位",
+      "classification": "商品/吃法",
+      "scope": "卡片",
+      "published_display": null,
+      "observed_at": "2026-10-26T08:05:38Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GS02",
+      "account": "R2-KR04",
+      "url": "https://www.tiktok.com/@gs25_official/video/7699756947070799124",
+      "title": "芝士海带汤争论",
+      "profile_display": "16",
+      "profile_metric": "原站卡片数，GS02详情确认为赞；其余未逐项核单位",
+      "classification": "流行配方商品化/产品宣传",
+      "scope": "详情文字+1条评论",
+      "published_display": "3天前",
+      "observed_at": "2026-10-26T08:05:38Z",
+      "recent_window_status": "10天窗内",
+      "likes_display": "16",
+      "comments_display": "1",
+      "duration": "00:19",
+      "hashtags": [
+        "GS25",
+        "재미상점GS25",
+        "편의점",
+        "우리동네GS",
+        "치즈미역국"
+      ]
+    },
+    {
+      "id": "GS03",
+      "account": "R2-KR04",
+      "url": "https://www.tiktok.com/@gs25_official/video/7696811851471981845",
+      "title": "芝士年糕面",
+      "profile_display": "27",
+      "profile_metric": "原站卡片数，GS02详情确认为赞；其余未逐项核单位",
+      "classification": "商品/吃法",
+      "scope": "卡片",
+      "published_display": null,
+      "observed_at": "2026-10-26T08:05:38Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GS04",
+      "account": "R2-KR04",
+      "url": "https://www.tiktok.com/@gs25_official/video/7694231913275411733",
+      "title": "桃子果冻",
+      "profile_display": "29",
+      "profile_metric": "原站卡片数，GS02详情确认为赞；其余未逐项核单位",
+      "classification": "商品/吃法",
+      "scope": "卡片",
+      "published_display": null,
+      "observed_at": "2026-10-26T08:05:38Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GS05",
+      "account": "R2-KR04",
+      "url": "https://www.tiktok.com/@gs25_official/video/7690887633131572501",
+      "title": "巧克力软球",
+      "profile_display": "38",
+      "profile_metric": "原站卡片数，GS02详情确认为赞；其余未逐项核单位",
+      "classification": "商品/吃法",
+      "scope": "卡片",
+      "published_display": null,
+      "observed_at": "2026-10-26T08:05:38Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GS06",
+      "account": "R2-KR04",
+      "url": "https://www.tiktok.com/@gs25_official/video/7690883361149046037",
+      "title": "咖喱粉丝",
+      "profile_display": "43",
+      "profile_metric": "原站卡片数，GS02详情确认为赞；其余未逐项核单位",
+      "classification": "商品/吃法",
+      "scope": "卡片",
+      "published_display": null,
+      "observed_at": "2026-10-26T08:05:38Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GS07",
+      "account": "R2-KR04",
+      "url": "https://www.tiktok.com/@gs25_official/video/7690378943609802004",
+      "title": "SNS火鸡面煎蛋变紫菜包饭",
+      "profile_display": "33",
+      "profile_metric": "原站卡片数，GS02详情确认为赞；其余未逐项核单位",
+      "classification": "流行配方商品化/产品宣传",
+      "scope": "卡片",
+      "published_display": null,
+      "observed_at": "2026-10-26T08:05:38Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GS08",
+      "account": "R2-KR04",
+      "url": "https://www.tiktok.com/@gs25_official/video/7688605771898080532",
+      "title": "BR薄荷糖",
+      "profile_display": "173",
+      "profile_metric": "原站卡片数，GS02详情确认为赞；其余未逐项核单位",
+      "classification": "商品/吃法",
+      "scope": "卡片",
+      "published_display": null,
+      "observed_at": "2026-10-26T08:05:38Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GS09",
+      "account": "R2-KR04",
+      "url": "https://www.tiktok.com/@gs25_official/video/7688598662737562901",
+      "title": "GS米粉奶酪吃法",
+      "profile_display": "32",
+      "profile_metric": "原站卡片数，GS02详情确认为赞；其余未逐项核单位",
+      "classification": "商品/吃法",
+      "scope": "卡片",
+      "published_display": null,
+      "observed_at": "2026-10-26T08:05:38Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "GS10",
+      "account": "R2-KR04",
+      "url": "https://www.tiktok.com/@gs25_official/video/7688283602852859156",
+      "title": "酸奶麻薯吃法",
+      "profile_display": "57",
+      "profile_metric": "原站卡片数，GS02详情确认为赞；其余未逐项核单位",
+      "classification": "商品/吃法",
+      "scope": "卡片",
+      "published_display": null,
+      "observed_at": "2026-10-26T08:05:38Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SP01",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@spinns_official/video/7699757714561322261",
+      "title": "秋季推荐穿搭",
+      "profile_display": "2138",
+      "profile_metric": "详情已核为点赞；其他卡片不由此推定",
+      "classification": "舞蹈包装穿搭；外部趋势来源未核，不作为已证实非跟风对照",
+      "scope": "详情+截图+10条可见评论",
+      "published_display": "3天前",
+      "hashtags": [
+        "秋コーデ",
+        "秋服",
+        "骨格ウェーブ"
+      ],
+      "observed_at": "2026-10-26T08:08:00Z",
+      "recent_window_status": "10天窗内",
+      "likes_display": "2138",
+      "comments_display": "10",
+      "saves_display": "219",
+      "duration": "00:15",
+      "visual": "女出演者在室内以动作展示不同LOOK；画面有SPINNS/LOOK2，评论明确夸舞姿；未核外部音轨/模板"
+    },
+    {
+      "id": "SP02",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@spinns_official/photo/7699011437699632391",
+      "title": "平成辣妹单品",
+      "profile_display": "106",
+      "profile_metric": "主页卡片显示值；SP01详情已核为点赞，本条未独立核单位",
+      "classification": "穿搭/商品，流行风格不等于近期模板传播",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "平成ギャル",
+        "小悪魔アイテム",
+        "ギャルコーデ"
+      ],
+      "observed_at": "2026-10-26T08:08:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SP03",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@spinns_official/video/7698644070977015058",
+      "title": "骨格wave上装显好看技巧",
+      "profile_display": "680",
+      "profile_metric": "主页卡片显示值；SP01详情已核为点赞，本条未独立核单位",
+      "classification": "穿搭/商品，流行风格不等于近期模板传播",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "骨格ウェーブ",
+        "着こなし",
+        "秋コーデ"
+      ],
+      "observed_at": "2026-10-26T08:08:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SP04",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@spinns_official/video/7697531343009336584",
+      "title": "秋季辣妹穿搭",
+      "profile_display": "389",
+      "profile_metric": "主页卡片显示值；SP01详情已核为点赞，本条未独立核单位",
+      "classification": "穿搭/商品，流行风格不等于近期模板传播",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "ギャルコーデ",
+        "秋コーデ",
+        "平成ギャル"
+      ],
+      "observed_at": "2026-10-26T08:08:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SP05",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@spinns_official/photo/7696790624007228680",
+      "title": "韩国热门幸运乌龟",
+      "profile_display": "364",
+      "profile_metric": "主页卡片显示值；SP01详情已核为点赞，本条未独立核单位",
+      "classification": "穿搭/商品，流行风格不等于近期模板传播",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "スピ活",
+        "幸運のカメ",
+        "折り紙スターケース"
+      ],
+      "observed_at": "2026-10-26T08:08:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SP06",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@spinns_official/video/7696427923141676289",
+      "title": "韩国感森女孩穿搭",
+      "profile_display": "858",
+      "profile_metric": "主页卡片显示值；SP01详情已核为点赞，本条未独立核单位",
+      "classification": "穿搭/商品，流行风格不等于近期模板传播",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "neo森ガール",
+        "森ガール",
+        "韓国コーデ"
+      ],
+      "observed_at": "2026-10-26T08:08:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SP07",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@spinns_official/video/7696049502276308231",
+      "title": "拿破仑风外套",
+      "profile_display": "497",
+      "profile_metric": "主页卡片显示值；SP01详情已核为点赞，本条未独立核单位",
+      "classification": "穿搭/商品，流行风格不等于近期模板传播",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "ナポレオンアイテム",
+        "ナポレオンコーデ"
+      ],
+      "observed_at": "2026-10-26T08:08:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SP08",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@spinns_official/video/7695673030982323474",
+      "title": "左右二选一穿搭",
+      "profile_display": "235",
+      "profile_metric": "主页卡片显示值；SP01详情已核为点赞，本条未独立核单位",
+      "classification": "既有二选一玩法候选",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "右左どっちコーデ"
+      ],
+      "observed_at": "2026-10-26T08:08:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SP09",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@spinns_official/video/7695332878900677895",
+      "title": "秋季推荐搭配",
+      "profile_display": "840",
+      "profile_metric": "主页卡片显示值；SP01详情已核为点赞，本条未独立核单位",
+      "classification": "穿搭/商品，流行风格不等于近期模板传播",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "秋コーデ",
+        "秋服",
+        "骨格ウェーブ"
+      ],
+      "observed_at": "2026-10-26T08:08:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "SP10",
+      "account": "R2-JP04",
+      "url": "https://www.tiktok.com/@spinns_official/video/7694562992578497810",
+      "title": "四人到店活动公告",
+      "profile_display": "374",
+      "profile_metric": "主页卡片显示值；SP01详情已核为点赞，本条未独立核单位",
+      "classification": "自家活动",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "午前0時のプリンセス"
+      ],
+      "observed_at": "2026-10-26T08:08:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "TY01",
+      "account": "R2-JP05",
+      "url": "https://www.tiktok.com/@thankyoumart/video/7698926081000099090",
+      "title": "巧克力形可掰开亚克力贴纸",
+      "profile_display": "591",
+      "profile_metric": "主页卡片值，未逐条详情核单位",
+      "classification": "联名/商品展示；消费兴趣趋势不等同娱乐模板跟进",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "ステッカー",
+        "シル活",
+        "シール集め"
+      ],
+      "observed_at": "2026-10-26T08:13:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "TY02",
+      "account": "R2-JP05",
+      "url": "https://www.tiktok.com/@thankyoumart/video/7697110531907308816",
+      "title": "Pochacco商品即将开售",
+      "profile_display": "105",
+      "profile_metric": "主页卡片值，未逐条详情核单位",
+      "classification": "联名/商品展示；消费兴趣趋势不等同娱乐模板跟进",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "新商品",
+        "ポチャッコ"
+      ],
+      "observed_at": "2026-10-26T08:13:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "TY03",
+      "account": "R2-JP05",
+      "url": "https://www.tiktok.com/@thankyoumart/video/7697078439001476360",
+      "title": "Hapidanbui商品预售",
+      "profile_display": "593",
+      "profile_metric": "主页卡片值，未逐条详情核单位",
+      "classification": "联名/商品展示；消费兴趣趋势不等同娱乐模板跟进",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "新商品",
+        "はぴだんぶい"
+      ],
+      "observed_at": "2026-10-26T08:13:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "TY04",
+      "account": "R2-JP05",
+      "url": "https://www.tiktok.com/@thankyoumart/photo/7697078231672917266",
+      "title": "Hapidanbui商品图文",
+      "profile_display": "449",
+      "profile_metric": "主页卡片值，未逐条详情核单位",
+      "classification": "联名/商品展示；消费兴趣趋势不等同娱乐模板跟进",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "新商品",
+        "はぴだんぶい"
+      ],
+      "observed_at": "2026-10-26T08:13:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "TY05",
+      "account": "R2-JP05",
+      "url": "https://www.tiktok.com/@thankyoumart/video/7697086612911541512",
+      "title": "Disney/Pixar贴纸收纳册",
+      "profile_display": "664",
+      "profile_metric": "主页卡片值，未逐条详情核单位",
+      "classification": "联名/商品展示；消费兴趣趋势不等同娱乐模板跟进",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "シール帳",
+        "シール帳界隈",
+        "シール集め"
+      ],
+      "observed_at": "2026-10-26T08:13:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "TY06",
+      "account": "R2-JP05",
+      "url": "https://www.tiktok.com/@thankyoumart/photo/7697099927909829904",
+      "title": "Pochacco商品图文",
+      "profile_display": "578",
+      "profile_metric": "主页卡片值，未逐条详情核单位",
+      "classification": "联名/商品展示；消费兴趣趋势不等同娱乐模板跟进",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "新商品",
+        "ポチャッコ"
+      ],
+      "observed_at": "2026-10-26T08:13:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "TY07",
+      "account": "R2-JP05",
+      "url": "https://www.tiktok.com/@thankyoumart/video/7694570619257588998",
+      "title": "Untaneko联名预售",
+      "profile_display": "2306",
+      "profile_metric": "主页卡片值，未逐条详情核单位",
+      "classification": "联名/商品展示；消费兴趣趋势不等同娱乐模板跟进",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "新商品",
+        "うんたねこ"
+      ],
+      "observed_at": "2026-10-26T08:13:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "TY08",
+      "account": "R2-JP05",
+      "url": "https://www.tiktok.com/@thankyoumart/photo/7694117820061240597",
+      "title": "Untaneko联名图文",
+      "profile_display": "865",
+      "profile_metric": "主页卡片值，未逐条详情核单位",
+      "classification": "联名/商品展示；消费兴趣趋势不等同娱乐模板跟进",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "新商品",
+        "うんたねこ"
+      ],
+      "observed_at": "2026-10-26T08:13:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "TY09",
+      "account": "R2-JP05",
+      "url": "https://www.tiktok.com/@thankyoumart/video/7694116355439611156",
+      "title": "美女与野兽商品预售",
+      "profile_display": "138",
+      "profile_metric": "主页卡片值，未逐条详情核单位",
+      "classification": "联名/商品展示；消费兴趣趋势不等同娱乐模板跟进",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "新商品",
+        "美女と野獣"
+      ],
+      "observed_at": "2026-10-26T08:13:00Z",
+      "recent_window_status": "日期未核"
+    },
+    {
+      "id": "TY10",
+      "account": "R2-JP05",
+      "url": "https://www.tiktok.com/@thankyoumart/photo/7693363217740877077",
+      "title": "美女与野兽商品图文",
+      "profile_display": "240",
+      "profile_metric": "主页卡片值，未逐条详情核单位",
+      "classification": "联名/商品展示；消费兴趣趋势不等同娱乐模板跟进",
+      "scope": "卡片",
+      "published_display": null,
+      "hashtags": [
+        "新商品",
+        "美女と野獣"
+      ],
+      "observed_at": "2026-10-26T08:13:00Z",
+      "recent_window_status": "日期未核"
+    }
+  ],
+  "chains": [
+    {
+      "id": "R2C01",
+      "from": "LO04",
+      "via": "原帖#체포하겠어点击",
+      "url": "https://www.tiktok.com/tag/%EC%B2%B4%ED%8F%AC%ED%95%98%EA%B2%A0%EC%96%B4",
+      "status": "已读30条卡片；滚动3屏未新增；明确消费品牌仅Loopy，未证实多品牌同窗跟进"
+    },
+    {
+      "id": "R2C02",
+      "from": "SX03",
+      "via": "点击原帖#Y東",
+      "url": "https://www.tiktok.com/tag/y%E6%9D%B1",
+      "status": "前30卡：除San-X外未见明确大众消费品牌，主要艺人/粉丝/KOL；不能据此称多品牌当前热潮"
+    },
+    {
+      "id": "R2C03",
+      "from": "SX02",
+      "via": "点击#コップの中身",
+      "url": "https://www.tiktok.com/tag/%E3%82%B3%E3%83%83%E3%83%97%E3%81%AE%E4%B8%AD%E8%BA%AB",
+      "cards_read": 30,
+      "status": "仅San-X为明确已核消费品牌同形式；页面出现不含本标签的杯子相关内容，说明标签页不能当精确成员表。MERY是媒体、其他多个人/小机构且形式不同，跳过。"
+    },
+    {
+      "id": "R2C04",
+      "from": "GL08",
+      "to": "GL04",
+      "via": "同品牌主页后续，不是跨品牌发现边",
+      "status": "10/16歌改写→10/17观众请求园内播放/品牌回应→5天前发布园内播报后续。内容可证有接续，但内部立项因果仍未获证实。"
+    }
+  ],
+  "comments": [
+    {
+      "post": "WG04",
+      "text": "キャンプに行きたくなりました😽",
+      "meaning": "想去露营",
+      "likes": "542",
+      "relation": "同名疑似出演者关联，未确认本人，保守不计独立观众"
+    },
+    {
+      "post": "WG04",
+      "text": "なんでこんな似合うの！？私だったらナスみたいなパジャマ着た化け物になるのに、、",
+      "meaning": "为什么你这么适合，我穿会像茄子睡衣怪",
+      "likes": "66"
+    },
+    {
+      "post": "WG04",
+      "text": "服のセンスよすぎるー",
+      "meaning": "搭配品味好",
+      "likes": "2"
+    },
+    {
+      "post": "WG04",
+      "text": "目瞑った時に目なくなるのかわいすぎる🩷",
+      "meaning": "眯眼细节可爱",
+      "likes": "1"
+    },
+    {
+      "post": "WG04",
+      "text": "声も喋り方も全部可愛い🥰",
+      "meaning": "声音说话方式可爱",
+      "likes": "3"
+    },
+    {
+      "post": "WG07",
+      "text": "ときねねちゃん、メガンちゃん可愛い🥰この２人ほっこりする",
+      "meaning": "两个人让人觉得暖/舒心",
+      "likes": "10"
+    },
+    {
+      "post": "WG07",
+      "text": "めがんちゃんとねねちゃん２人ともふわふわしてて本当に可愛い💕",
+      "meaning": "两人都软乎乎的可爱",
+      "likes": "2"
+    },
+    {
+      "post": "WG07",
+      "text": "この2人好きだ",
+      "meaning": "喜欢这两个人",
+      "likes": "2"
+    },
+    {
+      "post": "WG07",
+      "text": "センスが良すぎる🥺🥺ストリート系しか着れないからコーディネートしてほしいくらい😭😭",
+      "meaning": "品味太好，希望帮自己搭衣",
+      "likes": "0"
+    },
+    {
+      "post": "WG07",
+      "text": "このチャレンジの前回そのちゃんだけどそのちゃんも一万五千円のスポーツの日だったよ！笑笑",
+      "meaning": "记得上集同挑战的1.5万日元运动日设定",
+      "likes": "0"
+    },
+    {
+      "post": "KA03",
+      "text": "Nah cuz why are they hittin that shit XD. This is so dope.",
+      "likes": "28",
+      "meaning": "惊讶角色跳得好"
+    },
+    {
+      "post": "KA03",
+      "text": "THEY'RE SO CUTE AAAAAAH",
+      "likes": "4",
+      "meaning": "觉得可爱"
+    },
+    {
+      "post": "KA03",
+      "text": "so cute 🥺",
+      "likes": "0",
+      "meaning": "可爱"
+    },
+    {
+      "post": "KA03",
+      "text": "oh this is fire",
+      "likes": "0",
+      "meaning": "喜欢表现"
+    },
+    {
+      "post": "KA03",
+      "text": "они такие смешнявые",
+      "likes": "1",
+      "meaning": "觉得好玩可爱"
+    },
+    {
+      "post": "KA03",
+      "text": "Are these collectibles I want them!?",
+      "likes": "0",
+      "meaning": "询问可否作为收藏品购买；不等于实际购买"
+    },
+    {
+      "post": "LO04",
+      "text": "Love this style.",
+      "likes": "1",
+      "meaning": "喜欢风格，未指明具体动作"
+    },
+    {
+      "post": "LO04",
+      "text": "저희 동생이 잔망루피 먹방만 봐요..어떻할까여..?",
+      "likes": "1",
+      "meaning": "说弟弟/妹妹只看Loopy吃播；与当前舞蹈非直接评价",
+      "note": "页面附带一条可见回复，不纳入根评论计数"
+    },
+    {
+      "post": "SX03",
+      "text": "コリラックマうますぎやろ！！",
+      "likes": 1150,
+      "interpretation": "夸小白熊舞技",
+      "scope": "默认首屏选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:55:00Z"
+    },
+    {
+      "post": "SX03",
+      "text": "1番手前にいる子って名前なんですか！！！めっちゃ可愛いくて😢",
+      "likes": 122,
+      "interpretation": "对该角色姓名产生兴趣",
+      "scope": "默认首屏选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:55:00Z"
+    },
+    {
+      "post": "SX03",
+      "text": "そうだよね…各々のスタイルでいいんだよね…",
+      "likes": 473,
+      "interpretation": "每个人按自己的风格也可以",
+      "scope": "默认首屏选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:55:00Z"
+    },
+    {
+      "post": "SX03",
+      "text": "リラックマ諦めてるやんwwwwww",
+      "likes": 139,
+      "interpretation": "识别懒散角色反差",
+      "scope": "默认首屏选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:55:00Z"
+    },
+    {
+      "post": "SX03",
+      "text": "コリをセンターでお願いします‼️可愛いよー‼️",
+      "likes": 77,
+      "interpretation": "角色偏好/请求中心位",
+      "scope": "默认首屏选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:55:00Z"
+    },
+    {
+      "post": "SX03",
+      "text": "ゆっっっくりでええんよ。",
+      "likes": 119,
+      "interpretation": "宽容缓慢的情绪表达",
+      "scope": "默认首屏选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:55:00Z"
+    },
+    {
+      "post": "SX02",
+      "text": "この結末、想像ついた🫢？",
+      "likes": 5,
+      "interpretation": "引导结局讨论",
+      "creator_comment": true,
+      "scope": "默认面板选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:59:00Z"
+    },
+    {
+      "post": "SX02",
+      "text": "トリトリのソロ動画 嬉しいです🥺💛✨✨",
+      "likes": 0,
+      "interpretation": "角色单人出镜满足",
+      "creator_comment": false,
+      "scope": "默认面板选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:59:00Z"
+    },
+    {
+      "post": "SX02",
+      "text": "あーー🥹500えん！！！",
+      "likes": 0,
+      "interpretation": "反应损失点",
+      "creator_comment": false,
+      "scope": "默认面板选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:59:00Z"
+    },
+    {
+      "post": "SX02",
+      "text": "500えんが、、、、",
+      "likes": 0,
+      "interpretation": "反应损失点",
+      "creator_comment": false,
+      "scope": "默认面板选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:59:00Z"
+    },
+    {
+      "post": "SX02",
+      "text": "that’s my son",
+      "likes": 1,
+      "interpretation": "拟亲属亲密感",
+      "creator_comment": false,
+      "scope": "默认面板选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:59:00Z"
+    },
+    {
+      "post": "SX02",
+      "text": "かわいそう",
+      "likes": 0,
+      "interpretation": "心疼",
+      "creator_comment": false,
+      "scope": "默认面板选录；非代表性抽样",
+      "observed_at": "2026-10-26T07:59:00Z"
+    },
+    {
+      "post": "GL08",
+      "text": "これ園内アナウンスで流してほしい笑ww",
+      "likes": 5916,
+      "published_display": "10-17",
+      "interpretation": "观众请求转为真实园内广播",
+      "scope": "默认首屏根评论",
+      "observed_at": "2026-10-26T08:01:41Z"
+    },
+    {
+      "post": "GL08",
+      "text": "前向きに検討します😂wwww",
+      "likes": 1676,
+      "published_display": "10-17",
+      "creator_comment": true,
+      "reply": true,
+      "interpretation": "品牌回应会考虑，不能作为独立观众",
+      "observed_at": "2026-10-26T08:01:41Z"
+    },
+    {
+      "post": "GL08",
+      "text": "脳内に直接語りかけてくるタイプだ",
+      "likes": 1776,
+      "published_display": "10-17",
+      "scope": "默认首屏根评论",
+      "interpretation": "形容进入脑海的演出感",
+      "observed_at": "2026-10-26T08:01:41Z"
+    },
+    {
+      "post": "GL04",
+      "text": "11月まであるかな、、聞きたい、、",
+      "likes": 0,
+      "interpretation": "想现场听到",
+      "scope": "默认首屏根评论选录",
+      "observed_at": "2026-10-26T08:03:00Z"
+    },
+    {
+      "post": "GL04",
+      "text": "まじで流れてるんだwww行きたいかもwww",
+      "likes": 143,
+      "interpretation": "可能想去，非到访成交",
+      "scope": "默认首屏根评论选录",
+      "observed_at": "2026-10-26T08:03:00Z"
+    },
+    {
+      "post": "GL04",
+      "text": "受験終わったら彼氏と行く予定だからそれまで流れててほしいかも",
+      "likes": 0,
+      "interpretation": "已有计划者希望体验延续，非新增需求证据",
+      "scope": "默认首屏根评论选录",
+      "observed_at": "2026-10-26T08:03:00Z"
+    },
+    {
+      "post": "GS02",
+      "text": "❤️❤️❤️",
+      "likes": 0,
+      "scope": "页面仅1条评论；无法推断争议双方",
+      "observed_at": "2026-10-26T08:05:38Z"
+    },
+    {
+      "post": "SP01",
+      "text": "ゆまちゃんは友達感あって仲良くなれそうな気がしちゃう😂",
+      "likes": 9,
+      "interpretation": "像朋友、有亲近感",
+      "scope": "默认可见10条评论选录",
+      "observed_at": "2026-10-26T08:09:00Z"
+    },
+    {
+      "post": "SP01",
+      "text": "踊り方かわい",
+      "likes": 3,
+      "interpretation": "舞姿可爱",
+      "scope": "默认可见10条评论选录",
+      "observed_at": "2026-10-26T08:09:00Z"
+    },
+    {
+      "post": "SP01",
+      "text": "どんな系統も着こなせちゃう",
+      "likes": 3,
+      "interpretation": "驾驭不同服装风格",
+      "scope": "默认可见10条评论选录",
+      "observed_at": "2026-10-26T08:09:00Z"
+    },
+    {
+      "post": "SP01",
+      "text": "はやすぎ",
+      "likes": 1,
+      "interpretation": "嫌太快/惊讶快，语境不足不定性",
+      "scope": "默认可见10条评论选录",
+      "observed_at": "2026-10-26T08:09:00Z"
+    }
+  ],
+  "failures": [
+    {
+      "at": "2026-10-26T07:35:00Z",
+      "url": "https://www.tiktok.com/tag/setlog",
+      "step": "AX读取",
+      "error": "工具调用等待300秒超时，无新页面证据",
+      "action": "切换新品牌入口，保留事实边界"
+    },
+    {
+      "at": "2026-10-26T07:40:00Z",
+      "url": "https://www.tiktok.com/@wego_official",
+      "step": "goto",
+      "error": "旧控制会话超时300秒，无页面变化",
+      "action": "重建工具会话后成功绑定同一右侧标签页；未更换浏览器/账号"
+    },
+    {
+      "at": "2026-10-26T08:04:00Z",
+      "url": "https://www.tiktok.com/@greenlandresort/video/7697193030066965767",
+      "status": "重开原帖HTTP错误；错误页data:状态阻止后续导航与关闭。新正常HTTPS标签可访问GS25，未更改权限。"
+    }
+  ],
+  "iterations": [
+    {
+      "at": "2026-10-26T07:41:00Z",
+      "step": "恢复浏览器",
+      "finding": "Setlog结果本次重排，以旧巧虎、KOL、艺人为主；不把排序变化视为热度变化，改进入新品牌WEGO"
+    },
+    {
+      "at": "2026-10-26T07:44:00Z",
+      "finding": "当前WEGO卡片显示心形赞，不是播放；使用截图+详情对应值确认，不沿用上一轮UI单位。WG07与WG05同出演者分别2天前/1天前，2413/375赞，均有推广内容标签。只能描述差距，非净增益，且外部趋势尚未证实。"
+    },
+    {
+      "at": "2026-10-26T07:47:00Z",
+      "finding": "Kakao在同一最新列表把日常角色内容与世界赛明确合作系列交替；KA04激励YouTube评论点赞，不可据此解释TikTok评论全部付费/激励。没有跟随页面说明评论或领取资源。"
+    },
+    {
+      "at": "2026-10-26T07:58:00Z",
+      "finding": "San-X为EBiDAN设计15周年新角色，有2026-06-17双方官方公告；这不等同10月Yes!东京帖付费委托已被证实",
+      "sources": [
+        "https://www.san-x.co.jp/release/26.06-17_EBiDAN_EBIPPE.pdf",
+        "https://ebidan.jp/news/detail/10006493"
+      ],
+      "effect": "舞蹈帖分类保留外部歌曲采用，新增既有合作关系，不归为已证实自然跟风"
+    },
+    {
+      "at": "2026-10-26T08:00:00Z",
+      "finding": "TikTok标签页出现语义相关但未含该标签的卡片；共用标签/形式必须回到原帖确认，不能把标签页每条都当接力成员。"
+    },
+    {
+      "at": "2026-10-26T08:09:00Z",
+      "finding": "SPINNS标题像普通穿搭，但截图与评论显示带舞蹈包装；所以未标趋势标签不能等同不跟风。将SP01从普通内容反证降为外部来源未核。"
+    },
+    {
+      "at": "2026-10-26T08:13:00Z",
+      "decision": "THANK YOU MART的最新10卡主要商品联名；只读封面与标题，不为凑娱乐趋势深入。消费趋势与娱乐模板分别记录。"
+    },
+    {
+      "at": "2026-10-26T08:16:00Z",
+      "decision": "eSpoir最新首条非置顶日期3-29；降为非当前入口。历史官方角色营销案例不能代替当前活跃验证。"
+    }
+  ],
+  "limitations": [
+    "本轮约一小时为研究总时段，包含约10分钟工具无响应、恢复、来源核验和记录；不是一小时无间断观看。",
+    "8账号各10条最新非置顶卡片共80条；另核eSpoir1条旧帖，不计入80条。fwee原站不可访问。",
+    "80条中12条核过详情：10条原站日期落在10天窗口内、1条10-16窗口外、1条仅显示1周前而边界不确定；其余68条未核日期。eSpoir旧帖为另列辅助记录。",
+    "卡片显示值和详情点赞分别保存；本轮WEGO已核心形为赞，其余未逐条核的卡片保留单位未知，不混作播放。",
+    "评论为默认排序可见摘录，不具代表性；品牌自评、品牌回复、疑似出演者关联单列，不能算独立观众。",
+    "画面观察以截图和片段为主，没有声称完整观看每条视频，也没有独立核听全部音轨。",
+    "日本/韩国是品牌来源或账号市场定位，不是每条评论者或全部受众的国籍、性别、年龄。",
+    "点赞/收藏为观察时累计值，没有同龄曝光、投放、粉丝构成等控制；比值不是趋势净增益、ROI或胜率。",
+    "Greenland与GS25保留官网直链未核的身份候选；自称官方不足以完全核验。",
+    "观察时间为近似记录时刻；日期按原站显示保留，不由视频ID推算精确发布日期。"
+  ],
+  "read_scope_policy": "主页卡片扫描与详情/画面/评论核查分开记；未知留空；观察时间近似；不将URL视频ID换算日期。",
+  "excluded_auxiliary_posts": [
+    {
+      "id": "ES01",
+      "account": "R2-KR05",
+      "url": "https://www.tiktok.com/@espoir_official_kr/video/7613631472477408532",
+      "title": "Nowear Lipstick Balming Glow is ALL here!",
+      "published_display": "3-29",
+      "likes": 243,
+      "comments_display": 25,
+      "duration_seconds": 15,
+      "reason": "首条非置顶已在10天窗口外；只核日期不作当前热点案例",
+      "visible_comment_summary": "默认可见9条根评论，涉及补货/恢复旧色号、价格、喜爱；评论日期跨3月至10月。未逐条收录，不能将近期留言当近期作品。",
+      "observed_at": "2026-10-26T08:16:00Z"
+    }
+  ],
+  "observation_window": {
+    "from": "2026-10-17",
+    "to": "2026-10-26",
+    "rule": "按观察日及此前9个日历日；只显示1周前者边界不确定；最新列表不等同窗口内"
+  },
+  "research_completed_at": "2026-10-26T08:24:26Z",
+  "ended_at": "2026-10-26T08:24:26Z",
+  "elapsed_research_minutes": 56.2,
+  "delivery_note": "资料整理与封稿后另做GitHub提交和验证；上述时长非纯视频观看时长。"
+}

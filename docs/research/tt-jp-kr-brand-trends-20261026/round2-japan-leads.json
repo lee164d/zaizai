@@ -1,0 +1,988 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-10-26",
+  "timezone": "Asia/Shanghai",
+  "round": 2,
+  "status": "aligned_with_parent_sanx_cup_greenland_observations",
+  "window": {
+    "start": "2026-10-17",
+    "end": "2026-10-26",
+    "basis": "包含当日的10个自然日"
+  },
+  "constraints": [
+    "仅公开搜索与原始网页；未操作浏览器。",
+    "不重复上轮品牌；新候选也不能仅凭官网身份进入近期趋势样本。",
+    "不得把发布时间、抓取时间、相对时间、视频发布时间混同。",
+    "品牌自行发起的歌曲与挑战从跟进样本中排除。"
+  ],
+  "summary": {
+    "verified_recent_specific_trend_posts": 0,
+    "main_account_identities_verified": 12,
+    "priority_candidates": [
+      "WEGO / WEGO SCHOOL",
+      "ロート製薬",
+      "サンエックス / sanx.official"
+    ],
+    "result": "已核12个新主品牌账号入口。根代理核验WEGO两条近期栏目原帖、San-X一条近期Yes!東京跟跳及猜杯游戏原帖。San-X歌曲7/2先行配信与6/17角色合作获官方源确认，该舞蹈帖合作属性未知。严格跨品牌跟进计数0。Greenland账号自称官方且主页链官网，官网反链未核故保留身份候选；TikTok改词原帖10-16在窗口外，5天前园内广播后续在窗口内，Instagram10/20日期独立保留。",
+    "verified_recent_brand_series_posts_from_parent": 2,
+    "recent_existing_music_dance_posts_verified_by_parent": 1,
+    "independent_cross_brand_following_patterns_verified": 0,
+    "verified_recent_specific_trend_posts_definition": "严格计数仍要求外部跟进关系证据；San-X既有歌曲跟跳另计1，现有合作背景使独立自然跟进未确认。"
+  },
+  "leads": [
+    {
+      "brand": "WEGO",
+      "category": "大众平价服饰；年轻女性偏向、同时男装",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@wego_official",
+      "official_verification": {
+        "url": "https://prtimes.jp/main/html/rd/p/000000174.000057274.html",
+        "publisher": "株式会社ウィゴー",
+        "date": "2026-10-16 17:10",
+        "evidence_type": "opened_brand_issued_press_release",
+        "claims": [
+          "明确列出 Official TikTok @wego_official。",
+          "正文称全国约190家门店。"
+        ],
+        "limits": [
+          "新闻稿日期不是TikTok视频日期；新闻稿主题为商品系列，不是短视频跟进。"
+        ]
+      },
+      "priority": "current_series_verified_by_parent_origin_unresolved",
+      "posts": [
+        {
+          "post_url": null,
+          "expression": "聖傘-SEZAN-キャッチチャレンジ / 3色ショッピング / 右左どっち",
+          "source_url": "https://urlebird.com/user/wego_official/",
+          "evidence_type": "third_party_search_index_only",
+          "date_displayed": "3 days ago / 5 days ago / 1 week ago；索引抓取标last month",
+          "date_verified": false,
+          "limits": [
+            "相对时间与抓取时间不一致，不能计入2026-10-17至26日。",
+            "未观看具体视频，不推断其与其他品牌共用格式或音频。",
+            "品牌系列名称本身不能证明跟进外部趋势。"
+          ]
+        },
+        {
+          "post_url": "https://www.tiktok.com/@wego_official/video/7700206233596251410",
+          "expression": "落ち葉キャッチチャレンジ",
+          "evidence_type": "parent_agent_browser_observation",
+          "observed_on": "2026-10-26",
+          "date_displayed": "1天前（根代理原帖核验）",
+          "date_verified_by": "root",
+          "claims": [
+            "根代理实际观察：约2分钟，叶纸抓取预算/场景条件后选衣。",
+            "近10条非置顶卡存在多条同名挑战，与商品穿搭交替；评论有人串联上一集。"
+          ],
+          "limits": [
+            "本子代理未观看；观察内容来自独占浏览器的根代理。",
+            "原帖证明品牌近期持续发布该系列，不证明跨品牌跟进或首创。"
+          ]
+        },
+        {
+          "post_url": "https://www.tiktok.com/@wego_official/video/7699832381259222280",
+          "expression": "落ち葉キャッチチャレンジ",
+          "evidence_type": "parent_agent_browser_observation",
+          "observed_on": "2026-10-26",
+          "date_displayed": "2天前（根代理原帖核验）",
+          "date_verified_by": "root",
+          "claims": [
+            "根代理实际观察：约2分钟，同属叶纸抓取条件后选衣形式。"
+          ],
+          "limits": [
+            "本子代理未观看；观察内容来自独占浏览器的根代理。",
+            "多出演者仍是同一品牌内容，不计为多个品牌跟进。"
+          ]
+        }
+      ],
+      "historical_primary_context": [
+        {
+          "url": "https://labo.wego.jp/seju-wego-eventreport/",
+          "publisher": "WE LABO / WEGO",
+          "date": "2026-04-23",
+          "event_date": "2026-03-28",
+          "evidence_type": "opened_brand_owned_interview",
+          "claims": [
+            "古園井寧々在回答WEGO TikTok拍摄企划时称：『○○キャッチシリーズ』の企画が大好きです。",
+            "向井怜衣描述在抛气球期间脱换衣服的早着替えチャレンジ。",
+            "本望あやか谈到45秒でコーデできる企画。",
+            "川野明愛在谈自己的TikTok制作习惯时说会检查流行歌曲与舞蹈并纳入自己的视频。"
+          ],
+          "current_or_historical": "historical",
+          "limits": [
+            "出演者对个人创作习惯的回答不等于WEGO全品牌运营流程承诺。",
+            "这些形式确实由官网采访提及，但本文没有给每个历史原帖URL、日期或外部源头。"
+          ]
+        },
+        {
+          "url": "https://labo.wego.jp/interview-kozonoinene-seju/",
+          "publisher": "WE LABO / WEGO",
+          "date": "2026-10-21",
+          "evidence_type": "opened_brand_owned_interview",
+          "claims": [
+            "古園井寧々谈到品牌TikTok部的短寸剧、每天多次检查自己出演视频的评论。"
+          ],
+          "current_or_historical": "current_article_about_ongoing_work",
+          "limits": [
+            "近期采访日期不等于所述视频近期发布。",
+            "标题里的○○って呼んで是访谈话题，不应直接命名为正在流行的通用视频格式。"
+          ]
+        }
+      ],
+      "provenance_audit": {
+        "checked_on": "2026-10-26",
+        "classification": "WEGO当前季节性选衣内容系列；外部来源与原创归属未知",
+        "conclusion": "官网明确存在キャッチ系列，当前落叶版与该栏目结构一致是结合根代理原帖观察的归类推断。未找到第二个明确品牌采用同构形式的原帖，不能写跨品牌趋势或WEGO首创。",
+        "primary_source": {
+          "url": "https://labo.wego.jp/seju-wego-eventreport/",
+          "publisher": "WE LABO / WEGO",
+          "date": "2026-04-23",
+          "event_date": "2026-03-28",
+          "evidence_type": "opened_brand_owned_interview",
+          "claims": [
+            "采访直接称○○キャッチシリーズ"
+          ],
+          "limits": [
+            "没有点名10月落叶版，没有说明模板最初来源，没有声称原创。"
+          ]
+        },
+        "historical_candidates": [
+          {
+            "url": "https://www.youtube.com/watch?v=H-6D5pVwVM4",
+            "publisher": "WEGOゆーちゅー部 -WEGO公式-（平台搜索元数据署名）",
+            "date": "2025-04-05",
+            "title": "多田梨音ちゃんのサクラキャッチチャレンジ",
+            "evidence_type": "primary_platform_search_metadata_only",
+            "current_or_historical": "historical",
+            "limits": [
+              "直开YouTube返回cache miss，未观看。",
+              "不能凭标题确认每一个游戏规则与当前落叶版完全相同。"
+            ]
+          },
+          {
+            "url": "https://find-model.jp/insta-lab/sns-account-fashion/",
+            "publisher": "Find Model / インスタラボ",
+            "date": "2025-05-19",
+            "evidence_type": "opened_secondary_analysis",
+            "claims": [
+              "文章把实熊瑠琉的WEGO帖子描述为花びらキャッチ挑战及1万日元搭配。"
+            ],
+            "current_or_historical": "historical",
+            "limits": [
+              "第三方分析，不是WEGO制作方声明；引用的嵌入未提供可核具体视频日期。",
+              "不能证明外部潮流、原创或2026年近期跟进。"
+            ]
+          },
+          {
+            "url": "https://digitalcreators.jp/channel/UC_7-JosLf5bCblX-Gqvw5jQ/popular-videos/",
+            "publisher": "DigitalCreators",
+            "date": "2025-11-11（列表中旧视频日期）",
+            "evidence_type": "third_party_search_index_only",
+            "claims": [
+              "索引列出平松想乃的同名落叶挑战。"
+            ],
+            "current_or_historical": "historical",
+            "limits": [
+              "原页面抓取失败，尚未取得该旧视频原链接或观看。"
+            ]
+          }
+        ],
+        "searches_without_qualifying_external_brand": [
+          "精确落ち葉キャッチチャレンジ／落ち葉キャッチ",
+          "キャッチチャレンジ＋预算／搭配",
+          "サクラキャッチチャレンジ和ひまわりキャッチチャレンジ排除WEGO",
+          "GU／SPINNS／しまむら／GRL／Honeys交叉检索"
+        ],
+        "search_boundary": "检索未命中不是不存在的证明；自然教育类接落叶游戏与抓取穿搭条件玩法不同，已排除。"
+      }
+    },
+    {
+      "brand": "WEGO SCHOOL",
+      "category": "WEGO品牌子媒体/制服服饰；不可当第二独立品牌",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@wegoschool_official",
+      "official_verification": {
+        "url": "https://labo.wego.jp/interview-shimizushota/",
+        "publisher": "WE LABO / WEGO",
+        "date": "2026-06-29",
+        "evidence_type": "opened_brand_owned_page_with_tiktok_embed",
+        "claims": [
+          "正文明确 WEGO SHOOL official TikTok，并嵌入 @wegoschool_official 的45秒搭配挑战文案和#45秒で何ができる。"
+        ],
+        "limits": [
+          "旧嵌入不是近10天视频。",
+          "本次工具只提取账号与音频/标签链接，未返回该嵌入视频永久链接。"
+        ]
+      },
+      "priority": "high_for_browser_review",
+      "posts": [
+        {
+          "post_url": null,
+          "expression": "ゆなちゃんとりらちゃんに流行りの踊ってもらったよ",
+          "source_url": "https://urlebird.com/jp/user/wegoschool_official/",
+          "date_displayed": "1週日前",
+          "evidence_type": "third_party_search_index_only",
+          "date_verified": false,
+          "limits": [
+            "未确定曲名、编舞、发布日期。",
+            "只能作为定位官方账号内候选的文案，不算验证趋势。"
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "ロート製薬",
+      "category": "大众护肤/个人护理及健康用品",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@rohtotiktok",
+      "official_verification": {
+        "url": "https://equal-love.jp/news/detail/9504",
+        "publisher": "＝LOVE official website; campaign partner",
+        "date": "2024-12-24",
+        "evidence_type": "opened_primary_campaign_partner_announcement",
+        "claims": [
+          "艺人官网合作公告明确列出ロート公式TikTok @rohtotiktok。"
+        ],
+        "limits": [
+          "本条来自合作方原发，不是Rohto自有官网。",
+          "当时公告为ロートリセ×＝LOVE合作；不能据此认定所有后续＝LOVE翻唱都是商业合作。"
+        ]
+      },
+      "priority": "medium_due_stale_date_risk",
+      "posts": [
+        {
+          "post_url": null,
+          "expression": "愛くださいませ 踊ってみた / とくべチュ、してを歌ってみた",
+          "source_url": "https://urlebird.com/user/rohtotiktok/",
+          "date_displayed": "4 days ago / 6 days ago",
+          "evidence_type": "third_party_search_index_only",
+          "date_verified": false,
+          "limits": [
+            "索引抓取时间为last month，日期疑似旧缓存。",
+            "Cocoro同名YouTube视频的另一第三方列表标Sep 2，因此不得换算成10月近期。",
+            "未看视频，不推断具体动作、声音是否与原曲一致。",
+            "发布在品牌账号的VTuber翻唱并不自动等于产品适配。"
+          ]
+        }
+      ],
+      "countercheck": {
+        "url": "https://vtubie.com/nebasei-cocoro/",
+        "evidence_type": "third_party_search_index_only",
+        "claim": "列表将同名愛をくださいませ视频标为Sep 2。",
+        "limits": [
+          "仍需原始平台核日；这里只用于发现相对日期不可靠。"
+        ]
+      }
+    },
+    {
+      "brand": "サンキューマート",
+      "category": "大众平价可爱杂货/角色周边",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@thankyoumart",
+      "official_verification": {
+        "url": "https://prtimes.jp/main/html/rd/p/000000839.000002319.html",
+        "publisher": "エルソニック株式会社",
+        "date": "2026-10-21 13:30",
+        "evidence_type": "opened_brand_issued_press_release_by_identity_subagent",
+        "claims": [
+          "新闻稿明确列出官方TikTok @thankyoumart。"
+        ],
+        "limits": [
+          "原稿是购物优惠公告，不能用10月21日当视频日期。"
+        ]
+      },
+      "priority": "medium_account_seed",
+      "posts": [],
+      "limits": [
+        "未得到近10天具名表达的原帖。",
+        "营销公司文章称其跟一般用户流行发帖，不足以证明具体最近案例。"
+      ]
+    },
+    {
+      "brand": "Francfranc",
+      "category": "女性偏向大众家居/生活杂货",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@francfranc_official",
+      "official_verification": {
+        "url": "https://www.ainj.co.jp/upload/tiktok-guideline-francfranc-v1.pdf",
+        "publisher": "株式会社アインファーマシーズ Francfranc事業部",
+        "date": null,
+        "evidence_type": "opened_parent_company_tiktok_guideline_by_identity_subagent",
+        "claims": [
+          "明确账号ID francfranc_official 和运营方。"
+        ],
+        "limits": [
+          "PDF无显示日期；只证实归属。"
+        ]
+      },
+      "priority": "low_for_following_trend",
+      "posts": [],
+      "excluded_recent_activity": {
+        "url": "https://francfranc.com/blogs/news/christmas2026-topic",
+        "publisher": "Francfranc",
+        "date": "2026-10-22",
+        "event_date": "2026-10-16 short version; 2026-11-02 full release planned",
+        "evidence_type": "primary_website_search_index_full_text_open_failed_cache_miss",
+        "claims": [
+          "Are you Merry ?为品牌圣诞概念特别制作的合作歌曲，櫻井優衣演唱、クボタカイ作词等。"
+        ],
+        "exclusion_reason": "品牌委托/发起，不能算跟进既有公众趋势；10月22日稿件也不是新歌首次TikTok发布日。"
+      }
+    },
+    {
+      "brand": "ロフト",
+      "category": "大众生活杂货/文具/美妆零售",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@loft_official",
+      "official_verification": {
+        "url": "https://www.loft.co.jp/newsrelease/5d36aa0e398135a541ed86eb7ceb601ee3d3b597.pdf",
+        "publisher": "株式会社ロフト",
+        "date": "2026年1月吉日",
+        "event_date": "2026-01-07 account opening",
+        "evidence_type": "opened_brand_pdf_by_identity_subagent",
+        "claims": [
+          "明确TikTok账号URL及1月7日开通。"
+        ],
+        "limits": [
+          "历史身份公告，不代表近期跟进。"
+        ]
+      },
+      "priority": "low_account_seed",
+      "posts": [],
+      "limits": [
+        "目前只有产品介绍线索，未验证具体表达形式。"
+      ]
+    },
+    {
+      "brand": "不二家",
+      "category": "大众糖果/饼干/蛋糕",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@fujiyacp",
+      "official_verification": {
+        "url": "https://www.fujiya-peko.co.jp/assets/pdf/press20251014_1.pdf",
+        "publisher": "株式会社不二家",
+        "date": "2025-10-14",
+        "evidence_type": "opened_brand_pdf",
+        "claims": [
+          "第3页明确不二家TikTok @fujiyacp。"
+        ],
+        "limits": [
+          "历史资料；提到的VFX周年原创视频不是近期外部趋势跟进。"
+        ]
+      },
+      "priority": "low_account_seed",
+      "posts": []
+    },
+    {
+      "brand": "ニトリ",
+      "category": "大众家居",
+      "market": "Japan",
+      "tiktok_url_candidate": "https://www.tiktok.com/@nitori_official",
+      "official_verification": {
+        "url": "https://www.nitori-net.jp/ec/",
+        "publisher": "ニトリ",
+        "date": null,
+        "evidence_type": "opened_brand_site_tiktok_entry_only",
+        "claims": [
+          "官网显示ニトリ公式SNS下TikTok入口。"
+        ],
+        "limits": [
+          "web点击错误，未取到链接目标；不可用Instagram同名填补TikTok归属。"
+        ]
+      },
+      "priority": "low_pending_identity_target",
+      "posts": []
+    },
+    {
+      "brand": "San-X / サンエックス",
+      "category": "角色与大众杂货/IP消费品",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@sanx.official",
+      "official_verification": {
+        "url": "https://www.san-x.co.jp/release/26.04-01_2026Company_entrance_ceremony.pdf",
+        "publisher": "サンエックス株式会社",
+        "date": "2026-04-01",
+        "evidence_type": "opened_brand_owned_pdf",
+        "claims": [
+          "末页明确列出官方TikTok账号 @sanx.official。"
+        ],
+        "limits": [
+          "是San-X，不是前轮Sanrio。身份确认不是近期内容确认。"
+        ]
+      },
+      "priority": "recent_existing_song_dance_observed_by_parent_cooperation_context_verified",
+      "posts": [
+        {
+          "post_url": null,
+          "expression": "KRUNK × リラックマ・コリラックマ / TREASURE IF_I_Challenge",
+          "source_url": "https://www13.twstalker.com/sanx_official",
+          "evidence_type": "third_party_search_index_only_of_brand_social_crosspost",
+          "date_displayed": "4 days ago；搜索抓取为2 weeks ago，其他镜像相对日期2/5天",
+          "date_verified": false,
+          "claims": [
+            "索引转述San-X发文KRUNKさんといっしょにダンスしたよ，并显示转发KRUNK的 #IF_I_Challenge。"
+          ],
+          "limits": [
+            "未核TikTok原帖、动作、日期与音源；可能早于近10天窗口。",
+            "KRUNK参与可能是商业/角色合作，不能凭挑战名推断自然跟进。"
+          ]
+        },
+        {
+          "post_url": null,
+          "expression": "2026年 運動会企画～準備運動 / マスゲーム / ふせんはがし対決～",
+          "source_url": "https://search.yahoo.co.jp/realtime/search/%E3%82%B5%E3%83%B3%E3%82%A8%E3%83%83%E3%82%AF%E3%82%B9/?ei=UTF-8&ifr=tl_hash&p=%23%E3%82%B5%E3%83%B3%E3%82%A8%E3%83%83%E3%82%AF%E3%82%B9%E8%B6%85%E5%A4%A7%E9%9B%86%E5%90%88%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB&rkf=1",
+          "evidence_type": "third_party_search_index_only",
+          "date_displayed": "12:01，抓取last week",
+          "date_verified": false,
+          "limits": [
+            "只是具体动作题材候选，不知道是否跟进平台趋势；未核原帖。"
+          ]
+        },
+        {
+          "post_url": "https://www.tiktok.com/@sanx.official/video/7698602207272291605",
+          "expression": "EBiDAN『Yes! 東京』跟跳",
+          "evidence_type": "parent_agent_browser_observation",
+          "observed_on": "2026-10-26",
+          "date_displayed": "4天前",
+          "date_verified_by": "root",
+          "duration_seconds": 45,
+          "visible_audio": "EBiDAN / Yes!東京",
+          "visible_tags": [
+            "#Yes_EBiDAN15th",
+            "#Y東",
+            "#踊ってみた"
+          ],
+          "metrics_at_parent_observation": {
+            "likes_displayed": "23.7K",
+            "comments": 234
+          },
+          "claims": [
+            "根代理实际观看原帖并确认使用具体既有歌曲与跟跳标签。"
+          ],
+          "limits": [
+            "本子代理未观看；视频观察由根代理提供。",
+            "相对日期不强行换算为绝对发布日期，也不使用YouTube同期帖日期替代TikTok日期。",
+            "San-X与EBiDAN另有已公开角色设计合作，但该舞蹈帖是否付费、委托或合作交付未确认。"
+          ]
+        }
+      ],
+      "historical_primary_context": [
+        {
+          "url": "https://www.san-x.co.jp/ja/blog/2024/11/tiktokvol3.html",
+          "publisher": "San-X",
+          "date": "2024-11-19",
+          "evidence_type": "opened_brand_owned_blog",
+          "claims": [
+            "官方历史汇编直接链接三条TikTok，包括万圣节舞蹈与集体跳跃。"
+          ],
+          "post_urls": [
+            "https://www.tiktok.com/@sanx.official/video/7431758901059521799",
+            "https://www.tiktok.com/@sanx.official/video/7416516650217819399"
+          ],
+          "current_or_historical": "historical",
+          "limits": [
+            "原帖链接来自品牌官方文章但未看视频，年份明确2024，不能当2026近期。"
+          ]
+        },
+        {
+          "url": "https://prtimes.jp/a/?c=18631&f=d18631-829-af95ab434e4a1ac32a86ef57e132ada9.pdf&r=829",
+          "publisher": "サンエックス株式会社",
+          "date": "2026-05-09",
+          "evidence_type": "opened_brand_issued_pdf",
+          "claims": [
+            "周年自制歌曲コリコグダンシング！MV，TikTok将发布制作花絮。"
+          ],
+          "current_or_historical": "historical",
+          "limits": [
+            "品牌自行发起原创歌曲，不计跟进。"
+          ]
+        }
+      ],
+      "yes_tokyo_source_audit": {
+        "checked_on": "2026-10-26",
+        "classification": "近期使用既有歌曲的品牌跟跳；已有合作背景，独立自然跟进与该帖商业属性均未确认",
+        "music_timeline": [
+          {
+            "url": "https://icex.jp/contents/1088502",
+            "publisher": "ICEx Official Site / EBiDAN所属组合官方",
+            "date": "2026-07-02",
+            "claims": [
+              "本文当日宣布Yes! 東京 MV已公开。",
+              "正文称歌曲当日开始各流媒体先行配信。"
+            ],
+            "evidence_type": "opened_artist_official_news",
+            "current_or_historical": "historical",
+            "limits": [
+              "音乐源头日期，不是San-X发帖日期；艺人不是第二个消费品牌。"
+            ]
+          },
+          {
+            "url": "https://one-n-only.jp/contents/1088053",
+            "publisher": "ONE N’ ONLY Official Site",
+            "date": "2026-07-01",
+            "claims": [
+              "预告7月2日先行配信，链接于7月2日0时后有效。"
+            ],
+            "evidence_type": "opened_artist_official_news",
+            "current_or_historical": "historical",
+            "limits": [
+              "支持源头时间线，艺人不计作消费品牌。"
+            ]
+          },
+          {
+            "url": "https://sd-milk.com/contents/1100036",
+            "publisher": "M!LK Official Site",
+            "date": "2026-08-10",
+            "claims": [
+              "8月11日发行包含其他曲目的数字单曲以及体験入学版专辑。"
+            ],
+            "evidence_type": "opened_artist_official_news",
+            "current_or_historical": "historical",
+            "limits": [
+              "8月11日不是歌曲首次可听日期，不能覆盖7月2日先行配信。"
+            ]
+          }
+        ],
+        "cooperation_disclosures": [
+          {
+            "url": "https://www.san-x.co.jp/release/26.06-17_EBiDAN_EBIPPE.pdf",
+            "publisher": "サンエックス株式会社",
+            "date": "2026-06-17",
+            "claims": [
+              "San-X宣布为EBiDAN十五周年新角色えびっぺ委員長担当角色设计；版权署名SDR/San-X。"
+            ],
+            "evidence_type": "opened_brand_owned_press_release",
+            "current_or_historical": "historical_relationship_relevant_to_current_attribution",
+            "limits": [
+              "是角色设计合作，不是该10月TikTok帖的制作合同或投放披露。",
+              "既不能断言该帖独立无商业合作，也不能断言它就是付费推广。"
+            ]
+          },
+          {
+            "url": "https://ebidan.jp/news/detail/10006493",
+            "publisher": "EBiDAN Official",
+            "date": "2026-06-17",
+            "claims": [
+              "合作方官网同日交叉确认San-X担当新角色设计。"
+            ],
+            "evidence_type": "opened_partner_official_news",
+            "current_or_historical": "historical_relationship_relevant_to_current_attribution",
+            "limits": [
+              "同样未说明10月舞蹈帖的商业属性。"
+            ]
+          }
+        ],
+        "other_brand_result": "未核到2026-10-17至26日另一大众消费品牌同歌同形式的合格原帖。",
+        "other_brand_candidates": [
+          {
+            "brand": "しまじろう・コラショ",
+            "post_url": "https://www.tiktok.com/@shimajiro_korasho/video/7686332199196642580",
+            "source_url": "https://shorti.ai/en/v/tiktok_7666805692199652628?m=3d",
+            "publisher": "Shorti",
+            "date_displayed": "Sep 18（无年份）",
+            "evidence_type": "opened_third_party_music_cluster_by_identity_subagent",
+            "claims": [
+              "Yes! Tokyo聚合页的How it spread列表列出@shimajiro_korasho并链到上述视频ID。"
+            ],
+            "current_or_historical": "likely_outside_10_day_window_unverified",
+            "limits": [
+              "尚未看TikTok原帖；没有其独立标题/完整文案；聚合关系不等于已核同动作。",
+              "第三方日期年份未显示，不计近期证据；不采用平台AI lineage或传播倍数。"
+            ]
+          },
+          {
+            "brand": "岩下新生姜 / イワシカ",
+            "post_url": null,
+            "evidence_type": "third_party_search_candidate_only",
+            "date_displayed": "8/2",
+            "current_or_historical": "outside_window_candidate",
+            "limits": [
+              "仅旧线下舞蹈线索，无近期原帖，不计入。"
+            ]
+          }
+        ],
+        "secondary_crossplatform_context": {
+          "url": "https://www.chiba-tv.com/plus/detail/amp/2026102147862",
+          "publisher": "チバテレ＋プラス / ハフポスト日本版转载",
+          "date": "2026-10-23",
+          "evidence_type": "secondary_search_index_only",
+          "claims": [
+            "报道把San-X Instagram同歌舞蹈的发布日期写为10月21日。"
+          ],
+          "limits": [
+            "只为发现同期Instagram线索，不替代TikTok日期、观看或合作披露。"
+          ]
+        },
+        "access_failures": [
+          {
+            "url": "https://ebidan.jp/news/detail/10006609",
+            "result": "搜索能读6/25的7/2先行配信预告；直开503。以已实际打开的ICEx/ONE N’ ONLY官方正文确认。"
+          }
+        ]
+      },
+      "cup_game_origin_audit": {
+        "tag": "#コップの中身",
+        "checked_on": "2026-10-26",
+        "result": "根代理部分观察已确认猜杯小游戏形式；按根代理要求不继续深查。公开精确检索未取得可核外部源头。",
+        "limits": [
+          "已确认猜杯动作结构，但猜杯、饮水等其他旧游戏不能直接当作该帖原型。",
+          "不作模板、首创、跨品牌跟进归因。"
+        ],
+        "parent_observation": {
+          "observed_on": "2026-10-26",
+          "evidence_type": "parent_agent_partial_browser_observation",
+          "post_url": "https://www.tiktok.com/@sanx.official/video/7699289842554834196",
+          "date_displayed": "1天前",
+          "duration_seconds": 17,
+          "visible_likes": 741,
+          "visible_comments": 14,
+          "visible_text": "どっちに入っているかゲーム!",
+          "claims": [
+            "黄鸡人偶头顶叠加两个手绘杯子及倒数10，猜哪杯有东西的小游戏。"
+          ],
+          "limits": [
+            "根代理部分观察；本子代理未观看，结尾未在已传递观察中完整确认。",
+            "动作题材已明确，但无外部原型、首创或多品牌复用证据；评论内容不证明趋势。"
+          ]
+        }
+      }
+    },
+    {
+      "brand": "Tamagotchi / たまごっち",
+      "category": "大众玩具与角色周边",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@tamagotchi_official_jp",
+      "official_verification": {
+        "url": "https://tamagotchi-official.com/jp/series/connection/news/01_666/",
+        "publisher": "BANDAI / たまごっち公式サイト JP",
+        "date": null,
+        "event_date": "2024年28周年活动；不当当前",
+        "evidence_type": "opened_brand_owned_page",
+        "claims": [
+          "活动关注对象列出たまごっち公式TikTok的精确URL。"
+        ],
+        "limits": [
+          "活动内容为历史；只用于日本官方账号身份。"
+        ]
+      },
+      "priority": "identity_seed_only",
+      "posts": [],
+      "additional_identity_source": {
+        "url": "https://www.bandai.co.jp/press/2026/260827.php",
+        "date": "2026-08-27",
+        "evidence_type": "primary_site_search_index_only",
+        "limits": [
+          "搜索全文列官方URL，但实际open跳转服务器维护页，因此不用其作为已打开正文。"
+        ]
+      }
+    },
+    {
+      "brand": "SPINNS",
+      "category": "大众平价服饰",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@spinns_official",
+      "official_verification": {
+        "url": "https://www.spinns.com/topics/needygirloverdose/",
+        "publisher": "SPINNS / 株式会社ヒューマンフォーラム",
+        "date": "2026-07-24",
+        "evidence_type": "opened_brand_owned_page",
+        "claims": [
+          "品牌介绍明确列出TikTok链接。"
+        ],
+        "limits": [
+          "2020旧公告写spins_official，采用2026官网最新明确拼写spinns_official。",
+          "联名商品报道本身不是跟进形式证据。"
+        ]
+      },
+      "priority": "identity_seed_only",
+      "posts": [],
+      "historical_primary_context": [
+        {
+          "url": "https://www.spinns.com/topics/83306/",
+          "publisher": "SPINNS",
+          "date": "2025-09-22",
+          "evidence_type": "primary_site_search_index_only",
+          "claims": [
+            "品牌曾明确将Wish core作为服饰联名主题。"
+          ],
+          "current_or_historical": "historical",
+          "limits": [
+            "2025商品风格跟进，不是2026年近10天TikTok形式跟进。"
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "Tirol Choco / チロルチョコ",
+      "category": "大众糖巧零食",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@tirolchoco_official",
+      "official_verification": {
+        "url": "https://prtimes.jp/main/html/rd/p/000000839.000003467.html",
+        "publisher": "チロルチョコ株式会社",
+        "date": "2026-10-26 12:00",
+        "evidence_type": "opened_brand_issued_press_release_by_helper",
+        "claims": [
+          "公司介绍列出精确TikTok URL。"
+        ],
+        "limits": [
+          "helper实际打开；主代理复开报不可访问，保留访问差异。",
+          "今日新闻稿日期不能转成视频日期。"
+        ]
+      },
+      "priority": "identity_seed_only",
+      "posts": []
+    },
+    {
+      "brand": "KATE",
+      "category": "大众美妆",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@kate.tokyo",
+      "official_verification": {
+        "url": "https://prtimes.jp/main/html/rd/p/000000782.000016220.html",
+        "publisher": "株式会社カネボウ化粧品",
+        "date": "2025-06-04 14:00",
+        "evidence_type": "opened_brand_issued_press_release",
+        "claims": [
+          "官方SNS表格明确列出TikTok URL；日本USJ合作背景。"
+        ],
+        "limits": [
+          "历史身份来源，不证明近期任何视频跟进。"
+        ]
+      },
+      "priority": "identity_seed_only",
+      "posts": [],
+      "excluded_campaign": {
+        "url": "https://www.nomorerules.net/pickup/lash_burst",
+        "date": "2026-10-20起",
+        "evidence_type": "opened_brand_owned_page_by_helper",
+        "claims": [
+          "NANA联名TikTok Shop特典。"
+        ],
+        "limits": [
+          "品牌合作促销，不计自然趋势跟进。"
+        ]
+      }
+    },
+    {
+      "brand": "DHC",
+      "category": "大众美妆与日常健康消费品",
+      "market": "Japan",
+      "tiktok_url": "https://www.tiktok.com/@dhc.official",
+      "official_verification": {
+        "url": "https://top.dhc.co.jp/contents/guide/newsrelease/pdf/250919-01.pdf",
+        "publisher": "株式会社ディーエイチシー",
+        "date": "2025-09-19",
+        "evidence_type": "opened_brand_owned_pdf",
+        "claims": [
+          "第一页配信先明确列出公式TikTok URL。"
+        ],
+        "limits": [
+          "增えたらあかんやろ为2025艺人合作WEB CM，不是近期跟梗。"
+        ]
+      },
+      "priority": "identity_seed_only",
+      "posts": []
+    }
+  ],
+  "not_equivalent_to_main_brand_account": [
+    {
+      "brand": "3COINS",
+      "account": "@3coins_ay",
+      "source_url": "https://www.palcloset.jp/addons/coordinate/detail/?acd=68503313",
+      "date": "2026-09-18",
+      "evidence_type": "brand_website_search_index",
+      "limit": "页面标官方网店员工aya；不是3COINS品牌主账号，且未核近期形式。"
+    }
+  ],
+  "access_failures": [
+    {
+      "tool": "Exa web_search_exa",
+      "attempts": 2,
+      "outcome": "402 credits exceeded",
+      "results_reviewed": 0,
+      "action": "未充值、未申请权限。"
+    },
+    {
+      "tool": "web",
+      "url": "https://francfranc.com/blogs/news/christmas2026-topic",
+      "outcome": "cache miss on open; primary indexed text available"
+    },
+    {
+      "tool": "web",
+      "url": "https://oasiz.org/project/rohto",
+      "outcome": "403 on open; agency search text not used as verified current evidence"
+    },
+    {
+      "tool": "web",
+      "scope": "TikTok original content and iframe",
+      "outcome": "robots/internal errors；未借此猜发帖时间或编造视频观察。"
+    }
+  ],
+  "next_checks": [
+    "根代理浏览器优先查WEGO SCHOOL近期『ゆなちゃんとりらちゃん』舞蹈原帖及声音页。",
+    "WEGO主账号查看最新3色购物/キャッチ系列是否近期复用外部模板；只属于品牌内系列则排除趋势结论。",
+    "Rohto必须先核绝对日期，再看VTuber翻跳是否与当前10天相关。",
+    "若近期新品牌原帖仍未核到，最终如实保留0，官方新账号名单只当下轮入口。",
+    "San-X原页核IF_I与运动会内容的绝对日期、音源、原帖URL及是否合作。",
+    "若接受大众休闲服务品牌，再核Greenland TikTok改写原帖；当前只确认官网自有IG文案。"
+  ],
+  "updated_at": "2026-10-26T16:10:38+08:00",
+  "adjacent_cross_platform_leads": [
+    {
+      "brand": "Greenland / グリーンランド遊園地（熊本）",
+      "category": "大众休闲服务；地域游乐园，非全国日用品品牌",
+      "market": "Japan / 熊本",
+      "tiktok_candidate_url": "https://www.tiktok.com/@greenlandresort",
+      "expression": "多摩川で、恋...したい♡ → グリランで、恋...したい♡",
+      "primary_brand_evidence": {
+        "url": "https://www.greenland.co.jp/park/",
+        "publisher": "グリーンランドリゾート株式会社",
+        "date_displayed": "Instagram嵌入帖10月20日；主页当前10月26日及2026活动上下文",
+        "date": "2026-10-20",
+        "date_basis": "月日由官网嵌入帖显示；年份据当前2026页面上下文，非原帖完整日期行",
+        "evidence_type": "opened_brand_website_embedding_own_instagram_caption",
+        "claims": [
+          "官网嵌入greenlandstaff自有Instagram的文案，称グリランで、恋...したい♡将在园内不定期广播。",
+          "该帖带一条ゆう和多摩川标签。"
+        ],
+        "limits": [
+          "只看见官网嵌入文案，未观察视频画面或音频；未成功提取Instagram具体URL。",
+          "TikTok摘要出现同文案，但不能将Instagram日期移植为TikTok发布时间。"
+        ]
+      },
+      "origin_primary": {
+        "url": "https://www.yuuichijo.com/",
+        "publisher": "一条ゆう",
+        "date": "2026-09-30（发行）/ 2026-10-03（MV）",
+        "evidence_type": "opened_artist_owned_site",
+        "claims": [
+          "官方站明确写单曲多摩川で、恋...したい♡9月30日发行、MV10月3日公开。"
+        ],
+        "limits": [
+          "不使用其作为品牌TikTok内容证明。"
+        ]
+      },
+      "discovery_sources": [
+        {
+          "url": "https://note.com/kaimyon920/n/n328dc632d2e0",
+          "publisher": "西村海都 / 若者マーケティング屋さん",
+          "date": "2026-10-19 21:33",
+          "evidence_type": "opened_third_party_marketing_commentary",
+          "claims": [
+            "作者记录游乐园改写及评论提出园内播放。"
+          ],
+          "limits": [
+            "独立评论，不是品牌原帖；不采作者归因、播放量或增长预测。"
+          ]
+        },
+        {
+          "url": "https://urlebird.com/hash/%E5%A4%9A%E6%91%A9%E5%B7%9D/",
+          "date_displayed": "4 days ago，搜索抓取yesterday",
+          "evidence_type": "third_party_search_index_only",
+          "claims": [
+            "搜索索引列@greenlandresort同改写和广播文案。"
+          ],
+          "limits": [
+            "打开页面与搜索结果内容不一致；不采相对时间。"
+          ]
+        }
+      ],
+      "tiktok_identity_status": "candidate_self_identified_official_profile_links_brand_site_no_brand_site_backlink_verified",
+      "tiktok_original_post_url": "https://www.tiktok.com/@greenlandresort/video/7697193030066965767",
+      "status": "tiktok_posts_observed_by_parent_identity_candidate_original_outside_window_followup_current",
+      "identity_observation": {
+        "url": "https://www.tiktok.com/@greenlandresort",
+        "observed_on": "2026-10-26",
+        "evidence_type": "parent_agent_browser_observation",
+        "claims": [
+          "根代理前台核验账号主页自称官方，并有指向品牌官网的主页链接。"
+        ],
+        "limits": [
+          "官网反向链接至该TikTok账号仍未核；身份维持候选，不提升为已交叉验证官方账号。"
+        ]
+      },
+      "tiktok_posts": [
+        {
+          "post_url": "https://www.tiktok.com/@greenlandresort/video/7697193030066965767",
+          "type": "original_song_lyric_adaptation",
+          "expression": "多摩川で、恋...したい♡ → グリランで、恋...したい♡",
+          "observed_on": "2026-10-26",
+          "evidence_type": "parent_agent_browser_observation",
+          "date_displayed": "10-16",
+          "window_classification": "outside_2026_10_17_to_26_window",
+          "duration_seconds": 31,
+          "metrics_at_observation": {
+            "likes_displayed": "41.5K",
+            "comments": 329
+          },
+          "claims": [
+            "根代理前台观察到改词原帖。"
+          ],
+          "limits": [
+            "原帖日期显示10-16，不计近10天首次跟进。",
+            "本子代理未观看；TikTok账号身份仍是候选。"
+          ]
+        },
+        {
+          "post_url": "https://www.tiktok.com/@greenlandresort/video/7698665372261600532",
+          "type": "in_park_broadcast_followup",
+          "observed_on": "2026-10-26",
+          "evidence_type": "parent_agent_browser_observation",
+          "date_displayed": "5天前",
+          "window_classification": "within_current_window_based_on_parent_relative_date",
+          "duration_seconds": 59,
+          "metrics_at_observation": {
+            "likes": 2660,
+            "comments": 105
+          },
+          "claims": [
+            "根代理前台观察及截图：员工在园内讲述园内广播后续。"
+          ],
+          "limits": [
+            "是改词内容的广播后续，不是窗口内首次改词跟进。",
+            "5天前保留平台相对时间，不用Instagram10月20日替换TikTok日期。",
+            "本子代理未观看；账号身份维持候选。"
+          ]
+        }
+      ],
+      "comment_observations": {
+        "observed_on": "2026-10-26",
+        "evidence_type": "parent_agent_browser_comment_observation",
+        "associated_post_urls": [
+          "https://www.tiktok.com/@greenlandresort/video/7697193030066965767",
+          "https://www.tiktok.com/@greenlandresort/video/7698665372261600532"
+        ],
+        "items": [
+          {
+            "comment_role": "audience_request",
+            "date_displayed": "10/17",
+            "paraphrase": "请求在园内广播。",
+            "likes": 5916
+          },
+          {
+            "comment_role": "account_response",
+            "paraphrase": "账号回复会考虑。",
+            "likes": 1676
+          },
+          {
+            "comment_role": "followup_audience_response",
+            "paraphrase": "真的播放了，想去。",
+            "likes": 143
+          }
+        ],
+        "limits": [
+          "以上为根代理看到的评论及点赞快照，均为转述，不是逐字引文。",
+          "评论请求、账号回应和后续公开内容构成可观察序列，不能证明评论是运营决定的唯一原因，也不能把评论意向当实际到访。"
+        ]
+      },
+      "cross_platform_date_boundary": "官网嵌入Instagram的10月20日文案仍独立保留；TikTok改词原帖10-16、广播后续5天前分别记录，互不替代。"
+    }
+  ],
+  "additional_unverified_brands": [
+    "CEZANNE",
+    "Curel",
+    "Bifesta",
+    "excel"
+  ]
+}
