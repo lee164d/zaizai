@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-10-26T14:36:26Z",
+  "status": "completed",
+  "method": "只读对比既有原帖记录与已生成适配案例；本次未重新访问社交平台或刷新计数。不同平台的样本结构、时窗和深度不等，不估算平台命中率。",
+  "sources": [
+    {
+      "workspace_relative_path": "outputs/brand-breakout-followups-20261025/README.md",
+      "bytes": 8113,
+      "sha256": "6461ff7ff9666c5ef0a3ad5c6d5aaaabbd0c36a99739f3cf7810e14ba62d559d"
+    },
+    {
+      "workspace_relative_path": "outputs/brand-breakout-followups-20261025/EVIDENCE.md",
+      "bytes": 19826,
+      "sha256": "3f4962b9fc7e3b92f152fc57ae0aab6e2396b9dca4a511b490941aaef960f074"
+    },
+    {
+      "workspace_relative_path": "outputs/brand-breakout-followups-20261025/cases.json",
+      "bytes": 27974,
+      "sha256": "73f3c53dda73f3cfdefc01ff436eee99f5ca05cbb073d50cc76f37086dc63310"
+    },
+    {
+      "workspace_relative_path": "outputs/female-kol-brand-tags-20261025/observations.json",
+      "bytes": 1379,
+      "sha256": "a1cfc07f8f3568c01306a9186a275992a9839f686c973002d5d73f9e0dae23a6"
+    },
+    {
+      "workspace_relative_path": "outputs/brand-trend-synthesis-20261025/README.md",
+      "bytes": 7139,
+      "sha256": "5f60662530f3b4e3df5da15d7a27bb87a6f055a102b0ef36c6de2c64dddef05c"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-kol-trends-20261026/observations.json",
+      "bytes": 38059,
+      "sha256": "c9b86cb620b03ebc13610d9cf707bff8e620019de6e884abebaf448d902cb831"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-kol-trends-20261026/round2/observations.json",
+      "bytes": 39272,
+      "sha256": "1f714d7eac7cec2ee59d8854fa847198bb9ef38b9bc249f332964c5bbfe4b039"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-kol-trends-20261026/round3/observations.json",
+      "bytes": 57015,
+      "sha256": "e18450fe6cc865265533e0035a2e8fab3a11ec72433f9f52ee0152981ed07b63"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-kol-trends-20261026/round3/MIO_MICROEXPRESSION_CASE.md",
+      "bytes": 5316,
+      "sha256": "74d52a2d27bb26c138761425e160163807160fa3423415a4092c0bf089c719d4"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-kol-trends-20261026/round3/BAMBI_MANICURE_CASE.md",
+      "bytes": 3376,
+      "sha256": "329a4f2cfbaf553ce5061c59ed5d50640c57963fbe63fd5cce2ba97f779a812a"
+    },
+    {
+      "workspace_relative_path": "outputs/ins-jp-kr-kol-trends-20261026/observations.json",
+      "bytes": 34210,
+      "sha256": "09b8ae6f1a41f1c6b1d91bb6a06c95ac5f4d682b7c0a558939d1a549d55fe609"
+    },
+    {
+      "workspace_relative_path": "outputs/core-insights-synthesis-20261026/CORE_INSIGHTS_EVIDENCE.md",
+      "bytes": 107078,
+      "sha256": "571b7767d2706b1f42fc2ea4fb402f9ff9fdc2a395dabdb30380ada443a61bef"
+    },
+    {
+      "workspace_relative_path": "outputs/positive-micro-watchlist-20261018/README.md",
+      "bytes": 65632,
+      "sha256": "47c37917a2c527a927bf87a9f6471820b516681459af5305fc69cbf94112d5f4"
+    },
+    {
+      "workspace_relative_path": "outputs/brand-instagram-cross-following-20261020/observations.json",
+      "bytes": 105605,
+      "sha256": "52a974c2679ac88f29a95bec7d419ecf50b8882b06ba3ccb9a73f1d05cfe3498"
+    },
+    {
+      "workspace_relative_path": "outputs/brand-tiktok-cross-following-20261020/observations.json",
+      "bytes": 49481,
+      "sha256": "c6a8059e1bd506743feea1056d43c734da9b2286c1d03747e0664535f99c24c9"
+    },
+    {
+      "workspace_relative_path": "outputs/neon-xhs-instagram-timeline-20261021/observations.json",
+      "bytes": 269204,
+      "sha256": "4c7b466e078faf57aabb857be3cfabafacd3ef76120b5b91402d4d1fffba2ea4"
+    },
+    {
+      "workspace_relative_path": "outputs/neon-tiktok-timeline-20261021/observations.json",
+      "bytes": 414295,
+      "sha256": "0a88e31345520d4dff9e16d5e4897069dbb9d254e197783d2e20a65c64648eda"
+    }
+  ],
+  "repository_head_at_comparison": "a341c492df01a051aa6e44f1074bc08ed9cad1be",
+  "source_scope": "workspace_relative_path指本工作区归档。repository_head_at_comparison仅固定比较时仓库HEAD，不宣称所有本地文件与该提交逐字一致。",
+  "review": [
+    "独立审稿核对TT和INS案例的计数、来源路径及用户认可边界",
+    "所有跨平台排名与因果加成均未推断",
+    "不改原观察、角色母本或市场验收标准"
+  ],
+  "completed_at": "2026-10-26T14:50:32Z",
+  "final_checks": {
+    "unique_source_files": 17,
+    "unchanged_source_files": 17,
+    "markdown_links": 25,
+    "invalid_link_shapes": 0,
+    "source_metrics_refreshed": false,
+    "original_sources_modified": false
+  }
+}
