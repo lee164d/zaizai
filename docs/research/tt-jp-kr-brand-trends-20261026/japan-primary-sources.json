@@ -1,0 +1,263 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-10-26",
+  "timezone": "Asia/Shanghai",
+  "market": "Japan",
+  "research_method": "通过公开网页搜索、打开正文与官网外链核验；未操作浏览器，未完整观看TikTok视频。",
+  "global_limits": [
+    "账号身份核验不等于确认其当前最新内容、粉丝属性或近期趋势跟进频率。",
+    "品牌发起舞蹈、特效或话题活动，与品牌跟进已有热门声音或动作，必须分别编码。",
+    "公告中的视频描述按发布方归因，不作为研究员实看记录。",
+    "页面抓取时间不是文章发布日期，也不是视频发布日期。",
+    "本文件仅纳入品牌、平台、执行方或合作方发布的原始来源；执行方与合作方自述不等同于独立审计。"
+  ],
+  "sources": [
+    {
+      "id": "jp_mcdonalds_hana_dance_20260930",
+      "brand": "McDonald's Japan",
+      "url": "https://www.mcdonalds.co.jp/company/news/2026/0930a/",
+      "publisher": "日本マクドナルド株式会社",
+      "date": "2026-09-30",
+      "date_role": "页面显示的公告日期",
+      "tiktok_urls": ["https://www.tiktok.com/@mcdonaldsjapan"],
+      "related_urls": ["https://www.mcdonalds.co.jp/campaign/aoi-rtmp/dance/"],
+      "claims": [
+        "公告明确将 @mcdonaldsjapan 列为日本麦当劳官方TikTok账号。",
+        "HANA示范品牌原创的 #青いマックの日ダンス；参与路径为打开示范视频、点特效、使用特效拍摄、带指定话题发布。",
+        "公告列出的捐赠计入时间为2026年10月1日09:00至10月31日23:59，每条符合条件的投稿对应日本麦当劳捐赠50日元，达到未公开上限即结束。",
+        "同一活动结合HANA直播、成员菜单BLOOM SET及日本全国门店慈善活动。"
+      ],
+      "evidence_type": "brand_official_press_release",
+      "mechanism": "品牌原创舞蹈与特效模板驱动UGC",
+      "current_or_historical": "公告活动时间窗覆盖2026-10-26；实际剩余额度和实时可用状态未核验",
+      "limits": [
+        "这是品牌发起活动，不能编码为品牌追随已有热门舞蹈。",
+        "未实看HANA示范视频或用户投稿，未核验参与数量、播放量与执行结果。",
+        "时间窗仍开放不等于活动尚未达到捐赠上限。"
+      ]
+    },
+    {
+      "id": "jp_mcdonalds_aiobahn_adaptation_20250921",
+      "brand": "McDonald's Japan",
+      "url": "https://avexnet.jp/news/1027740",
+      "publisher": "エイベックス・ポータル / Avex",
+      "date": "2025-09-21",
+      "date_role": "页面显示的公告日期",
+      "tiktok_urls": ["https://www.tiktok.com/@mcdonaldsjapan/video/7552062585852529931"],
+      "claims": [
+        "Avex公告将Aiobahn +81《天天天国地獄国 (feat. ななひら & P丸様。)》与蓝莓酸奶麦旋风的合作直接链接至日本麦当劳TikTok具体视频。",
+        "公告称原制作团队再集结，重新改编歌曲与影像。",
+        "原副歌中的天使与恶魔用语被替换为蓝莓与酸奶用语；人物服装改为与蓝莓、酸奶呼应的颜色。"
+      ],
+      "evidence_type": "music_partner_original_announcement",
+      "mechanism": "既有流行歌曲与影像风格的产品定制改编",
+      "current_or_historical": "historical_2025_campaign",
+      "limits": [
+        "Avex是合作音乐方的原始来源，不是麦当劳官网，也不是独立效果研究。",
+        "改词与配色事实来自公告，未在本轮完整观看视频。",
+        "该案例属于定制合作，不能解释成直接套用公开热门音源。",
+        "公告的流行描述不能替代独立的同期趋势排名或播放数据。"
+      ]
+    },
+    {
+      "id": "jp_familymart_operator_case_20260325",
+      "brand": "FamilyMart Japan",
+      "url": "https://www.le-commu.co.jp/works/works-1721/",
+      "publisher": "株式会社Leading communication",
+      "date": "2025-10-15",
+      "updated_date": "2026-03-25",
+      "date_role": "页面同时显示的初次发布与更新日期",
+      "tiktok_urls": ["https://www.tiktok.com/@familymart_official"],
+      "claims": [
+        "执行方称为FamilyMart设计以商品为主角、结合趋势与TikTok节奏及语境的内容。",
+        "执行方称按月分析各帖播放表现，提取有效元素与改善点，持续迭代内容。",
+        "执行方称把 #ファミチキ 作为全年每月持续的内容主题，并形成可复用的投稿模式。"
+      ],
+      "evidence_type": "operator_first_party_case_study",
+      "mechanism": "商品主导的趋势适配与月度复盘",
+      "current_or_historical": "historical_case_study_updated_2026",
+      "limits": [
+        "这是运营执行方的项目自述，不是FamilyMart官方审计或独立验证。",
+        "页面没有逐条给出热门声音、动作名称、发布时间与视频对照。",
+        "百万播放等效果说法不能用于推导账号平均效果、自然流量占比或因果关系。",
+        "本案例支持运作机制，不能据此认定任一具体视频属于趋势跟拍。"
+      ]
+    },
+    {
+      "id": "jp_canmake_official_identity_20251002",
+      "brand": "CANMAKE TOKYO",
+      "url": "https://www.canmake.com/topics/detail/387/",
+      "publisher": "株式会社井田ラボラトリーズ / CANMAKE日本官网",
+      "date": "2025-10-02",
+      "date_role": "页面显示的公告日期",
+      "tiktok_urls": ["https://www.tiktok.com/@canmaketokyo_official"],
+      "claims": [
+        "公告明确把 @canmaketokyo_official 列为CANMAKE运营的官方TikTok账号。"
+      ],
+      "evidence_type": "brand_official_account_identity_notice",
+      "mechanism": "账号身份交叉核验",
+      "current_or_historical": "historical_identity_notice_still_public_at_research",
+      "limits": [
+        "身份公告不说明该账号的最新视频类型、发帖频率或趋势跟进表现。",
+        "官网声明信息以文章撰写时点为准。"
+      ]
+    },
+    {
+      "id": "jp_canmake_seju_short_drama_20260727",
+      "brand": "CANMAKE TOKYO",
+      "url": "https://prtimes.jp/main/html/rd/p/000000259.000019685.html",
+      "publisher": "株式会社井田ラボラトリーズ，经PR TIMES发布",
+      "date": "2026-07-27",
+      "date_role": "页面显示2026年7月27日12:00",
+      "tiktok_urls": [
+        "https://www.tiktok.com/@canmaketokyo_official",
+        "https://www.tiktok.com/@shunkanseju",
+        "https://vt.tiktok.com/ZSCLUbV6y/",
+        "https://vt.tiktok.com/ZSC65xLj3/"
+      ],
+      "claims": [
+        "品牌公告称为Quick Lash Curler限定包装与瞬間seju制作两支短剧：まつげのかわいい秘密、映えまつげになりたい。",
+        "正文明确主发布渠道是瞬間seju的TikTok、Instagram与YouTube Shorts；演员账号另有花絮。",
+        "正文同时列出CANMAKE自有官方TikTok账号，但未把两支短剧描述为该自有账号首发。",
+        "公告中的376万与258.3万播放分别是截至7月15日三平台合计。"
+      ],
+      "evidence_type": "brand_authored_press_release_on_distribution_service",
+      "mechanism": "品牌采用创作者短剧格式并跨平台发布",
+      "current_or_historical": "historical_2026_summer_campaign",
+      "limits": [
+        "不能把创作者渠道发布的两支短剧算作CANMAKE自有账号趋势跟拍。",
+        "两个播放量不是TikTok单平台、不是2026-10-26实时值，也未区分广告与自然播放。",
+        "本轮短链接打开返回cache miss，未观察视频完整内容。",
+        "采用短剧格式不等于跟随某一个具名热门声音或动作。"
+      ]
+    },
+    {
+      "id": "jp_sanrio_kuromi_parapara_20251105",
+      "brand": "Sanrio / My Melody / Kuromi",
+      "url": "https://corporate.sanrio.co.jp/news/assets/pdf/2025/20251105100355518s.pdf",
+      "publisher": "株式会社サンリオ",
+      "date": "2025-11-05",
+      "date_role": "官方PDF首页日期",
+      "tiktok_urls": ["https://www.tiktok.com/@kuromi_project"],
+      "claims": [
+        "官方PDF明确将 @kuromi_project 列为Kuromi官方TikTok账号。",
+        "2025年11月15日至30日在东京SHIBUYA109举办的活动将My Melody与Kuromi歌曲改编为平成パラパラ风格，设置两人一组跳舞拍摄的空间。",
+        "PDF称Kuromi官方TikTok已有舞蹈教学。",
+        "参与者以 #メロクロな関係 或 #放課後アニバーサリーパーティ 发布现场照片或视频并出示，可领取活动赠品。"
+      ],
+      "evidence_type": "brand_official_press_release_pdf",
+      "mechanism": "怀旧舞蹈改编、教学、双人拍摄与话题投稿激励",
+      "current_or_historical": "historical_2025_event",
+      "limits": [
+        "这是品牌策划的怀旧活动；不能证明品牌跟随某个当周自然流行的TikTok舞蹈。",
+        "未实看教学视频，也未取得具体视频ID或参与量。",
+        "赠品规则面向现场活动，并非所有TikTok观看者都能领取。"
+      ]
+    },
+    {
+      "id": "jp_gu_official_embed_undated",
+      "brand": "GU Japan",
+      "url": "https://www.gu-global.com/jp/ja/special-feature/phase3-test/bff-sns",
+      "publisher": "GU日本官网",
+      "date": null,
+      "date_role": "页面无明确发布日期；嵌入文案仅写7/16周二",
+      "tiktok_urls": [
+        "https://www.tiktok.com/@gu_official",
+        "https://www.tiktok.com/music/Film-7347634644640155650"
+      ],
+      "claims": [
+        "页面以GU官方SNS内容为题，嵌入 @gu_official 的包款介绍。",
+        "嵌入文本包含 #GU、#GUバッグ、#レザータッチアウトポケットバッグ，并链接Film / るーか声音页。"
+      ],
+      "evidence_type": "brand_official_site_tiktok_embed",
+      "mechanism": "品牌到商品话题与声音页的可追踪入口",
+      "current_or_historical": "undated_historical_embed_not_current_video_evidence",
+      "limits": [
+        "不能把页面被近期抓取解释为视频近期发布。",
+        "声音页存在不等于该声音当时或现在处于流行期。",
+        "嵌入文案不能证明具体动作、镜头结构或完整视频表现。",
+        "账号与声音页面打开均返回cache miss。"
+      ]
+    },
+    {
+      "id": "jp_familymart_official_directory",
+      "brand": "FamilyMart Japan",
+      "url": "https://www.family.co.jp/other/sns.html",
+      "publisher": "株式会社ファミリーマート",
+      "date": null,
+      "date_role": "页面无发布日期",
+      "tiktok_urls": ["https://www.tiktok.com/@familymart_official"],
+      "claims": [
+        "日本官网SNS清单把 familymart_official 标为官方TikTok账号并直接外链。"
+      ],
+      "evidence_type": "brand_official_social_directory",
+      "mechanism": "账号身份交叉核验",
+      "current_or_historical": "official_directory_accessible_at_research",
+      "limits": ["仅核验账号归属；TikTok目标页未返回可读视频内容。"]
+    },
+    {
+      "id": "jp_seveneleven_official_identity",
+      "brand": "7-Eleven Japan",
+      "url": "https://www.sej.co.jp/cmp/fr_gn2609.html",
+      "publisher": "株式会社セブン-イレブン・ジャパン",
+      "date": null,
+      "date_role": "页面无文章发布日期；这是9月至10月的活动页",
+      "tiktok_urls": ["https://www.tiktok.com/@seven.eleven.japan"],
+      "related_urls": ["https://www.sej.co.jp/sns.html"],
+      "claims": [
+        "官网活动页末的日本7-Eleven官方SNS清单明确列出 @seven.eleven.japan 及其TikTok链接。",
+        "官方SNS总表也把TikTok标为セブン-イレブン・ジャパン官方账号。"
+      ],
+      "evidence_type": "brand_official_site_account_crosslink",
+      "mechanism": "账号身份交叉核验",
+      "current_or_historical": "official_identity_crosslink_accessible_at_research",
+      "limits": [
+        "用于核验身份的该促销活动在X进行，不能算成TikTok内容案例。",
+        "未验证账号当前视频与趋势参与情况。"
+      ]
+    },
+    {
+      "id": "jp_lawson_platform_identity_20230323",
+      "brand": "Lawson Japan",
+      "url": "https://newsroom.tiktok.com/starting-n-new-chapter-of-life-on-tiktok?lang=ja-JP",
+      "publisher": "TikTok日本Newsroom",
+      "date": "2023-03-23",
+      "date_role": "平台官方文章显示日期",
+      "tiktok_urls": ["https://www.tiktok.com/@akiko_lawson"],
+      "related_urls": ["https://www.lawson.co.jp/lab/tsuushin/art/1375204_4659.html"],
+      "claims": [
+        "TikTok官方将 @akiko_lawson 对应至株式会社ローソン，并列为2023年 #新生活 话题活动的参与企业。",
+        "另一个Lawson官网来源于2019年6月17日宣布开通官方TikTok并邀请模仿からあげクン音頭。"
+      ],
+      "evidence_type": "platform_official_article_with_brand_crosscheck",
+      "mechanism": "历史平台话题参与及账号身份核验",
+      "current_or_historical": "historical_2023_platform_campaign_with_2019_brand_notice",
+      "limits": [
+        "平台活动名单只能证明参与关系，不能证明具体帖子的内容、表现或最新状态。",
+        "2019年Lawson官网正文未解析出精确handle；精确handle由TikTok官方2023年页面补足。"
+      ]
+    }
+  ],
+  "unresolved_or_excluded": [
+    {
+      "brand": "Kochakaden",
+      "url": "https://www.coca-cola.com/jp/ja/brands/kochakaden?id=twprofile",
+      "reason": "找到日本品牌官网、官方YouTube与Instagram，但本轮未找到可由官网交叉确认的TikTok品牌handle；不据此声称没有账号。"
+    },
+    {
+      "brand": "Can Do",
+      "url": "https://www.cando-web.co.jp/",
+      "reason": "官网检索未取得可验证TikTok账号；不猜测handle，也不把未找到解释为不存在。"
+    },
+    {
+      "brand": "UNIQLO Japan",
+      "url": "https://www.uniqlo.com/jp/ja/contents/corp/press-release/2025/10/25102214_00.html",
+      "reason": "官方2025-10-22身份公告以图片展示TikTok账号，本轮未读取到图片像素；StyleHint搜索结果有精确handle及视频链接，但打开原页只返回动态空壳，因此未提升为完整正文核验。"
+    },
+    {
+      "brand": "Sanrio商品企画部",
+      "url": "https://www.sanrio.co.jp/news/shop/mx-sanrioplus-student-cp-20250210/",
+      "reason": "官网搜索结果有精确handle，但原页返回502；另一个2026商品页能看到官方TikTok宣传区却没有解析出目标链接，保留为待核线索。"
+    }
+  ]
+}

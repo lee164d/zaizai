@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "research_date": "2026-10-26",
+  "timezone": "Asia/Shanghai",
+  "scope": "韩国大众消费品牌的官方身份、TikTok趋势适配机制，以及明确标注的历史或第三方旁证",
+  "access_method": "公开网页检索与文本读取；本文件编写者未播放TikTok视频、未操作浏览器",
+  "sources": [
+    {
+      "id": "gs25_tiktok_gochujang_breakfast_2026",
+      "url": "https://newsroom.tiktok.com/gochujangbutterpasta?lang=ko-KR",
+      "publisher": "TikTok Newsroom，韩国",
+      "date": "2026-04-10",
+      "claims": [
+        "TikTok上流行的韩式辣椒酱意面食谱成为GS25商品，文中记载商品于2026-03-25上市。",
+        "TikTok与GS25举办辣椒酱黄油意面早餐聚会，结合年轻人早晨进食和社交的Mingle Morning趋势。",
+        "创作者与筛选用户品尝商品，并选用便利店食材改编各自的食谱；官方将其描述为线上趋势延伸到线下体验、再产生新内容。"
+      ],
+      "evidence_type": "primary_platform_official_news",
+      "current_or_historical": "recent_2026_case",
+      "limits": [
+        "日期为页面实际显示的文章日期。",
+        "这是官方对活动及趋势路径的描述，不是本研究对具体视频的播放观察。",
+        "文章没有给出具体热门音轨或舞蹈动作，也不能独立证明某个GS25 TikTok handle的身份。",
+        "韩国地域由韩语官方新闻及TikTok韩国负责人语境支持；食谱传播范围包含全球。"
+      ]
+    },
+    {
+      "id": "gs25_gsretail_product_release_2026",
+      "url": "https://www.newswire.co.kr/newsRead.php?no=1030902",
+      "publisher": "GS Retail供稿，Newswire托管",
+      "date": "2026-03-24",
+      "claims": [
+        "页面署名供稿方为GS Retail，显示发布时间10:58；宣布GS25于3月25日推出辣椒酱黄油意面。",
+        "稿件称产品开发参考TikTok内容播放量与用户反应。",
+        "宣传计划包括个人Kick食谱挑战、辣椒酱意面早餐会及Play the Food活动。"
+      ],
+      "evidence_type": "primary_company_press_release_third_party_host",
+      "current_or_historical": "recent_2026_case",
+      "limits": [
+        "这是企业自行发布的新闻稿，不是独立成效评估。",
+        "稿件包含吸引外国年轻游客的目标，不能据此称受众全部为韩国本地居民。",
+        "发布时所列活动计划与实际执行情况需区分；早餐会的执行有另一条TikTok官方新闻支持。"
+      ]
+    },
+    {
+      "id": "colorgram_disrupt_workflow",
+      "url": "https://www.disrupt.co.kr/en/case-studies/colorgram",
+      "publisher": "Disrupt，项目代理商",
+      "date": null,
+      "claims": [
+        "代理商自述管理Colorgram官方TikTok账号，以月度内容日历配合每周趋势研究。",
+        "监测热门音频、meme格式和美妆挑战，将形式改编为唇釉、高光等产品内容，并保留品牌语气。",
+        "第二个月起逐条分析播放量、完成率、互动及音频和形式表现，扩大有效形式，修改或替换较弱形式。",
+        "结果栏显示Follower Growth Rate +94%、评论+169%、分享+470%、点赞+130%。"
+      ],
+      "evidence_type": "first_party_agency_case_study_self_report",
+      "current_or_historical": "undated_case",
+      "limits": [
+        "未显示项目起止日期、文章发布日期、绝对值或完整统计口径；页脚©2026不能作为项目日期。",
+        "+94%的标签是Follower Growth Rate，不宜直接改写为粉丝总数增加94%。",
+        "成效属于代理商自报，无法独立核验因果关系。",
+        "项目同时包含产品展示、USP内容、meme、幕后叙事及AI/FOOH；不能把全部增幅归因于跟随趋势。",
+        "页面明确提及韩国及全球受众，不是韩国国内市场专属结果。",
+        "页面的官方TikTok出链未能读取目标，因此本条不作为具体handle的官网身份认证。"
+      ]
+    },
+    {
+      "id": "etude_official_website_identity",
+      "url": "https://www.etude.co.kr/main",
+      "publisher": "ETUDE韩国官网",
+      "date": null,
+      "claims": [
+        "页面明确显示ETUDE Official Tiktok，并直接链接https://www.tiktok.com/@etude_official。",
+        "页面包含韩语、韩元商品及首尔公司地址，国际和日本站点另列。"
+      ],
+      "evidence_type": "primary_brand_website_social_crosslink",
+      "current_or_historical": "current_page_checked_2026-10-26",
+      "limits": [
+        "社交链接没有发布日期；官网其他通知日期不能当作TikTok视频日期。",
+        "验证的是品牌官网认可该账号，不证明每条视频都只面向韩国市场。",
+        "TikTok目标页在文本读取工具中为空，本条不包含视频内容或实时指标。"
+      ]
+    },
+    {
+      "id": "daiso_korea_official_website_identity",
+      "url": "https://daiso.co.kr/",
+      "publisher": "Asung Daiso韩国官网",
+      "date": null,
+      "claims": [
+        "DAISO IN SNS区域的틱톡链接直接指向https://www.tiktok.com/@daisolife。",
+        "页面标注KOR并展示韩国Asung Daiso法人及本地业务。",
+        "读取时主页新闻包含2026-10-26日期，但该日期属于官网新闻。"
+      ],
+      "evidence_type": "primary_brand_website_social_crosslink",
+      "current_or_historical": "current_page_checked_2026-10-26",
+      "limits": [
+        "使用不带www的官网域名成功读取；带www版本曾返回空文本。",
+        "社交链接本身无日期；不能把官网新闻日期当作TikTok发布日。",
+        "TikTok目标页为空，本条只证明官方身份，不证明视频的趋势采用或表现。"
+      ]
+    },
+    {
+      "id": "musinsa_official_website_identity",
+      "url": "https://corp.musinsa.com/newsroom/press",
+      "publisher": "MUSINSA企业官网",
+      "date": null,
+      "claims": [
+        "KO企业官网的TikTok链接指向https://www.tiktok.com/@musinsa.official。"
+      ],
+      "evidence_type": "primary_brand_website_social_crosslink",
+      "current_or_historical": "current_page_checked_2026-10-26",
+      "limits": [
+        "页面没有社交链接发布日期；©2026不是内容发布日期。",
+        "目标TikTok页面读取失败，本条不包含视频观察。",
+        "韩国企业官网认可该账号，不等同于所有内容和受众均为韩国国内。"
+      ]
+    },
+    {
+      "id": "peripera_clio_brand_identity",
+      "url": "https://cliocosmetic.com/peripera.html",
+      "publisher": "CLIO Cosmetics官网",
+      "date": null,
+      "claims": [
+        "CLIO官网将Peripera介绍为表达Gen Z情绪与个性的fast beauty彩妆品牌。"
+      ],
+      "evidence_type": "primary_company_brand_page",
+      "current_or_historical": "current_page_checked_2026-10-26",
+      "limits": [
+        "页面未显示TikTok handle或出链，不能单凭本页认证@peripera_official_kr。",
+        "页面没有发布日期。"
+      ]
+    },
+    {
+      "id": "peripera_clio_supporter_recruitment",
+      "url": "https://linkareer.com/activity/323722",
+      "publisher": "(주)클리오招募公告，Linkareer托管",
+      "date": null,
+      "claims": [
+        "PERI-TOK supporters招募说明明确点名官方TikTok账号@peripera_official_kr。",
+        "页面列报名期2026-05-22至2026-06-03、活动期2026.6至2026.9、招募20人。",
+        "页面标记负责人已认证；韩语招募和韩国零售商韩元奖励支持韩国市场语境。"
+      ],
+      "evidence_type": "company_attributed_announcement_third_party_host",
+      "current_or_historical": "recent_2026_recruitment",
+      "limits": [
+        "活动日期不是明确的页面发布日期，因此date留空。",
+        "公告托管于招聘平台，不是品牌官网直接出链；负责人认证是平台显示的声明。",
+        "文本同时出现TikTok招募与Instagram Reels任务，不能按其文字精算TikTok内容产量。"
+      ]
+    },
+    {
+      "id": "panxi_historical_trend_record_2022",
+      "url": "https://shortmovie.jp/topics/trendnews_may/",
+      "publisher": "ショートムービーラボ／Star Creation",
+      "date": "2022-10-19",
+      "claims": [
+        "页面实际显示2022-10-19，介绍PANXI因公主音源而受到关注，并说明其制作韩语、日语及英语配音。",
+        "代表音源내가 프린세스 판시ver的链接指向创作者视频https://www.tiktok.com/@iampanxi/video/7060496865539738882。"
+      ],
+      "evidence_type": "historical_industry_commentary_linking_creator_original",
+      "current_or_historical": "historical_2022_record",
+      "limits": [
+        "这不是TikTok或消费品牌的官方声明，保留它是为界定音源历史和提供原始入口。",
+        "页面日期不等于原音首次发布日期；标题为5月版，但不能据此替换页面实际显示的日期。",
+        "本条支持该音源有2022年的历史记录，不支持称其为2026年新生趋势。",
+        "未提供Etude或其他消费品牌的采用机制声明，不能据此证明当下热度。"
+      ]
+    },
+    {
+      "id": "panxi_original_video_link_only",
+      "url": "https://www.tiktok.com/@iampanxi/video/7060496865539738882",
+      "publisher": "PANXI／@iampanxi，按历史文章出链标识",
+      "date": null,
+      "claims": [
+        "该地址是上述历史文章中代表音源链接的实际目标。"
+      ],
+      "evidence_type": "primary_creator_url_discovered_not_read",
+      "current_or_historical": "historical_link_only",
+      "limits": [
+        "TikTok目标读取失败，未核实原站日期、音轨ID、完整视频内容或当前统计。",
+        "不能仅凭这个地址声明作品为最早原创，也不能推断品牌采用或授权机制。"
+      ]
+    }
+  ],
+  "common_confusions": [
+    "韩国品牌身份、韩国官网出链和具体账号的韩国国内受众是不同层次，不能自动互换。",
+    "OliveYoung Japan、Global及US渠道不应归作韩国国内官号。",
+    "romandyou_official仍缺少官网到该handle的完整交叉链；不能把官网的Instagram @romandyou直接当作TikTok认证。",
+    "新闻发布日期、活动日期、官网通知日期、版权年份、搜索抓取日期和镜像相对时间不能混用。",
+    "官方活动说明与实际视频观察不同；代理商自报成效也不能当独立测量或因果结论。",
+    "Etude近期使用PANXI音源可以是旧音源的新适配，不足以证明音源刚诞生或整体再度流行。",
+    "GS25案例能证明趋势到产品及线下再创作路径，不等于已经验证某条官号视频的音轨或动作。"
+  ]
+}
