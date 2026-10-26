@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "started_at": "2026-10-26T15:00:58Z",
+  "status": "completed",
+  "method": "回查既有社交媒体观察、评论及适配记录；本轮未刷新计数，未重新验证远端帖子可访问性。内核为逐版本解释，不估算人群占比、平台效应或主升概率。",
+  "sources": [
+    {
+      "workspace_relative_path": "outputs/brand-trend-chains-20261023/evidence/xhs-88vip-water-era.txt",
+      "use": "大水：首图与原始评论",
+      "bytes": 14719,
+      "sha256": "b7ce86d5e990c2a00747793b7c09a2e9c3f0e22e85ccbeac7fe56496c674f9d7"
+    },
+    {
+      "workspace_relative_path": "outputs/kol-tag-trends-round3-20261024/evidence/p58-88vip-not-heartburn.txt",
+      "use": "不烧心：慢看与最高速反例",
+      "bytes": 11950,
+      "sha256": "0802ab4b78717e34898fe7374a45004b8f0dd7a1afd3dcea6584132ebd61d615"
+    },
+    {
+      "workspace_relative_path": "outputs/kol-tag-trends-round3-20261024/evidence/p81.txt",
+      "use": "大结果：小满足、中奖、追星混合",
+      "bytes": 18437,
+      "sha256": "4e655a67e2d1906f90742a038705a604fe0f24e28361100a4adf12ef9e4e0829"
+    },
+    {
+      "workspace_relative_path": "outputs/brand-tag-keyframes-round6-20261025/evidence/p10.txt",
+      "use": "骑士：被保护与想保护角色",
+      "bytes": 13375,
+      "sha256": "6dd0d0dba3ad837b31106a7c653508cd7db4d2feb885e5e958b64f7b6e9bfdf0"
+    },
+    {
+      "workspace_relative_path": "outputs/kol-tag-trends-round3-20261024/evidence/p67-mail-eye-contact.txt",
+      "use": "宿命对视：offer愿望与评论",
+      "bytes": 14441,
+      "sha256": "e2a5d06b038e0df2559845492757729cff3b2297ce1bd7de527a3de74c487da8"
+    },
+    {
+      "workspace_relative_path": "outputs/brand-tag-keyframes-round6-20261025/publication/FAMILIES.md",
+      "use": "标签与分析家族边界",
+      "bytes": 25627,
+      "sha256": "f8ac4613b10b31384f3ebc0591ff1fc440d4579d4bed1051ef735b6dff30bcf8"
+    },
+    {
+      "workspace_relative_path": "outputs/brand-breakout-followups-20261025/EVIDENCE.md",
+      "use": "NEON品牌分叉、飞行品牌接话",
+      "bytes": 19826,
+      "sha256": "3f4962b9fc7e3b92f152fc57ae0aab6e2396b9dca4a511b490941aaef960f074"
+    },
+    {
+      "workspace_relative_path": "outputs/female-kol-brand-tags-20261025/EVIDENCE.md",
+      "use": "真人NEON评论与其他动作对照",
+      "bytes": 34013,
+      "sha256": "a798b5b5253b4995dacec3c8715efec7ddccd9e13dc0e3046955b07562216344"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-brand-trends-20261026/observations.json",
+      "use": "Setlog具体原始评论",
+      "bytes": 88286,
+      "sha256": "1949f36f2c86fdf385b580c2cc6bd7be2f4b0a5aa4d13bf8f9ca279208d3f35b"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-brand-trends-20261026/README.md",
+      "use": "Setlog形式与标签归属核对",
+      "bytes": 7648,
+      "sha256": "4dacc020f3a1445c0984b3bce3531e6ae168c9ee10f9343826e4af6e45a1c7b6"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-kol-trends-20261026/observations.json",
+      "use": "逮捕、乌龙茶妆",
+      "bytes": 38059,
+      "sha256": "c9b86cb620b03ebc13610d9cf707bff8e620019de6e884abebaf448d902cb831"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-kol-trends-20261026/round2/observations.json",
+      "use": "猫妆及同音频反例",
+      "bytes": 39272,
+      "sha256": "1f714d7eac7cec2ee59d8854fa847198bb9ef38b9bc249f332964c5bbfe4b039"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-kol-trends-20261026/round3/observations.json",
+      "use": "Mio、小鹿美甲、泡面",
+      "bytes": 57015,
+      "sha256": "e18450fe6cc865265533e0035a2e8fab3a11ec72433f9f52ee0152981ed07b63"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-kol-trends-20261026/round3/MIO_MICROEXPRESSION_CASE.md",
+      "use": "Mio适配测试与限制",
+      "bytes": 5316,
+      "sha256": "74d52a2d27bb26c138761425e160163807160fa3423415a4092c0bf089c719d4"
+    },
+    {
+      "workspace_relative_path": "outputs/tt-jp-kr-kol-trends-20261026/round3/BAMBI_MANICURE_CASE.md",
+      "use": "美甲适配测试与用户新增要求",
+      "bytes": 3376,
+      "sha256": "329a4f2cfbaf553ce5061c59ed5d50640c57963fbe63fd5cce2ba97f779a812a"
+    },
+    {
+      "workspace_relative_path": "outputs/ins-jp-kr-kol-trends-20261026/observations.json",
+      "use": "INS原帖、评论、相同作品与非标签线索",
+      "bytes": 34210,
+      "sha256": "09b8ae6f1a41f1c6b1d91bb6a06c95ac5f4d682b7c0a558939d1a549d55fe609"
+    },
+    {
+      "workspace_relative_path": "outputs/core-insights-synthesis-20261026/CORE_INSIGHTS_EVIDENCE.md",
+      "use": "既有细分解释与跨形式反例",
+      "bytes": 107078,
+      "sha256": "571b7767d2706b1f42fc2ea4fb402f9ff9fdc2a395dabdb30380ada443a61bef"
+    }
+  ],
+  "report_links": [
+    "https://www.xiaohongshu.com/explore/6ad83642000000002a011875",
+    "https://www.xiaohongshu.com/explore/6ad1bfe6000000001b030e4f",
+    "https://www.xiaohongshu.com/explore/6ad6ec170000000029012963",
+    "https://www.xiaohongshu.com/explore/6ad5b29c000000000c00d17b",
+    "https://www.xiaohongshu.com/explore/6ad81d58000000002a029928",
+    "https://www.tiktok.com/@lovejasmine_08_tt/video/7698695524492332295",
+    "https://www.tiktok.com/@s2.oxx__/video/7700543061100662024",
+    "https://www.tiktok.com/@lliqly/video/7698705940723338517",
+    "https://www.tiktok.com/@chiikawa_market_tiktok/video/7698301341839494401",
+    "https://www.tiktok.com/@kuromi_project/video/7699785513426881810",
+    "https://www.tiktok.com/@momomo._.22222/video/7700178696568638741",
+    "https://www.instagram.com/sw.__.ivw76/reel/DewkP76IDf1/",
+    "https://www.tiktok.com/@hamtti_eats/video/7700277220383657237",
+    "https://www.instagram.com/p/De5_0HrvL08/",
+    "https://www.xiaohongshu.com/explore/6ad5adb1000000002f0336c6",
+    "https://www.xiaohongshu.com/explore/6ad5871d000000001d02df5d",
+    "https://www.xiaohongshu.com/explore/6ad068a5000000000b006ae8",
+    "https://www.instagram.com/p/DewCdq3hEQ5/",
+    "https://www.instagram.com/p/DewCdq3hEQ5/c/18082240811383669/",
+    "https://www.tiktok.com/@m03279io/video/7699412992403852551",
+    "https://www.instagram.com/p/Deyh1kdT3ti/",
+    "https://www.xiaohongshu.com/explore/6ad5ea240000000031002335",
+    "https://www.instagram.com/som_sisters/reel/De6IKB8BgzR/",
+    "https://www.instagram.com/mrjo_music/reel/DesiFyCy2TT/",
+    "https://www.instagram.com/p/De8ItbRSiuF/",
+    "https://www.instagram.com/p/DewptSzzZxR/",
+    "https://www.instagram.com/p/De1p_qJPh6T/",
+    "https://github.com/lee164d/zaizai/blob/ccb647e48da5c01c38533a78caa3523f38ae0c4b/docs/research/three-platform-search-comparison-20261026/README.md",
+    "https://github.com/lee164d/zaizai/blob/a341c492df01a051aa6e44f1074bc08ed9cad1be/docs/research/ins-jp-kr-kol-trends-20261026/README.md"
+  ],
+  "link_validation": "所有链接通过URL语法检查；对应记录按帖子ID回查；远端存活状态未刷新。",
+  "reviewed_at_utc": "2026-10-26 15:11:52 UTC",
+  "report": {
+    "workspace_relative_path": "outputs/three-platform-tag-cores-20261026/README.md",
+    "sha256": "ac09a47eab198470ef433f786445ea9ae49acd7343358cb2f10b20fbfdfedfb6"
+  },
+  "validation": {
+    "source_files": 17,
+    "distinct_external_links": 29,
+    "post_links_cross_checked_by_id": 27,
+    "all_post_ids_found_in_sources": true,
+    "remote_liveness_refreshed": false,
+    "independent_review": "已核对TT与INS的评论归属和事实/推断边界；收紧Setlog、采用意向、NEON服装评论与品牌身份措辞。"
+  }
+}
