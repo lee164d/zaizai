@@ -1,0 +1,3893 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "started_at": "2026-10-26T03:31:28Z",
+  "planned_end_at": "2026-10-26T05:31:28Z",
+  "time_zone": "Asia/Shanghai",
+  "request": "回到小红书品牌与KOL的跟进理解，基于此搜寻X平台，2小时。",
+  "purpose": "用X原帖与运营者一手复盘对照既有小红书品牌/创作者跟进机制，不延续视频能力研究。",
+  "baseline_commit": "8bac9fd1d4d0d0d70526a5db32b1440799da9b8a",
+  "current_window": {
+    "from": "2026-10-16T03:31:28Z",
+    "through": "2026-10-26T03:31:28Z",
+    "boundary": "只有日期且落在16日者先记边界未知；未来新发另记观察时间。"
+  },
+  "layers": [
+    "当前品牌前台行为",
+    "同具体表达的其他品牌采用",
+    "创作者独立观察",
+    "运营者复盘与历史机制"
+  ],
+  "initial_brand_candidates": [
+    {
+      "name": "Duolingo",
+      "reason": "已有小红书/INS/TT观察入口，适合比较同一IP在X的角色和社区接续。"
+    },
+    {
+      "name": "e.l.f. Cosmetics",
+      "reason": "面向大众且明显偏年轻女性的美妆品牌，已有IP/游戏合作历史作为边界参照。"
+    },
+    {
+      "name": "Netflix",
+      "reason": "年轻女性熟悉的娱乐品牌，可区分作品宣发、粉丝文化和公共模因。"
+    },
+    {
+      "name": "Spotify",
+      "reason": "音乐场景与情绪表达关联强，适合比较平台内容和公共句式。"
+    },
+    {
+      "name": "Crocs",
+      "reason": "大众穿搭与轻松玩梗交叉，可观察产品是否自然进入公共表达。"
+    },
+    {
+      "name": "Sanrio",
+      "reason": "熟悉IP和可爱审美，检验品牌身份本身是否参与共鸣。"
+    },
+    {
+      "name": "McDonald's",
+      "reason": "大众熟知参照，观察普适品牌与女性圈层表达交叉；不将所有内容视为目标用户匹配。"
+    },
+    {
+      "name": "POP MART",
+      "reason": "大众潮玩及角色收藏语境，公开账号可核则读，身份或页面不清则保留未核。"
+    }
+  ],
+  "reading_budget": {
+    "profile": "每个已核官方账号先读最近非置顶前台10条位置（含quote/转发但分别标），尽量核日期；不足不补旧爆款。",
+    "details": "优先具体公共表达/外部事件；明显商品常规促销只做卡片观察。相关深读记录主帖及前10条可见顶级回复，折叠、品牌互评、激励分开。",
+    "comparison": "跟进候选与相邻自身其他帖先冻结参照，记累计量与帖龄；只作描述，不估计净增量/ROI。",
+    "route": "小红书品牌链仍以实际#跳转为准；X没有实际#时单列引用/同画面关系，不能研究者补写#。",
+    "sampling_boundary": "目的性开放发现和冻结小面板，不是概率样本或完整品牌普查。",
+    "actual_deviations": "大多数详情按前10张已加载外部卡片抽读，不足不补；层级未逐条核原生parentId，不能都称独立顶级回复。N09顺屏另见2条记为开放额外。KJ03只核原图，未另外补评论；全部视频并未全片视听。"
+  },
+  "search_log": [
+    {
+      "id": "Q01",
+      "surface": "X",
+      "query": "(trend OR meme) (Duolingo OR e.l.f. OR \"social team\") since:2026-10-16",
+      "reason": "先找近期品牌趋势和执行者的公开复盘入口。",
+      "result": "命中SoundMap执行者复盘与Duolingo法国二手线索；其余用户泛提及不作品牌样本。"
+    },
+    {
+      "id": "EXA01",
+      "surface": "Exa",
+      "queries": 3,
+      "requested_slots": 30,
+      "results_obtained": 0,
+      "status": "credit_limit_402",
+      "action": "记录并跳过；不充值；沿用用户指定X原站浏览。"
+    },
+    {
+      "id": "Q02",
+      "surface": "X",
+      "query": "\"Zaria\" \"Duolingo\" \"trend\"",
+      "reason": "追实际执行者对趋势选择、饱和与反趋势的描述。",
+      "result": "发现Rachel Karten 2024品牌社媒趋势线程，转述Zaria当年的anti-trend观察；只作历史机制，拟核原线程。"
+    },
+    {
+      "id": "Q03",
+      "surface": "X",
+      "query": "小红书 品牌 since:2026-10-16",
+      "reason": "补本轮X讨论是否直接涉及小红书的运营经验。",
+      "result": "前5候选主要是泛女性社区论断、AI视频制作、资料包和追星票务；未纳为品牌/KOL趋势复盘，不沿无关高赞帖发散。"
+    },
+    {
+      "id": "Q04",
+      "surface": "X",
+      "query": "\"social media manager\" \"trend\" since:2026-10-16",
+      "reason": "找近期执行者关于选题/趋势的原始经验。",
+      "result": "前4候选是AI工作流销售、个人娱乐评论、假设性的Indomie方案和机器人服务；未取得具名实际品牌执行复盘，停止泛职业词分支。"
+    },
+    {
+      "id": "Q05",
+      "surface": "X",
+      "query": "\"zero skips\" since:2026-10-16",
+      "reason": "从Spotify S10的具体原句出发查相同表达，而不是先假定热点名。",
+      "result": "首屏Spotify原帖、2条小账号听歌表达、1条回复和歌手发专宣传；未形成可确认的近期跨品牌同格式链。普通短语不能单独定性为趋势。"
+    },
+    {
+      "id": "Q06",
+      "surface": "X",
+      "query": "NEON A2O since:2026-10-16",
+      "reason": "用小红书已观察对象核X当前传播，防止只找泛营销意见。",
+      "result": "读到A2O官方Oct24 Hidden Main Vocal短片约26K赞/2.7M展示、Oct25打歌候选、粉丝站全舞台/Relay Dance；表明对象在X仍有传播，但这些不是非娱乐品牌跟进。"
+    },
+    {
+      "id": "Q07",
+      "surface": "X",
+      "query": "NEON (Duolingo OR brand OR ブランド) since:2026-10-16",
+      "reason": "核非娱乐品牌跟进是否可见。",
+      "result": "召回AI工具流程、拳赛人名及灯牌工厂，语义歧义明显。无合格新增品牌跟进，不把检索无结果当作市场不存在。"
+    },
+    {
+      "id": "Q08",
+      "surface": "X",
+      "query": "\"social listening\" brand min_faves:20 since:2026-09-01",
+      "reason": "扩展方法来源时间窗，寻找近期具名执行者的监测方法，方法不纳入10天趋势分母。",
+      "result": "工具销售/营销建议为主；Nectar相关95%未标记谈话数字无方法，暂不采用。Kashvi Oct8有明确标为thinking out loud的机器人方案，打开核全文。"
+    },
+    {
+      "id": "Q09",
+      "surface": "X",
+      "query": "\"boo basket\" since:2026-10-16",
+      "reason": "从Sanrio R02实际出现的具体季节送礼形式找其他采用者；明确是原句搜索，不补造原帖#。",
+      "result": "首4候选为Sanrio、个人愿望清单组织/跟帖、浴用品小商家；未见第二个大众消费者品牌，不能硬收敛成主流跨品牌趋势。"
+    },
+    {
+      "id": "Q10",
+      "surface": "X",
+      "query": "\"Duolingo\" \"campaign\" min_faves:20 since:2026-09-01",
+      "reason": "尝试找到具名品牌执行复盘。",
+      "result": "首5条主要是个人未上线campaign concept、学习记录、留存文章和语言保护运动；没有原品牌实际执行可核的新增复盘。把概念提案与真实上线区分。"
+    },
+    {
+      "id": "Q11",
+      "surface": "X",
+      "query": "from:hectorserrranoo (creative OR ads OR creators OR hooks) since:2026-09-01",
+      "reason": "已从执行者Colin引用和Hector个人简介定位，再搜其可核文字，避免未收听视频假作已完整理解。",
+      "result": "定位Oct3创作者组合/数量批评全文O04；另一个panel帖子是他人品牌的转述，不当作自身绩效。"
+    },
+    {
+      "id": "Q12",
+      "surface": "X",
+      "query": "from:SproutSocial (trends OR culture) since:2026-09-01",
+      "reason": "寻找当前研究方的一手材料",
+      "result": "原站无结果；未当作研究不存在。"
+    },
+    {
+      "id": "Q13",
+      "surface": "X",
+      "query": "Sprout trends embarrassing",
+      "reason": "尝试找可能的研究引文源头，不凭记忆引用数字。",
+      "result": "首屏是同名个人号与不相关内容，检索歧义，未采用任何Sprout调查百分比。"
+    },
+    {
+      "id": "Q14",
+      "surface": "X",
+      "query": "from:milkkarten trends",
+      "reason": "从已知行业采访者定位具体方法与近期整理。",
+      "result": "取得O05 May15线程和Oct6付费报告目录，正文不可读；不是本轮主流趋势计数。"
+    },
+    {
+      "id": "Q15",
+      "surface": "X",
+      "query": "#もぐもぐクラブ; then #もぐもぐクラブ since:2026-10-16",
+      "reason": "从JC04实际#点击后核近10天品牌接续",
+      "result": "无日期Top只显示2025/2016旧帖及其他粉丝内容；加日期无结果，即使已在主页直接读到符合日期的JC04。已知正例未召回，不能用此结果测频率/增幅或判定不存在。"
+    },
+    {
+      "id": "Q16",
+      "surface": "X",
+      "query": "サンリオ #PR since:2026-10-16",
+      "reason": "从已读品牌IP延伸到合作创作者，检验个人节点而非只看品牌总号。",
+      "result": "首3条为商品信息/导购号，且#pr可能是联盟披露，不自动等于品牌支付制作费或统一brief。未取得符合个人生活型KOL的新样本。"
+    },
+    {
+      "id": "Q17",
+      "surface": "X",
+      "query": "サンリオ 買った min_faves:100 since:2026-10-16",
+      "reason": "PR词路主要为导购信息号，转向实际使用/购买表达找个人账号。",
+      "result": "首4候选为二手雇佣传闻（不采用）、买糖果的个人、红茶花传品牌赠包、购物策展号I_room_I（#pr）；沿后两者核身份。"
+    },
+    {
+      "id": "Q18",
+      "surface": "X",
+      "query": "\"brand\" \"trendjacking\" since:2026-09-01",
+      "reason": "补查具名趋势跟进实务讨论。",
+      "result": "取得Virlo共同创办人O06全文和公开清单；其他候选包括二手广告拆解、AI分手视频分析及印尼品牌争议转述，未当作已核事实。"
+    },
+    {
+      "id": "Q19",
+      "surface": "X",
+      "query": "Publicis TikTok trends",
+      "reason": "追核O06转述近半趋势5日消失的原报告。",
+      "result": "首3候选主要是AI幻灯片农场推广与jaffa内容工具介绍；未取得Publicis原报告，不引用其百分比。另见Bloom/Poppi/CalAI案例汇总，打开核原帖与选样。"
+    },
+    {
+      "id": "Q20",
+      "surface": "X",
+      "query": "same Q19 lead → dsqjaffa/2113213245628559406",
+      "reason": "核消费品牌案例汇编的实际单位和绩效代理指标。",
+      "result": "取得完整公开文字O07；原文件需跟随+评论+DM领取，未索取。不把代理排序看成销售效果验证。"
+    },
+    {
+      "id": "Q21",
+      "surface": "X",
+      "query": "NEON A2O cover since:2026-10-16",
+      "reason": "补查真实自发创作者，区别官方/粉丝转发与原作，而非继续用工具销售材料扩充KOL数量。",
+      "result": "取得翻唱组合与自述双人舞者的近期原帖；X粉丝701/199，不扩为同档生活女性KOL样本。另一条为粉丝转述，未当原作。"
+    },
+    {
+      "id": "Q22",
+      "surface": "X",
+      "query": "\"小红书\" \"热点\" \"品牌\"",
+      "reason": "补中文实务覆盖，撤掉短日期限制寻找方法线索；历史资料不进10天趋势分母。",
+      "result": "前6条多为运营/收益教程；抽核Oct23 Jessi指南，明确演示非实测且主要面向虚拟产品/个人服务。保留目标差异和证据边界，不当消费者品牌趋势实例。"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "A01",
+      "name": "Duolingo",
+      "handle": "duolingo",
+      "url": "https://x.com/duolingo",
+      "identity": "名称、Education类目、duolingo.com链接和已有跨平台品牌身份相符；未仅靠蓝标判断。",
+      "followers": {
+        "display": "1M",
+        "exact": null
+      },
+      "bio": "educated girl autumn",
+      "profile_observed_at": "2026-10-26 03:39:46 UTC",
+      "reading_status": "已读最近10个非置顶前台位置；另记第11位为开放发现，不混入10条分母。"
+    },
+    {
+      "id": "A02",
+      "name": "e.l.f. Cosmetics",
+      "handle": "elfcosmetics",
+      "url": "https://x.com/elfcosmetics",
+      "identity": "品牌名称、美妆类目、elfcosmetics.com链接与既有品牌相符。",
+      "followers": {
+        "display": "941.4K",
+        "exact": null
+      },
+      "reading_status": "已读10个非置顶前台位置，另见1条更早商品帖未纳入；未找到已核的具体公共趋势采用，Kuromi属IP合作。"
+    },
+    {
+      "id": "A03",
+      "name": "Netflix",
+      "handle": "netflix",
+      "url": "https://x.com/netflix",
+      "identity": "品牌名、netflix.com官方域名和影视资料一致。",
+      "followers": {
+        "display": "29.3M",
+        "exact": null
+      },
+      "reading_status": "已读1置顶（排除）+10非置顶前台位置；后者包含可能同串的片源回复，不能视为10个独立创意或完整时间窗。"
+    },
+    {
+      "id": "A04",
+      "name": "Spotify",
+      "handle": "Spotify",
+      "url": "https://x.com/Spotify",
+      "identity": "X组织主号、品牌名称及46个关联账号；本轮bio未显示官网反链，结合公开长期主号身份使用，非仅凭单帖自称。",
+      "followers": {
+        "display": "21.7M",
+        "exact": null
+      },
+      "reading_status": "已读10非置顶前台位置；其中有紧邻同系列回复，不作10个独立创意。"
+    },
+    {
+      "id": "A05",
+      "name": "Crocs",
+      "handle": "Crocs",
+      "url": "https://x.com/Crocs",
+      "identity": "Crocs品牌组织号、crocs.shoes/crocs.com域名相符。",
+      "followers": {
+        "display": "167.6K",
+        "exact": null
+      },
+      "reading_status": "current_window_not_qualified",
+      "latest_visible_date": "2025-02-10",
+      "read_positions": 5,
+      "exclusion": "当前可见前5条非置顶均为2025-02-10，不填入2026年近10天内容面板；不从可见范围推断全部历史或删除情况。",
+      "diagnostic_urls": [
+        "https://x.com/Crocs/status/1888799558177620228",
+        "https://x.com/Crocs/status/1888799453747740897",
+        "https://x.com/Crocs/status/1888790574175596971"
+      ],
+      "observed_at": "2026-10-26 04:02:48 UTC"
+    },
+    {
+      "id": "A06",
+      "name": "Sanrio",
+      "handle": "sanrio",
+      "url": "https://x.com/sanrio",
+      "identity": "简介自称官方，sanrio.com外链、Shopping & Retail类目与角色品牌一致。",
+      "followers": {
+        "display": "357K",
+        "exact": null
+      },
+      "profile_observed_at": null,
+      "reading_status": "1条置顶排除；已读最近10条非置顶前台位置。另可见第11条#mondaymotivation未纳入10条分母。",
+      "profile_observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "A07",
+      "name": "McDonald's",
+      "handle": "McDonalds",
+      "url": "https://x.com/McDonalds",
+      "identity": "官方组织品牌身份及playatmcd.com活动域名，4.5M关注者显示值。",
+      "followers": {
+        "display": "4.5M",
+        "exact": null
+      },
+      "profile_observed_at": null,
+      "reading_status": "近10天仅3条非置顶可见；第4条日期Oct15已越窗，不以旧帖补足10条。",
+      "profile_observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "A08",
+      "name": "POP MART",
+      "handle": "POPMARTGlobal",
+      "url": "https://x.com/POPMARTGlobal",
+      "identity": "简介自称官方，品牌名、lnk.bio/popmart与娱乐商品类目一致；链接未继续跳转验证。",
+      "followers": {
+        "display": "93.2K",
+        "exact": null
+      },
+      "profile_observed_at": null,
+      "reading_status": "已读最近10条非置顶前台位置；多数商品/联名预告，按约定不深点明显营销帖。",
+      "profile_observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "A09",
+      "name": "innocent drinks",
+      "handle": "innocent",
+      "url": "https://x.com/innocent",
+      "identity": "品牌名与innocentdrinks.co.uk一致。",
+      "followers": {
+        "display": "258.3K",
+        "exact": null
+      },
+      "reading_status": "补充样本；可见最新6条均2025年1–2月，排除近期面板。",
+      "exclusion": "current_visible_feed_outside_window",
+      "diagnostic_urls": [
+        "https://x.com/innocent/status/1889285105312522418",
+        "https://x.com/innocent/status/1888954175666504128"
+      ],
+      "interpretation": "不以老幽默名号推断品牌现在仍在X活跃跟进；未查停更原因/其他平台。"
+    },
+    {
+      "id": "A10",
+      "name": "サンリオ【公式】",
+      "handle": "sanrio_news",
+      "url": "https://x.com/sanrio_news",
+      "identity": "简介官方、sanrio.co.jp及社会媒体政策链接；日本地区Sanrio账号，与A06同品牌，不算独立品牌。",
+      "followers": {
+        "display": "1.1M",
+        "exact": null
+      },
+      "reading_status": "补充日区对照；读取9个非置顶位置，其中1条在本轮开始后发布，单列，不混入冻结窗口。",
+      "selection_timing": "after_initial_panel_for_regional_contrast",
+      "profile_observed_at": "2026-10-26T04:25:57Z"
+    },
+    {
+      "id": "A11",
+      "name": "JOCHUM(ジェオチャム)",
+      "handle": "jo1xsanrio",
+      "url": "https://x.com/jo1xsanrio",
+      "identity": "Sanrio官方角色网页直接列为X账号，简介链接jochum.sanrio.co.jp；同Sanrio经营体系，不算独立第三品牌。",
+      "followers": {
+        "display": "146.8K",
+        "exact": null
+      },
+      "reading_status": "补充标签链；1置顶Oct13排除，近10天4条非置顶，下一条Oct12越窗停止。",
+      "selection_timing": "after_JP09_actual_hashtag_and_official_link",
+      "profile_observed_at": "2026-10-26 04:34:12 UTC"
+    },
+    {
+      "id": "A12",
+      "name": "紅茶花伝",
+      "handle": "KOCHAKADEN_1992",
+      "url": "https://x.com/KOCHAKADEN_1992",
+      "identity": "简介及coca-cola.com/jp品牌链接一致；大众饮料品牌，Sanrio联名在简介明确。",
+      "followers": {
+        "display": "646.3K",
+        "exact": null
+      },
+      "reading_status": "补充样本近窗10个非置顶前台位置，含1条地点信息回复；下一条Oct9越窗，不纳入。",
+      "profile_observed_at": "2026-10-26 04:44:32 UTC"
+    }
+  ],
+  "posts": [
+    {
+      "id": "D01",
+      "account_id": "A01",
+      "native_id": "2114072901787984015",
+      "url": "https://x.com/duolingo/status/2114072901787984015",
+      "published_at": "2026-10-24T19:13:52Z",
+      "observed_at": "2026-10-26 03:39:46 UTC",
+      "feed_position": 1,
+      "pinned": false,
+      "reading_scope": "profile_card_caption_and_native_counts; image/video not yet fully read",
+      "caption": "he’s been speeding through his lessons",
+      "visible_metrics": {
+        "likes": 1053,
+        "bookmarks": 65,
+        "reposts": 98,
+        "replies": 20,
+        "views": 35627
+      },
+      "category_provisional": "quoted_pop_culture",
+      "expression_note": "引用影视角色说意大利语的粉丝片段，接回语言学习；原引用带#VisionQuest。",
+      "hashtag_scope": "quoted_hashtag_not_own",
+      "actual_hashtags": [
+        "#VisionQuest"
+      ],
+      "comments_read": 8
+    },
+    {
+      "id": "D02",
+      "account_id": "A01",
+      "native_id": "2114073117890859257",
+      "url": "https://x.com/duolingo/status/2114073117890859257",
+      "published_at": "2026-10-24T19:14:43Z",
+      "observed_at": "2026-10-26 03:39:46 UTC",
+      "feed_position": 2,
+      "pinned": false,
+      "reading_scope": "profile_card_caption_and_native_counts; image/video not yet fully read",
+      "caption": "need my tommy maximoff-shepard oomfs to say hi #visionquest",
+      "visible_metrics": {
+        "likes": 39,
+        "bookmarks": null,
+        "reposts": 1,
+        "replies": 6,
+        "views": 6893
+      },
+      "category_provisional": "fandom_followup",
+      "expression_note": "同一分钟的粉圈招呼；与上帖可能同串，不作独立选题。",
+      "hashtag_scope": "own_hashtag",
+      "actual_hashtags": [
+        "#visionquest"
+      ],
+      "comments_read": 0
+    },
+    {
+      "id": "D03",
+      "account_id": "A01",
+      "native_id": "2113713943981985937",
+      "url": "https://x.com/duolingo/status/2113713943981985937",
+      "published_at": "2026-10-23T19:27:29Z",
+      "observed_at": "2026-10-26 03:39:46 UTC",
+      "feed_position": 3,
+      "pinned": false,
+      "reading_scope": "caption, native counts, screenshot of visible photo grid and 3 external reply cards",
+      "caption": "i heard they’re selling me today?",
+      "visible_metrics": {
+        "likes": 10358,
+        "bookmarks": 576,
+        "reposts": 799,
+        "replies": 149,
+        "views": 393393
+      },
+      "category_provisional": "brand_stunt_external_trigger_unverified",
+      "expression_note": "直接画面见绿鸟穿Apple标志深色上衣，在Apple店外摆Apple Duo水果摊；不是此前暂猜的普通卖周边。外部触发事件尚未核实。",
+      "hashtag_scope": "none",
+      "actual_hashtags": [],
+      "comments_read": 3
+    },
+    {
+      "id": "D04",
+      "account_id": "A01",
+      "native_id": "2113713974521077980",
+      "url": "https://x.com/duolingo/status/2113713974521077980",
+      "published_at": "2026-10-23T19:27:37Z",
+      "observed_at": "2026-10-26 03:39:46 UTC",
+      "feed_position": 4,
+      "pinned": false,
+      "reading_scope": "profile_card_caption_and_native_counts; image/video not yet fully read",
+      "caption": "my apples are free btw",
+      "visible_metrics": {
+        "likes": 513,
+        "bookmarks": 3,
+        "reposts": 7,
+        "replies": 11,
+        "views": 19334
+      },
+      "category_provisional": "followup_pending",
+      "expression_note": "相邻8秒的接话，不能假定是独立常规参照。",
+      "hashtag_scope": "none",
+      "actual_hashtags": [],
+      "comments_read": 0
+    },
+    {
+      "id": "D05",
+      "account_id": "A01",
+      "native_id": "2113351430090162538",
+      "url": "https://x.com/duolingo/status/2113351430090162538",
+      "published_at": "2026-10-22T19:26:59Z",
+      "observed_at": "2026-10-26 03:39:46 UTC",
+      "feed_position": 5,
+      "pinned": false,
+      "reading_scope": "profile_card_caption_and_native_counts; image/video not yet fully read",
+      "caption": "you guys using a streak freeze and promising to come back tomorrow",
+      "visible_metrics": {
+        "likes": 669,
+        "bookmarks": 17,
+        "reposts": 33,
+        "replies": 38,
+        "views": 37172
+      },
+      "category_provisional": "own_product_meme",
+      "expression_note": "自身打卡冻结功能与用户承诺的玩笑；图像原型未看。",
+      "hashtag_scope": "none",
+      "actual_hashtags": [],
+      "comments_read": 0
+    },
+    {
+      "id": "D06",
+      "account_id": "A01",
+      "native_id": "2113336993505484842",
+      "url": "https://x.com/duolingo/status/2113336993505484842",
+      "published_at": "2026-10-22T18:29:37Z",
+      "observed_at": "2026-10-26 03:39:46 UTC",
+      "feed_position": 6,
+      "pinned": false,
+      "reading_scope": "profile_card_caption_and_native_counts; image/video not yet fully read",
+      "caption": "thoughts on dressing up as a beautiful green bird with a big butt for halloween",
+      "visible_metrics": {
+        "likes": 359,
+        "bookmarks": 12,
+        "reposts": 21,
+        "replies": 33,
+        "views": 32279
+      },
+      "category_provisional": "seasonal_persona",
+      "expression_note": "Halloween变装与自家绿鸟角色；可见GIF来源署名，未核原始动效。",
+      "hashtag_scope": "none",
+      "actual_hashtags": [],
+      "comments_read": 0
+    },
+    {
+      "id": "D07",
+      "account_id": "A01",
+      "native_id": "2113337274473590899",
+      "url": "https://x.com/duolingo/status/2113337274473590899",
+      "published_at": "2026-10-22T18:30:44Z",
+      "observed_at": "2026-10-26 03:39:46 UTC",
+      "feed_position": 7,
+      "pinned": false,
+      "reading_scope": "profile_card_caption_and_native_counts; image/video not yet fully read",
+      "caption": "or you can dress up as some of our new avatar suits in the app",
+      "visible_metrics": {
+        "likes": 29,
+        "bookmarks": 1,
+        "reposts": null,
+        "replies": 5,
+        "views": 7300
+      },
+      "category_provisional": "product_followup",
+      "expression_note": "上帖一分钟后接入app新avatar服装。",
+      "hashtag_scope": "none",
+      "actual_hashtags": [],
+      "comments_read": 0
+    },
+    {
+      "id": "D08",
+      "account_id": "A01",
+      "native_id": "2113011852770677064",
+      "url": "https://x.com/duolingo/status/2113011852770677064",
+      "published_at": "2026-10-21T20:57:38Z",
+      "observed_at": "2026-10-26 03:39:46 UTC",
+      "feed_position": 8,
+      "pinned": false,
+      "reading_scope": "profile_card_caption_and_native_counts; image/video not yet fully read",
+      "caption": "and we’re back! thanks for your patience as we resolved an issue affecting logins. don't worry, your streaks have been protected!",
+      "visible_metrics": {
+        "likes": 477,
+        "bookmarks": 8,
+        "reposts": 39,
+        "replies": 67,
+        "views": 38876
+      },
+      "category_provisional": "service_status",
+      "expression_note": "登录故障恢复；引用同品牌先前故障说明，不当作蹭热点失败帖。",
+      "hashtag_scope": "none",
+      "actual_hashtags": [],
+      "comments_read": 0
+    },
+    {
+      "id": "D09",
+      "account_id": "A01",
+      "native_id": "2112971078574448909",
+      "url": "https://x.com/duolingo/status/2112971078574448909",
+      "published_at": "2026-10-21T18:15:36Z",
+      "observed_at": "2026-10-26T03:41:08Z",
+      "feed_position": 9,
+      "pinned": false,
+      "reading_scope": "profile_card_caption_and_native_counts",
+      "caption": "We’re aware of login issues and are working to restore access as quickly as possible. Your streak will be protected!",
+      "visible_metrics": {
+        "likes": 1866,
+        "bookmarks": 57,
+        "reposts": 124,
+        "replies": 148,
+        "views": 96353
+      },
+      "category_provisional": "service_response",
+      "expression_note": "直接引用用户关于登录故障与打卡担忧的发言；客服职责与传播数分开。",
+      "actual_hashtags": [],
+      "comments_read": 0,
+      "time_basis": "登记时刻；原页读取位于03:39:46—03:41:08UTC。"
+    },
+    {
+      "id": "D10",
+      "account_id": "A01",
+      "native_id": "2113011936661229568",
+      "url": "https://x.com/duolingo/status/2113011936661229568",
+      "published_at": "2026-10-21T20:57:58Z",
+      "observed_at": "2026-10-26T03:41:08Z",
+      "feed_position": 10,
+      "pinned": false,
+      "reading_scope": "profile_card_caption_and_native_counts",
+      "caption": "and we’re back! thanks for your patience as we resolved an issue affecting logins. don't worry, your streaks have been protected! x.com/duolingo/statu…",
+      "visible_metrics": {
+        "likes": 36,
+        "bookmarks": null,
+        "reposts": null,
+        "replies": 1,
+        "views": 9611
+      },
+      "category_provisional": "service_followup",
+      "expression_note": "引用同账号恢复公告的接续，不作独立创意。",
+      "actual_hashtags": [],
+      "comments_read": 0,
+      "time_basis": "登记时刻；原页读取位于03:39:46—03:41:08UTC。"
+    },
+    {
+      "id": "D11",
+      "account_id": "A01",
+      "native_id": "2112933672273994072",
+      "url": "https://x.com/duolingo/status/2112933672273994072",
+      "published_at": "2026-10-21T15:46:58Z",
+      "observed_at": "2026-10-26T03:41:08Z",
+      "feed_position": 11,
+      "panel_status": "open_discovery_beyond_first_10",
+      "pinned": false,
+      "reading_scope": "profile_card_caption_quote_and_native_counts",
+      "caption": "we can’t have Tina singing in Korean again…",
+      "quote": {
+        "handle": "gleeofficial",
+        "published_at": "2026-10-21T12:01:25Z",
+        "url": "https://x.com/gleeofficial/status/2112876909134811262",
+        "caption": "Currently gleeking out!"
+      },
+      "visible_metrics": {
+        "likes": 3174,
+        "bookmarks": 91,
+        "reposts": 398,
+        "replies": 79,
+        "views": 97066
+      },
+      "category_provisional": "quoted_fandom_adaptation",
+      "expression_note": "引用Glee节目账号物料，借角色唱韩语记忆接回语言能力；引用账号身份待核。",
+      "actual_hashtags": [],
+      "comments_read": 0,
+      "time_basis": "登记时刻；原页读取位于03:39:46—03:41:08UTC。"
+    },
+    {
+      "id": "E01",
+      "account_id": "A02",
+      "native_id": "2114386510527259088",
+      "url": "https://x.com/elfcosmetics/status/2114386510527259088",
+      "published_at": null,
+      "published_display": "11h",
+      "observed_at": "2026-10-26T03:46:38Z",
+      "observation_time_basis": "观测登记时刻；原站卡片读取在登记前几分钟，未使用此时间计算传播速度。",
+      "feed_position": 1,
+      "pinned": false,
+      "caption": "manifesting clear skin & good vibes for all our e.l.f.ies",
+      "caption_scope": "visible_card",
+      "reading_scope": "profile_card_caption_thumbnail_native_counts",
+      "visible_metrics": {
+        "likes": 32,
+        "bookmarks": null,
+        "reposts": 4,
+        "replies": 7,
+        "views": 4925
+      },
+      "metrics_basis": "native_group_aria; omitted fields left null",
+      "category_provisional": "community_wish",
+      "expression_note": "护肤与好心情祝愿，未见具体外部趋势锚。",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": true,
+      "comments_read": 0
+    },
+    {
+      "id": "E02",
+      "account_id": "A02",
+      "native_id": "2114024122535817456",
+      "url": "https://x.com/elfcosmetics/status/2114024122535817456",
+      "published_at": "2026-10-24T16:00:02Z",
+      "published_display": "Oct25",
+      "observed_at": "2026-10-26T03:46:38Z",
+      "observation_time_basis": "观测登记时刻；原站卡片读取在登记前几分钟，未使用此时间计算传播速度。",
+      "feed_position": 2,
+      "pinned": false,
+      "caption": "you’ll puffing love this glow! NEW limited-edition Halo Glow Glimmer Cloud",
+      "caption_scope": "visible_card",
+      "reading_scope": "profile_card_caption_thumbnail_native_counts",
+      "visible_metrics": {
+        "likes": 37,
+        "bookmarks": 4,
+        "reposts": 4,
+        "replies": 4,
+        "views": 5707
+      },
+      "metrics_basis": "native_group_aria; omitted fields left null",
+      "category_provisional": "own_product_launch",
+      "expression_note": "新品与Target/TikTokShop上架，非仅因风趣文案就归为追热点。",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": true,
+      "comments_read": 0
+    },
+    {
+      "id": "E03",
+      "account_id": "A02",
+      "native_id": "2113792762982334955",
+      "url": "https://x.com/elfcosmetics/status/2113792762982334955",
+      "published_at": "2026-10-24T00:40:41Z",
+      "published_display": "Oct24",
+      "observed_at": "2026-10-26T03:46:38Z",
+      "observation_time_basis": "观测登记时刻；原站卡片读取在登记前几分钟，未使用此时间计算传播速度。",
+      "feed_position": 3,
+      "pinned": false,
+      "caption": "get your sleek on with NEW Sleek Streak Shine Hair Kit",
+      "caption_scope": "visible_excerpt",
+      "reading_scope": "profile_card_caption_thumbnail_native_counts",
+      "visible_metrics": {
+        "likes": 12,
+        "bookmarks": 2,
+        "reposts": null,
+        "replies": 2,
+        "views": 1868
+      },
+      "metrics_basis": "native_group_aria; omitted fields left null",
+      "category_provisional": "product_routine",
+      "expression_note": "护发套装、功能与售价；卡片文案截断，未点商品详情。",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": false,
+      "comments_read": 0
+    },
+    {
+      "id": "E04",
+      "account_id": "A02",
+      "native_id": "2113306482842423727",
+      "url": "https://x.com/elfcosmetics/status/2113306482842423727",
+      "published_at": "2026-10-22T16:28:23Z",
+      "published_display": "Oct23",
+      "observed_at": "2026-10-26T03:46:38Z",
+      "observation_time_basis": "观测登记时刻；原站卡片读取在登记前几分钟，未使用此时间计算传播速度。",
+      "feed_position": 4,
+      "pinned": false,
+      "caption": "there’s a new glow in town! Halo Glow Glimmer Cloud",
+      "caption_scope": "visible_excerpt",
+      "reading_scope": "profile_card_caption_thumbnail_native_counts",
+      "visible_metrics": {
+        "likes": 29,
+        "bookmarks": 3,
+        "reposts": 2,
+        "replies": null,
+        "views": 2132
+      },
+      "metrics_basis": "native_group_aria; omitted fields left null",
+      "category_provisional": "own_product_launch",
+      "expression_note": "同新品系列与渠道信息；文案截断。",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": false,
+      "comments_read": 0
+    },
+    {
+      "id": "E05",
+      "account_id": "A02",
+      "native_id": "2112978377875640721",
+      "url": "https://x.com/elfcosmetics/status/2112978377875640721",
+      "published_at": "2026-10-21T18:44:37Z",
+      "published_display": "Oct22",
+      "observed_at": "2026-10-26T03:46:38Z",
+      "observation_time_basis": "观测登记时刻；原站卡片读取在登记前几分钟，未使用此时间计算传播速度。",
+      "feed_position": 5,
+      "pinned": false,
+      "caption": "POP into Tromsø, Norway this holiday",
+      "caption_scope": "visible_excerpt",
+      "reading_scope": "profile_card_caption_thumbnail_native_counts",
+      "visible_metrics": {
+        "likes": 26,
+        "bookmarks": 1,
+        "reposts": 4,
+        "replies": 3,
+        "views": 2766
+      },
+      "metrics_basis": "native_group_aria; omitted fields left null",
+      "category_provisional": "seasonal_product_collection",
+      "expression_note": "节日限量系列与Amazon上架，不当作自发公共梗。",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": false,
+      "comments_read": 0
+    },
+    {
+      "id": "E06",
+      "account_id": "A02",
+      "native_id": "2112601700280488356",
+      "url": "https://x.com/elfcosmetics/status/2112601700280488356",
+      "published_at": "2026-10-20T17:47:50Z",
+      "published_display": "Oct21",
+      "observed_at": "2026-10-26T03:46:38Z",
+      "observation_time_basis": "观测登记时刻；原站卡片读取在登记前几分钟，未使用此时间计算传播速度。",
+      "feed_position": 6,
+      "pinned": false,
+      "caption": "introducing our Holy Hydration! Kits",
+      "caption_scope": "visible_excerpt",
+      "reading_scope": "profile_card_caption_thumbnail_native_counts",
+      "visible_metrics": {
+        "likes": 30,
+        "bookmarks": null,
+        "reposts": 3,
+        "replies": 4,
+        "views": 2374
+      },
+      "metrics_basis": "native_group_aria; omitted fields left null",
+      "category_provisional": "product_routine",
+      "expression_note": "旅行装护肤套组；未点商品详情。",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": false,
+      "comments_read": 0
+    },
+    {
+      "id": "E07",
+      "account_id": "A02",
+      "native_id": "2112577198221865104",
+      "url": "https://x.com/elfcosmetics/status/2112577198221865104",
+      "published_at": null,
+      "published_display": "卡片Oct21；详情明确Last edited（2026-10-20T16:10:28Z）",
+      "observed_at": "2026-10-26T03:46:38Z",
+      "observation_time_basis": "观测登记时刻；原站卡片读取在登记前几分钟，未使用此时间计算传播速度。",
+      "feed_position": 7,
+      "pinned": false,
+      "caption": "get ready to glow the e.l.f. up with Kuromi!",
+      "caption_scope": "visible_card",
+      "reading_scope": "profile_card_caption_thumbnail_native_counts",
+      "visible_metrics": {
+        "likes": 53,
+        "bookmarks": 2,
+        "reposts": 9,
+        "replies": 3,
+        "views": 7833
+      },
+      "metrics_basis": "native_group_aria; omitted fields left null",
+      "category_provisional": "licensed_ip_collaboration",
+      "expression_note": "IP/Roblox联名；详情标Last edited，不能用此时刻排首次跟进速度。",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": true,
+      "comments_read": 2,
+      "edited_at": "2026-10-20T16:10:28Z",
+      "time_semantics": "last_edit_display_not_verified_first_publication"
+    },
+    {
+      "id": "E08",
+      "account_id": "A02",
+      "native_id": "2112279426629329013",
+      "url": "https://x.com/elfcosmetics/status/2112279426629329013",
+      "published_at": "2026-10-19T20:27:14Z",
+      "published_display": "Oct20",
+      "observed_at": "2026-10-26T03:46:38Z",
+      "observation_time_basis": "观测登记时刻；原站卡片读取在登记前几分钟，未使用此时间计算传播速度。",
+      "feed_position": 8,
+      "pinned": false,
+      "caption": "talk about stellar shine — Gloss Mode Treatment Oil",
+      "caption_scope": "visible_excerpt",
+      "reading_scope": "profile_card_caption_thumbnail_native_counts",
+      "visible_metrics": {
+        "likes": 13,
+        "bookmarks": null,
+        "reposts": 3,
+        "replies": 2,
+        "views": 3297
+      },
+      "metrics_basis": "native_group_aria; omitted fields left null",
+      "category_provisional": "stylized_product_visual",
+      "expression_note": "卡片画面为月表上的巨大护发产品；未核公共趋势来源，不因夸张CGI算趋势。",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": false,
+      "comments_read": 0
+    },
+    {
+      "id": "E09",
+      "account_id": "A02",
+      "native_id": "2111849787410809016",
+      "url": "https://x.com/elfcosmetics/status/2111849787410809016",
+      "published_at": "2026-10-18T16:00:00Z",
+      "published_display": "Oct19",
+      "observed_at": "2026-10-26T03:46:38Z",
+      "observation_time_basis": "观测登记时刻；原站卡片读取在登记前几分钟，未使用此时间计算传播速度。",
+      "feed_position": 9,
+      "pinned": false,
+      "caption": "not to be dramatic but you need a shopping spree",
+      "caption_scope": "visible_card",
+      "reading_scope": "profile_card_caption_thumbnail_native_counts",
+      "visible_metrics": {
+        "likes": 23,
+        "bookmarks": null,
+        "reposts": 4,
+        "replies": 5,
+        "views": 3631
+      },
+      "metrics_basis": "native_group_aria; omitted fields left null",
+      "category_provisional": "shop_call_to_action",
+      "expression_note": "口语式促购，不等于已核外部热门句式。",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": true,
+      "comments_read": 0
+    },
+    {
+      "id": "E10",
+      "account_id": "A02",
+      "native_id": "2111487409519235383",
+      "url": "https://x.com/elfcosmetics/status/2111487409519235383",
+      "published_at": "2026-10-17T16:00:02Z",
+      "published_display": "Oct18",
+      "observed_at": "2026-10-26T03:46:38Z",
+      "observation_time_basis": "观测登记时刻；原站卡片读取在登记前几分钟，未使用此时间计算传播速度。",
+      "feed_position": 10,
+      "pinned": false,
+      "caption": "our 5 step routine to perfect skin",
+      "caption_scope": "visible_card",
+      "reading_scope": "profile_card_caption_thumbnail_native_counts",
+      "visible_metrics": {
+        "likes": 16,
+        "bookmarks": null,
+        "reposts": 2,
+        "replies": 2,
+        "views": 2549
+      },
+      "metrics_basis": "native_group_aria; omitted fields left null",
+      "category_provisional": "product_routine",
+      "expression_note": "护肤流程卡片，未点商品详情。",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": true,
+      "comments_read": 0
+    },
+    {
+      "id": "N01",
+      "account_id": "A03",
+      "native_id": "2114446905124045268",
+      "url": "https://x.com/netflix/status/2114446905124045268",
+      "published_at": "2026-10-25T20:00:01Z",
+      "observed_at": "2026-10-26T03:50:10Z",
+      "feed_position": 1,
+      "pinned": false,
+      "caption": "Talia, D., Weak, and Roman — Cyberpunk: Edgerunners 2 is now playing.",
+      "reading_scope": "profile_card_only; underlying media not fully viewed",
+      "visible_metrics": {
+        "likes": 9296,
+        "bookmarks": 859,
+        "reposts": 851,
+        "replies": 62,
+        "views": 227043
+      },
+      "category_provisional": "own_ip_release",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": true,
+      "comments_read": 0
+    },
+    {
+      "id": "N02",
+      "account_id": "A03",
+      "native_id": "2114436318281502917",
+      "url": "https://x.com/netflix/status/2114436318281502917",
+      "published_at": "2026-10-25T19:17:57Z",
+      "observed_at": "2026-10-26T03:50:10Z",
+      "feed_position": 2,
+      "pinned": false,
+      "caption": "Carla Gugino in THE FALL OF THE HOUSE OF USHER",
+      "reading_scope": "profile_card_only; underlying media not fully viewed",
+      "visible_metrics": {
+        "likes": 2435,
+        "bookmarks": 110,
+        "reposts": 256,
+        "replies": 41,
+        "views": 529036
+      },
+      "category_provisional": "own_ip_cast_image",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": true,
+      "comments_read": 0
+    },
+    {
+      "id": "N03",
+      "account_id": "A03",
+      "native_id": "2114416705199865899",
+      "url": "https://x.com/netflix/status/2114416705199865899",
+      "published_at": "2026-10-25T18:00:01Z",
+      "observed_at": "2026-10-26T03:50:10Z",
+      "feed_position": 3,
+      "pinned": false,
+      "caption": "CHILLS",
+      "reading_scope": "profile_card_only; underlying media not fully viewed",
+      "visible_metrics": {
+        "likes": 1716,
+        "bookmarks": 56,
+        "reposts": 154,
+        "replies": 62,
+        "views": 403468
+      },
+      "category_provisional": "image_context_unread",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": true,
+      "comments_read": 0
+    },
+    {
+      "id": "N04",
+      "account_id": "A03",
+      "native_id": "2114401608155230668",
+      "url": "https://x.com/netflix/status/2114401608155230668",
+      "published_at": "2026-10-25T17:00:01Z",
+      "observed_at": "2026-10-26T03:50:10Z",
+      "feed_position": 4,
+      "pinned": false,
+      "caption": "She’s the queen of line deliveries",
+      "reading_scope": "profile_card_only; underlying media not fully viewed",
+      "visible_metrics": {
+        "likes": 1917,
+        "bookmarks": 292,
+        "reposts": 106,
+        "replies": 48,
+        "views": 608650
+      },
+      "category_provisional": "own_clip_performance_appreciation",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": true,
+      "comments_read": 0
+    },
+    {
+      "id": "N05",
+      "account_id": "A03",
+      "native_id": "2114356307582972076",
+      "url": "https://x.com/netflix/status/2114356307582972076",
+      "published_at": "2026-10-25T14:00:01Z",
+      "observed_at": "2026-10-26T03:50:10Z",
+      "feed_position": 5,
+      "pinned": false,
+      "caption": null,
+      "reading_scope": "profile_card_only; underlying media not fully viewed",
+      "visible_metrics": {
+        "likes": 7115,
+        "bookmarks": 1000,
+        "reposts": 1021,
+        "replies": 89,
+        "views": 692063
+      },
+      "category_provisional": "media_without_caption_unread",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": false,
+      "comments_read": 0
+    },
+    {
+      "id": "N06",
+      "account_id": "A03",
+      "native_id": "2114099614664081788",
+      "url": "https://x.com/netflix/status/2114099614664081788",
+      "published_at": "2026-10-24T21:00:00Z",
+      "observed_at": "2026-10-26T03:50:10Z",
+      "feed_position": 6,
+      "pinned": false,
+      "caption": "Anya Taylor-Joy in SACRIFICE",
+      "reading_scope": "profile_card_only; underlying media not fully viewed",
+      "visible_metrics": {
+        "likes": 3734,
+        "bookmarks": 402,
+        "reposts": 330,
+        "replies": 62,
+        "views": 903342
+      },
+      "category_provisional": "own_ip_cast_image",
+      "actual_hashtags_visible": [],
+      "hashtags_complete": true,
+      "comments_read": 0
+    },
+    {
+      "id": "N_PIN",
+      "account_id": "A03",
+      "native_id": "2113782526275711273",
+      "url": "https://x.com/netflix/status/2113782526275711273",
+      "published_at": "2026-10-24T00:00:01Z",
+      "observed_at": "2026-10-26T03:50:10Z",
+      "pinned": true,
+      "panel_status": "excluded_pinned",
+      "caption": "THE DIPLOMAT BLOOPERS",
+      "visible_metrics": {
+        "likes": 5456,
+        "bookmarks": 1478,
+        "reposts": 702,
+        "replies": 111,
+        "views": 1392391
+      },
+      "reading_scope": "pinned_card_only",
+      "category_provisional": "own_ip_bloopers",
+      "comments_read": 0
+    },
+    {
+      "id": "N07",
+      "account_id": "A03",
+      "native_id": "2114084515182248052",
+      "url": "https://x.com/netflix/status/2114084515182248052",
+      "published_at": "2026-10-24T20:00:00Z",
+      "observed_at": "2026-10-26T03:52:42Z",
+      "feed_position": 7,
+      "pinned": false,
+      "caption": "\"I want to look... devastating.\"",
+      "reading_scope": "profile_card_only",
+      "visible_metrics": {
+        "likes": 3469,
+        "bookmarks": 534,
+        "reposts": 367,
+        "replies": 159,
+        "views": 2665567
+      },
+      "category_provisional": "own_clip_context_unread",
+      "actual_hashtags_visible": [],
+      "comments_read": 0
+    },
+    {
+      "id": "N08",
+      "account_id": "A03",
+      "native_id": "2114069414983110931",
+      "url": "https://x.com/netflix/status/2114069414983110931",
+      "published_at": "2026-10-24T19:00:00Z",
+      "observed_at": "2026-10-26T03:52:42Z",
+      "feed_position": 8,
+      "pinned": false,
+      "caption": "Zooey Deschanel playing a ghost girlfriend in HAUNTED HOTEL",
+      "reading_scope": "profile_card_only",
+      "visible_metrics": {
+        "likes": 1615,
+        "bookmarks": 172,
+        "reposts": 205,
+        "replies": 46,
+        "views": 249153
+      },
+      "category_provisional": "own_ip_cast_clip",
+      "actual_hashtags_visible": [],
+      "comments_read": 0
+    },
+    {
+      "id": "N09",
+      "account_id": "A03",
+      "native_id": "2114056173167214838",
+      "url": "https://x.com/netflix/status/2114056173167214838",
+      "published_at": "2026-10-24T18:07:23Z",
+      "observed_at": "2026-10-26T03:52:42Z",
+      "feed_position": 9,
+      "pinned": false,
+      "caption": "no one’s cooler than her",
+      "reading_scope": "caption, brief autoplay still observed, owner source-credit reply and 12 external reply cards; not full audiovisual viewing",
+      "visible_metrics": {
+        "likes": 62690,
+        "bookmarks": 13961,
+        "reposts": 7031,
+        "replies": 5221,
+        "views": 35484230
+      },
+      "category_provisional": "owned_film_clip_character_affinity",
+      "actual_hashtags_visible": [],
+      "comments_read": 10,
+      "open_extra_comments_read": 2
+    },
+    {
+      "id": "N10",
+      "account_id": "A03",
+      "native_id": "2114082158629605443",
+      "url": "https://x.com/netflix/status/2114082158629605443",
+      "published_at": "2026-10-24T19:50:39Z",
+      "observed_at": "2026-10-26T03:52:42Z",
+      "feed_position": 10,
+      "pinned": false,
+      "caption": ": WENDELL & WILD",
+      "reading_scope": "profile_card_only",
+      "visible_metrics": {
+        "likes": 2944,
+        "bookmarks": 1101,
+        "reposts": 78,
+        "replies": 84,
+        "views": 1398562
+      },
+      "category_provisional": "own_source_followup",
+      "actual_hashtags_visible": [],
+      "comments_read": 0,
+      "expression_note": "在N09详情确认它是同作者片名补充回复，而非独立创意，片名WENDELL & WILD。"
+    },
+    {
+      "id": "S01",
+      "account_id": "A04",
+      "native_id": "2114475773403025415",
+      "url": "https://x.com/Spotify/status/2114475773403025415",
+      "published_at": "2026-10-25T21:54:44Z",
+      "observed_at": "2026-10-26T03:57:48Z",
+      "feed_position": 1,
+      "pinned": false,
+      "caption": "Tyler, The Creator meets @Catculer_ @fcbarcelona #elclasico",
+      "caption_scope": "card",
+      "visible_metrics": {
+        "likes": 1215,
+        "bookmarks": 54,
+        "reposts": 80,
+        "replies": 22,
+        "views": 59037
+      },
+      "reading_scope": "profile_card_only",
+      "category_provisional": "artist_sport_activation",
+      "actual_hashtags_visible": [
+        "#elclasico"
+      ],
+      "comments_read": 0
+    },
+    {
+      "id": "S02",
+      "account_id": "A04",
+      "native_id": "2114466144899711287",
+      "url": "https://x.com/Spotify/status/2114466144899711287",
+      "published_at": "2026-10-25T21:16:28Z",
+      "observed_at": "2026-10-26T03:57:48Z",
+      "feed_position": 2,
+      "pinned": false,
+      "caption": "Tyler, The Creator brought GOLF to El Clásico @FCBarcelona",
+      "caption_scope": "card",
+      "visible_metrics": {
+        "likes": 4559,
+        "bookmarks": 179,
+        "reposts": 370,
+        "replies": 78,
+        "views": 253056
+      },
+      "reading_scope": "profile_card_only",
+      "category_provisional": "artist_sport_activation",
+      "actual_hashtags_visible": [],
+      "comments_read": 0
+    },
+    {
+      "id": "S03",
+      "account_id": "A04",
+      "native_id": "2114134375776555345",
+      "url": "https://x.com/Spotify/status/2114134375776555345",
+      "published_at": "2026-10-24T23:18:08Z",
+      "observed_at": "2026-10-26T03:57:48Z",
+      "feed_position": 3,
+      "pinned": false,
+      "caption": "Barcelona before El Clásico. Copa De Golf @FCBarcelona",
+      "caption_scope": "card",
+      "visible_metrics": {
+        "likes": 8561,
+        "bookmarks": 126,
+        "reposts": 455,
+        "replies": 34,
+        "views": 213502
+      },
+      "reading_scope": "profile_card_only",
+      "category_provisional": "artist_sport_activation",
+      "actual_hashtags_visible": [],
+      "comments_read": 0
+    },
+    {
+      "id": "S04",
+      "account_id": "A04",
+      "native_id": "2114069414957973849",
+      "url": "https://x.com/Spotify/status/2114069414957973849",
+      "published_at": "2026-10-24T19:00:00Z",
+      "observed_at": "2026-10-26T03:57:48Z",
+      "feed_position": 4,
+      "pinned": false,
+      "caption": "Not 1, not 2, but 3 Billions Club plaques — RAYE milestone before opening for Bruno Mars.",
+      "caption_scope": "card",
+      "visible_metrics": {
+        "likes": 2494,
+        "bookmarks": 64,
+        "reposts": 220,
+        "replies": 31,
+        "views": 135133
+      },
+      "reading_scope": "profile_card_only",
+      "category_provisional": "artist_milestone_own_program",
+      "actual_hashtags_visible": [],
+      "comments_read": 0
+    },
+    {
+      "id": "S05",
+      "account_id": "A04",
+      "native_id": "2113795105593151591",
+      "url": "https://x.com/Spotify/status/2113795105593151591",
+      "published_at": "2026-10-24T00:50:00Z",
+      "observed_at": "2026-10-26T03:57:48Z",
+      "feed_position": 5,
+      "pinned": false,
+      "caption": "Prompt of the Week: it’s getting dark early; recommend feel-good podcasts that feel like a warm blanket.",
+      "caption_scope": "visible_excerpt",
+      "visible_metrics": {
+        "likes": 136,
+        "bookmarks": 19,
+        "reposts": 12,
+        "replies": 36,
+        "views": 134129
+      },
+      "reading_scope": "profile_card_only",
+      "category_provisional": "product_usage_seasonal_mood",
+      "actual_hashtags_visible": [],
+      "comments_read": 0
+    },
+    {
+      "id": "S06",
+      "account_id": "A04",
+      "native_id": "2113661354213278024",
+      "url": "https://x.com/Spotify/status/2113661354213278024",
+      "published_at": "2026-10-23T15:58:31Z",
+      "observed_at": "2026-10-26T03:57:48Z",
+      "feed_position": 6,
+      "pinned": false,
+      "caption": "Your weekend listening assignment just arrived — New Music Friday.",
+      "caption_scope": "card",
+      "visible_metrics": {
+        "likes": 7524,
+        "bookmarks": 112,
+        "reposts": 3169,
+        "replies": 63,
+        "views": 104708
+      },
+      "reading_scope": "profile_card_only",
+      "category_provisional": "new_music_selection",
+      "actual_hashtags_visible": [],
+      "comments_read": 0
+    },
+    {
+      "id": "S07",
+      "account_id": "A04",
+      "native_id": "2113661361494589932",
+      "url": "https://x.com/Spotify/status/2113661361494589932",
+      "published_at": "2026-10-23T15:58:33Z",
+      "observed_at": "2026-10-26T03:57:48Z",
+      "feed_position": 7,
+      "pinned": false,
+      "caption": null,
+      "caption_scope": "card",
+      "visible_metrics": {
+        "likes": 18,
+        "bookmarks": 2,
+        "reposts": 1,
+        "replies": 9,
+        "views": 5757
+      },
+      "reading_scope": "profile_card_only",
+      "category_provisional": "image_followup_unread",
+      "actual_hashtags_visible": [],
+      "comments_read": 0
+    },
+    {
+      "id": "S08",
+      "account_id": "A04",
+      "native_id": "2113630254346784945",
+      "url": "https://x.com/Spotify/status/2113630254346784945",
+      "published_at": "2026-10-23T13:54:56Z",
+      "observed_at": "2026-10-26T03:57:48Z",
+      "feed_position": 8,
+      "pinned": false,
+      "caption": "John Legend and Clipse’s Bodies On The Floor video; watch first on Spotify.",
+      "caption_scope": "card",
+      "visible_metrics": {
+        "likes": 43,
+        "bookmarks": 3,
+        "reposts": 7,
+        "replies": 13,
+        "views": 50667
+      },
+      "reading_scope": "profile_card_only",
+      "category_provisional": "artist_video_release",
+      "actual_hashtags_visible": [],
+      "comments_read": 0
+    },
+    {
+      "id": "S09",
+      "account_id": "A04",
+      "native_id": "2113630257970294791",
+      "url": "https://x.com/Spotify/status/2113630257970294791",
+      "published_at": "2026-10-23T13:54:57Z",
+      "observed_at": "2026-10-26T04:00:27Z",
+      "feed_position": 9,
+      "pinned": false,
+      "caption": null,
+      "reading_scope": "profile_card_only",
+      "visible_metrics": {
+        "likes": 18,
+        "bookmarks": 2,
+        "reposts": 2,
+        "replies": 3,
+        "views": 20006
+      },
+      "category_provisional": "release_followup_unread",
+      "actual_hashtags_visible": [],
+      "comments_read": 0
+    },
+    {
+      "id": "S10",
+      "account_id": "A04",
+      "native_id": "2113343572670030172",
+      "url": "https://x.com/Spotify/status/2113343572670030172",
+      "published_at": "2026-10-22T18:55:46Z",
+      "observed_at": "2026-10-26T04:00:27Z",
+      "feed_position": 10,
+      "pinned": false,
+      "caption": "Which artist has zero skips in their discography?",
+      "reading_scope": "profile_card_only",
+      "visible_metrics": {
+        "likes": 8501,
+        "bookmarks": 641,
+        "reposts": 2844,
+        "replies": 3242,
+        "views": 2706967
+      },
+      "category_provisional": "fandom_identity_question",
+      "actual_hashtags_visible": [],
+      "comments_read": 9,
+      "expression_note": "不借具体新梗而让粉丝展示口味/认同；尚未核评论是否主要自然回答、是否为当前新趋势。"
+    },
+    {
+      "id": "R_PIN",
+      "account_id": "A06",
+      "native_id": "2105659149686079650",
+      "url": "https://x.com/sanrio/status/2105659149686079650",
+      "published_at": "2026-10-01T14:00:37Z",
+      "observed_at": null,
+      "feed_position": null,
+      "pinned": true,
+      "caption": "October's Friend of the Month is no surprise... it's Kuromi!",
+      "visible_metrics": {
+        "likes": 3519,
+        "bookmarks": 271,
+        "reposts": 1027,
+        "replies": 19,
+        "views": 68202
+      },
+      "category_provisional": "own_IP_monthly",
+      "actual_hashtags": [],
+      "hashtag_scope": "no_visible_hashtag_in_caption",
+      "reading_scope": "profile_card_caption_and_counts; media not yet watched",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "R01",
+      "account_id": "A06",
+      "native_id": "2114356420128727354",
+      "url": "https://x.com/sanrio/status/2114356420128727354",
+      "published_at": "2026-10-25T14:00:28Z",
+      "observed_at": null,
+      "feed_position": 1,
+      "pinned": false,
+      "caption": "There's comfort in the familiar, but so much excitement in trying something new. Share with a bestie!",
+      "visible_metrics": {
+        "likes": 474,
+        "bookmarks": 56,
+        "reposts": 80,
+        "replies": 3,
+        "views": 10434
+      },
+      "category_provisional": "own_IP_relationship",
+      "actual_hashtags": [],
+      "hashtag_scope": "no_visible_hashtag_in_caption",
+      "reading_scope": "profile_card_caption_and_counts; media not yet watched",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "R02",
+      "account_id": "A06",
+      "native_id": "2114084585784881591",
+      "url": "https://x.com/sanrio/status/2114084585784881591",
+      "published_at": "2026-10-24T20:00:17Z",
+      "observed_at": null,
+      "feed_position": 2,
+      "pinned": false,
+      "caption": "DIY Kuromi themed Boo Basket; Halloween surprise; YouTube tutorial",
+      "visible_metrics": {
+        "likes": 231,
+        "bookmarks": 18,
+        "reposts": 28,
+        "replies": null,
+        "views": 11241
+      },
+      "category_provisional": "seasonal_tutorial",
+      "actual_hashtags": [],
+      "hashtag_scope": "no_visible_hashtag_in_caption",
+      "reading_scope": "profile_card_caption_and_counts; media not yet watched",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "R03",
+      "account_id": "A06",
+      "native_id": "2113994002080886807",
+      "url": "https://x.com/sanrio/status/2113994002080886807",
+      "published_at": "2026-10-24T14:00:20Z",
+      "observed_at": null,
+      "feed_position": 3,
+      "pinned": false,
+      "caption": "Besties always have a backup plan",
+      "visible_metrics": {
+        "likes": 1343,
+        "bookmarks": 149,
+        "reposts": 242,
+        "replies": 4,
+        "views": 24463
+      },
+      "category_provisional": "own_IP_relationship",
+      "actual_hashtags": [],
+      "hashtag_scope": "no_visible_hashtag_in_caption",
+      "reading_scope": "profile_card_caption_and_counts; media not yet watched",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "R04",
+      "account_id": "A06",
+      "native_id": "2113782616738369871",
+      "url": "https://x.com/sanrio/status/2113782616738369871",
+      "published_at": "2026-10-24T00:00:22Z",
+      "observed_at": null,
+      "feed_position": 4,
+      "pinned": false,
+      "caption": "Kuromi and Gureco’s nap interrupted by mysterious music",
+      "visible_metrics": {
+        "likes": 788,
+        "bookmarks": 111,
+        "reposts": 107,
+        "replies": 3,
+        "views": 14180
+      },
+      "category_provisional": "own_IP_episode",
+      "actual_hashtags": [],
+      "hashtag_scope": "no_visible_hashtag_in_caption",
+      "reading_scope": "profile_card_caption_and_counts; media not yet watched",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "R05",
+      "account_id": "A06",
+      "native_id": "2113707088845107707",
+      "url": "https://x.com/sanrio/status/2113707088845107707",
+      "published_at": "2026-10-23T19:00:15Z",
+      "observed_at": null,
+      "feed_position": 5,
+      "pinned": false,
+      "caption": "Meet your Scorpio besties; tag a Scorpio you adore",
+      "visible_metrics": {
+        "likes": 813,
+        "bookmarks": 63,
+        "reposts": 172,
+        "replies": 12,
+        "views": 18408
+      },
+      "category_provisional": "calendar_identity",
+      "actual_hashtags": [],
+      "hashtag_scope": "no_visible_hashtag_in_caption",
+      "reading_scope": "profile_card_caption_and_counts; media not yet watched",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "R06",
+      "account_id": "A06",
+      "native_id": "2113661870787670419",
+      "url": "https://x.com/sanrio/status/2113661870787670419",
+      "published_at": "2026-10-23T16:00:34Z",
+      "observed_at": null,
+      "feed_position": 6,
+      "pinned": false,
+      "caption": "Shop Chiikawa x Hello Kitty and Friends",
+      "visible_metrics": {
+        "likes": 22377,
+        "bookmarks": 2237,
+        "reposts": 3700,
+        "replies": 103,
+        "views": 625975
+      },
+      "category_provisional": "licensed_crossover_product",
+      "actual_hashtags": [],
+      "hashtag_scope": "no_visible_hashtag_in_caption",
+      "reading_scope": "profile_card_caption_and_counts; media not yet watched",
+      "comments_read": 10,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "R07",
+      "account_id": "A06",
+      "native_id": "2113344711658180865",
+      "url": "https://x.com/sanrio/status/2113344711658180865",
+      "published_at": "2026-10-22T19:00:17Z",
+      "observed_at": null,
+      "feed_position": 7,
+      "pinned": false,
+      "caption": "Sweet and mischievous. Shop Converse x My Melody & Kuromi",
+      "visible_metrics": {
+        "likes": 6492,
+        "bookmarks": 1007,
+        "reposts": 561,
+        "replies": 33,
+        "views": 196738
+      },
+      "category_provisional": "licensed_crossover_product",
+      "actual_hashtags": [],
+      "hashtag_scope": "no_visible_hashtag_in_caption",
+      "reading_scope": "profile_card_caption_and_counts; media not yet watched",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "R08",
+      "account_id": "A06",
+      "native_id": "2112997405649953112",
+      "url": "https://x.com/sanrio/status/2112997405649953112",
+      "published_at": "2026-10-21T20:00:13Z",
+      "observed_at": null,
+      "feed_position": 8,
+      "pinned": false,
+      "caption": "friends team up to create positive fortunes; YouTube",
+      "visible_metrics": {
+        "likes": 418,
+        "bookmarks": 34,
+        "reposts": 77,
+        "replies": 2,
+        "views": 12661
+      },
+      "category_provisional": "own_IP_episode",
+      "actual_hashtags": [],
+      "hashtag_scope": "no_visible_hashtag_in_caption",
+      "reading_scope": "profile_card_caption_and_counts; media not yet watched",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "R09",
+      "account_id": "A06",
+      "native_id": "2112695407402766359",
+      "url": "https://x.com/sanrio/status/2112695407402766359",
+      "published_at": "2026-10-21T00:00:11Z",
+      "observed_at": null,
+      "feed_position": 9,
+      "pinned": false,
+      "caption": "Baku’s favorite ice cream disappears; Kuromi/Gureco find a solution",
+      "visible_metrics": {
+        "likes": 733,
+        "bookmarks": 108,
+        "reposts": 108,
+        "replies": 4,
+        "views": 14681
+      },
+      "category_provisional": "own_IP_episode",
+      "actual_hashtags": [],
+      "hashtag_scope": "no_visible_hashtag_in_caption",
+      "reading_scope": "profile_card_caption_and_counts; media not yet watched",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "R10",
+      "account_id": "A06",
+      "native_id": "2112574713486536715",
+      "url": "https://x.com/sanrio/status/2112574713486536715",
+      "published_at": "2026-10-20T16:00:36Z",
+      "observed_at": null,
+      "feed_position": 10,
+      "pinned": false,
+      "caption": "Reward yourself with the new Hanamaruobake JapanLA spirit jersey",
+      "visible_metrics": {
+        "likes": 120,
+        "bookmarks": 12,
+        "reposts": 21,
+        "replies": 2,
+        "views": 14076
+      },
+      "category_provisional": "own_IP_product",
+      "actual_hashtags": [],
+      "hashtag_scope": "no_visible_hashtag_in_caption",
+      "reading_scope": "profile_card_caption_and_counts",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "M01",
+      "account_id": "A07",
+      "native_id": "2113270591113637935",
+      "url": "https://x.com/McDonalds/status/2113270591113637935",
+      "published_at": "2026-10-22T14:05:46Z",
+      "observed_at": null,
+      "feed_position": 1,
+      "pinned": false,
+      "caption": "are u a McRib bc ur really playing hard to get",
+      "visible_metrics": {
+        "likes": 2121,
+        "bookmarks": 132,
+        "reposts": 339,
+        "replies": 425,
+        "views": 200255
+      },
+      "category_provisional": "product_flirt_template",
+      "actual_hashtags": [],
+      "reading_scope": "profile_card_caption_and_counts; image context M03 unresolved",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "M02",
+      "account_id": "A07",
+      "native_id": "2112198436380639582",
+      "url": "https://x.com/McDonalds/status/2112198436380639582",
+      "published_at": "2026-10-19T15:05:24Z",
+      "observed_at": null,
+      "feed_position": 2,
+      "pinned": false,
+      "caption": "ur going to the pumpkin patch i’m going to the hamburger patch…we are not the same",
+      "visible_metrics": {
+        "likes": 968,
+        "bookmarks": 79,
+        "reposts": 145,
+        "replies": 93,
+        "views": 114637
+      },
+      "category_provisional": "seasonal_phrase_template",
+      "actual_hashtags": [],
+      "reading_scope": "profile_card_caption_and_counts; image context M03 unresolved",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "M03",
+      "account_id": "A07",
+      "native_id": "2111133964153102641",
+      "url": "https://x.com/McDonalds/status/2111133964153102641",
+      "published_at": "2026-10-16T16:35:34Z",
+      "observed_at": null,
+      "feed_position": 3,
+      "pinned": false,
+      "caption": "this birdie is priceless",
+      "visible_metrics": {
+        "likes": 668,
+        "bookmarks": 41,
+        "reposts": 126,
+        "replies": 89,
+        "views": 52145
+      },
+      "category_provisional": "unresolved_image_context",
+      "actual_hashtags": [],
+      "reading_scope": "profile_card_caption_and_counts; image context M03 unresolved",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "P01",
+      "account_id": "A08",
+      "native_id": "2113586231225287166",
+      "url": "https://x.com/POPMARTGlobal/status/2113586231225287166",
+      "published_at": "2026-10-23T11:00:00Z",
+      "observed_at": null,
+      "feed_position": 1,
+      "pinned": false,
+      "caption": "That’s Angry Molly × Disney Princess.",
+      "visible_metrics": {
+        "likes": 76,
+        "bookmarks": 7,
+        "reposts": 14,
+        "replies": 1,
+        "views": 8665
+      },
+      "actual_hashtags": [
+        "#POPMART",
+        "#angrymolly",
+        "#disney",
+        "#princess",
+        "#animation"
+      ],
+      "caption_truncated": false,
+      "category_provisional": "product_or_licensed_IP_preview",
+      "reading_scope": "profile_card_caption_counts_only",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "P02",
+      "account_id": "A08",
+      "native_id": "2113578681197347267",
+      "url": "https://x.com/POPMARTGlobal/status/2113578681197347267",
+      "published_at": "2026-10-23T10:30:00Z",
+      "observed_at": null,
+      "feed_position": 2,
+      "pinned": false,
+      "caption": "Angry Molly [PLAY] Disney Princess Plush Pendant release Oct30",
+      "visible_metrics": {
+        "likes": 81,
+        "bookmarks": 5,
+        "reposts": 11,
+        "replies": 1,
+        "views": 9649
+      },
+      "actual_hashtags": [],
+      "caption_truncated": true,
+      "category_provisional": "product_or_licensed_IP_preview",
+      "reading_scope": "profile_card_caption_counts_only",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "P03",
+      "account_id": "A08",
+      "native_id": "2113571552130384356",
+      "url": "https://x.com/POPMARTGlobal/status/2113571552130384356",
+      "published_at": "2026-10-23T10:01:40Z",
+      "observed_at": null,
+      "feed_position": 3,
+      "pinned": false,
+      "caption": "New drop coming soon",
+      "visible_metrics": {
+        "likes": 270,
+        "bookmarks": 33,
+        "reposts": 58,
+        "replies": 3,
+        "views": 25485
+      },
+      "actual_hashtags": [
+        "#POPMART",
+        "#blindbox",
+        "#arttoys",
+        "#newrelease",
+        "#comingsoon"
+      ],
+      "caption_truncated": false,
+      "category_provisional": "product_or_licensed_IP_preview",
+      "reading_scope": "profile_card_caption_counts_only",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "P04",
+      "account_id": "A08",
+      "native_id": "2113571149204333001",
+      "url": "https://x.com/POPMARTGlobal/status/2113571149204333001",
+      "published_at": "2026-10-23T10:00:04Z",
+      "observed_at": null,
+      "feed_position": 4,
+      "pinned": false,
+      "caption": "MEGA ROYAL MOLLY Lustre of Liuli release",
+      "visible_metrics": {
+        "likes": 31,
+        "bookmarks": 3,
+        "reposts": 4,
+        "replies": null,
+        "views": 6922
+      },
+      "actual_hashtags": [],
+      "caption_truncated": true,
+      "category_provisional": "product_or_licensed_IP_preview",
+      "reading_scope": "profile_card_caption_counts_only",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "P05",
+      "account_id": "A08",
+      "native_id": "2113208747380379913",
+      "url": "https://x.com/POPMARTGlobal/status/2113208747380379913",
+      "published_at": "2026-10-22T10:00:01Z",
+      "observed_at": null,
+      "feed_position": 5,
+      "pinned": false,
+      "caption": "Stepping into the spotlight, in their own way",
+      "visible_metrics": {
+        "likes": 512,
+        "bookmarks": 46,
+        "reposts": 64,
+        "replies": 6,
+        "views": 20033
+      },
+      "actual_hashtags": [
+        "#POPMART",
+        "#peachriot",
+        "#kpopdemonhunters",
+        "#comingsoon",
+        "#arttoy"
+      ],
+      "caption_truncated": false,
+      "category_provisional": "product_or_licensed_IP_preview",
+      "reading_scope": "profile_card_caption_counts_only",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "P06",
+      "account_id": "A08",
+      "native_id": "2112846362723176514",
+      "url": "https://x.com/POPMARTGlobal/status/2112846362723176514",
+      "published_at": "2026-10-21T10:00:02Z",
+      "observed_at": null,
+      "feed_position": 6,
+      "pinned": false,
+      "caption": "Once upon a time, every fairytale began with a little dream",
+      "visible_metrics": {
+        "likes": 584,
+        "bookmarks": 60,
+        "reposts": 110,
+        "replies": 5,
+        "views": 23069
+      },
+      "actual_hashtags": [
+        "#POPMART",
+        "#babymolly",
+        "#disney",
+        "#princess",
+        "#comingsoon"
+      ],
+      "caption_truncated": false,
+      "category_provisional": "product_or_licensed_IP_preview",
+      "reading_scope": "profile_card_caption_counts_only",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "P07",
+      "account_id": "A08",
+      "native_id": "2112755762682540154",
+      "url": "https://x.com/POPMARTGlobal/status/2112755762682540154",
+      "published_at": "2026-10-21T04:00:01Z",
+      "observed_at": null,
+      "feed_position": 7,
+      "pinned": false,
+      "caption": "A little forest get-together!",
+      "visible_metrics": {
+        "likes": 73,
+        "bookmarks": 8,
+        "reposts": 8,
+        "replies": null,
+        "views": 9192
+      },
+      "actual_hashtags": [
+        "#popmart",
+        "#ribodiary",
+        "#figures",
+        "#comingsoon",
+        "#forests"
+      ],
+      "caption_truncated": false,
+      "category_provisional": "product_or_licensed_IP_preview",
+      "reading_scope": "profile_card_caption_counts_only",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "P08",
+      "account_id": "A08",
+      "native_id": "2112468880262336856",
+      "url": "https://x.com/POPMARTGlobal/status/2112468880262336856",
+      "published_at": "2026-10-20T09:00:03Z",
+      "observed_at": null,
+      "feed_position": 8,
+      "pinned": false,
+      "caption": "Who says we have to wait for the ball?",
+      "visible_metrics": {
+        "likes": 89,
+        "bookmarks": 4,
+        "reposts": 16,
+        "replies": 2,
+        "views": 11756
+      },
+      "actual_hashtags": [
+        "#POPMART",
+        "#angrymolly",
+        "#disney",
+        "#princess",
+        "#comingsoon"
+      ],
+      "caption_truncated": false,
+      "category_provisional": "product_or_licensed_IP_preview",
+      "reading_scope": "profile_card_caption_counts_only",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "P09",
+      "account_id": "A08",
+      "native_id": "2112198333221789784",
+      "url": "https://x.com/POPMARTGlobal/status/2112198333221789784",
+      "published_at": "2026-10-19T15:05:00Z",
+      "observed_at": null,
+      "feed_position": 9,
+      "pinned": false,
+      "caption": "Caught in the shadows… for now.",
+      "visible_metrics": {
+        "likes": 1963,
+        "bookmarks": 170,
+        "reposts": 264,
+        "replies": 10,
+        "views": 60244
+      },
+      "actual_hashtags": [
+        "#POPMART",
+        "#peachriot",
+        "#kpopdemonhunters",
+        "#comingsoon",
+        "#arttoy"
+      ],
+      "caption_truncated": false,
+      "category_provisional": "product_or_licensed_IP_preview",
+      "reading_scope": "profile_card_caption_counts_only",
+      "comments_read": 0,
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "id": "P10",
+      "account_id": "A08",
+      "native_id": "2112129373566579095",
+      "url": "https://x.com/POPMARTGlobal/status/2112129373566579095",
+      "published_at": "2026-10-19T10:30:58Z",
+      "observed_at": null,
+      "observed_window": {
+        "start": "2026-10-26T04:14:18Z",
+        "end": "2026-10-26T04:16:29Z",
+        "precision": "bounded_tool-observation_interval"
+      },
+      "feed_position": 10,
+      "pinned": false,
+      "caption": "Like a silvery glow rippling across the waves.",
+      "visible_metrics": {
+        "likes": 59,
+        "bookmarks": 6,
+        "reposts": 8,
+        "replies": null,
+        "views": 11987
+      },
+      "actual_hashtags": [
+        "#popmart",
+        "#royalmolly",
+        "#lustre",
+        "#liuli",
+        "#megacollection"
+      ],
+      "category_provisional": "own_product_preview",
+      "reading_scope": "profile_card_caption_counts_only",
+      "comments_read": 0
+    }
+  ],
+  "chains": [
+    {
+      "id": "C01",
+      "type": "same_activation_candidate_not_independent_trend",
+      "post_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "anchor": "Tyler/FCBarcelona/ElClásico",
+      "fact": "同一品牌连续发布同一活动/人物/赛事素材；#elclasico只在部分帖中出现。",
+      "interpretation": "不能把三帖、多个被提及账号当作多个品牌独立发现；需要官方合作主源后才确认共同企划。",
+      "audience_fit": "音乐人粉圈可相关；足球部分较宽泛，仅卡片概览不深追。"
+    },
+    {
+      "id": "C02",
+      "type": "same_brand_calendar_parallel_publishing_not_independent_adoption",
+      "account_ids": [
+        "A10",
+        "A11"
+      ],
+      "post_ids": [
+        "JP09",
+        "JC01",
+        "JC02"
+      ],
+      "fact": "Sanrio总号JP09与角色号JC01的原站time属性完全同为2026-10-24T15:00:10Z，共用#JOCHUM/#ヤヌカミ，前者邀like庆祝，后者角色口吻致谢；角色号另提前5小时发期待。",
+      "interpretation": "同一品牌日历节点的接续，不按2个独立品牌发现同一市场趋势计。内部排期工具/审批过程未公开，不从同步时间编造工作流。"
+    }
+  ],
+  "operator_sources": [
+    {
+      "id": "O01",
+      "person": "Colin Madden",
+      "url": "https://x.com/ColinMaddenUGC/status/2112272630040731842",
+      "title": "How We Generated 4.7M+ Views for SoundMap with VIRAL UGC",
+      "source_role": "该案例执行者自述；文末为Seen Marketing招徕业务，存在商业利益。",
+      "published_display": "2026-10-20 04:00（原站本地显示）",
+      "case_period": "约3—5个月；文内最佳单日写May24，但年份未核，不当作10月新趋势。",
+      "reading_scope": "阅读全文、5类形式描述及文中评论/数据截图说明；未核1,400+原视频及付费归因。",
+      "qualifying_reason": "直接说明品牌与多个创作者如何组合粉圈、公共句式、短展示、结尾揭示及评论接续；可与小红书表层采用行为对照。",
+      "self_reported_metrics": {
+        "views": 4730000,
+        "likes": 342400,
+        "shares": 87900,
+        "comments": 26500,
+        "posts_display": "1,400+",
+        "paid_posts": 1088,
+        "creator_payout_usd": 9127,
+        "cpm_usd": 1.93,
+        "best_single_day_views": 575000
+      },
+      "observed_mechanisms": [
+        "用既有的PokémonGo概念解释收集歌曲的产品；让娱乐内容里的最后揭示承担产品说明。",
+        "同一文案骨架在多个小账号复制；音乐人和粉圈语境负责把表达接到已有关联人群。",
+        "5—13秒等精简片段，把脸/日常场景→手机开包/地图→歌曲揭示连起来。",
+        "采用按观看里程碑支付的创作者网络；作者说低于2000观看的片段不给付费。",
+        "作者明确自述：网络内创作者或看起来普通的账号先提问，其他账号回答并置顶；评论不能一律当自然用户需求。",
+        "一个爆款的284K点赞相对活动总342.4K已显示集中现象，但不同归集口径尚未独立核，不作精确归因。"
+      ],
+      "contrast_to_xhs": [
+        "多账号同格式可以证明扩散表象，但还需区别协调投放网络与独立采用。",
+        "相同情绪诉求被做成多种短格式；实际模板比宽泛#playlist/#music更可用于比较。",
+        "文中评论既有参与者自发回应，也有明确设计的种子问答；评论演员与普通用户分栏。"
+      ],
+      "not_adopted_claims": [
+        "所有新小号与大号得到相同首轮测试——执行者概括，未获平台主源证明。",
+        "争论评论必然增加推荐——作者解释，没有算法调用或因果数据。",
+        "低于2000观看收费0不等于制作及人力成本0；$1.93CPM仅按所列创作者付款口径，不是完整ROI。",
+        "作者推荐每五条一条问句，是其执行建议，不当作全行业最优比例。",
+        "未找到对应独立发帖原始URL，文中截图不能升级为当前原站视频复核。"
+      ],
+      "quote_short": "Clone the winners across tiny accounts",
+      "recorded_at": "2026-10-26T03:46:38Z",
+      "timestamp_precision": "registration_after_reading"
+    },
+    {
+      "id": "O02",
+      "person": "Rachel Karten",
+      "url": "https://x.com/milkkarten/status/1843689349508149460",
+      "source_role": "品牌社媒领域作者/采访者；本次未将她转述的团队观点升级为被采访者原始数据。",
+      "date": "2024-10-09",
+      "current_or_history": "historical_mechanism_only",
+      "reading_scope": "公开线程前5条和搜索可见第6条；继续核后续原帖。",
+      "claims": [
+        {
+          "source": "https://x.com/milkkarten/status/1843689362577600839",
+          "claim": "举Away响应SNL点名为快速反应实例；本轮尚未核Away原帖。"
+        },
+        {
+          "source": "https://x.com/milkkarten/status/1843689365693976643",
+          "claim": "转述Zaria当年观察到用户厌烦品牌集体借梗的anti-trend现象，并提到YouTubeShorts有300%+自然曝光增长。",
+          "limit": "同一说明中的现象与增长不等于反趋势导致增长；无原始基线/周期/独立归因。"
+        },
+        {
+          "source": "https://x.com/milkkarten/status/1843689351076774237",
+          "claim": "Reformation/Hoka/Crocs用2000年代网络人物回归演出；属于有组织campaign casting，不当作当前热点独立采用。"
+        }
+      ],
+      "why_retained": "提供反例方向：品牌追同一趋势可能出现饱和与受众反感；需要识别哪些文化信号适合自身身份。不是当下趋势证明。",
+      "not_concluded": [
+        "不能因历史采访就声称2026当前用户普遍反趋势。",
+        "不能把她的行业观察当作这些小红书品牌内部工作流已核。"
+      ],
+      "observed_at": "2026-10-26T03:52:42Z"
+    },
+    {
+      "id": "O03",
+      "url": "https://x.com/kashvi/status/2108104494345322812",
+      "author": "Kashvi @kashvi",
+      "published_at": "2026-10-08",
+      "observed_at": "2026-10-26 04:21:50 UTC",
+      "source_type": "first_person_proposed_workflow_not_implemented_case",
+      "fact_scope": "全文10种营销机器人分工；开头thinking out loud，作者回复明确尚待实施。",
+      "claims": [
+        "监测品牌/竞品/顾客反馈、主题演化和异常传播，统一成晨报，再决定接话、放大或内部反馈。",
+        "内容回收包括旧帖、用户问题和重复主题，不只追全新热点。"
+      ],
+      "critical_reply": {
+        "url": "https://x.com/kashvi/status/2108224201115181063",
+        "gist": "作者称now I just have to implement it"
+      },
+      "limitations": [
+        "不是部署成功或ROI证据",
+        "未因工具能读X就认定所有流程实际运行",
+        "本轮不新增权限/安装/运行自动化"
+      ]
+    },
+    {
+      "id": "O04",
+      "url": "https://x.com/hectorserrranoo/status/2106202213634728271",
+      "author": "Hector @hectorserrranoo",
+      "identity_scope": "个人简介自述WisprFlow marketing hire #2；未从公司人事独立验证",
+      "published_at": "2026-10-03T01:58:33Z",
+      "observed_at": "2026-10-26 04:29:04 UTC",
+      "source_type": "first_person_practitioner_argument_not_controlled_experiment",
+      "fact_scope": "完整文字原帖已读；3,138展示、22赞只是这条讨论帖，不是客户广告绩效。",
+      "claims": [
+        "反对将相同口播简单扩到数百创作者，主张依据受众、形式和转化阶段缺口来选创作者。",
+        "主张用更小规模、有产品认同的创作者组合，再扩展不同创意；文中的10、50、500、10000是作者经验/修辞，未给验证实验。"
+      ],
+      "comparison_with_O01": "SoundMap以同一赢家形式跨小号复制；Hector强调不同意图/受众覆盖。可以对应不同目标及阶段，不宜二选一立为统一行业规律。",
+      "limitations": [
+        "自述与商业职业利益",
+        "没有公开广告库逐条链接/完整成本、转化数据",
+        "另一个14分36秒视频已定位但未完整收听，不能说已看完其详细方法"
+      ],
+      "related_unread_video": "https://x.com/hectorserrranoo/status/2108260769603486100"
+    },
+    {
+      "id": "O05",
+      "url": "https://x.com/milkkarten/status/2055027037010874633",
+      "author": "Rachel Karten @milkkarten",
+      "published_at": "2026-05-15",
+      "observed_at": "2026-10-26 04:34:12 UTC",
+      "source_type": "industry_interviewer_interpretation_historical_method",
+      "fact_scope": "完整4帖线程，讲品牌反预期表达，举Loewe/KOL、Ramp与Brewers例。",
+      "claims": [
+        "旧战术的新行业应用也能引发注意；不要求所有形式都全新。",
+        "Brewers例是作者对具名受访者的归纳，未独立审所有成片或绩效。"
+      ],
+      "limitations": [
+        "5月方法观点，非10天内新趋势",
+        "不把专家归纳当实验结论",
+        "没有证明反预期永远比跟随更优"
+      ]
+    },
+    {
+      "id": "O06",
+      "url": "https://x.com/densancar/status/2112914572134764832",
+      "author": "Deniz Sancar @densancar",
+      "published_at": "2026-10-21T14:31:04Z",
+      "observed_at": "2026-10-26 04:43:30 UTC",
+      "source_type": "cofounder_product_method_disclosure_commercial_interest",
+      "identity_scope": "文章自称Virlo共同创办人；带ref=deniz商业归因链接。",
+      "reading_scope": "全文约16,284字符已分段读取；未调用付费API/连接器/开账户。",
+      "claims": {
+        "catalog_at_article_date": {
+          "formats": 39,
+          "matched_videos": 15992,
+          "aggregate_views_claim": "4.75B",
+          "tiktok_video_subset_claim": 15943
+        },
+        "method": [
+          "按具体可复用形式归组，标出识别保留项与可替换项；按近7天参与创作者数排序。",
+          "阶段来自本周与前周发帖创作者数量对照；具体阈值与去重/匹配误差未公开。",
+          "Fresh仅新入库7天，不一定新出现：17个Fresh中只有3个首次视频在前2周，4个已比前周少创作者。",
+          "作者承认目录只包含经过人工核验的存活形式；数据发现比发布晚数日，最近柱仍未收齐。",
+          "分开可复用形式与地区文化新闻，另判断业务类型、拍摄成本与声音条件。"
+        ],
+        "not_adopted_as_fact": [
+          "平均297K播放不是跟进成功率；样本为已选存活形式，无未跟进/失败对照。",
+          "Publicis/TikTok、Sprout、Adobe调查数字是本文章二次转述，本轮未核原报告，因此不作为本报告人口事实。",
+          "先发INS可获先机为作者明确说未见研究证明的建议；15,943/15,992在TT也可能反映采集覆盖。",
+          "行业类型适配评分是供应商判断，不验证中国目标女性会喜欢。",
+          "每小时更新为产品自述，未运行定时审计。"
+        ]
+      },
+      "public_page": "https://virlo.ai/trends/?ref=deniz",
+      "relation_to_XHS": "给品牌链补上按可辨认形式及参与者的时间序列；不是小红书数据源。"
+    },
+    {
+      "id": "O07",
+      "url": "https://x.com/dsqjaffa/status/2113213245628559406",
+      "author": "jaffa @dsqjaffa",
+      "published_at": "2026-10-22",
+      "observed_at": "2026-10-26 04:59:18 UTC",
+      "source_type": "secondary_curator_promotional_method_not_brand_operator",
+      "reading_scope": "完整原帖文字；380条文件要求关注并评论VIDEOS后私信，未评论/关注/索取，未取得文件或逐条原作。",
+      "claims": [
+        "自述汇编Bloom、Poppi、CalAI、OLIPOP、DavidProtein的380个最佳视频，按播放/粉丝、每千播放赞藏分享相关指标及同形式复制人数排序。",
+        "给出货架新品展示、未上市口味寄送创作者、个人生活内容加创作者码等三类简要描述。",
+        "原文明确平台不公开销量/ROAS，但同时主张只有有效作品才有这些信号；后一个强断言未获因果证据。"
+      ],
+      "limitations": [
+        "best样本为成功选择，失败帖和全部成本未知。",
+        "当期粉丝数不等于发布时可触达受众；累计展示、收藏分享、复制人数不等于商业收益。",
+        "同形式复制可能来自同一付费网络，经营独立性要另核。",
+        "未取得原始380条文件，不把列举品牌当成本轮新审品牌。",
+        "不认领其MILLIONS测试投入、54条百万和108条复制10+为已独立核验。"
+      ]
+    },
+    {
+      "id": "O08",
+      "url": "https://x.com/JessiCao_JC/status/2113478290661163067",
+      "author": "Jessi Cao @JessiCao_JC",
+      "published_at": "2026-10-23T03:51:05Z",
+      "observed_at": "2026-10-26 05:16:02 UTC",
+      "source_type": "Chinese_method_guide_with_explicit_demonstration_not_measured_brand_case",
+      "reading_scope": "读开头业务/人群/对标/选题部分及末段工作卡/FAQ；中段未逐段审阅，不称全文已读。",
+      "claims": [
+        "作者自述更熟悉虚拟产品/个人服务老板，文章示例是演示账号，明确不是其本人实测。",
+        "建议看近期多帖、内容成本、评论问题及咨询/交付记录，区分公开互动和业务结果。",
+        "定位和制作卡用于服务获客目标，不能自动推广为所有娱乐IP都应以实用问题解决为前台。"
+      ],
+      "limitations": [
+        "没有因公开显示3.3K赞就把整套方法当成功率证明。",
+        "演示不等于真实上线或具名品牌内部流程。",
+        "未沿文中链接登录蒲公英/商家平台或替用户开业务。"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "surface": "TikTok linked-example check",
+      "url": "https://www.tiktok.com/@chadwick.fits/video/7696755794334846214",
+      "at": "2026-10-26 04:46:26 UTC",
+      "reason": "puzzle CAPTCHA after initial card loaded",
+      "action": "record visible title/sound/duration only, skip challenge and return to X; no user input requested"
+    },
+    {
+      "surface": "local HTML preview",
+      "url": "file: local generated index.html",
+      "at": "2026-10-26 05:04:09 UTC",
+      "reason": "browser URL policy permits http/https only and explicitly forbids workaround",
+      "action": "no workaround attempted; static HTML parsing and generated-text review only; main deliverable is GitHub Markdown",
+      "material_limit": "HTML not visually previewed in browser"
+    }
+  ],
+  "limitations": [
+    "互动是累计原站显示，非独立观众；评论者与目标女性身份不能从头像推定。",
+    "同一创作者跨平台或同一品牌矩阵不自动当作独立采用。",
+    "历史复盘、当前作品、研究者推断分别记录。",
+    "不因粉丝数量或品牌持续存在推断其选题高胜率。"
+  ],
+  "selection_for_depth": [
+    {
+      "post_id": "D01",
+      "reason": "影视原片→品牌一句语言学习接话；核观众是否回应这个连接。",
+      "comparison_ids": [
+        "D02"
+      ],
+      "selection_timing": "after_profile_light_read",
+      "boundary": "主贴与跟帖位置不同，不能估计单一文案效果。"
+    },
+    {
+      "post_id": "D03",
+      "reason": "同账号当前最高卡片显示值来自卖角色，核产品/活动与身份价值。",
+      "comparison_ids": [
+        "D05",
+        "D06"
+      ],
+      "selection_timing": "after_profile_light_read",
+      "boundary": "不是同题实验。"
+    },
+    {
+      "post_id": "E07",
+      "reason": "偏女性品牌的IP合作；核与公共热梗适配的区别。",
+      "comparison_ids": [
+        "E06",
+        "E08"
+      ],
+      "selection_timing": "after_profile_light_read"
+    },
+    {
+      "post_id": "S10",
+      "reason": "大量接话的粉圈问题；核评论中具体参与价值及与公共格式的关联。",
+      "comparison_ids": [
+        "S04",
+        "S05"
+      ],
+      "selection_timing": "after_profile_light_read",
+      "boundary": "问题帖与功能/艺人帖承担不同任务。"
+    },
+    {
+      "post_id": "R06",
+      "reason": "直接商品联名帖在同号当前10条中互动领先，核角色与购物回应；避免只选幽默跟进成功。",
+      "comparison_ids": [
+        "R02",
+        "R03",
+        "R07",
+        "R10"
+      ],
+      "selection_timing": "after_profile_light_read",
+      "boundary": "各帖年龄/题材/媒介不同，不能作联名因果收益估计。"
+    }
+  ],
+  "iteration_notes": [
+    "从泛‘品牌/趋势/社媒经理’搜索返回原始品牌主页，先核近期活跃与实际文化对象。",
+    "首轮8个候选是目的性入口，不因不命中就把旧爆款换进当前样本。",
+    "平台迁移先保留实际#，X引用/句式关系另列，不把研究者主题词伪装成标签。"
+  ],
+  "reply_observations": [
+    {
+      "parent_id": "S10",
+      "sort": "Relevant",
+      "observed_at": null,
+      "scope": "first9visible_nonad_reply_cards; Relevant排序；未逐一展开二级回复",
+      "items": [
+        {
+          "url": "https://x.com/hardestpics8/status/2113357705721061710",
+          "gist": "否认有全部作品零跳过的艺人，提出反驳",
+          "likes": 1320
+        },
+        {
+          "url": "https://x.com/6ummy/status/2113348943576768874",
+          "gist": "Michael Jackson popcorn GIF；表示围观/期待讨论，未声称推荐艺人",
+          "likes": 526
+        },
+        {
+          "url": "https://x.com/DeboReynoldsJr/status/2113631782495006878",
+          "gist": "Michael Jackson",
+          "likes": 90
+        },
+        {
+          "url": "https://x.com/oppa_gege2/status/2113396584167956739",
+          "gist": "Jungkook+短片",
+          "likes": 106
+        },
+        {
+          "url": "https://x.com/useshape/status/2113420397110874443",
+          "gist": "GIF未解码；账号名称像产品，但未查身份，不能当普通用户",
+          "likes": 149
+        },
+        {
+          "url": "https://x.com/PresRMofArmy/status/2113362079268905258",
+          "gist": "BTS!!!+图",
+          "likes": 158
+        },
+        {
+          "url": "https://x.com/DJ_SHO974/status/2113352936944283913",
+          "gist": "GIF未解码",
+          "likes": 253
+        },
+        {
+          "url": "https://x.com/BTS_OT7_MiCasa/status/2113364744707170394",
+          "gist": "BTS+GIF",
+          "likes": 54
+        },
+        {
+          "url": "https://x.com/tafkaay/status/2113354812314288131",
+          "gist": "The One；对象未从未展开媒体辨认",
+          "likes": 274
+        }
+      ],
+      "interpretation": "明确可读回应主要是艺人归属展示/不同意命题，不是功能需求。身份/性别/独立性未验证。",
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "parent_id": "D01",
+      "sort": "Relevant",
+      "observed_at": null,
+      "scope": "8visible audience/professional reply cards plus own-brand D02; not representative random sample; thread hierarchy not fully expanded",
+      "items": [
+        {
+          "url": "https://x.com/khandyskorner/status/2114082326112002186",
+          "gist": "兴奋表白Tommy角色",
+          "likes": 5,
+          "role": "apparent_fan_not_demographically_verified"
+        },
+        {
+          "url": "https://x.com/mrjayenglish/status/2114523960885059941",
+          "gist": "朗读短文的语言教学建议",
+          "role": "self-described_English_educator"
+        },
+        {
+          "url": "https://x.com/elizaonwheelss/status/2114381688738361455",
+          "gist": "自嘲只会课程句子不会问火车在哪",
+          "role": "audience_account_unverified"
+        },
+        {
+          "url": "https://x.com/bequiaguilar/status/2114362406419755041",
+          "gist": "指出角色/演员本来会意大利语，反驳需要Duolingo",
+          "role": "audience_account_unverified"
+        },
+        {
+          "url": "https://x.com/amandaswhitt/status/2114208056666124637",
+          "gist": "联系自己意大利旅游经历",
+          "role": "audience_account_unverified"
+        },
+        {
+          "url": "https://x.com/ArjunM1412/status/2114082293900022033",
+          "gist": "希望绿鸟也有台词角色",
+          "role": "audience_account_unverified"
+        },
+        {
+          "url": "https://x.com/DripDeaver/status/2114082714051871140",
+          "gist": "沿用绿鸟威胁学习者的角色设定解释speeding",
+          "likes": 1,
+          "role": "audience_account_unverified"
+        },
+        {
+          "url": "https://x.com/Socksydeeryena2/status/2114160924559085780",
+          "gist": "指出speedster角色，批评品牌装潮",
+          "likes": 2,
+          "role": "audience_account_unverified"
+        }
+      ],
+      "interpretation": "确有角色/语言自嘲/品牌人设接续，也有排斥商业插话；不能从Relevant排序低数样本估计情绪比例。",
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "parent_id": "D03",
+      "sort": "Relevant",
+      "observed_at": null,
+      "scope": "first3external reply cards visible among owner-thread replies",
+      "items": [
+        {
+          "url": "https://x.com/BBANG3L/status/2113720074544849315",
+          "gist": "苹果一日一句谚语变体，联系翻译功能",
+          "likes": 199,
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/Hardees/status/2113719843278958695",
+          "gist": "Do you fold，Duolingo回复not for you；含义未完全核实",
+          "likes": 48,
+          "role": "apparent_consumer_brand_not_profile_audited"
+        },
+        {
+          "url": "https://x.com/ijustine/status/2113757773284712521",
+          "gist": "催优化应用，GIF",
+          "likes": 97,
+          "role": "known_tech_creator_profile_pending"
+        }
+      ],
+      "interpretation": "同一图片事件可引品牌互相接话/技术功能诉求；不是三个品牌独立采用相同趋势的证据。",
+      "observed_window": {
+        "start": "2026-10-26T04:07:42Z",
+        "end": "2026-10-26T04:14:18Z",
+        "precision": "bounded_tool-observation_interval; exact per-call timestamp not captured"
+      }
+    },
+    {
+      "parent_id": "E07",
+      "sort": "Relevant",
+      "observed_at": null,
+      "scope": "2actual reply cards before Discover more heading; subsequent recommendations excluded",
+      "items": [
+        {
+          "url": "https://x.com/Nafisa_H_23/status/2112649139498733840",
+          "gist": "WOW THAT'S AWESOME+表情",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/SagitariusBea/status/2112979807927714193",
+          "gist": "4个紫色心",
+          "role": "unverified_audience"
+        }
+      ],
+      "interpretation": "只能支持可见正面反应存在，不能反推具体需求、互动率或目标用户构成。"
+    },
+    {
+      "parent_id": "KJ01",
+      "sort": "Relevant",
+      "observed_at": "2026-10-26 04:19:42 UTC",
+      "scope": "5external reply cards +1creator answer read; not random or fully expanded",
+      "items": [
+        {
+          "url": "https://x.com/kukheart/status/2114520643769147755",
+          "gist": "误认背包图案为Radiohead，问音乐爱好；作者解释Disney但也喜欢Radiohead",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/jam_minty/status/2114502567749402761",
+          "gist": "认出同款键盘",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/jver236/status/2114518796404670478",
+          "gist": "批评还在推销这款产品",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/Surfing_Dottie/status/2114509026126188630",
+          "gist": "把邮件/温柔提醒拟人化接成隔壁车道笑话",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/Linker2A03/status/2114514270624821640",
+          "gist": "放大屏幕打字内容吐槽测试文字及语法",
+          "role": "unverified_audience"
+        }
+      ],
+      "interpretation": "同帖存在接梗、产品/道具识别和反推销反应，不能只编码成统一工作共鸣。未查商业合作披露，不据评论认定付费广告。"
+    },
+    {
+      "parent_id": "R06",
+      "sort": "Relevant",
+      "observed_at": "2026-10-26 04:21:50 UTC",
+      "scope": "first10 nonad reply cards; no Discover more section before these; not random sample",
+      "items": [
+        {
+          "url": "https://x.com/lumfeee/status/2113714711724208149",
+          "gist": "围绕Pompompurin角色外形调侃",
+          "likes": 51
+        },
+        {
+          "url": "https://x.com/skitzobit/status/2113703339565420614",
+          "gist": "抱怨最喜欢的角色没出现，带Parody标识",
+          "likes": 79
+        },
+        {
+          "url": "https://x.com/gabriela_dua/status/2113696457438175716",
+          "gist": "Chiikawa火上烤的反应GIF，具体意图不从画面强推",
+          "likes": 24
+        },
+        {
+          "url": "https://x.com/totaIIynotlcy/status/2113727863304397161",
+          "gist": "称数月前已有并喜欢，附实物图",
+          "likes": 17
+        },
+        {
+          "url": "https://x.com/waterisscooll/status/2113670168274465276",
+          "gist": "又没有Rakko",
+          "likes": 84
+        },
+        {
+          "url": "https://x.com/rhubarbsnob/status/2113686034391207978",
+          "gist": "又没有Keroppi",
+          "likes": 22
+        },
+        {
+          "url": "https://x.com/koreanenemy/status/2113703228802248743",
+          "gist": "Usagi和Kurimanju角色点名+GIF",
+          "likes": 1
+        },
+        {
+          "url": "https://x.com/FandomDoe/status/2113691962578751736",
+          "gist": "没有Rakko/Shisa/Chococat",
+          "likes": 8
+        },
+        {
+          "url": "https://x.com/XaiaLuv/status/2113674708873040247",
+          "gist": "最喜欢的My Melody和Chiikawa合体，想拥有",
+          "likes": 2
+        },
+        {
+          "url": "https://x.com/KiviNoxx/status/2113693239538790892",
+          "gist": "批评30美元钥匙扣价格",
+          "likes": 8
+        }
+      ],
+      "interpretation": "具体可读表达围绕角色认同/角色缺席/配对愿望/价格/已购经验。高赞不意味着赞同所有产品决策；角色身份价值无需先构造问题解决微剧本。账号人口、真实性、互动独立性未审计。"
+    },
+    {
+      "parent_id": "JP09",
+      "sort": "Relevant",
+      "observed_at": "2026-10-26 04:29:04 UTC",
+      "scope": "first7 nonad reply cards; no population inference",
+      "items": [
+        {
+          "url": "https://x.com/kouichimonkicho/status/2114024940219596947",
+          "gist": "生日快乐",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/5yun23/status/2114010586346606648",
+          "gist": "祝新一年好，鼓励成为合格守护神，建议出门散步",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/60ftg/status/2114271326555054142",
+          "gist": "生日快乐",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/cocomocajunki20/status/2114126569837089110",
+          "gist": "祝贺；Parody标识",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/jgtc333/status/2114147276633633129",
+          "gist": "生日快乐，祝一年愉快",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/ikomay306/status/2114250616717664307",
+          "gist": "生日快乐",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/ManzamaLimon/status/2114357546664526289",
+          "gist": "生日快乐",
+          "role": "unverified_audience"
+        }
+      ],
+      "interpretation": "读到的7条都在共同庆祝，符合品牌明示按like庆祝的参与邀请；不能把此类高赞认作同外部热梗独立跟进。"
+    },
+    {
+      "parent_id": "N09",
+      "sort": "Relevant",
+      "observed_at": "2026-10-26 04:38:15 UTC",
+      "scope": "first10external nonad reply cards; plus2open-extra cards separately flagged; owner N10 is not audience",
+      "items": [
+        {
+          "url": "https://x.com/IntroOreo/status/2114325810228179455",
+          "gist": "怀旧，附视频",
+          "likes": 271
+        },
+        {
+          "url": "https://x.com/FleurOxetine/status/2114144781203067037",
+          "gist": "质疑2022就上架却现在才看到宣传；2022为评论者说法，本轮未独立查发行年",
+          "likes": 2585
+        },
+        {
+          "url": "https://x.com/NirvanaMonk116/status/2114390369630580835",
+          "gist": "希望续集",
+          "likes": 80
+        },
+        {
+          "url": "https://x.com/LosNachoBots/status/2114069514610524576",
+          "gist": "希望出电影美术书",
+          "likes": 172
+        },
+        {
+          "url": "https://x.com/kireadscozies/status/2114075817273925926",
+          "gist": "批评有人等角色帖出现来刷仇恨，评论者对他人动机的判断未证实",
+          "likes": 736
+        },
+        {
+          "url": "https://x.com/SomthingC/status/2114082524796207597",
+          "gist": "质疑为什么没营销好；Commentary标识",
+          "likes": 168
+        },
+        {
+          "url": "https://x.com/brycetheoddball/status/2114134258222760400",
+          "gist": "喜爱此电影",
+          "likes": 8
+        },
+        {
+          "url": "https://x.com/OGutried/status/2114122327109796268",
+          "gist": "明确赞赏黑人/自然发型呈现",
+          "likes": 49
+        },
+        {
+          "url": "https://x.com/ranfin12/status/2114056738697818569",
+          "gist": "问片名",
+          "likes": 5
+        },
+        {
+          "url": "https://x.com/Demetri_124/status/2114149869921485272",
+          "gist": "认为品牌真喜欢就该更早宣传",
+          "likes": 8
+        },
+        {
+          "url": "https://x.com/PandaAries91/status/2114197691316224123",
+          "gist": "批评他人种族主义；动机指控未独立审计",
+          "likes": 81,
+          "open_extra": true
+        },
+        {
+          "url": "https://x.com/PeopleOfTheInt/status/2114543487849001149",
+          "gist": "怀旧",
+          "open_extra": true
+        }
+      ],
+      "interpretation": "电影喜爱、身份认同、怀旧、信息询问与品牌宣传批评并存；不能将高展示/赞一律编码为喜爱该包装或热点跟进收益。"
+    },
+    {
+      "parent_id": "KT07",
+      "sort": "Relevant",
+      "observed_at": "2026-10-26 04:59:18 UTC",
+      "scope": "first10external nonad reply cards read, no identity/receipt audit",
+      "items": [
+        {
+          "url": "https://x.com/warashibe/status/2112042984388923694",
+          "gist": "自述已领到Sam和Keroppi，附图",
+          "role": "profile display Writer; audience/paid relation unverified"
+        },
+        {
+          "url": "https://x.com/tomomi74322/status/2112025003403428113",
+          "gist": "觉得可爱，想要",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/Mugiko918/status/2112132753642909957",
+          "gist": "自述领到Peckle，附图",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/komakoma082956/status/2112028818525622423",
+          "gist": "刚从超市回来，下次去找",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/yc_ry9/status/2112424530996289986",
+          "gist": "自己附近没有，朋友帮忙拿到；朋友偏爱的角色不同",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/otto_sbase/status/2112059786804285457",
+          "gist": "把4瓶换算成饮用量，认为达到条件比想象容易；账号自称按单价算的人",
+          "role": "calculator-persona account; not assumed ordinary consumer"
+        },
+        {
+          "url": "https://x.com/7hOCumkLBejakbS/status/2112126130379747529",
+          "gist": "喜欢的Tuxedosam配月组色而开心",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/ankoodaisuki/status/2112901426011889815",
+          "gist": "自述昨天找7家店、今天6家仍未找到，明天继续找；未经实地/交易验证",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/hidepo_/status/2112517947784937885",
+          "gist": "问哪里领取",
+          "role": "unverified_audience"
+        },
+        {
+          "url": "https://x.com/m5Mb95HJhNCOoif/status/2112070706137866329",
+          "gist": "认为转卖者不会做这类赠品，因为投入与收益不匹配；这是评论者推测，不验证倒卖或ROI",
+          "role": "unverified_audience"
+        }
+      ],
+      "interpretation": "可见回应涉及角色偏好、想拥有、领取/找货计划、朋友协助及获得门槛；领取/购买为自述，未证实交易、净销量或ROI。",
+      "reading_completed_at": "2026-10-26 05:00:54 UTC"
+    }
+  ],
+  "timestamp_corrections": [
+    {
+      "at": "2026-10-26T04:14:18Z",
+      "note": "中段记录中04:16–04:26等人工估时不准确，已移除，并统一改用已读取时钟界定的04:07:42–04:14:18观察区间。发布时间来自原站time属性，不受影响。"
+    }
+  ],
+  "personal_nodes": [
+    {
+      "id": "K00",
+      "handle": "cinereditary",
+      "name": "pici",
+      "url": "https://x.com/cinereditary",
+      "followers": {
+        "display": "880",
+        "exact": null
+      },
+      "identity": "个人粉丝混合兴趣号；she/her为自我标示，不据此推人口画像。",
+      "role": "micro_fan_source_not_qualified_KOL_panel",
+      "lead_from": "D01 quoted original",
+      "original_url": "https://x.com/cinereditary/status/2112882197569089791",
+      "source_published_at": "2026-10-21T12:22:26Z",
+      "brand_published_at": "2026-10-24T19:13:52Z",
+      "native_observation": {
+        "likes_display": "1.2K",
+        "reposts": 177,
+        "replies": 1,
+        "views_display": "132K"
+      },
+      "recent_nonpinned_scope": "首屏3条为足球混合兴趣，互动显示1/3/2，置顶影片不能充作稳定近期产出证据。",
+      "interpretation": "品牌引用源可以是880粉丝个人号而非大型KOL；不等于其低粉状态在爆文发生前也是880，也不等于品牌由此首次发现素材。"
+    },
+    {
+      "id": "K01",
+      "handle": "ijustine",
+      "name": "iJustine",
+      "url": "https://x.com/ijustine",
+      "followers": {
+        "display": "1.7M",
+        "exact": null
+      },
+      "identity": "简介Tech Reviewer及samebrain播客；明确个人科技创作者，未按头像推断受众人口。",
+      "role": "personal_KOL_open_discovery",
+      "lead_from": "D03 external reply",
+      "selection": "先读最近5条非置顶；另记第6条演唱会为开放发现，不进入5条分母。",
+      "audience_fit": "科技兴趣明显，不能直接当作中国年轻女性代表。",
+      "observed_at": "2026-10-26 04:19:42 UTC",
+      "posts": [
+        {
+          "id": "KJ01",
+          "url": "https://x.com/ijustine/status/2114499380208439639",
+          "published_at": "2026-10-25T23:28:32Z",
+          "caption": "How your email will find me:",
+          "likes": 603,
+          "bookmarks": 46,
+          "reposts": 26,
+          "replies": 33,
+          "views": 36438,
+          "format": "8秒视频，直接画面见车内座椅背面的展开手机和文字编辑；借邮件问候句做工作/科技反差；当前趋势性未确认"
+        },
+        {
+          "id": "KJ02",
+          "url": "https://x.com/ijustine/status/2113757444291920139",
+          "published_at": "2026-10-23T22:20:21Z",
+          "caption": "Grove Apple Store launch vlog / iPhone Duo Day",
+          "likes": 388,
+          "bookmarks": 16,
+          "reposts": 19,
+          "replies": 16,
+          "views": 48803,
+          "format": "外链发布活动vlog"
+        },
+        {
+          "id": "KJ03",
+          "url": "https://x.com/ijustine/status/2113713453609484338",
+          "published_at": "2026-10-23T19:25:32Z",
+          "caption": "Family Duo day!",
+          "likes": 5240,
+          "bookmarks": 153,
+          "reposts": 107,
+          "replies": 80,
+          "views": 201986,
+          "format": "直接看两张作者称Family的合照，同主题T恤、聚会与手机展示；商业安排未核，不据画面证明亲属关系或投放。",
+          "visual_checked_at": "2026-10-26 05:00:54 UTC"
+        },
+        {
+          "id": "KJ04",
+          "url": "https://x.com/ijustine/status/2113629251161510371",
+          "published_at": "2026-10-23T13:50:57Z",
+          "caption": "Let’s go!!",
+          "likes": 2133,
+          "bookmarks": 34,
+          "reposts": 44,
+          "replies": 51,
+          "views": 58480,
+          "format": "媒体未深看"
+        },
+        {
+          "id": "KJ05",
+          "url": "https://x.com/ijustine/status/2113472863881875874",
+          "published_at": "2026-10-23T03:29:31Z",
+          "caption": "DUO DAY TOMORROW!!!!",
+          "likes": 1070,
+          "bookmarks": 15,
+          "reposts": 35,
+          "replies": 45,
+          "views": 56763,
+          "format": "媒体未深看"
+        }
+      ],
+      "open_extra": {
+        "url": "https://x.com/ijustine/status/2113391865684996589",
+        "published_at": "2026-10-22T22:07:40Z",
+        "caption": "带Duo去Revis演唱会，联系2003年以来个人记忆",
+        "likes": 2134,
+        "bookmarks": 120,
+        "reposts": 69,
+        "replies": 45,
+        "views": 105891
+      }
+    },
+    {
+      "id": "M01",
+      "name": "Sanrio fan info JP",
+      "handle": "sanrio_fan_jp",
+      "url": "https://x.com/sanrio_fan_jp",
+      "role": "unofficial_affiliate_information_medium_not_personal_KOL_or_brand",
+      "followers": {
+        "display": "12.9K",
+        "exact": null
+      },
+      "identity": "简介明确非官方，与官方无关联；Amazon/Rakuten Associate披露。",
+      "observed_at": "2026-10-26 04:38:15 UTC",
+      "source_post": "https://x.com/sanrio_fan_jp/status/2113822058887192704",
+      "source_post_likes_display": "1.2K",
+      "reading_scope": "profile bio +first3nonpinned cards",
+      "purpose": "新品线索入口；不可当独立品牌跟进或纯个人需求表达",
+      "recent_urls": [
+        "https://x.com/sanrio_fan_jp/status/2114290448349200514",
+        "https://x.com/sanrio_fan_jp/status/2114276922922311916",
+        "https://x.com/sanrio_fan_jp/status/2114275536352751948"
+      ]
+    },
+    {
+      "id": "M02",
+      "name": "Iroom",
+      "handle": "I_room_I",
+      "url": "https://x.com/I_room_I",
+      "followers": {
+        "display": "5,904",
+        "exact": 5904
+      },
+      "role": "anonymous_affiliate_shopping_curator_not_verified_lifestyle_KOL",
+      "identity": "简介可爱商品/美容折扣、平成女児风潮及Amazon Associate；未披露可核个人生活身份/性别，不能从头像判。",
+      "observed_at": "2026-10-26 04:44:32 UTC",
+      "source_post": "https://x.com/I_room_I/status/2111371820914078019",
+      "source_post_likes": 849,
+      "reading_scope": "bio +1old pinned excluded +first4nonpinned positions (2main affiliate posts+followups) read",
+      "recent_urls": [
+        "https://x.com/I_room_I/status/2114321081158996188",
+        "https://x.com/I_room_I/status/2114321084938142136",
+        "https://x.com/I_room_I/status/2114317636997972011",
+        "https://x.com/I_room_I/status/2114317958394904916"
+      ],
+      "interpretation": "有第一人称购买/预订口吻但联盟商业链接占主轴；不因第一人称就计成独立日常情绪自述。"
+    }
+  ],
+  "extension_panels": [
+    {
+      "account_id": "A10",
+      "scope": "9visible_nonpinned_positions; not part of initial8-brand denominator",
+      "observed_window": {
+        "start": "2026-10-26T04:23:28Z",
+        "end": "2026-10-26T04:25:57Z"
+      },
+      "rows": [
+        {
+          "id": "JP01",
+          "native_id": "2114567740493345248",
+          "published_at": "2026-10-26T04:00:10Z",
+          "gist": "带大蝴蝶结的角色扭蛋手表，功能/上市信息",
+          "likes": 211,
+          "bookmarks": 19,
+          "reposts": 40,
+          "replies": null,
+          "views": 20170,
+          "hashtags": [],
+          "window_status": "after_run_start_open_observation",
+          "url": "https://x.com/sanrio_news/status/2114567740493345248"
+        },
+        {
+          "id": "JP02",
+          "native_id": "2114552642244669677",
+          "published_at": "2026-10-26T03:00:11Z",
+          "gist": "长野Arukuma苹果头套角色联名贴纸，自己用/送礼",
+          "likes": 380,
+          "bookmarks": 29,
+          "reposts": 109,
+          "replies": 2,
+          "views": 40752,
+          "hashtags": [],
+          "window_status": "within_frozen_window",
+          "url": "https://x.com/sanrio_news/status/2114552642244669677"
+        },
+        {
+          "id": "JP03",
+          "native_id": "2114537541382865335",
+          "published_at": "2026-10-26T02:00:10Z",
+          "gist": "粧美堂角色发饰新品，出行/活动头发造型",
+          "likes": 338,
+          "bookmarks": 33,
+          "reposts": 42,
+          "replies": 1,
+          "views": 53494,
+          "hashtags": [],
+          "window_status": "within_frozen_window",
+          "url": "https://x.com/sanrio_news/status/2114537541382865335"
+        },
+        {
+          "id": "JP04",
+          "native_id": "2114522442752504291",
+          "published_at": "2026-10-26T01:00:10Z",
+          "gist": "平成兔子角色系列毛绒挂包",
+          "likes": 425,
+          "bookmarks": 19,
+          "reposts": 53,
+          "replies": 2,
+          "views": 54234,
+          "hashtags": [
+            "#サンリオ"
+          ],
+          "window_status": "within_frozen_window",
+          "url": "https://x.com/sanrio_news/status/2114522442752504291"
+        },
+        {
+          "id": "JP05",
+          "native_id": "2114265750865375353",
+          "published_at": "2026-10-25T08:00:10Z",
+          "gist": "Don Quijote限定超细纤维新品，新增角色",
+          "likes": 2464,
+          "bookmarks": 430,
+          "reposts": 407,
+          "replies": 2,
+          "views": 219709,
+          "hashtags": [
+            "#ドン・キホーテ限定"
+          ],
+          "window_status": "within_frozen_window",
+          "url": "https://x.com/sanrio_news/status/2114265750865375353"
+        },
+        {
+          "id": "JP06",
+          "native_id": "2114250649026339054",
+          "published_at": "2026-10-25T07:00:10Z",
+          "gist": "布丁狗甜品自助餐，限期预订及纪念徽章",
+          "likes": 1557,
+          "bookmarks": 142,
+          "reposts": 265,
+          "replies": null,
+          "views": 136509,
+          "hashtags": [
+            "#ポムポムプリン30周年",
+            "#サンリオ"
+          ],
+          "window_status": "within_frozen_window",
+          "url": "https://x.com/sanrio_news/status/2114250649026339054"
+        },
+        {
+          "id": "JP07",
+          "native_id": "2114235551050264847",
+          "published_at": "2026-10-25T06:00:10Z",
+          "gist": "Avail蛋黄哥家居/服饰限定新品",
+          "likes": 1376,
+          "bookmarks": 191,
+          "reposts": 288,
+          "replies": 1,
+          "views": 173045,
+          "hashtags": [
+            "#アベイル",
+            "#ぐでたま",
+            "#サンリオ"
+          ],
+          "window_status": "within_frozen_window",
+          "url": "https://x.com/sanrio_news/status/2114235551050264847"
+        },
+        {
+          "id": "JP08",
+          "native_id": "2114220451459416277",
+          "published_at": "2026-10-25T05:00:10Z",
+          "gist": "Hello Kitty Lovely Babies绒偶及包限定先售",
+          "likes": 1587,
+          "bookmarks": 231,
+          "reposts": 252,
+          "replies": 3,
+          "views": 153262,
+          "hashtags": [
+            "#サンリオ"
+          ],
+          "window_status": "within_frozen_window",
+          "url": "https://x.com/sanrio_news/status/2114220451459416277"
+        },
+        {
+          "id": "JP09",
+          "native_id": "2114009056285508037",
+          "published_at": "2026-10-24T15:00:10Z",
+          "gist": "JOCHUM Yanukami角色生日，明确请按like庆祝",
+          "likes": 7798,
+          "bookmarks": 106,
+          "reposts": 1653,
+          "replies": 24,
+          "views": 168666,
+          "hashtags": [
+            "#サンリオキャラにおめでとう",
+            "#JOCHUM",
+            "#ヤヌカミ"
+          ],
+          "window_status": "within_frozen_window",
+          "url": "https://x.com/sanrio_news/status/2114009056285508037"
+        }
+      ],
+      "note": "记录9条，不补足为10条；角色生日帖另做评论抽读。"
+    },
+    {
+      "account_id": "A11",
+      "scope": "4within-window nonpinned positions; 1pinned older and next Oct12 excluded",
+      "observed_at": "2026-10-26 04:34:12 UTC",
+      "rows": [
+        {
+          "id": "JC01",
+          "native_id": "2114009056268656826",
+          "published_at": "2026-10-24T15:00:10Z",
+          "gist": "角色以第一人称感谢大家生日祝福",
+          "likes": 9062,
+          "bookmarks": 128,
+          "reposts": 2627,
+          "replies": 87,
+          "views": 99005,
+          "hashtags": [
+            "#HAPPYYA_NU_KA_MIDAY",
+            "#JOCHUM",
+            "#CHUMILY",
+            "#HAPPYBIRTHDAY",
+            "#ヤヌカミ"
+          ],
+          "url": "https://x.com/jo1xsanrio/status/2114009056268656826",
+          "window_status": "within_frozen_window"
+        },
+        {
+          "id": "JC02",
+          "native_id": "2113933559304175811",
+          "published_at": "2026-10-24T10:00:10Z",
+          "gist": "角色期待明天生日而睡不着",
+          "likes": 7704,
+          "bookmarks": 125,
+          "reposts": 1816,
+          "replies": 27,
+          "views": 90621,
+          "hashtags": [
+            "#JOCHUM",
+            "#CHUMILY",
+            "#ヤヌカミ"
+          ],
+          "url": "https://x.com/jo1xsanrio/status/2113933559304175811",
+          "window_status": "within_frozen_window"
+        },
+        {
+          "id": "JC03",
+          "native_id": "2112363208988295567",
+          "published_at": "2026-10-20T02:00:09Z",
+          "gist": "Tanita第三弹联名厨房秤，烹饪时角色陪伴",
+          "likes": 4041,
+          "bookmarks": 327,
+          "reposts": 1217,
+          "replies": 3,
+          "views": 98897,
+          "hashtags": [
+            "#JOCHUM",
+            "#CHUMILY"
+          ],
+          "url": "https://x.com/jo1xsanrio/status/2112363208988295567",
+          "window_status": "within_frozen_window"
+        },
+        {
+          "id": "JC04",
+          "native_id": "2111759238393651632",
+          "published_at": "2026-10-18T10:00:11Z",
+          "gist": "角色邀请大家一起吃东西",
+          "likes": 8086,
+          "bookmarks": 168,
+          "reposts": 1873,
+          "replies": 23,
+          "views": 96132,
+          "hashtags": [
+            "#JOCHUM",
+            "#CHUMILY",
+            "#ぽぽ",
+            "#ちまた",
+            "#もぐもぐクラブ"
+          ],
+          "url": "https://x.com/jo1xsanrio/status/2111759238393651632",
+          "window_status": "within_frozen_window"
+        }
+      ]
+    },
+    {
+      "account_id": "A12",
+      "scope": "10within-window nonpinned positions, includes1owner-information reply; next Oct9 outside window excluded",
+      "observed_at": null,
+      "rows": [
+        {
+          "id": "KT01",
+          "native_id": "2113510732889313352",
+          "published_at": "2026-10-23T06:00:00Z",
+          "gist": "Kuromi活动场地派送新品，数量有限",
+          "likes": 515,
+          "bookmarks": 132,
+          "reposts": 134,
+          "replies": 2,
+          "views": 53631,
+          "hashtags": [
+            "#紅茶花伝",
+            "#紅茶花伝無糖ミルクちょい足し"
+          ],
+          "url": "https://x.com/KOCHAKADEN_1992/status/2113510732889313352",
+          "window_status": "within_frozen_window"
+        },
+        {
+          "id": "KT02",
+          "native_id": "2113148351453549026",
+          "published_at": "2026-10-22T06:00:02Z",
+          "gist": "烟花祭现场派新品，需观览票/受天气限制",
+          "likes": 276,
+          "bookmarks": 15,
+          "reposts": 55,
+          "replies": null,
+          "views": 22759,
+          "hashtags": [
+            "#紅茶花伝",
+            "#紅茶花伝無糖ミルクちょい足し"
+          ],
+          "url": "https://x.com/KOCHAKADEN_1992/status/2113148351453549026",
+          "window_status": "within_frozen_window"
+        },
+        {
+          "id": "KT03",
+          "native_id": "2113103045324136904",
+          "published_at": "2026-10-22T03:00:00Z",
+          "gist": "普通新品口味/香气介绍并征集感想",
+          "likes": 667,
+          "bookmarks": 30,
+          "reposts": 133,
+          "replies": 1,
+          "views": 23539,
+          "hashtags": [
+            "#紅茶花伝無糖ミルクちょい足し"
+          ],
+          "url": "https://x.com/KOCHAKADEN_1992/status/2113103045324136904",
+          "window_status": "within_frozen_window"
+        },
+        {
+          "id": "KT04",
+          "native_id": "2112710468305588620",
+          "published_at": "2026-10-21T01:00:02Z",
+          "gist": "买饮料参与联名品/PayPay抽奖，数字壁纸赠送",
+          "likes": 742,
+          "bookmarks": 133,
+          "reposts": 231,
+          "replies": 1,
+          "views": 46518,
+          "hashtags": [
+            "#紅茶花伝",
+            "#サンリオキャラクターズ"
+          ],
+          "url": "https://x.com/KOCHAKADEN_1992/status/2112710468305588620",
+          "window_status": "within_frozen_window"
+        },
+        {
+          "id": "KT05",
+          "native_id": "2112378273241985052",
+          "published_at": "2026-10-20T03:00:01Z",
+          "gist": "买饮料送Coke On联名印章，秋日设计",
+          "likes": 684,
+          "bookmarks": 60,
+          "reposts": 151,
+          "replies": null,
+          "views": 31295,
+          "hashtags": [
+            "#紅茶花伝",
+            "#サンリオキャラクターズ"
+          ],
+          "url": "https://x.com/KOCHAKADEN_1992/status/2112378273241985052",
+          "window_status": "within_frozen_window"
+        },
+        {
+          "id": "KT06",
+          "native_id": "2112348073514995962",
+          "published_at": "2026-10-20T01:00:00Z",
+          "gist": "八木勇征与Kuromi出演新品短片",
+          "likes": 2710,
+          "bookmarks": 219,
+          "reposts": 769,
+          "replies": 14,
+          "views": 74511,
+          "hashtags": [
+            "#八木勇征",
+            "#紅茶花伝",
+            "#紅茶花伝無糖ミルクちょい足し"
+          ],
+          "url": "https://x.com/KOCHAKADEN_1992/status/2112348073514995962",
+          "window_status": "within_frozen_window"
+        },
+        {
+          "id": "KT07",
+          "native_id": "2112015881756651957",
+          "published_at": "2026-10-19T03:00:00Z",
+          "gist": "买4瓶送Sanrio秋日透明窗小包",
+          "likes": 6034,
+          "bookmarks": 1132,
+          "reposts": 2099,
+          "replies": 26,
+          "views": 509127,
+          "hashtags": [
+            "#紅茶花伝",
+            "#サンリオキャラクターズ"
+          ],
+          "url": "https://x.com/KOCHAKADEN_1992/status/2112015881756651957",
+          "window_status": "within_frozen_window"
+        },
+        {
+          "id": "KT08",
+          "native_id": "2111985686395994134",
+          "published_at": "2026-10-19T01:00:01Z",
+          "gist": "新品发布及八木勇征/Kuromi新视觉",
+          "likes": 3878,
+          "bookmarks": 274,
+          "reposts": 1254,
+          "replies": 54,
+          "views": 131751,
+          "hashtags": [
+            "#紅茶花伝",
+            "#八木勇征",
+            "#紅茶花伝無糖ミルクちょい足し"
+          ],
+          "url": "https://x.com/KOCHAKADEN_1992/status/2111985686395994134",
+          "window_status": "within_frozen_window",
+          "observed_at": "2026-10-26 04:55:56 UTC"
+        },
+        {
+          "id": "KT09",
+          "native_id": "2110974017570017295",
+          "published_at": "2026-10-16T06:00:00Z",
+          "gist": "角色联名特别售卖机，邀请到场并指向地点回复",
+          "likes": 1781,
+          "bookmarks": 116,
+          "reposts": 255,
+          "replies": 2,
+          "views": 49103,
+          "hashtags": [
+            "#紅茶花伝",
+            "#紅茶花伝クロミちゃんコラボ",
+            "#はぴだんぶいコラボ"
+          ],
+          "url": "https://x.com/KOCHAKADEN_1992/status/2110974017570017295",
+          "window_status": "within_frozen_window",
+          "observed_at": "2026-10-26 04:55:56 UTC"
+        },
+        {
+          "id": "KT10",
+          "native_id": "2110974021466489112",
+          "published_at": "2026-10-16T06:00:01Z",
+          "gist": "KT09作者信息回复，列售卖机4处位置及截止期；非独立创意",
+          "likes": 59,
+          "bookmarks": 12,
+          "reposts": 12,
+          "replies": null,
+          "views": 13318,
+          "hashtags": [],
+          "url": "https://x.com/KOCHAKADEN_1992/status/2110974021466489112",
+          "window_status": "within_frozen_window",
+          "observed_at": "2026-10-26 04:55:56 UTC"
+        }
+      ],
+      "interpretation": "同品牌新品功能/线下试饮/赠品/艺人角色合作任务不同；非简单跟趋势与不跟的二分，也不把6034/667计算为净增益。",
+      "observed_window": {
+        "start": "2026-10-26T04:38:15Z",
+        "end": "2026-10-26 04:55:56 UTC",
+        "precision": "reading/registration interval"
+      }
+    }
+  ],
+  "linked_primary_sources": [
+    {
+      "url": "https://www.sanrio.co.jp/characters/jochum/?utm_source=tw&utm_medium=social&utm_campaign=tw_sn__jc_261025_1",
+      "from": "JP09 actual link https://sanrio.lnky.jp/s4QFWP3",
+      "observed_at": "2026-10-26 04:29:04 UTC",
+      "scope": "官方角色页面；11角色共同生活/各有梦想，直接嵌入@jo1xsanrio近几天生日与动物园联名活动。",
+      "boundary": "本次未在已读正文找到JO1成员对应关系，不能仅靠handle推断与偶像姓名的映射。"
+    }
+  ],
+  "restricted_sources": [
+    {
+      "url": "https://www.linkinbio.news/p/brand-social-trend-report-q3-2026",
+      "via_x": "https://x.com/milkkarten/status/2107514469454680282",
+      "published_at": "2026-10-06",
+      "observed_at": "2026-10-26 04:34:12 UTC",
+      "read_scope": "public introduction and table of contents only",
+      "topics_visible": [
+        "Dark organic social media",
+        "carousel format",
+        "Surface area campaigns",
+        "Brand generosity",
+        "KPI"
+      ],
+      "restriction": "paid subscription/free trial required; skipped without enrolling, buying or requesting access",
+      "not_inferred": "未读目录以下正文；不从surface area一词推定具体多账号操作或复制次数。"
+    }
+  ],
+  "metric_refreshes": [
+    {
+      "post_id": "N09",
+      "observed_at": "2026-10-26 04:38:15 UTC",
+      "metrics": {
+        "likes": 63295,
+        "bookmarks": 14156,
+        "reposts": 7088,
+        "replies": 5290,
+        "views": 36079746
+      },
+      "note": "详情页后读快照，保留初始主页快照；不从两次累计计数估算市场主升或因果。"
+    }
+  ],
+  "public_format_snapshot": {
+    "source": "https://virlo.ai/trends/?ref=deniz",
+    "observed_at": "2026-10-26 04:43:30 UTC",
+    "page_updated_display": "October 26, 2026",
+    "source_level": "vendor_public_catalog_snapshot_not_native_platform_count",
+    "scope": "12公开形式卡的描述/阶段/创作者数；未登录看全库/图表",
+    "items": [
+      {
+        "id": "V01",
+        "name": "Nostalgic POV with The Night We Met instrumental",
+        "stage": "Rising",
+        "creators_7d": 149,
+        "change_display": "+57%",
+        "keep": "指定放慢的纯音乐",
+        "swap": "回忆对象和生活变化",
+        "examples": [
+          "https://www.tiktok.com/@_itsmelaurenc/video/7696977518401719582",
+          "https://www.tiktok.com/@saronavision/video/7697366298421955854"
+        ],
+        "native_verified": false,
+        "name_zh": "怀旧视角｜The Night We Met"
+      },
+      {
+        "id": "V02",
+        "name": "Ceiling fan outfit transition",
+        "stage": "Fading",
+        "creators_7d": 113,
+        "change_display": "-38%",
+        "keep": "地面姿态、吊扇旋转变装与Smile歌曲",
+        "swap": "人/服装",
+        "examples": [
+          "https://www.tiktok.com/@chadwick.fits/video/7696755794334846214",
+          "https://www.tiktok.com/@j6cobcruz/video/7696230041205689630",
+          "https://www.tiktok.com/@bhodiiw/video/7695875572219661581"
+        ],
+        "native_verified": false,
+        "name_zh": "吊扇变装"
+      },
+      {
+        "id": "V03",
+        "name": "Don't call me, don't come by my house",
+        "stage": "Fresh",
+        "creators_7d": 101,
+        "change_display": "new this week",
+        "keep": "指定对口型声音",
+        "swap": "生气/戏剧化反应的具体情境",
+        "examples": [
+          "https://www.tiktok.com/@mysthegreat/video/7698161930594241805",
+          "https://www.tiktok.com/@notbrookemonk/video/7697731618814921998"
+        ],
+        "native_verified": false,
+        "name_zh": "“别打电话、别来我家”对口型"
+      },
+      {
+        "id": "V04",
+        "name": "Editing how I see myself moodboard",
+        "stage": "Fresh",
+        "creators_7d": 85,
+        "change_display": "new this week",
+        "keep": "指定音乐及自我审美moodboard剪辑",
+        "swap": "人物及素材",
+        "native_verified": false,
+        "name_zh": "自我审美拼贴"
+      },
+      {
+        "id": "V05",
+        "name": "Rock paper scissors food challenge",
+        "stage": "Rising",
+        "creators_7d": 71,
+        "change_display": "+914%",
+        "keep": "猜拳决定大份食物谁先吃",
+        "swap": "参与者/食品/地点",
+        "native_verified": false,
+        "name_zh": "猜拳抢食挑战"
+      },
+      {
+        "id": "V06",
+        "name": "Makeup loading percentage transition",
+        "stage": "Fading",
+        "creators_7d": 60,
+        "change_display": "-55%",
+        "keep": "指定音频及妆容进度百分比",
+        "swap": "人物/化妆过程/完成妆",
+        "native_verified": false,
+        "name_zh": "妆容加载进度变装"
+      },
+      {
+        "id": "V07",
+        "name": "Teaching him new habits",
+        "stage": "Peaking",
+        "creators_7d": 41,
+        "change_display": "-18%",
+        "keep": "指定音频和一个人学另一个人动作",
+        "swap": "人物/地点/动作",
+        "native_verified": false,
+        "name_zh": "教他新习惯｜动作模仿"
+      },
+      {
+        "id": "V08",
+        "name": "Paparazzi bowing",
+        "stage": "Fresh",
+        "creators_7d": 33,
+        "change_display": "+267%",
+        "keep": "加速Paparazzi与落拍鞠躬",
+        "swap": "人/造型/地点",
+        "native_verified": false,
+        "name_zh": "Paparazzi落拍鞠躬"
+      },
+      {
+        "id": "V09",
+        "name": "ChatGPT Millionaire in 30 days",
+        "stage": "Fresh",
+        "creators_7d": 33,
+        "change_display": "new this week",
+        "keep": "指定对话音频",
+        "swap": "表演者/外观",
+        "native_verified": false,
+        "name_zh": "问ChatGPT如何30天成为百万富翁"
+      },
+      {
+        "id": "V10",
+        "name": "Growing up beside you",
+        "stage": "Fresh",
+        "creators_7d": 31,
+        "change_display": "new this week",
+        "keep": "指定歌词及旧照片转现在",
+        "swap": "人/伴侣/宠物/时间跨度",
+        "native_verified": false,
+        "name_zh": "一起长大｜旧照转现在"
+      },
+      {
+        "id": "V11",
+        "name": "Halloween costume loading reveal",
+        "stage": "Rising",
+        "creators_7d": 30,
+        "change_display": "+233%",
+        "keep": "costume loading文字及加载图标转场",
+        "swap": "人物和服装",
+        "native_verified": false,
+        "name_zh": "万圣节服装加载揭晓"
+      },
+      {
+        "id": "V12",
+        "name": "How many taps until your cat gets mad",
+        "stage": "Fresh",
+        "creators_7d": 27,
+        "change_display": "new this week",
+        "keep": "重复轻点并数次数等待反应",
+        "swap": "对象与反应",
+        "native_verified": false,
+        "name_zh": "点猫直到它烦了"
+      }
+    ],
+    "limitations": [
+      "供应商可见子样本，不是TT全平台所有作品/创作者；不作中国平台增幅。",
+      "未取得逐条抓取时间、完整样本分母、形式匹配误差、创作者独立性及增长率定义细节。",
+      "公开页阶段不是所有情况下仅以正负划分；例如Peaking同时显示-18%，阈值未公开。",
+      "不将示例旁数字当作者粉丝数；原片计数未逐条刷新。"
+    ]
+  },
+  "crosschecks": [
+    {
+      "id": "CC01",
+      "kind": "format_neighbour_not_full_match_verified",
+      "XHS_source": "https://www.xiaohongshu.com/explore/6ad74ec9000000002902c78c",
+      "archive": "docs/research/CORE_INSIGHTS_EVIDENCE.md#e24 at8bac9fd",
+      "fact": "既有Peiyao归档确有风扇变装标题和大吊扇封面，原观察播放器缓冲，未核完整4套转场。",
+      "comparison": "V02公开说明有吊扇/旋转/服装形式，是相关对照；尚未确认同曲/同转场版本，不能合并计增长。"
+    }
+  ],
+  "native_example_checks": [
+    {
+      "format_id": "V02",
+      "url": "https://www.tiktok.com/@chadwick.fits/video/7696755794334846214",
+      "observed_at": "2026-10-26 04:46:26 UTC",
+      "read_scope": "initial native page text visible, then CAPTCHA dialog; no full playback or comments; challenge not solved",
+      "published_display": "10-15",
+      "published_year_verified": false,
+      "caption_excerpt": "My take on the ceiling fan trend WITHOUT A.I",
+      "visible_metadata": {
+        "duration_display": "00:19",
+        "sound": "Smile - Lily Allen",
+        "likes_display": "98.7K",
+        "other_numbers_displayed": [
+          "326",
+          "4021",
+          "1803"
+        ]
+      },
+      "actual_hashtags": [
+        "#mensfashion",
+        "#mensstreetwear",
+        "#trend",
+        "#fashioninspo",
+        "#fashionexplore"
+      ],
+      "interpretation": "作者明示不用AI，与供应商把整体形式描述成AI转场不同；作者制作方式仍是自述，不能据此声称已核其工程。未将供应商示例旁969K当粉丝数，也未把它与原站98.7K赞相除比较。",
+      "restriction": "CAPTCHA; skipped, returned to X; no new login or permissions",
+      "relation_to_XHS": "未看完整片，仍不能确认与Peiyao同一完整版本/四套转场。"
+    }
+  ],
+  "research_findings_draft": [
+    {
+      "id": "F01",
+      "finding": "有直接的公开产品实现按内容形式和参与创作者时间序列监测，而非仅按#累计热度。",
+      "supports": [
+        "O06",
+        "V01",
+        "V02",
+        "V03"
+      ],
+      "boundary": "供应商覆盖与误差未核，不能当小红书全量趋势或胜率。"
+    },
+    {
+      "id": "F02",
+      "finding": "品牌公开采用是有价值的发现线索，近期发帖和多账号重叠需先分开共同企划/矩阵/独立跟进。",
+      "supports": [
+        "D01",
+        "K00",
+        "C01",
+        "C02",
+        "KT07"
+      ],
+      "boundary": "没读到内部发现源、排期和付费放大，就不称最快或严格预测。"
+    },
+    {
+      "id": "F03",
+      "finding": "品牌版本的作用来自观众识别的连接、既有角色关系、商品/赠品利益等多种任务，跟进与非跟进不应替代这些解释。",
+      "supports": [
+        "D01",
+        "R06",
+        "S10",
+        "JP09",
+        "KJ01",
+        "KT07"
+      ],
+      "boundary": "默认评论排序下的可见表达，不代表总体观众或中国女性画像。"
+    },
+    {
+      "id": "F04",
+      "finding": "一个机构可把同一赢家形式跨小号复制；另一个执行者强调创作者覆盖不同受众/转化任务，两者目标与阶段不同。",
+      "supports": [
+        "O01",
+        "O04"
+      ],
+      "boundary": "均为执行者公开自述，没有全成本或因果ROI审计。"
+    },
+    {
+      "id": "F05",
+      "finding": "X方法来源和跨市场形式可补充小红书观察，实际需求、采用与效果仍要回小红书确认。",
+      "supports": [
+        "CC01",
+        "Q15",
+        "K01"
+      ],
+      "boundary": "单一大型个人KOL、信息/联盟号和低粉粉丝源不能合并为女性KOL规律。"
+    },
+    {
+      "id": "F06",
+      "finding": "排序代理指标只能负责筛线索：播放/粉丝、收藏分享/千次播放和复制人数，均不等于商业收益。",
+      "supports": [
+        "O07",
+        "KT07"
+      ],
+      "boundary": "当前展示粉丝、帖龄、投放、协调网络和赠品利益均可能影响这些量。"
+    }
+  ],
+  "observation_time_note": "工具时钟作为读取/登记时点；有界区间明确列出，不声称平台计数在该秒统一刷新。注册晚于读取时，保持source阅读范围和时段，不能用来做高精度流速。",
+  "final_interpretation_notes": [
+    "最近10个非置顶位置是快筛上限；Netflix该组大多UTC10月24—25日，其他账号覆盖更长，不能当完整10日普查或同等曝露。作者信息回复、同一事件多帖和同一品牌地区号分别标注。"
+  ],
+  "research_observation_closed_at": "2026-10-26 05:16:02 UTC",
+  "latest_review_note": "补核后继续字段、链接、生成物与GitHub发布检查；时间包含整理和工具等待，非连续视频观看。",
+  "initial_observation_closed_at": "2026-10-26 05:02:17 UTC",
+  "late_targeted_check": "包装审阅阶段补核个人KOL入口，不改变初始8品牌分母。",
+  "late_kol_diagnostics": [
+    {
+      "handle": "aymansbooks",
+      "url": "https://x.com/aymansbooks",
+      "followers_display": "7,742",
+      "observed_at": "2026-10-26 05:11:02 UTC",
+      "scope": "public bio only",
+      "status": "protected; no follow/access request sent",
+      "interpretation": "不能读取近期作品，未以旧记忆补当前账号结论。"
+    },
+    {
+      "handle": "MelonEye_sing",
+      "url": "https://x.com/MelonEye_sing",
+      "followers_display": "701",
+      "observed_at": "2026-10-26 05:11:02 UTC",
+      "scope": "bio +first4card positions; only first within current window",
+      "status": "musical artist duo, not qualified personal lifestyle KOL comparator",
+      "source_post": "https://x.com/MelonEye_sing/status/2114280812745265528",
+      "published_at": "2026-10-25T09:00:01Z",
+      "caption_gist": "NEON Vocal cover，列两名Vocal和Mix/Video分工，链接YouTube完整版",
+      "actual_hashtags": [
+        "#A2O",
+        "#A2OLITE",
+        "#NEON"
+      ],
+      "visible_metrics_display": {
+        "likes": "133",
+        "reposts": "53",
+        "replies": "4",
+        "views": "8.7K"
+      },
+      "boundary": "未完整播放、未审评论；不能按相同NEON标签并成同一舞蹈包装。"
+    },
+    {
+      "handle": "ryde_kai08",
+      "url": "https://x.com/ryde_kai08",
+      "followers_display": "199",
+      "observed_at": "2026-10-26 05:11:02 UTC",
+      "scope": "bio +old pinned excluded +2recent cards; source NEON card from search",
+      "status": "self-described dancer/amateur choreographer and Kpop/Vtuber fan; not same scale as prior KOL panel",
+      "source_post": "https://x.com/ryde_kai08/status/2113952146429227346",
+      "caption_gist": "自称NEON cover；双人舞有趣但有挑战",
+      "actual_hashtags": [
+        "#A2O",
+        "#A2OLITE",
+        "#NEON",
+        "#kpop"
+      ],
+      "visible_metrics_display": {
+        "likes": "7",
+        "reposts": "1",
+        "replies": "1",
+        "views": "412"
+      },
+      "boundary": "未完整播放，未跨平台核其总影响力，不能因X粉丝199就说全网非KOL。"
+    }
+  ],
+  "completed_at": "2026-10-26T05:23:12Z",
+  "report_frozen_at": "2026-10-26T05:23:12Z",
+  "report_freeze_note": "时间包含浏览、记录、整理与本地验证；GitHub提交核验在封存后完成，并非连续视频观看时长。"
+}
+

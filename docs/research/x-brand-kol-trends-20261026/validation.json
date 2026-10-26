@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "source_sha256": "1c6745ea4313788c4bf014e62f255b408e58e40de292add6f704753e07b75355",
+  "initial_candidates": 8,
+  "active_initial_accounts": 7,
+  "base_frontend_positions": 63,
+  "excluded_pinned_rows": 2,
+  "open_extra_rows": 1,
+  "extended_cards": 23,
+  "external_reply_cards": 66,
+  "public_format_cards": 12,
+  "checks": [
+    "unique base IDs",
+    "post-ID URL consistency",
+    "base native-time window where exact time available; edited E07 separate",
+    "scope counts",
+    "UTF-8",
+    "deterministic generated files"
+  ],
+  "limitations": [
+    "link checks are structural/provenance checks, not a fresh HTTP liveness census",
+    "no native creator-count recomputation",
+    "comment hierarchy and independent people not fully audited"
+  ]
+}
