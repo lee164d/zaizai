@@ -1,6 +1,6 @@
 # 小红书标签到封面测试（进行中）
 
-10组已生成，目标20组。均为探索性图像测试，尚未获得本轮用户通过；当前优先修正类人情绪表达。
+13组已生成，目标20组。均为探索性图像测试，尚未获得本轮用户通过；当前优先修正类人情绪表达。
 
 近期标签 → 多账号同款表达 → 共同被击中的变化 → 最清楚的参考作品 → 复刻测试。
 
@@ -18,6 +18,9 @@
 | 08 | 瞬移挑战／瞬移滑镜慢动作挑战 | 主动又俏皮地突然亮相，让观众被一张开心而得意的脸迎面接住；手搓与特效版本的实现不同 | [卖鸿蒙的馨馨](https://www.xiaohongshu.com/explore/6adef654000000001802aaf0)、[高颖GaoYing](https://www.xiaohongshu.com/explore/6add9fe7000000002a033b6a)、[淘小宝](https://www.xiaohongshu.com/explore/6addc5270000000024039ec5) | 张口仍可能读成喵叫；静帧不验证滑步/瞬移，未记用户通过 |
 | 09 | LooksCanKill | 欣赏酷、漂亮且很有把握的表演；小猫认真装酷是适配推演，非原评论事实 | [小源吃饭了嘛](https://www.xiaohongshu.com/explore/6adc8972000000002d007366)、[Dee镝镝](https://www.xiaohongshu.com/explore/6adf8d9b000000000e02493a)、[土豆好吃](https://www.xiaohongshu.com/explore/6adb314b000000002c033dbd) | 嘴部仍偏普通猫张口，认真装酷的表演感未完全实现；未获用户验收 |
 | 10 | 熊仔睁眼 | 故作无所谓被一句话戳破，突然睁眼的夸张反应；观众用评论轮流挑战不同身份的薄弱点 | [灵感裁缝](https://www.xiaohongshu.com/explore/6adf22c6000000001b022ba0)、[芙蒽卷](https://www.xiaohongshu.com/explore/6adc2512000000003102fef3)、[多巴安工作室](https://www.xiaohongshu.com/explore/6adc7e0200000000330200ea)、[潘叔叔在画画](https://www.xiaohongshu.com/explore/6ad88b7d000000002a01c6ff) | 仍更像受惊而非不服气；门齿排列偏人类、眼睛过圆，未精确复刻原参考的挑眉咬牙，未获用户验收 |
+| 11 | 大睡理论 | 用一本正经的理论给休息赋予正当性，体验暂时不用内疚、安心睡一觉的满足 | [麻辣咖喱](https://www.xiaohongshu.com/explore/6ad73525000000002203c9e7)、[Milk tea](https://www.xiaohongshu.com/explore/6adeb6b60000000015004a5c)、[至善的小茄子](https://www.xiaohongshu.com/explore/6adabd19000000002d00646d) | 能读到舒适休息，单帧无文字还不能解释其一本正经的自我授权笑点；未获用户验收 |
+| 12 | FIRESTARTER／卡莎神之八秒 | 有力量、利落又有把握的舞蹈释放带来爽感；评论也会具体检验动作完成度 | [小源吃饭了嘛](https://www.xiaohongshu.com/explore/6addd5c3000000003201491c)、[强壮pp](https://www.xiaohongshu.com/explore/6ad8abdc000000003302a1f2)、[拳头游戏音乐](https://www.xiaohongshu.com/explore/6ad5795a000000002a006e43) | 身体仍拉长、后腿打开后偏人形猫；动作缺乏原表演力度，表情接近普通凝视，没有达到吊牌级，不记用户通过 |
+| 13 | NicoleKidman显化舞 | 松弛而享受展示自己，把欣赏自己的状态向观众传递；不把显化字面当心理功效 | [小源吃饭了嘛](https://www.xiaohongshu.com/explore/6ad9e2a0000000003300ebcc)、[麦提莎是OK](https://www.xiaohongshu.com/explore/6adb58bb0000000031035563)、[小西Sia 🍧](https://www.xiaohongshu.com/explore/6ad9cfc90000000033011b9e) | 自得感比中性猫明确一点，但仍偏普通可爱凝视，缺原作走向镜头时明亮而自然的笑；没有达到吊牌级，不记用户通过 |
 
 [图像工作台](index.html) · [逐项事实和未收敛记录](observations.json) · [执行记录](CONVERGENCE.md)
 
