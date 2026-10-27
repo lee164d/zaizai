@@ -1,6 +1,6 @@
 # 小红书标签到封面测试（进行中）
 
-13组已生成，目标20组。均为探索性图像测试，尚未获得本轮用户通过；当前优先修正类人情绪表达。
+16组已生成，目标20组。均为探索性图像测试，尚未获得本轮用户通过；当前优先修正类人情绪表达。
 
 近期标签 → 多账号同款表达 → 共同被击中的变化 → 最清楚的参考作品 → 复刻测试。
 
@@ -20,7 +20,10 @@
 | 10 | 熊仔睁眼 | 故作无所谓被一句话戳破，突然睁眼的夸张反应；观众用评论轮流挑战不同身份的薄弱点 | [灵感裁缝](https://www.xiaohongshu.com/explore/6adf22c6000000001b022ba0)、[芙蒽卷](https://www.xiaohongshu.com/explore/6adc2512000000003102fef3)、[多巴安工作室](https://www.xiaohongshu.com/explore/6adc7e0200000000330200ea)、[潘叔叔在画画](https://www.xiaohongshu.com/explore/6ad88b7d000000002a01c6ff) | 仍更像受惊而非不服气；门齿排列偏人类、眼睛过圆，未精确复刻原参考的挑眉咬牙，未获用户验收 |
 | 11 | 大睡理论 | 用一本正经的理论给休息赋予正当性，体验暂时不用内疚、安心睡一觉的满足 | [麻辣咖喱](https://www.xiaohongshu.com/explore/6ad73525000000002203c9e7)、[Milk tea](https://www.xiaohongshu.com/explore/6adeb6b60000000015004a5c)、[至善的小茄子](https://www.xiaohongshu.com/explore/6adabd19000000002d00646d) | 能读到舒适休息，单帧无文字还不能解释其一本正经的自我授权笑点；未获用户验收 |
 | 12 | FIRESTARTER／卡莎神之八秒 | 有力量、利落又有把握的舞蹈释放带来爽感；评论也会具体检验动作完成度 | [小源吃饭了嘛](https://www.xiaohongshu.com/explore/6addd5c3000000003201491c)、[强壮pp](https://www.xiaohongshu.com/explore/6ad8abdc000000003302a1f2)、[拳头游戏音乐](https://www.xiaohongshu.com/explore/6ad5795a000000002a006e43) | 身体仍拉长、后腿打开后偏人形猫；动作缺乏原表演力度，表情接近普通凝视，没有达到吊牌级，不记用户通过 |
-| 13 | NicoleKidman显化舞 | 松弛而享受展示自己，把欣赏自己的状态向观众传递；不把显化字面当心理功效 | [小源吃饭了嘛](https://www.xiaohongshu.com/explore/6ad9e2a0000000003300ebcc)、[麦提莎是OK](https://www.xiaohongshu.com/explore/6adb58bb0000000031035563)、[小西Sia 🍧](https://www.xiaohongshu.com/explore/6ad9cfc90000000033011b9e) | 自得感比中性猫明确一点，但仍偏普通可爱凝视，缺原作走向镜头时明亮而自然的笑；没有达到吊牌级，不记用户通过 |
+| 13 | NicoleKidman显化舞 | 松弛而享受展示自己，把欣赏自己的状态向观众传递；不把显化字面当心理功效 | [小源吃饭了嘛](https://www.xiaohongshu.com/explore/6ad9e2a0000000003300ebcc)、[麦提莎是OK](https://www.xiaohongshu.com/explore/6adb58bb0000000031035563)、[小西Sia 🍧](https://www.xiaohongshu.com/explore/6ad9cfc90000000033011b9e) | 仍比原作更狡黠，未验证观众是否读作同一情绪，不记用户通过或市场通过 |
+| 14 | 沙县爱情／沙县爱情故事 | 把普通点餐关系演成深情/分手戏，以过重的感情与极日常的饭形成荒诞反差；笑点不等于真想被老板爱 | [淘宝闪购](https://www.xiaohongshu.com/explore/6ad57c18000000002203d629)、[林莓_Merri](https://www.xiaohongshu.com/explore/6adda5c1000000003102551f) | 去掉聊天后可能被理解为想吃饭而非失去偏爱；泪滴仍偏规整，尚不能认定原梗语义或吊牌级通过 |
+| 15 | 我感觉我好咕嘟呀／好咕嘟呀 | 把孤独降为软软的求陪伴邀请，观众以一起玩、姨姨陪、快抱他回应；不是严重孤独的心理干预 | [乐呵又一天](https://www.xiaohongshu.com/explore/6ad6c76800000000270164d2)、[蛋卷不是小臭蛋](https://www.xiaohongshu.com/explore/6ad5daaf000000002800271b)、[邪恶的發財日記](https://www.xiaohongshu.com/explore/6adc8c53000000003300f071) | 更接近温柔期待，委屈口鼻的辨识度仍弱；是无声封面适配，不能代替原配音的情绪效果 |
+| 16 | 大心脏行为 | 把很日常但怕被家长或权威发现的小动作当作胆大行为表演，观众获得我不敢但有人敢的轻微越界代入；本次只取假学习真吃面的伪装细节 | [蚊小九](https://www.xiaohongshu.com/explore/6adcc88a0000000025021460)、[孜罗拉](https://www.xiaohongshu.com/explore/6ad8868a000000002c00f171) | 铅笔被爪子夹持仍超现实；静态不能验证原节奏，尚未获得用户或市场验收 |
 
 [图像工作台](index.html) · [逐项事实和未收敛记录](observations.json) · [执行记录](CONVERGENCE.md)
 
