@@ -446,6 +446,393 @@
           "covers/06-under-arrest-v2.png"
         ]
       }
+    },
+    {
+      "id": "07",
+      "tag": "珠光圣女／珍珠圣女妆",
+      "status": "reference_converged",
+      "discovery": "美图秀秀当前新帖→实际#珠光圣女→近一日妆容教学与个人造型版本",
+      "sources": [
+        {
+          "author": "美图秀秀",
+          "url": "https://www.xiaohongshu.com/explore/6adec4010000000018018d36",
+          "date_display": "昨天 11:07",
+          "observed_at": "2026-10-26T17:24:58.302Z",
+          "likes": 43,
+          "saves": 3,
+          "comments": 13,
+          "tags": [
+            "珠光圣女",
+            "珠光圣女教程",
+            "珍珠少女",
+            "公主请发光"
+          ],
+          "scope": "正文、3图的第1张、默认评论；显示可能含AI生成内容",
+          "comment_evidence": [
+            {
+              "text": "平行世界高贵的我",
+              "likes": 1
+            },
+            {
+              "text": "太美了，好喜欢",
+              "likes": null
+            }
+          ],
+          "confound": "同时有功能、费用和造型下线反馈，不把总评论归为审美喜欢"
+        },
+        {
+          "author": "十一列车-",
+          "url": "https://www.xiaohongshu.com/explore/6adf088f0000000015008c55",
+          "date_display": "昨天 17:01",
+          "observed_at": "2026-10-26T17:26:07.359Z",
+          "likes": 2853,
+          "saves": 500,
+          "comments": 369,
+          "tags": [
+            "珍珠圣女妆",
+            "万圣节",
+            "没事儿也化妆"
+          ],
+          "scope": "正文、视频封面、默认可见评论；未完整核对化妆过程",
+          "comment_evidence": [
+            {
+              "text": "啊啊啊啊神之妆造🤍",
+              "likes": 6
+            },
+            {
+              "text": "！！！！新风格好美！！完全神女！",
+              "likes": 7
+            },
+            {
+              "text": "底妆通透到发光，淡淡的氛围感，好适合温柔挂女生",
+              "likes": null
+            }
+          ]
+        }
+      ],
+      "core": "白纱、珍珠光泽和轻侧身回眸共同构成温柔而高贵的造型体验；欣赏并想象理想化的自己",
+      "reference": "十一列车-封面三分之二侧身回眸、目光指向镜头、白头巾和珍珠饰物；美图版本提供同类造型与理想自我的评论旁证",
+      "cover_plan": "女主复刻同款回眸神态，在在以真实猫体态与同方向回看呼应；属双主体包装推演，非原站已有双人构图。重点从容自信，不再只有队形。",
+      "limits": [
+        "近期多人采用可见，未取得新增采用的历史曲线，不能称已证初主升",
+        "妆容教学与AI模板是同一造型家族的不同实现，不视为同一工程",
+        "这一组主要为审美与理想自我体验，未推成日常微帮助需求"
+      ],
+      "cover": "covers/07-pearl-v1.png",
+      "cover_review": {
+        "status": "needs_emotion_refinement",
+        "retained": "女主三分之二转身、回眸与极轻笑意较自然；珍珠白色系和角色身份可见",
+        "limit": "在在仍接近平静凝视；同款从容自信的主动表演尚弱，未通过用户验收"
+      },
+      "generation_events": [
+        {
+          "requested_window": {
+            "from": "2026-10-26T17:27:00Z",
+            "to": "2026-10-27T00:28:20Z",
+            "precision": "调用前后可得时间范围；未把等待计为浏览"
+          },
+          "result": "connection_failed",
+          "image_created": false
+        },
+        {
+          "at": "2026-10-27T00:32:38.884Z",
+          "result": "builtin_retry_succeeded",
+          "image_created": true
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "tag": "瞬移挑战／瞬移滑镜慢动作挑战",
+      "status": "reference_converged",
+      "discovery": "新检索全网都在拍→近期展厅跟进帖实际#瞬移挑战→近期KOL手搓版本",
+      "sources": [
+        {
+          "author": "卖鸿蒙的馨馨",
+          "url": "https://www.xiaohongshu.com/explore/6adef654000000001802aaf0",
+          "date_display": "昨天 14:42",
+          "observed_at": "2026-10-27T00:33:08.854Z",
+          "likes": 5,
+          "saves": null,
+          "comments": 3,
+          "tags": [
+            "瞬移挑战",
+            "翻拍热门梗",
+            "尊界V800"
+          ],
+          "scope": "正文、封面、全部3条可见评论；未完整观看",
+          "author_claim": "假装潇洒离场，下一秒瞬移回原位，配复古电子BGM",
+          "comment_evidence": [
+            {
+              "text": "不是个人账号，为了工作，辛苦了",
+              "likes": null
+            }
+          ]
+        },
+        {
+          "author": "高颖GaoYing",
+          "url": "https://www.xiaohongshu.com/explore/6add9fe7000000002a033b6a",
+          "date_display": "1天前",
+          "observed_at": "2026-10-27T00:34:44.637Z",
+          "likes": 581,
+          "saves": 33,
+          "comments": 228,
+          "tags": [
+            "瞬移滑镜慢动作挑战",
+            "今天先这样",
+            "没事找点事做吧"
+          ],
+          "scope": "正文、视频封面、默认可见首屏评论；未逐帧核对整个滑步",
+          "author_claim": "坚持手搓，跟你们这个高科技拼了",
+          "comment_evidence": [
+            {
+              "text": "一个天大的可爱突然出现在镜头里！",
+              "likes": 1
+            },
+            {
+              "text": "咋这么萌！！太帅了！",
+              "likes": null
+            }
+          ],
+          "confound": "已有熟粉称呼姐姐与互动，未剥离账号关系推断陌生观众效果"
+        },
+        {
+          "author": "淘小宝",
+          "url": "https://www.xiaohongshu.com/explore/6addc5270000000024039ec5",
+          "title": "练习闪身步就为这一刻！",
+          "likes": 678,
+          "scope": "本轮主页卡片，仅为待复核旁证；未核原帖标签和发布时间，不计已确认同款"
+        }
+      ],
+      "core": "主动又俏皮地突然亮相，让观众被一张开心而得意的脸迎面接住；手搓与特效版本的实现不同",
+      "reference": "高颖封面：暗色公园砖路、身体斜前探、眼睛明亮对镜头、灿烂笑；评论明确接突然入镜的可爱",
+      "cover_plan": "在在单猫从画面侧边斜探到镜头前，以明亮笑眼、自然张开的猫口鼻和短爪配合主动亲近的亮相，无文案。静帧不伪造瞬移过程。",
+      "limits": [
+        "近期具体玩法共同出现已见；未证新采用增速",
+        "同标签的LooksCanKill安宥真舞台片段为不同语境，未并为此版同款",
+        "动作与空间表达只据封面、标签和作者自述，未声称完成逐帧复刻"
+      ],
+      "cover": "covers/08-teleport-arrival-v1.png",
+      "cover_review": {
+        "status": "generated_for_review",
+        "retained": "斜向前探、对镜头的亮眼和张嘴神态，让主动欢乐的亮相比前几组明显",
+        "limit": "张口仍可能读成喵叫；静帧不验证滑步/瞬移，未记用户通过"
+      }
+    },
+    {
+      "id": "09",
+      "tag": "LooksCanKill",
+      "status": "reference_converged",
+      "discovery": "瞬移检索出现安宥真片段→实际#LooksCanKill→细化翻跳→两名近期独立跟跳者",
+      "sources": [
+        {
+          "author": "小源吃饭了嘛",
+          "url": "https://www.xiaohongshu.com/explore/6adc8972000000002d007366",
+          "date_display": "2天前 湖南",
+          "observed_at": "2026-10-27T00:40:57.206Z",
+          "likes": 291,
+          "saves": 53,
+          "comments": 24,
+          "tags": [
+            "浅跳一下",
+            "ive",
+            "lookscankill",
+            "dance",
+            "张元英",
+            "安宥真",
+            "小红书舞蹈专辑",
+            "CHUU"
+          ],
+          "scope": "正文、视频开头封面及默认可见评论；未完整核对编舞",
+          "comment_evidence": [
+            {
+              "text": "1姐姐酷酷滴",
+              "likes": 2
+            },
+            {
+              "text": "姐姐好美！帅帅哒！",
+              "likes": 1
+            }
+          ],
+          "confound": "置顶衣服品牌及熟粉互动可见，未剥离商业或账号关系"
+        },
+        {
+          "author": "Dee镝镝",
+          "url": "https://www.xiaohongshu.com/explore/6adf8d9b000000000e02493a",
+          "date_display": "7小时前 四川",
+          "observed_at": "2026-10-27T00:41:00.909Z",
+          "likes": 12,
+          "saves": 5,
+          "comments": 1,
+          "tags": [
+            "舞蹈",
+            "跳舞",
+            "dance",
+            "lookscankill",
+            "ive",
+            "安宥真",
+            "Dee分解",
+            "kpop",
+            "舞蹈教学",
+            "舞蹈分解"
+          ],
+          "scope": "正文、封面、唯一可见评论；未完整观看",
+          "comment_evidence": [
+            {
+              "text": "宥真xi",
+              "likes": null
+            }
+          ]
+        },
+        {
+          "author": "土豆好吃",
+          "url": "https://www.xiaohongshu.com/explore/6adb314b000000002c033dbd",
+          "date_display": "3天前",
+          "observed_at": "2026-10-27T00:34:47.939Z",
+          "likes": 303,
+          "saves": 19,
+          "comments": 2,
+          "tags": [
+            "安宥真",
+            "解锁超能力",
+            "LooksCanKill",
+            "IVE"
+          ],
+          "scope": "原舞者转发片段，非独立跟跳，不计独立采用",
+          "comment_evidence": [
+            {
+              "text": "孩子最后害羞了",
+              "likes": null
+            }
+          ],
+          "confound": "最后害羞未视觉核实，不以评论反推关键帧"
+        }
+      ],
+      "core": "欣赏酷、漂亮且很有把握的表演；小猫认真装酷是适配推演，非原评论事实",
+      "reference": "小源灰色长廊开头：交叉前臂、一手近脸、微抬下巴、身体转向及对镜头目光",
+      "cover_plan": "在在以真实猫骨架重演交叉爪势、抬下巴和直视；由全身舞蹈改中近景放大表演，不加文案或人类衣物",
+      "limits": [
+        "近期独立跟跳已核到，尚无新增采用增速曲线",
+        "大量偶像片段转载未计独立创作",
+        "静帧与裁切适配不等于整段舞蹈一比一复刻"
+      ],
+      "cover": "covers/09-looks-can-kill-v1.png",
+      "cover_review": {
+        "status": "generated_for_review",
+        "retained": "爪势与镜头凝视明确，头部倾角较有主动姿态",
+        "limit": "嘴部仍偏普通猫张口，认真装酷的表演感未完全实现；未获用户验收"
+      }
+    },
+    {
+      "id": "10",
+      "tag": "熊仔睁眼",
+      "status": "reference_converged",
+      "discovery": "新检索最近很火的新梗→灵感裁缝实际#熊仔睁眼→近期评论挑战及OC动画改编",
+      "sources": [
+        {
+          "author": "灵感裁缝",
+          "url": "https://www.xiaohongshu.com/explore/6adf22c6000000001b022ba0",
+          "date_display": "昨天17:52 浙江",
+          "observed_at": "2026-10-27T00:49:00Z",
+          "likes": 126,
+          "saves": 66,
+          "comments": 10,
+          "tags": [
+            "熊仔睁眼",
+            "邦友的酒",
+            "梗",
+            "盘点"
+          ],
+          "scope": "汇总入口，非独立表演；时间约为工具读取前后分钟范围"
+        },
+        {
+          "author": "芙蒽卷",
+          "url": "https://www.xiaohongshu.com/explore/6adc2512000000003102fef3",
+          "date_display": "2天前 江苏",
+          "observed_at": "2026-10-27T00:49:46.357Z",
+          "likes_display": "8万",
+          "saves_display": "1.2万",
+          "comments": 919,
+          "tags": [
+            "熊仔",
+            "熊仔睁眼",
+            "抽象",
+            "芙蒽卷"
+          ],
+          "scope": "熊仔原动画片段封面与默认评论，大量图片回复未解读；未当成原创重演"
+        },
+        {
+          "author": "多巴安工作室",
+          "url": "https://www.xiaohongshu.com/explore/6adc7e0200000000330200ea",
+          "date_display": "1天前 广东",
+          "observed_at": "2026-10-27T00:50:00.965Z",
+          "likes": 6141,
+          "saves": 2409,
+          "comments_display": "1.5万",
+          "tags": [
+            "搞笑",
+            "熊仔",
+            "破防",
+            "梗",
+            "抽象"
+          ],
+          "scope": "睁眼挑战封面、正文及默认评论",
+          "comment_evidence": [
+            {
+              "text": "作为一个默默无闻的OC妈，已经没有什么能让我睁眼了",
+              "likes": 20
+            },
+            {
+              "text": "作为一个学生，已经没有人能让我睁眼",
+              "likes": 2
+            }
+          ],
+          "confound": "评论为大量自报身份与回复挑战，评论总数不等于独立观众"
+        },
+        {
+          "author": "潘叔叔在画画",
+          "url": "https://www.xiaohongshu.com/explore/6ad88b7d000000002a01c6ff",
+          "date_display": "5天前 广东",
+          "observed_at": "2026-10-27T00:50:24.148Z",
+          "likes_display": "2.3万",
+          "saves": 3729,
+          "comments": 664,
+          "tags": [
+            "水视频",
+            "熊仔",
+            "熊仔睁眼",
+            "抽象",
+            "头皮屑画风",
+            "小红书OC学园"
+          ],
+          "scope": "独立OC动画封面、作者说明与默认评论；媒体无法播放",
+          "comment_evidence": [
+            {
+              "text": "想看头皮屑拟人的回我",
+              "likes": 543
+            },
+            {
+              "text": "都有头皮屑拟人了，脚皮拟人也不远了",
+              "likes": 1040
+            }
+          ],
+          "confound": "账号原有争议与粉丝语境；作者明确说并非真在意负面评论，不把角色愤怒反推作者真实情绪"
+        }
+      ],
+      "core": "故作无所谓被一句话戳破，突然睁眼的夸张反应；观众用评论轮流挑战不同身份的薄弱点",
+      "reference": "潘叔叔独立OC封面：面向镜头、眉眼压紧、眼睛发亮、咬牙；而非普通平静凝视",
+      "cover_plan": "在在头胸超近景，以真实猫眼眶、口鼻肌肉与猫牙结构表达被迫睁眼；唯一超现实处为双眼高亮，不额外编造情节",
+      "limits": [
+        "近期跨账号接梗可见，检索同时有10月上旬旧记录，不能认定刚起势",
+        "原动画转载未计独立创作",
+        "只有静帧参考，无法验证睁眼前后时序"
+      ],
+      "cover": "covers/10-open-eyes-v1.png",
+      "cover_review": {
+        "status": "needs_emotion_refinement",
+        "retained": "侧耳、骤然睁眼和紧绷口鼻已产生明确反应，区别于普通凝视",
+        "limit": "仍更像受惊而非不服气；门齿排列偏人类、眼睛过圆，未精确复刻原参考的挑眉咬牙，未获用户验收"
+      }
     }
   ],
   "candidates": [
@@ -551,6 +938,274 @@
         "read_at": "2026-10-26T16:13:44.224Z"
       },
       "reason": "家庭作息表单帖有大量接梗，但实际标签宽泛，尚无标签到同款表达链，不计趋势组。"
+    },
+    {
+      "tag": "校园占座／教资一闪一闪的",
+      "sources": [
+        {
+          "author": "一片橘子叶",
+          "url": "https://www.xiaohongshu.com/explore/6adc7dc70000000033030d09",
+          "date_display": "编辑于 2天前",
+          "likes_display": "1.7万",
+          "saves": 1853,
+          "comments": 180,
+          "tags": [
+            "校园生活",
+            "大学生",
+            "crush",
+            "情侣日常"
+          ],
+          "scope": "正文、封面、默认首屏评论",
+          "comment_evidence": [
+            {
+              "text": "上了大学才知道查课老师是来查老师的",
+              "likes": 436
+            },
+            {
+              "text": "一直想知道你们这种视频是真实拍的，还是邀请老师陪你们拍的？",
+              "likes": 129
+            }
+          ]
+        }
+      ],
+      "decision": "hold_generic_tags",
+      "reason": "表情强但实际标签泛化；单帖不作为本轮具体趋势组。表演/真实情境在评论中有争议。"
+    },
+    {
+      "tag": "这都不拿下你",
+      "decision": "hold_semantic_divergence",
+      "source": "https://www.xiaohongshu.com/explore/6adf2b7300000000180074f8",
+      "reason": "从品牌最新帖实际标签进入，当前搜索卡片混合车展、写真、普通情话等；未核得共同具体模板，不出图。",
+      "scope": "标签搜索卡片轻扫，未逐条进入内容"
+    },
+    {
+      "tag": "你不要那样看着我的眼睛",
+      "decision": "hold_expression_variants",
+      "sources": [
+        {
+          "author": "JOY京东打工日记",
+          "url": "https://www.xiaohongshu.com/explore/6adeb8e9000000001200bdf0",
+          "date_display": "昨天 16:00",
+          "observed_at": "2026-10-26T17:00:38.701Z",
+          "likes": 336,
+          "saves": 8,
+          "comments": 33,
+          "tags": [
+            "你不要那样看着我的眼睛",
+            "请你看着我的眼睛",
+            "JOY大王",
+            "久酱"
+          ],
+          "scope": "正文、视频封面定格、默认评论",
+          "comment_evidence": [
+            {
+              "text": "Joy一个脑袋占了一大半屏幕",
+              "likes": 7
+            },
+            {
+              "text": "这个视角看，我们大王有点恐怖",
+              "likes": null
+            },
+            {
+              "text": "joy酱99 太甜了！！所有人给我磕这对cp",
+              "likes": 6
+            }
+          ]
+        },
+        {
+          "author": "美团",
+          "url": "https://www.xiaohongshu.com/explore/6adb2ef7000000003301c11c",
+          "date_display": "昨天 09:00",
+          "observed_at": "2026-10-26T17:01:55.032Z",
+          "likes": 155,
+          "saves": 40,
+          "comments": 33,
+          "tags": [
+            "你不要那样看着我的眼睛",
+            "虐心",
+            "抽象",
+            "萌物"
+          ],
+          "scope": "正文、视频封面、默认评论；媒体显示无法播放",
+          "comment_evidence": [
+            {
+              "text": "我来看了！好清澈！",
+              "likes": null
+            },
+            {
+              "text": "好大好萌的眼睛👀",
+              "likes": 1
+            }
+          ]
+        }
+      ],
+      "reason": "近期跨品牌用同歌和句式已见，但JOY低角度近距离对视、美团哭着求关注、其他演唱版本不是同一情绪表演；未统一内核，不强行出图。",
+      "excluded_note": "刘君池子6天前为歌曲演唱，非低角度对视模板，未归入同款采用"
+    },
+    {
+      "tag": "急头白脸地往前走吧",
+      "decision": "hold_recent_replication",
+      "source": "https://www.xiaohongshu.com/explore/6adc627d000000002a013ab9",
+      "reason": "一条近期品牌鼓励版本；公共短语结果的清楚匹配多为八九月旧帖，本周筛选后仍未核得第二条近期相同表达，不补旧帖凑趋势。",
+      "next": "在后续品牌新帖扫描中等待交叉重复"
+    },
+    {
+      "tag": "入冬九件套",
+      "decision": "hold_low_spread_and_packaging_gap",
+      "discovery": "蜜雪冰城最新作品→实际#入冬九件套→近期个人版本",
+      "sources": [
+        {
+          "author": "蜜雪冰城",
+          "url": "https://www.xiaohongshu.com/explore/6ad96c43000000002c0102be",
+          "date_display": "4天前",
+          "observed_at": "2026-10-26T17:18:44.591Z",
+          "likes": 352,
+          "saves": 46,
+          "comments": 51,
+          "tags": [
+            "入冬九件套",
+            "仪式感"
+          ],
+          "scope": "正文、九宫格封面和默认首屏评论",
+          "comment_evidence": [
+            {
+              "text": "买100杯！支持我朋友！！",
+              "likes": 12,
+              "context": "显示名拍立淘，品牌互评，未独立核身份"
+            }
+          ]
+        },
+        {
+          "author": "咸鱼不是keii",
+          "url": "https://www.xiaohongshu.com/explore/6ade1b88000000002b00d579",
+          "date_display": "1天前",
+          "observed_at": "2026-10-26T17:21:04.689Z",
+          "likes": 76,
+          "saves": 23,
+          "comments": 49,
+          "tags": [
+            "立冬",
+            "好朋友",
+            "艾特你的饭搭子请你吃"
+          ],
+          "scope": "正文、九宫格封面、默认首屏评论；媒体无法播放",
+          "comment_evidence": [
+            {
+              "text": "我请你们吃",
+              "likes": 1,
+              "reply": "爱你"
+            },
+            {
+              "text": "我要吃",
+              "likes": null,
+              "reply": "好"
+            }
+          ]
+        },
+        {
+          "author": "姜",
+          "url": "https://www.xiaohongshu.com/explore/6adaf85a00000000330233ff",
+          "date_display": "3天前",
+          "observed_at": "2026-10-26T17:21:09.544Z",
+          "likes": null,
+          "saves": null,
+          "comments": 0,
+          "tags": [
+            "入冬仪式感",
+            "别人家的弟弟是啥样的"
+          ],
+          "scope": "正文与6图的第1张价格清单，未看后5图；无评论"
+        }
+      ],
+      "core_hypothesis": "借季节小食清单向朋友提出一起吃或请吃的邀请；被关照仅为解释，未把清单自动等同已发生的照顾体验",
+      "reason": "近期共同主题可见，但高传播/上升证据不足；原参考多为九宫格和文字清单，尚无合适单帧表演参考。不生成。"
+    },
+    {
+      "tag": "小猫踏步",
+      "decision": "hold_format_and_recent_growth",
+      "discovery": "新检索最近很火→花生四烯酸实际#小猫踏步",
+      "sources": [
+        {
+          "author": "花生四烯酸",
+          "url": "https://www.xiaohongshu.com/explore/6adde47600000000320140e0",
+          "date_display": "1天前",
+          "likes": 189,
+          "saves": 7,
+          "comments": 24,
+          "scope": "游戏来源说明与默认评论，非独立跟拍"
+        },
+        {
+          "author": "大小眼呆呆",
+          "url": "https://www.xiaohongshu.com/explore/6adda16a000000002c00e234",
+          "observed_at": "2026-10-27T00:47:51.027Z",
+          "date_display": "1天前 上海",
+          "likes": 2372,
+          "saves": 96,
+          "comments": 43,
+          "tags": [
+            "大橘为重",
+            "可爱到爆炸",
+            "吸猫",
+            "它真的好像个小宝宝"
+          ],
+          "comment_evidence": [
+            {
+              "text": "懵懵的呆 灵魂出窍一样",
+              "likes": 10
+            },
+            {
+              "text": "情绪好稳定",
+              "likes": null
+            }
+          ],
+          "scope": "封面、正文、默认评论；真猫由人托前肢"
+        },
+        {
+          "author": "七盒鱼",
+          "url": "https://www.xiaohongshu.com/explore/6ade3b4c000000003101d10d",
+          "observed_at": "2026-10-27T00:48:04.221Z",
+          "date_display": "昨天01:24",
+          "likes": 647,
+          "saves": 195,
+          "comments": 11,
+          "tags": [
+            "bjd",
+            "小树",
+            "小猫和你一条心",
+            "小猫来了",
+            "生活不易小猫卖艺"
+          ],
+          "scope": "BJD桌面动作，未完整核对与真猫版音乐和动作时间结构",
+          "comment_evidence": [
+            {
+              "text": "我去我去，小宝敲桌子，手疼不疼啊？",
+              "likes": 3
+            }
+          ]
+        }
+      ],
+      "reason": "近期采用可见，但两版具体同款动作与音乐尚未核实；检索前列大爆款多为10-13或更早，不能宣称初主升。跳舞喵6ad708460000000029013a4e是Batidao Funk猫团舞，未混入。"
+    },
+    {
+      "tag": "坐胳膊挑战",
+      "decision": "hold_recency",
+      "discovery": "近一周挑战检索→橘子w新帖→实际#坐胳膊挑战",
+      "sources": [
+        {
+          "author": "橘子w🍊",
+          "url": "https://www.xiaohongshu.com/explore/6adf47b900000000180151be",
+          "observed_at": "2026-10-27T00:54:43.223Z",
+          "date_display": "昨天20:29",
+          "likes": 447,
+          "saves": 79,
+          "comments": 5,
+          "tags": [
+            "坐胳膊挑战"
+          ],
+          "scope": "封面与全部5条评论，另一女性坐在同伴弯曲胳膊上，扶公共器械；未完整观看"
+        }
+      ],
+      "reason": "同标签检索前列其他帖子多为7–9月，未确认第二个近10日采用，不以一个新帖当初主升。"
     }
   ],
   "rejected": [
@@ -597,6 +1252,10 @@
     {
       "at": "2026-10-26T16:38:48.863Z",
       "event": "切换穿搭首页时出现新滑块；未操作，已请求本次单独确认，等待回复。"
+    },
+    {
+      "at": "2026-10-26T16:48:43.349Z",
+      "event": "用户允许本次滑块验证；第二次拖动后通过，已重新看到穿搭首页。"
     }
   ],
   "latest_user_constraint": "每个封面的人或物的表情、眼神、姿态细节必须共同服务于一眼可读的类人情绪；只复刻队形和手势不足。",
@@ -608,6 +1267,224 @@
       "recorded_at": "2026-10-26T16:36:12.675Z",
       "text": "每次结构大体合适，但缺少所需类人情绪表达；封面中人或物各自的表情姿态细节需要配合吊牌级表达。",
       "applies_to": "all_cover_tests"
+    }
+  ],
+  "entry_scans": [
+    {
+      "observed_at": "2026-10-26T16:48:43.349Z",
+      "entry": "穿搭首页",
+      "read": "封面标题和点赞的多屏轻扫",
+      "result": "本次入口多为常规商品/穿搭展示，未从已扫卡片取得明确的新玩法标签；转下一入口"
+    },
+    {
+      "observed_at": "2026-10-26T16:48:43.349Z",
+      "entry": "RED",
+      "read": "精选卡片标题、作者及点赞",
+      "result": "有大量历史精选与长内容，不作近期标签主入口，返回当前推荐"
+    },
+    {
+      "entry": "热点薯搜索节点",
+      "observed_at": "2026-10-26T17:10:55.953Z",
+      "read": "搜索账号卡显示11天前更新",
+      "result": "本轮当前窗口之外，不把该节点旧帖作为近期证据。"
+    }
+  ],
+  "search_log": [
+    {
+      "at": "2026-10-26T16:50:21.675Z",
+      "query": "表情挑战",
+      "why": "首页几轮多为常规展示或泛标签；从最新校准的表情表演切入找具体玩法，宽词仅作入口，不直接算趋势"
+    },
+    {
+      "at": "2026-10-26T16:53:11.823Z",
+      "query": "多邻国",
+      "why": "转活跃品牌当前新帖取得新标签，账号为入口；不使用旧标签回忆选种"
+    },
+    {
+      "at": "2026-10-26T16:56:19.384Z",
+      "query": "热点薯",
+      "why": "寻找平台节点最新的具体玩法线索，替代泛词漫游；节点推荐本身不视作扩散证据"
+    }
+  ],
+  "expression_calibration": [
+    {
+      "author": "小索星",
+      "url": "https://www.xiaohongshu.com/explore/6adcdae50000000025020818",
+      "date_display": "2天前",
+      "observed_at": "2026-10-26T16:51:59.519Z",
+      "likes": 2546,
+      "saves": 412,
+      "comments": 63,
+      "title": "喵喵表情大挑战🥵",
+      "tags": [],
+      "scope": "正文、舞台脸部视频片段和默认评论",
+      "comment_evidence": [
+        {
+          "text": "哈哈哈哈他每次做完都会有一种得意的表情",
+          "likes": 1
+        },
+        {
+          "text": "星星老师求封面图",
+          "likes": null
+        },
+        {
+          "text": "我能get到！！啊啊啊好宠溺",
+          "likes": 11
+        }
+      ],
+      "interpretation": "有评论明确注意表演后得意表情，并请求封面；支持把细微神态作为参考观察对象。",
+      "limits": [
+        "明星粉丝语境，不可剥离身份来推断大众吸引力",
+        "无具体实际标签，不计本轮趋势组"
+      ]
+    }
+  ],
+  "chain_nodes": [
+    {
+      "at": "2026-10-26T16:54:27.413Z",
+      "kind": "brand_new_post",
+      "author": "多邻国 Duolingo",
+      "url": "https://www.xiaohongshu.com/explore/6adf2b7300000000180074f8",
+      "date_display": "昨天 20:30",
+      "title": "小傻瓜，这样还迷不倒你？",
+      "likes": 341,
+      "saves": 42,
+      "comments": 96,
+      "tags": [
+        "多邻国沪语版",
+        "多邻国老灵额",
+        "上海话",
+        "土味情话",
+        "这都不拿下你"
+      ],
+      "next_tag": "这都不拿下你",
+      "reason": "品牌最新非置顶表演帖的实际标签；看是否有同款耍帅表达，而非直接将泛情话视为趋势"
+    },
+    {
+      "at": "2026-10-26T17:07:46.191Z",
+      "kind": "brand_new_post",
+      "author": "淘小宝",
+      "url": "https://www.xiaohongshu.com/explore/6adc627d000000002a013ab9",
+      "date_display": "1天前",
+      "title": "大鼻涕浪淌地往前走吧！",
+      "likes": 270,
+      "saves": 30,
+      "comments": 20,
+      "tags": [
+        "小宝急头白脸地往前走吧",
+        "鸡汤",
+        "鼓励",
+        "情绪价值"
+      ],
+      "next_tag": "小宝急头白脸地往前走吧",
+      "normalization": "去掉品牌昵称小宝，检索公共表达急头白脸地往前走；原标签保留",
+      "comment_evidence": [
+        {
+          "text": "往前走啊",
+          "likes": 1
+        },
+        {
+          "text": "哈哈哈哈 小宝大步往前走吧",
+          "likes": null
+        }
+      ]
+    },
+    {
+      "kind": "brand_light_scan",
+      "author": "蜜雪冰城",
+      "url": "https://www.xiaohongshu.com/explore/6adebee60000000016019739",
+      "title": "芋头~",
+      "observed_at": "2026-10-26T17:18:42.353Z",
+      "date_display": "编辑于 昨天 10:47",
+      "likes": 228,
+      "saves": 24,
+      "comments": 59,
+      "tags": [],
+      "decision": "新品预告，无实际具体趋势标签，不据此构造标签组"
+    },
+    {
+      "kind": "brand_light_scan",
+      "author": "蜜雪冰城",
+      "url": "https://www.xiaohongshu.com/explore/6ad6ff1c000000002701ed50",
+      "title": "雪王说他有的是力气",
+      "observed_at": "2026-10-26T17:18:47.284Z",
+      "date_display": "编辑于 6天前",
+      "likes": 849,
+      "saves": 67,
+      "comments": 126,
+      "tags": [
+        "抽象",
+        "整活",
+        "蜜雪冰城",
+        "科幻"
+      ],
+      "decision": "7秒AI倒挂门店，评论明确接倒立点单，但无具体实际趋势标签，未作为新组。",
+      "comment_evidence": [
+        {
+          "text": "我也要倒挂着进去点单吗",
+          "likes": 67
+        },
+        {
+          "text": "老师 请问点奶茶也要倒立吗",
+          "likes": 5
+        }
+      ]
+    },
+    {
+      "at": "2026-10-27T00:46:32.493Z",
+      "entry": "首页→我有小猫饼 化妆开智后就这样",
+      "url": "https://www.xiaohongshu.com/explore/6adc9e7c000000002b00ee3b",
+      "decision": "skip_as_trend_seed",
+      "reason": "1.3万赞/2357藏/668评；实际标签为泛妆容与有效化妆，评论主要肯定底子、建议眉型，没有具体近期同款形式"
+    },
+    {
+      "at": "2026-10-27T00:46:32.493Z",
+      "entry": "LooksCanKill结果→语荞Hathaway 截图最喜欢颜色评论区",
+      "url": "https://www.xiaohongshu.com/explore/6ad746030000000026032beb",
+      "decision": "same_tag_not_new_group",
+      "reason": "1天前41赞12藏0评；实际仍为LooksCanKill翻跳"
+    },
+    {
+      "entry": "挑战一周内→空手超市挑战",
+      "url": "https://www.xiaohongshu.com/explore/6add6bf4000000002b01d2c1",
+      "decision": "skip_off_target_game",
+      "reason": "实际游戏直播类挑战，无具体相关标签；非以为的生活超市小游戏",
+      "observed_at": "2026-10-27T00:54:47.891Z"
+    },
+    {
+      "entry": "挑战一周内→ANNA不眨眼",
+      "url": "https://www.xiaohongshu.com/explore/6ad71649000000000f03b565",
+      "decision": "hold_no_independent_adoption",
+      "reason": "偶像片段转载、评论为颜值及美瞳，尚未找到独立近期同款",
+      "observed_at": "2026-10-27T00:54:05.215Z",
+      "likes": 2965,
+      "saves": 310,
+      "comments": 47
+    },
+    {
+      "entry": "挑战一周内→郭曦文GT",
+      "url": "https://www.xiaohongshu.com/explore/6adee303000000001703ab08",
+      "decision": "hold_no_specific_tag",
+      "reason": "说话不同就跑100米的默契游戏，真实疲惫双人封面；实际只有情侣/挑战/日常/夫妻/默契泛标签，待出现具体节点再接",
+      "observed_at": "2026-10-27T00:54:10.882Z",
+      "likes_display": "1.2万",
+      "saves": 356,
+      "comments": 135
+    }
+  ],
+  "process_changes": [
+    {
+      "at": "2026-10-26T17:17:30.505Z",
+      "change": "先轻阅多品牌最近非置顶帖实际标签，交叉出现后再深读评论和参考帧；降低在单个弱线索上的停留",
+      "reason": "最近几条分支在泛词、同歌异表达或旧词复用上消耗较多，尚未增加可出图的新组。"
+    }
+  ],
+  "tool_events": [
+    {
+      "at": "2026-10-27T00:28:20.992Z",
+      "tool": "image_gen",
+      "result": "connection_failed_after_long_wait",
+      "note": "未返回图像；等待不计作社交平台浏览，也不计完成张数。"
     }
   ]
 }

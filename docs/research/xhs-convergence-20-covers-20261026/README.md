@@ -1,6 +1,6 @@
 # 小红书标签到封面测试（进行中）
 
-6组已生成，目标20组。均为探索性图像测试，尚未获得本轮用户通过；当前优先修正类人情绪表达。
+10组已生成，目标20组。均为探索性图像测试，尚未获得本轮用户通过；当前优先修正类人情绪表达。
 
 近期标签 → 多账号同款表达 → 共同被击中的变化 → 最清楚的参考作品 → 复刻测试。
 
@@ -14,6 +14,10 @@
 | 04 | 宿命对视／无耻之徒舞池 | 认得熟悉的舞池对视形式，看普通或意外角色一本正经表演命中注定的反差；不推成爱情需求 | [烧仙草卷卷卷](https://www.xiaohongshu.com/explore/6ad5fb420000000028038bd4)、[小王（难道我不够迷人吗）](https://www.xiaohongshu.com/explore/6adde16d0000000033034349) | 视线交汇清楚，但容易读成普通猫对看；原作故作深情、快绷不住的表演未迁移。 |
 | 05 | 风扇变装 | 同一姿态被前景遮挡、俯拍和旋转组织成造型展示，让观众看一个具体好看的结果并期待下套；不是普通吹风毛发 | [Peiyao](https://www.xiaohongshu.com/explore/6ad74ec9000000002902c78c)、[Wakanda Club](https://www.xiaohongshu.com/explore/6ad8a865000000002b00d5a6) | 俯拍造型明确，人猫表情较中性；单帧尚不能表达转场中的得意亮相。 |
 | 06 | 你被逮捕了／You’re Under Arrest | 俏皮但笃定地向镜头点名，前方指向与后方敬礼形成鲜明动作呼应 | [illit礼貌点爱吧](https://www.xiaohongshu.com/explore/6adc7d7d000000002b00e473)、[苏司喵susiemeoww](https://www.xiaohongshu.com/explore/6addcd0d0000000024039247) | 更像带不满的挑衅，俏皮笃定仍未准确；后方灰猫仍中性，不能判定已达标 |
+| 07 | 珠光圣女／珍珠圣女妆 | 白纱、珍珠光泽和轻侧身回眸共同构成温柔而高贵的造型体验；欣赏并想象理想化的自己 | [美图秀秀](https://www.xiaohongshu.com/explore/6adec4010000000018018d36)、[十一列车-](https://www.xiaohongshu.com/explore/6adf088f0000000015008c55) | 在在仍接近平静凝视；同款从容自信的主动表演尚弱，未通过用户验收 |
+| 08 | 瞬移挑战／瞬移滑镜慢动作挑战 | 主动又俏皮地突然亮相，让观众被一张开心而得意的脸迎面接住；手搓与特效版本的实现不同 | [卖鸿蒙的馨馨](https://www.xiaohongshu.com/explore/6adef654000000001802aaf0)、[高颖GaoYing](https://www.xiaohongshu.com/explore/6add9fe7000000002a033b6a)、[淘小宝](https://www.xiaohongshu.com/explore/6addc5270000000024039ec5) | 张口仍可能读成喵叫；静帧不验证滑步/瞬移，未记用户通过 |
+| 09 | LooksCanKill | 欣赏酷、漂亮且很有把握的表演；小猫认真装酷是适配推演，非原评论事实 | [小源吃饭了嘛](https://www.xiaohongshu.com/explore/6adc8972000000002d007366)、[Dee镝镝](https://www.xiaohongshu.com/explore/6adf8d9b000000000e02493a)、[土豆好吃](https://www.xiaohongshu.com/explore/6adb314b000000002c033dbd) | 嘴部仍偏普通猫张口，认真装酷的表演感未完全实现；未获用户验收 |
+| 10 | 熊仔睁眼 | 故作无所谓被一句话戳破，突然睁眼的夸张反应；观众用评论轮流挑战不同身份的薄弱点 | [灵感裁缝](https://www.xiaohongshu.com/explore/6adf22c6000000001b022ba0)、[芙蒽卷](https://www.xiaohongshu.com/explore/6adc2512000000003102fef3)、[多巴安工作室](https://www.xiaohongshu.com/explore/6adc7e0200000000330200ea)、[潘叔叔在画画](https://www.xiaohongshu.com/explore/6ad88b7d000000002a01c6ff) | 仍更像受惊而非不服气；门齿排列偏人类、眼睛过圆，未精确复刻原参考的挑眉咬牙，未获用户验收 |
 
 [图像工作台](index.html) · [逐项事实和未收敛记录](observations.json) · [执行记录](CONVERGENCE.md)
 
