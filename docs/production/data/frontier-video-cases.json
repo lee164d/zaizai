@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "updated_at": "2026-10-26T02:27:24Z",
+  "updated_at": "2026-11-02T02:18:01Z",
   "scope": {
     "title": "Opus 5.5 视觉作品与制作流程证据库",
     "primary_window": "2026-09-25 至 2026-10-12",
@@ -13,15 +13,15 @@
       "method_history": "方法先例或专业回应；不混算模型作品。"
     },
     "comparison_goal": "理解角色、音画节奏、素材与工具链；不据这些选择样本断言当前最强模型。",
-    "record_count": 47,
+    "record_count": 48,
     "role_counts": {
       "main_case": 23,
-      "engineering_reference": 13,
+      "engineering_reference": 14,
       "counterevidence": 8,
       "method_history": 3
     },
     "related_model_references": "少量明确标记的非 5.5 工程参考用于理解路线和边界，不计作 5.5 创作案例。",
-    "engineering_maintenance_through": "2026-10-26"
+    "engineering_maintenance_through": "2026-11-02"
   },
   "method": {
     "collection": "多轮检索只用于找线索，再回作者原帖、第一手文章、仓库和实际代码核对。",
@@ -5009,74 +5009,303 @@
         "boundary": "工程 MIT，保留通知；不自动覆盖宣传片或以后加入的第三方媒体。"
       },
       "zaizai_relevance": "可借用共用状态、分层遮挡、动作终点与反向边界采样、检测器正反例和错误退出纪律。Oct19 增量尤其说明检查器本身可能假通过，需验证状态、拍摄区域与失败传播；不是现成猫资产或视频导演。"
+    },
+    {
+      "id": "lemomo-thirty-three-cranes",
+      "title": "Thirty-Three Cranes / 三十三只",
+      "creator": {
+        "name": "LemoLab",
+        "handle": "lemomo_ai"
+      },
+      "publication_date": "unknown",
+      "publication_date_basis": "未核原始X首发；工程引入提交947694093da3ae0570661792d4b1187343bdf1c9日期为2026-10-28，不能替代影片首次发布日期。",
+      "category": "版画长镜头与二维姿态图集动物",
+      "selection_role": "engineering_reference",
+      "model_attribution": {
+        "claim": "仓库与本片CREDITS署名LemoLab × Claude Opus 5.5；未取得独立生成会话或逐步工具调用日志，不作模型独立制作证明。",
+        "evidence": [
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/CREDITS",
+            "level": "creator_repository_claim"
+          }
+        ]
+      },
+      "urls": {
+        "original_post": null,
+        "source": [
+          "https://github.com/lemomo-ai/lemo-opuscar/tree/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take"
+        ],
+        "live": [],
+        "disclosures": [
+          "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/DEMO.md",
+          "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/CREDITS"
+        ]
+      },
+      "source_audit": {
+        "level": "code_inspected",
+        "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+        "observed_at": "2026-11-02T02:18:01Z",
+        "initial_introduction_commit": "947694093da3ae0570661792d4b1187343bdf1c9",
+        "audit_scope": "静态读取当前固定版本的DEMO/STYLE、world.js、scene.js、textures.js、build.sh和CREDITS；未安装、运行、渲染或独立全片视听。引入提交与当前工程版本分开。",
+        "modules": [
+          {
+            "name": "demo/world.js",
+            "finding": "Flock以instanced billboard保存世界位置、尺寸、翻转、姿态图格、头冠与反射；根据距离把远鸟有意放大至约3倍，以保持版画可辨性。",
+            "evidence": [
+              {
+                "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/world.js#L135",
+                "repository": "lemomo-ai/lemo-opuscar",
+                "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+                "path": "styles/printed-long-take/demo/world.js",
+                "lines": [
+                  135,
+                  199
+                ]
+              }
+            ]
+          },
+          {
+            "name": "demo/textures.js + scene.js",
+            "finding": "16个鹤姿态图格；riverCranes与wingPose按时间选择站立/叫声/四相飞行姿态，不是完整四足或鸟类骨骼解算。",
+            "evidence": [
+              {
+                "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/textures.js#L173",
+                "repository": "lemomo-ai/lemo-opuscar",
+                "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+                "path": "styles/printed-long-take/demo/textures.js",
+                "lines": [
+                  173,
+                  185
+                ]
+              },
+              {
+                "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/scene.js#L170",
+                "repository": "lemomo-ai/lemo-opuscar",
+                "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+                "path": "styles/printed-long-take/demo/scene.js",
+                "lines": [
+                  170,
+                  203
+                ]
+              }
+            ]
+          },
+          {
+            "name": "demo/scene.js",
+            "finding": "window.render(t)按时间摆放镜头和场景；片尾WARP同时重映射render、TEXTS与EV，慢下过桥局部时段，避免只延画面却不移动事件数据。尚未用乱序求帧测试证明全渲染幂等。",
+            "evidence": [
+              {
+                "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/scene.js#L531",
+                "repository": "lemomo-ai/lemo-opuscar",
+                "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+                "path": "styles/printed-long-take/demo/scene.js",
+                "lines": [
+                  531,
+                  568
+                ]
+              },
+              {
+                "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/scene.js#L635",
+                "repository": "lemomo-ai/lemo-opuscar",
+                "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+                "path": "styles/printed-long-take/demo/scene.js",
+                "lines": [
+                  635,
+                  646
+                ]
+              }
+            ]
+          },
+          {
+            "name": "demo/build.sh",
+            "finding": "先导出事件，再安排旁白/配乐、30fps画面与mux、字幕及readcheck；中文ASR调用以|| echo吞掉非零退出并继续，英语分支没有同一豁免。",
+            "evidence": [
+              {
+                "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/build.sh#L30",
+                "repository": "lemomo-ai/lemo-opuscar",
+                "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+                "path": "styles/printed-long-take/demo/build.sh",
+                "lines": [
+                  30,
+                  55
+                ]
+              }
+            ]
+          }
+        ],
+        "execution_status": "read_only_not_installed_not_executed_not_rendered_not_auditioned"
+      },
+      "workflow": {
+        "route": "三维连续镜头＋二维鹤姿态图集＋共用事件时间；作者文档称约60秒版画影片。",
+        "steps": [
+          "以有限二维剪影放入三维地形与镜头空间，Flock写入姿态图格及世界坐标。",
+          "局部镜头时间变形同步映射画面、文本可读区间与声音事件；最终声音一致性仍需听验。",
+          "构建脚本调用在线edge-tts、采样与合成音频、渲染、mux、字幕和阅读检查。"
+        ],
+        "boundary": "工程参考，不是高传播新作品或独立复现。双语TTS、字体与CC0采样另有依赖；作者列出的历史生态数字与全片观看效果未独立核实。"
+      },
+      "external_assets": [
+        "CREDITS列Noto Serif SC（OFL，构建时下载）",
+        "CREDITS列Microsoft edge-tts：AvaNeural / XiaoxiaoNeural（在线服务）",
+        "CREDITS列VSCO2 CE / VCSL乐器采样（CC0）及numpy合成音效；未逐项音频鉴别"
+      ],
+      "human_involvement": {
+        "disclosed": [
+          "仓库提交显示镜头、旁白和样式后续修订；STYLE要求新主题重做角色图集、世界、相机和文本。"
+        ],
+        "unknown": [
+          "完整生成会话、精确人工耗时、独立工具调用轨迹"
+        ]
+      },
+      "known_failures": [
+        "中文build.sh把ASR失败变为提示后继续，不能用成片产出证明旁白数字正确。",
+        "window.TEXTS默认排除随旁白的字幕条，只有?subs=1才报告；readcheck不是独立OCR。",
+        "远鸟放大为可读性取舍，不是物理尺度精确；有限姿态不能直接充作在在猫体rig。"
+      ],
+      "unknowns": [
+        "未取得X原帖、原站互动计数、专业从业者的具体回应或独立全片视听。",
+        "作者文档中的通过数量、生态统计和制作耗时均未独立复测；不报告成功率。",
+        "当前快照晚于引入版本，不把后续库维护追认为早期两部Lemo影片的原始流程。"
+      ],
+      "zaizai_relevance": "可借有限姿态图集、世界坐标与共用时间映射组织镜头；必须另建在在身份/接触资产。检查失败应显式保留，不能被构建包装器静默降级。",
+      "metrics_snapshots": [],
+      "visual_verification": {
+        "status": "未独立播放",
+        "scope": "本轮仅静态源码与作者工程文档；没有直接画面或听觉验证。"
+      },
+      "rights": {
+        "observed_at": "2026-11-02T02:18:01Z",
+        "source_commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+        "code": "MIT（保留版权与许可通知）",
+        "demo_films_and_stills": "当前README声明CC BY4.0；第三方素材另守其许可。",
+        "boundary": "本片CREDITS仍使用在线edge-tts；README排除三条特定声音，但未逐条解决本片声音可转授权范围。不能因代码MIT或影片CC声明推定TTS旁白可直接复用，复用时需另核或重配。",
+        "evidence": [
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/LICENSE#L1",
+            "repository": "lemomo-ai/lemo-opuscar",
+            "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+            "path": "LICENSE",
+            "lines": [
+              1,
+              21
+            ]
+          },
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/README.md#L384",
+            "repository": "lemomo-ai/lemo-opuscar",
+            "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+            "path": "README.md",
+            "lines": [
+              384,
+              390
+            ]
+          },
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/CREDITS#L7",
+            "repository": "lemomo-ai/lemo-opuscar",
+            "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+            "path": "styles/printed-long-take/demo/CREDITS",
+            "lines": [
+              7,
+              28
+            ]
+          }
+        ]
+      }
     }
   ],
   "maintenance": {
-    "last_observed_at": "2026-10-26T02:27:24Z",
-    "change_kind": "later_template_reading_sound_and_rights_audit",
-    "changed_case_ids": [
-      "cinetic-skill-ablation",
-      "lemomo-chubby-case",
-      "lemomo-moon-cant-sleep"
+    "last_observed_at": "2026-11-02T02:18:01Z",
+    "change_kind": "new_engineering_film_and_shared_validation_repairs",
+    "changed_case_ids": [],
+    "added_case_ids": [
+      "lemomo-thirty-three-cranes"
     ],
-    "added_case_count": 0,
+    "added_case_count": 1,
     "added_module_ids": [
-      "cinetic-fragment-reading-sound"
+      "lemo-frame-time-and-validation"
     ],
     "counts_refreshed": false,
     "visual_review_refreshed": false,
     "professional_reception_changed": false,
-    "search_window": "2026-10-19 至 2026-10-26",
-    "search_boundary": "本轮沿用已登录IAB读取X搜索Top／Latest及一个候选原帖与作者回复。新线索存在，但未取得足以纳入完整制作流程的原始工程；不将近期搜索无合格入库结果解释为平台没有新作品。",
+    "search_window": "2026-10-26 至 2026-11-02",
+    "search_boundary": "读取已登录IAB的近期X Latest作品检索、Top动画/从业者关键词结果与一个作者原帖。没有取得可新增的独立职业回应；不代表平台没有新作品或从业者未回应。",
     "candidate_exclusions": [
       {
-        "original_post": "https://x.com/NEXUS_TO_NOVA/status/2113564231065124894",
-        "disclosure": "https://x.com/NEXUS_TO_NOVA/status/2113738978952409121",
-        "reason": "作者称Opus教其动画、对话产生previz artifact；未交代成片渲染器和完整工具链，不能改写为Opus直接生成该龙战短片。仅看原站片段，不计作全片视听验收。"
+        "original_post": "https://x.com/akiyoshisan/status/2117077271823691935",
+        "reason": "作者自述Claude Code/Three.js/Suno MCP/HyperFrames流程，并自报主打点52处、98%在一帧内，开头另称90%卡帧。未给原始工程、打点表或测量日志，未独立听验；保留候选，不把自报数值当同步实测或胜率。"
       },
       {
-        "original_post": "https://x.com/umbranvm/status/2113228601349046651",
-        "reason": "搜索文本声称纸切狐狸全JS，但可见链接为另一作者Oct2课程；原片与源码尚未核实，未按宣传文本入库。"
+        "original_post": "https://x.com/e1genqq/status/2116740739929379038",
+        "reason": "近期检索结果为22仓库集合与自述VFX工作流文章引用；未核原始项目版本、从业身份和针对具体作品的独立评价，不将清单或传播数计作职业认证。"
       }
     ],
     "unchanged_repositories": [
-      {
-        "repository": "ishuagrawal/skills",
-        "head": "63278582cf758794ad2f42aad015f8a88c6cbdca"
-      },
       {
         "repository": "majidmanzarpour/threejs-procedural-animals",
         "head": "c95ae49346aa8e140a924376cec6cf0073d99512"
       },
       {
-        "repository": "Leonxlnx/claude-launchvideo",
-        "head": "f0906e8629fa524c7cedc1ac959bf987005ee846"
+        "repository": "majidmanzarpour/blender-game-skills",
+        "head": "f0ef29385a03de139957e6f700b801cdc00b7e29"
       },
       {
-        "repository": "howseen-ai/claude-motion-design",
-        "head": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f"
+        "repository": "ishuagrawal/skills",
+        "head": "63278582cf758794ad2f42aad015f8a88c6cbdca"
+      },
+      {
+        "repository": "Leonxlnx/cinetic",
+        "head": "ecfa6605de1adb9345ce937724810dc32267d068"
+      },
+      {
+        "repository": "wheresryan22/anatomy",
+        "head": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80"
       },
       {
         "repository": "Leonxlnx/motion-recreation",
         "head": "0c9c37c784bee4923ecc56b8d5e8791420e06bee"
       },
       {
-        "repository": "wheresryan22/anatomy",
-        "head": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80"
+        "repository": "howseen-ai/claude-motion-design",
+        "head": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f"
       }
     ],
-    "boundary": "六个默认分支未见增量，不代表所有分支或私有工作未变化。Cinetic和Lemo的本次新增核查针对后继源码与授权文本，不追认为旧片原始实现，不更新原有互动／专业回应，不报告独立复现。",
+    "upstream_review": {
+      "repository": "lemomo-ai/lemo-opuscar",
+      "from": "413a6bd6d78ebd3bdd5abaec9538a26867f890df",
+      "to": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+      "ahead_commits": 29,
+      "scope": "只核所列文件及数字校验/两类闪烁修复提交；GitHub compare文件列表有上限，未审计全部差异。"
+    },
+    "boundary": "新增一部工程参考及第六组模块；其他47条原始案例、18条原站计数与19条职业回应保持各自原日期。未安装、执行陌生工程或声称已复现。",
     "previous_run": {
-      "last_observed_at": "2026-10-19T02:08:49Z",
-      "change_kind": "existing_engineering_reference_failure_repairs",
+      "last_observed_at": "2026-10-26T02:27:24Z",
+      "change_kind": "later_template_reading_sound_and_rights_audit",
       "changed_case_ids": [
-        "anatomy-mechanism-and-audit"
+        "cinetic-skill-ablation",
+        "lemomo-chubby-case",
+        "lemomo-moon-cant-sleep"
       ],
       "added_case_count": 0,
+      "added_module_ids": [
+        "cinetic-fragment-reading-sound"
+      ],
       "counts_refreshed": false,
       "visual_review_refreshed": false,
       "professional_reception_changed": false,
-      "search_boundary": "本轮多组近期 X 文本检索没有取得可新增核验的原帖；不等于 X 没有新作品。未新增原站计数、专业回应或完整视听评价。",
+      "search_window": "2026-10-19 至 2026-10-26",
+      "search_boundary": "本轮沿用已登录IAB读取X搜索Top／Latest及一个候选原帖与作者回复。新线索存在，但未取得足以纳入完整制作流程的原始工程；不将近期搜索无合格入库结果解释为平台没有新作品。",
+      "candidate_exclusions": [
+        {
+          "original_post": "https://x.com/NEXUS_TO_NOVA/status/2113564231065124894",
+          "disclosure": "https://x.com/NEXUS_TO_NOVA/status/2113738978952409121",
+          "reason": "作者称Opus教其动画、对话产生previz artifact；未交代成片渲染器和完整工具链，不能改写为Opus直接生成该龙战短片。仅看原站片段，不计作全片视听验收。"
+        },
+        {
+          "original_post": "https://x.com/umbranvm/status/2113228601349046651",
+          "reason": "搜索文本声称纸切狐狸全JS，但可见链接为另一作者Oct2课程；原片与源码尚未核实，未按宣传文本入库。"
+        }
+      ],
       "unchanged_repositories": [
         {
           "repository": "ishuagrawal/skills",
@@ -5097,9 +5326,48 @@
         {
           "repository": "Leonxlnx/motion-recreation",
           "head": "0c9c37c784bee4923ecc56b8d5e8791420e06bee"
+        },
+        {
+          "repository": "wheresryan22/anatomy",
+          "head": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80"
         }
       ],
-      "boundary": "五个仓库默认分支最新提交与已审快照相同，仅说明这些分支未见代码增量；不代表作者的其他分支、私人项目或制作能力未变化。"
+      "boundary": "六个默认分支未见增量，不代表所有分支或私有工作未变化。Cinetic和Lemo的本次新增核查针对后继源码与授权文本，不追认为旧片原始实现，不更新原有互动／专业回应，不报告独立复现。",
+      "previous_run": {
+        "last_observed_at": "2026-10-19T02:08:49Z",
+        "change_kind": "existing_engineering_reference_failure_repairs",
+        "changed_case_ids": [
+          "anatomy-mechanism-and-audit"
+        ],
+        "added_case_count": 0,
+        "counts_refreshed": false,
+        "visual_review_refreshed": false,
+        "professional_reception_changed": false,
+        "search_boundary": "本轮多组近期 X 文本检索没有取得可新增核验的原帖；不等于 X 没有新作品。未新增原站计数、专业回应或完整视听评价。",
+        "unchanged_repositories": [
+          {
+            "repository": "ishuagrawal/skills",
+            "head": "63278582cf758794ad2f42aad015f8a88c6cbdca"
+          },
+          {
+            "repository": "majidmanzarpour/threejs-procedural-animals",
+            "head": "c95ae49346aa8e140a924376cec6cf0073d99512"
+          },
+          {
+            "repository": "Leonxlnx/claude-launchvideo",
+            "head": "f0906e8629fa524c7cedc1ac959bf987005ee846"
+          },
+          {
+            "repository": "howseen-ai/claude-motion-design",
+            "head": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f"
+          },
+          {
+            "repository": "Leonxlnx/motion-recreation",
+            "head": "0c9c37c784bee4923ecc56b8d5e8791420e06bee"
+          }
+        ],
+        "boundary": "五个仓库默认分支最新提交与已审快照相同，仅说明这些分支未见代码增量；不代表作者的其他分支、私人项目或制作能力未变化。"
+      }
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema_version": "0.1.0",
-  "updated_at": "2026-10-26T02:27:24Z",
-  "scope": "Tessel、Howseen、Ishu、Anatomy与Cinetic五组公开工具链的模块；静态核查，不安装或运行。Anatomy的精确模型版本未核，后继模板与原片版本分别记录。",
+  "updated_at": "2026-11-02T02:18:01Z",
+  "scope": "Tessel、Howseen、Ishu、Anatomy、Cinetic与Lemo六组公开工程模块；静态核查，不安装或运行。每个子机制保留实际项目/版本，不把后继模板或其他样式修复追认为原片实现。",
   "provenance_policy": [
     "源码存在只证明该快照实现了某机制，不证明已成功导出或原片使用了完全相同版本。",
     "作者对模型、迭代次数、耗时和费用的描述单独归为 author_report。",
@@ -1398,6 +1398,339 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lemo-frame-time-and-validation",
+      "repository": "lemomo-ai/lemo-opuscar",
+      "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+      "observed_at": "2026-11-02T02:18:01Z",
+      "source_snapshot_type": "author_repository_current_film_and_shared_tools",
+      "license": {
+        "code": "MIT（LemoLab，保留通知）；影片及静帧README另声明CC BY4.0。",
+        "boundary": "字体、采样与在线TTS权利分别核对；本片edge-tts与全库三条声音排除的覆盖范围未解决，不把MIT当音轨使用权。",
+        "evidence": [
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/LICENSE#L1",
+            "repository": "lemomo-ai/lemo-opuscar",
+            "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+            "path": "LICENSE",
+            "lines": [
+              1,
+              21
+            ]
+          },
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/README.md#L384",
+            "repository": "lemomo-ai/lemo-opuscar",
+            "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+            "path": "README.md",
+            "lines": [
+              384,
+              390
+            ]
+          },
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/CREDITS#L7",
+            "repository": "lemomo-ai/lemo-opuscar",
+            "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+            "path": "styles/printed-long-take/demo/CREDITS",
+            "lines": [
+              7,
+              28
+            ]
+          }
+        ]
+      },
+      "dependencies": {
+        "documented": [
+          "Three.js/WebGL、Node渲染与FFmpeg合成",
+          "Python音频/TTS环境；ASR依赖faster-whisper模型、numpy、soundfile、soxr",
+          "长镜头build.sh还会联网取字体、CC0采样并调用edge-tts，本轮未执行"
+        ],
+        "evidence": [
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/build.sh#L1",
+            "repository": "lemomo-ai/lemo-opuscar",
+            "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+            "path": "styles/printed-long-take/demo/build.sh",
+            "lines": [
+              1,
+              55
+            ]
+          },
+          {
+            "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/core/tts/asr_check.py#L148",
+            "repository": "lemomo-ai/lemo-opuscar",
+            "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+            "path": "core/tts/asr_check.py",
+            "lines": [
+              148,
+              189
+            ]
+          }
+        ]
+      },
+      "attribution_boundary": "这是同一库内的模块组，不是一个已整合验收的新工具。长镜头来自printed-long-take；中文数字检查是共享工具；两类闪烁修复分别属于lowpoly-island与tilt-shift，不证明鹤片出现或修好同样故障。",
+      "actual_mechanism": [
+        {
+          "claim": "长镜头Flock用有限姿态图集和实例化平面放入三维世界；WARP统一映射render/TEXTS/EV。有限图格不是完整动物骨骼，接口存在也不是乱序渲染确定性实测。",
+          "level": "code_inspected",
+          "evidence": [
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/world.js#L135",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/printed-long-take/demo/world.js",
+              "lines": [
+                135,
+                199
+              ]
+            },
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/textures.js#L173",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/printed-long-take/demo/textures.js",
+              "lines": [
+                173,
+                185
+              ]
+            },
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/scene.js#L635",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/printed-long-take/demo/scene.js",
+              "lines": [
+                635,
+                646
+              ]
+            }
+          ]
+        },
+        {
+          "claim": "共享中文ASR比较先把中文数字、阿拉伯数字、单位、小数及百分比解析为值；对齐中双方都有数值而值不同、或非孤立一的数值插删，会明确失败，再检查文字相似度。并尝试点/逐位读法的不同解释。",
+          "level": "code_inspected",
+          "evidence": [
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/core/tts/asr_check.py#L70",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "core/tts/asr_check.py",
+              "lines": [
+                70,
+                145
+              ]
+            },
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/core/tts/asr_check.py#L162",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "core/tts/asr_check.py",
+              "lines": [
+                162,
+                189
+              ]
+            }
+          ]
+        },
+        {
+          "claim": "Lowpoly Island的gable/gableEnds反转三角面绕序，底面改向下；提交说明此前背面裁剪与墙顶共面会产生缺面/闪烁。这是具体几何修复，不是添加模糊或纹理。",
+          "level": "code_and_diff_inspected_not_rendered",
+          "evidence": [
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/lowpoly-island/demo/world.js#L63",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/lowpoly-island/demo/world.js",
+              "lines": [
+                63,
+                89
+              ]
+            }
+          ],
+          "repair_commit": "eb353ebf2aef78afbbc34108d35f74929ffda60d"
+        },
+        {
+          "claim": "Tilt-Shift按相机高度推进near plane，路标与池水用polygonOffset优先深度；云关闭深度测试并改裁剪空间z。该云处理依赖示例世界中云位于其他物体上方，不能不加条件套到任意场景。",
+          "level": "code_and_diff_inspected_not_rendered",
+          "evidence": [
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/tilt-shift/demo/main.js#L147",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/tilt-shift/demo/main.js",
+              "lines": [
+                147,
+                158
+              ]
+            },
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/tilt-shift/demo/main.js#L225",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/tilt-shift/demo/main.js",
+              "lines": [
+                225,
+                236
+              ]
+            },
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/tilt-shift/demo/city.js#L394",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/tilt-shift/demo/city.js",
+              "lines": [
+                394,
+                425
+              ]
+            }
+          ],
+          "repair_commit": "106eca162dd0a9d7546e21a772157edda0afc0ca"
+        }
+      ],
+      "inputs": [
+        "原始时间表、姿态图集/HEAD锚点、世界位置与镜头键值",
+        "逐句脚本/语音wav与语言设置；asr字段可覆盖比较文本",
+        "深度分层场景、相机高度、几何绕序"
+      ],
+      "outputs": [
+        "可按时间取帧的场景，以及映射后的TEXTS/EV",
+        "ASR对照、words.json及0/1/2等退出状态；调用方可能把失败吞掉",
+        "改动后的几何和深度设置；本轮未输出影片"
+      ],
+      "gaps_and_failure_modes": [
+        {
+          "finding": "Printed Long Take中文分支把ASR非零退出以|| echo降为提示；即使共享工具严查数字，整个build仍可继续。",
+          "evidence": [
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/build.sh#L30",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/printed-long-take/demo/build.sh",
+              "lines": [
+                30,
+                37
+              ]
+            },
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/core/tts/asr_check.py#L185",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "core/tts/asr_check.py",
+              "lines": [
+                185,
+                189
+              ]
+            }
+          ],
+          "action": "接入时保留不通过/未检查状态，明确人工豁免和依据；不能以构建成功代替语音检查通过。"
+        },
+        {
+          "finding": "ASR仍依赖转写与对齐；作者在d7ce81c提交说明相邻4、5号若转写成45号会误报，数字被听成普通词也不总触发严格数字比较。孤立一有豁免，任一种解释通过即放行。",
+          "evidence": [
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/core/tts/asr_check.py#L113",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "core/tts/asr_check.py",
+              "lines": [
+                113,
+                145
+              ]
+            }
+          ],
+          "author_report_source": "https://github.com/lemomo-ai/lemo-opuscar/commit/d7ce81cdb0cf3601f48d56cae60dfa499edbfcc0",
+          "action": "数字、单位与专名仍需听验；不能把静态规则写成ASR准确率或所有语义错误已解决。"
+        },
+        {
+          "finding": "TEXTS默认省略字幕条，依赖声明框和当前渲染状态；时间元数据对齐不证明最终画面可读或音画同步。",
+          "evidence": [
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/scene.js#L597",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/printed-long-take/demo/scene.js",
+              "lines": [
+                597,
+                610
+              ]
+            },
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/scene.js#L635",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/printed-long-take/demo/scene.js",
+              "lines": [
+                635,
+                646
+              ]
+            }
+          ],
+          "action": "分别核声明范围、字幕、最终编码和听觉结果；未检查不当通过。"
+        },
+        {
+          "finding": "修复提交及静态代码没有独立前后成片比较；billboard远鸟还会人为放大以利识别，不能按物理动物或空间精度验收。",
+          "evidence": [
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/printed-long-take/demo/world.js#L171",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/printed-long-take/demo/world.js",
+              "lines": [
+                171,
+                190
+              ]
+            },
+            {
+              "url": "https://github.com/lemomo-ai/lemo-opuscar/blob/bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00/styles/tilt-shift/demo/main.js#L147",
+              "repository": "lemomo-ai/lemo-opuscar",
+              "commit": "bebbbe1aa92a3cb4bb6f83500e61b23a17d1aa00",
+              "path": "styles/tilt-shift/demo/main.js",
+              "lines": [
+                147,
+                158
+              ]
+            }
+          ],
+          "action": "未来只在授权小样中比较原帧与修复帧；先确认场景适用条件，不为本轮安装或运行陌生项目。"
+        }
+      ],
+      "zaizai_transfer": {
+        "reuse_now": [
+          "镜头局部变速时让画面/文本/声音事件共用映射",
+          "把数字值检查与文字相似度分开记录",
+          "按绕序、共面层、near/far精度诊断闪烁"
+        ],
+        "required_changes": [
+          "在在姿态/猫体/接触资产另建，鹤图集不能直接换皮当合格rig。",
+          "复用检查器前审调用包装层，记录未检查、失败、人工豁免；TTS声音另核权利。"
+        ],
+        "not_supported": [
+          "已重制本片或在在；已证明模型全面胜率、专业认可、市场有效性。",
+          "原始两部Lemo角色片使用了本轮后继数字检查或闪烁修复。"
+        ]
+      },
+      "minimum_acceptance": [
+        "仅为后续技术试验建议，不改变角色或市场验收标准。",
+        "检查器返回结果与整个build最终状态须分别核验；零退出不掩盖子检查失败。",
+        "镜头变速后核事件与最终音画；深度修复需无模糊前后帧比较，当前均未执行。"
+      ],
+      "execution_status": "not_installed_not_executed_not_rendered_not_auditioned",
+      "evidence": [
+        {
+          "url": "https://github.com/lemomo-ai/lemo-opuscar/commit/d7ce81cdb0cf3601f48d56cae60dfa499edbfcc0",
+          "level": "author_commit_explanation"
+        },
+        {
+          "url": "https://github.com/lemomo-ai/lemo-opuscar/commit/eb353ebf2aef78afbbc34108d35f74929ffda60d",
+          "level": "code_diff"
+        },
+        {
+          "url": "https://github.com/lemomo-ai/lemo-opuscar/commit/106eca162dd0a9d7546e21a772157edda0afc0ca",
+          "level": "code_diff"
+        }
+      ]
     }
   ],
   "common_migration_principle": {
@@ -1418,19 +1751,27 @@
   },
   "execution_status": "静态读取，未安装或执行第三方代码",
   "maintenance": {
-    "last_observed_at": "2026-10-26T02:27:24Z",
+    "last_observed_at": "2026-11-02T02:18:01Z",
     "changed_module_ids": [
-      "cinetic-fragment-reading-sound"
+      "lemo-frame-time-and-validation"
     ],
     "added_module_count": 1,
-    "boundary": "新增阅读窗口与声音对齐模块仅据固定源码；未运行、未试听，不改其他四组快照。",
+    "boundary": "第六组只记录静态机制及包装器失败边界；前五组原快照、专业回应与原站计数未改。",
     "previous_run": {
-      "last_observed_at": "2026-10-19T02:08:49Z",
+      "last_observed_at": "2026-10-26T02:27:24Z",
       "changed_module_ids": [
-        "anatomy-state-occlusion-audit"
+        "cinetic-fragment-reading-sound"
       ],
-      "added_module_count": 0,
-      "boundary": "保留基线逐条固定来源；本轮只补读取到的实现差异和回归源码，不执行第三方工程。"
+      "added_module_count": 1,
+      "boundary": "新增阅读窗口与声音对齐模块仅据固定源码；未运行、未试听，不改其他四组快照。",
+      "previous_run": {
+        "last_observed_at": "2026-10-19T02:08:49Z",
+        "changed_module_ids": [
+          "anatomy-state-occlusion-audit"
+        ],
+        "added_module_count": 0,
+        "boundary": "保留基线逐条固定来源；本轮只补读取到的实现差异和回归源码，不执行第三方工程。"
+      }
     }
   }
 }
