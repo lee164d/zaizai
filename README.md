@@ -1,23 +1,23 @@
-# 在在｜从参考到三帧
+# 在在｜从评论爆点到三帧
 
-**V3 · 2026-10-31**
+面向国内城市年轻女性，沿真实梗标签链发现材料，从热帖评论的具体观看回报中提炼内核，做在在可参与、陌生观众可读的小测试。
 
-面向国内城市年轻女性，围绕女主与在在，用快速试作理解具体观看满足。
+**完整理解 Skill → 具体原帖与真实接续 → 前30根评论及相关讨论 → 入库与点赞回溯 → 跨不相关热帖收敛 → BASE3 / 自身CRAFT3 / FINAL3＋5—9秒稿。**
 
-> **广浅搜寻 → 找到参考的识别点和具体观看满足 → 建立 → 一个清楚的小偏离 → 同一满足上的特色兑现 → 三帧与5—9秒稿 → 反馈到下一条标签链。**
+[开始前先读完整 Skill](.agents/skills/zaizai-comment-core-search/SKILL.md) · [当前规则](MARKET_RESEARCH.md) · [结果卡](docs/production/TEST_CARD.md) · [状态与断点](STATUS.md)
 
-[开始一轮](MARKET_RESEARCH.md) · [填写结果卡](docs/production/TEST_CARD.md) · [当前状态](STATUS.md)
+当前搜索已按用户要求暂停。`厉娜`是本轮开启根；女性创作者优先，粉丝门已取消，原帖实际赞严格大于1000、原发近10天。每个操作后在对话写实见与选停，每轮给决策链速览。
 
-每轮只收敛一个参考，交付三张实际关键帧和一份5—9秒 prompt。保留参考的情绪氛围，用反馈指导下一轮。
+新环境按[运行配置说明](docs/SEARCH_SETUP.md)建立本地状态；初始化不恢复搜寻、不复制旧授权。规则变化更新当前配置，不回抄历史门槛。
 
 <details>
-<summary>角色、历史与专项工具</summary>
+<summary>对齐依据、研究与既有契约</summary>
 
-- [角色定稿与资产](CHARACTER_BIBLE.md) · [既有角色契约](AGENTS.md)
-- [商业与市场验收](BUSINESS_MODEL.md)
-- [改版前完整入口](https://github.com/lee164d/zaizai/blob/9b152e24e44325151ca402ff16066c0e57790d4a/README.md) · [历史研究](docs/research/)
-- [前沿视频能力观察](docs/production/FRONTIER_VIDEO_CAPABILITIES.md)
+- [最新对齐与证据边界](docs/research/COMMENT_CORE_ALIGNMENT.md) · [Skill官方与社区研究](docs/research/skill-authoring-20261107/RESEARCH.md)
+- [角色定稿](CHARACTER_BIBLE.md) · [既有角色契约](AGENTS.md) · [商业与正式发布验收](BUSINESS_MODEL.md)
+- [视频流程入口](docs/production/VIDEO_WORKFLOW.md) · [前沿视频能力观察](docs/production/FRONTIER_VIDEO_CAPABILITIES.md)
+- [历史研究](docs/research/) · [改版前入口](https://github.com/lee164d/zaizai/blob/9b152e24e44325151ca402ff16066c0e57790d4a/README.md)
 
-历史路线与技术方案按需查阅，当前试作从上面的“开始一轮”进入。
+当前为研究试作；历史活动路线及商业门不重新成为搜寻前置条件。角色契约、母本、正式发布标准没有在本次更新中改写。
 
 </details>

@@ -1,0 +1,50 @@
+{
+  "schema_version": "zaizai-search-current-v1",
+  "instruction_revision": "20261107-comment-core-skill-v1",
+  "root": {
+    "name": "厉娜",
+    "basis": "用户明确指定",
+    "dedup_exception": "旧根可因用户新问题复核；不无目的重看旧原帖"
+  },
+  "audience": {
+    "domestic_resonance": true,
+    "creator_direction": "女性KOL优先；性别依据不足保留未知，不凭外貌认定",
+    "target": "既有国内一二线年轻女性生活审美、轻幽默、情绪陪伴方向；不是新后台统计"
+  },
+  "gates": {
+    "post_likes_min_exclusive": 1000,
+    "original_age_max_days": 10,
+    "followers_min": null,
+    "followers_max": null,
+    "unknown_policy": "可作待核或机制理解资料，不冒合格晋级支撑"
+  },
+  "comment_policy": {
+    "root_target": 30,
+    "ordering": "页面实际当前排序，不假称固定点赞TOP30",
+    "modalities": [
+      "text",
+      "voice",
+      "gif",
+      "image",
+      "video"
+    ],
+    "follow_relevant_threads": true,
+    "store_before_continue": true,
+    "promotion": "多条不相关热帖的实际评论／讨论共同支持同一具体爆点，可晋级三帧内核延申；不新增固定数量、品牌齐备或主升证明门"
+  },
+  "dialogue_policy": "每步类人操作后中文实见与选停；每轮入口→作者→实看→评论爆点→入库／跨帖→测试或跳过→下一步速览",
+  "latest_user_rules": [
+    "就沿着‘厉娜’开启",
+    "聚焦国内能共鸣的，而非欧美特供的",
+    "放弃粉丝数限制，改为贴文点赞数>1000",
+    "要非常留意每个合适的贴文的前30条评论及其中跟随的讨论",
+    "实际上热帖的前30条评论的能收敛到的相关爆点才是最重要的之后参考；多条不相关爆文的评论区都体现同样爆点讨论，就可以晋级为3帧内核延申测试；先入库再继续",
+    "可以是小红书或者其他社交媒体支持的文字，语音，GIF,图片，视频的任意类型评论",
+    "合适的爆文及评论都需要点赞以记录之后回溯方便类似入库",
+    "之后这些过程的概述应该直接写出来，让我也能在当前对话速览决策链每次的",
+    "每次搜寻强制先理解一次skill再开始，而非直接开始",
+    "改为花1小时深度创作此skill，然后再8小时",
+    "官方和社交媒体的相关最佳实践都需要理解后创作此skill"
+  ],
+  "authorization_note": "方法默认值；不携带本会话外部操作授权、实时状态或搜索窗口。"
+}

@@ -1,0 +1,115 @@
+#!/usr/bin/env node
+'use strict';
+// Local file/time guard only. This does not operate a browser or prove comprehension.
+const fs = require('node:fs');
+const path = require('node:path');
+const crypto = require('node:crypto');
+const skillRoot = path.resolve(__dirname, '..');
+const skillFile = path.join(skillRoot, 'SKILL.md');
+const END = '<!-- END-OF-SKILL: zaizai-comment-core-search -->';
+const json = p => JSON.parse(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, ''));
+const sha = p => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const stableSha = v => crypto.createHash('sha256').update(JSON.stringify(v)).digest('hex');
+const requiredUnderstanding = ['root_and_audience', 'effective_gates', 'comment_promotion', 'like_scope', 'window_and_next_step'];
+
+function flags(argv) {
+  const result = {};
+  for (let i = 0; i < argv.length; i += 2) {
+    if (!argv[i].startsWith('--') || !argv[i + 1] || argv[i + 1].startsWith('--')) throw Error('Flags require --name value pairs');
+    result[argv[i].slice(2)] = argv[i + 1];
+  }
+  return result;
+}
+function file(p, label) {
+  if (!p || !path.isAbsolute(p) || !fs.statSync(p, { throwIfNoEntry: false })?.isFile()) throw Error(label + ' must name an existing absolute file');
+  return path.resolve(p);
+}
+function within(base, candidate) {
+  const relative = path.relative(base, candidate);
+  return relative !== '' && !relative.startsWith('..' + path.sep) && relative !== '..' && !path.isAbsolute(relative);
+}
+function snapshot(configPath, clock = new Date()) {
+  configPath = file(configPath, 'config');
+  const config = json(configPath);
+  if (config.schema_version !== 'zaizai-search-current-v1') throw Error('Unsupported config schema');
+  if (!config.instruction_revision || !config.latest_user_rules?.length) throw Error('Current user revision and rules are required');
+  if (!config.project_root || !path.isAbsolute(config.project_root)) throw Error('Absolute project_root required');
+  if (!config.root || !config.audience || !config.gates || !config.window || !config.paths) throw Error('Current search inputs are incomplete');
+  const names = ['ledger', 'continuation', 'active_session', 'library', 'market', 'test_card'];
+  for (const key of names) file(config.paths[key], key);
+  const referenceFiles = ['comments.md', 'browser.md', 'production.md', 'local-context.md'].map(n => path.join(skillRoot, 'references', n));
+  const hashes = {};
+  for (const p of [skillFile, __filename, path.join(__dirname, 'check-source.cjs'), configPath, config.paths.market, config.paths.test_card, ...referenceFiles]) hashes[path.resolve(p)] = sha(p);
+  const text = fs.readFileSync(skillFile, 'utf8');
+  if (!text.trimEnd().endsWith(END)) throw Error('Full Skill end marker missing');
+  if (!Number.isFinite(clock.getTime())) throw Error('Invalid current clock');
+  const reasons = [];
+  if (config.phase !== 'searching') reasons.push('Current phase is ' + config.phase + ', not searching');
+  const start = new Date(config.window.start_utc), end = new Date(config.window.end_utc);
+  if (!config.window.start_utc || !config.window.end_utc || !Number.isFinite(start.getTime()) || !Number.isFinite(end.getTime()) || end <= start) reasons.push('Search window is not fixed and valid');
+  else {
+    if (clock < start) reasons.push('Search window has not started');
+    if (clock >= end) reasons.push('Search deadline reached: audit and close only');
+  }
+  const session = json(config.paths.active_session);
+  if (config.phase === 'searching') {
+    if (session.state !== 'searching') reasons.push('Active session is not searching');
+    if (session.window?.start_utc !== config.window.start_utc || session.window?.end_utc !== config.window.end_utc) reasons.push('Config/session window mismatch');
+    if (session.instruction_revision !== config.instruction_revision) reasons.push('Config/session instruction revision mismatch');
+  }
+  return { config, skill_text: text, hashes, fingerprint: stableSha(hashes), checked_at_utc: clock.toISOString(), can_search: reasons.length === 0, reasons };
+}
+function ack(configPath, understandingPath, receiptPath, invocation, clock = new Date()) {
+  if (!invocation?.trim()) throw Error('A new invocation identifier is required for each start/resume');
+  const snap = snapshot(configPath, clock);
+  const understanding = json(file(understandingPath, 'understanding'));
+  for (const field of requiredUnderstanding) if (typeof understanding[field] !== 'string' || !understanding[field].trim()) throw Error('Missing understanding: ' + field);
+  if (understanding.full_skill_read !== true || understanding.end_marker !== END || understanding.fingerprint !== snap.fingerprint) throw Error('Read full Skill/current config, then acknowledge the exact inspected fingerprint and end marker');
+  const target = path.resolve(receiptPath);
+  const outputRoot = path.join(snap.config.project_root, 'outputs');
+  if (!within(outputRoot, target) || !/receipt[^/\\]*\.json$/i.test(target)) throw Error('Receipt must be a receipt*.json file below project outputs');
+  const protectedFiles = [configPath, understandingPath, skillFile, __filename, ...Object.values(snap.config.paths)].map(p => path.resolve(p));
+  if (protectedFiles.includes(target)) throw Error('Receipt cannot overwrite input files');
+  if (snap.can_search && !within(outputRoot, path.resolve(snap.config.paths.active_session))) throw Error('Active session must remain below project outputs');
+  const receipt = {
+    schema_version: 'zaizai-skill-read-receipt-v1', invocation, read_at_utc: clock.toISOString(),
+    skill_path: skillFile, config_path: path.resolve(configPath), instruction_revision: snap.config.instruction_revision,
+    fingerprint: snap.fingerprint, hashes: snap.hashes, understanding,
+    limitation: 'Records the operator acknowledgment and current file fingerprints; does not prove semantic comprehension or browser execution.'
+  };
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  fs.writeFileSync(target, JSON.stringify(receipt, null, 2) + '\n');
+  if (snap.can_search) {
+    const activePath = snap.config.paths.active_session;
+    const active = json(activePath);
+    active.skill_read_receipts = [...new Set([...(active.skill_read_receipts || []), target])];
+    active.last_skill_read_receipt = target;
+    fs.writeFileSync(activePath, JSON.stringify(active, null, 2) + '\n');
+  }
+  return { receipt_path: target, fingerprint: snap.fingerprint, can_search: snap.can_search, reasons: snap.reasons };
+}
+function verify(configPath, receiptPath, invocation, clock = new Date()) {
+  const snap = snapshot(configPath, clock);
+  const receipt = json(file(receiptPath, 'receipt'));
+  if (!invocation || receipt.invocation !== invocation) throw Error('Receipt belongs to a different start/resume invocation');
+  if (receipt.schema_version !== 'zaizai-skill-read-receipt-v1' || receipt.fingerprint !== snap.fingerprint) throw Error('Skill/config/protocol changed: read again and renew receipt');
+  if (receipt.config_path !== path.resolve(configPath) || receipt.skill_path !== skillFile) throw Error('Receipt is bound to different files');
+  const readAt = new Date(receipt.read_at_utc);
+  if (!Number.isFinite(readAt.getTime()) || readAt > clock) throw Error('Invalid receipt time');
+  if (!snap.can_search) throw Error(snap.reasons.join('; '));
+  return { can_search: true, invocation, checked_at_utc: clock.toISOString(), deadline_utc: snap.config.window.end_utc, fingerprint: snap.fingerprint };
+}
+function main(argv) {
+  const command = argv[0], args = flags(argv.slice(1));
+  if (!args.config || !['inspect', 'ack', 'verify'].includes(command)) throw Error('Usage: preflight.cjs inspect --config ABS | ack --config ABS --understanding ABS --receipt ABS --invocation ID | verify --config ABS --receipt ABS --invocation ID');
+  if (command === 'inspect') {
+    const snap = snapshot(args.config);
+    console.log(snap.skill_text);
+    console.log('\nCURRENT CONFIG\n' + JSON.stringify(snap.config, null, 2));
+    const { config, skill_text, ...result } = snap;
+    console.log('\nINSPECTION\n' + JSON.stringify(result, null, 2));
+  } else if (command === 'ack') console.log(JSON.stringify(ack(args.config, args.understanding, args.receipt, args.invocation), null, 2));
+  else console.log(JSON.stringify(verify(args.config, args.receipt, args.invocation), null, 2));
+}
+module.exports = { snapshot, ack, verify, END, requiredUnderstanding };
+if (require.main === module) { try { main(process.argv.slice(2)); } catch (error) { console.error(error.message); process.exitCode = 1; } }
