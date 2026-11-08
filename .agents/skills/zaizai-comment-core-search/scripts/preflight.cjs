@@ -10,7 +10,7 @@ const END = '<!-- END-OF-SKILL: zaizai-comment-core-search -->';
 const json = p => JSON.parse(fs.readFileSync(p, 'utf8').replace(/^\uFEFF/, ''));
 const sha = p => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
 const stableSha = v => crypto.createHash('sha256').update(JSON.stringify(v)).digest('hex');
-const requiredUnderstanding = ['root_and_audience', 'effective_gates', 'comment_promotion', 'like_scope', 'window_and_next_step'];
+const requiredUnderstanding = ['root_and_audience', 'effective_gates', 'comment_promotion', 'like_scope', 'window_and_next_step', 'browser_qa'];
 
 function flags(argv) {
   const result = {};
@@ -37,16 +37,22 @@ function snapshot(configPath, clock = new Date()) {
   if (!config.root || !config.audience || !config.gates || !config.window || !config.paths) throw Error('Current search inputs are incomplete');
   const names = ['ledger', 'continuation', 'active_session', 'library', 'market', 'test_card'];
   for (const key of names) file(config.paths[key], key);
+  const qaPath = file(config.paths.qa || path.resolve(skillRoot, '../../..', 'docs/QA.md'), 'qa');
+  const qaText = fs.readFileSync(qaPath, 'utf8');
   const referenceFiles = ['comments.md', 'browser.md', 'production.md', 'local-context.md'].map(n => path.join(skillRoot, 'references', n));
   const hashes = {};
-  for (const p of [skillFile, __filename, path.join(__dirname, 'check-source.cjs'), configPath, config.paths.market, config.paths.test_card, ...referenceFiles]) hashes[path.resolve(p)] = sha(p);
+  for (const p of [skillFile, __filename, path.join(__dirname, 'check-source.cjs'), configPath, config.paths.market, config.paths.test_card, qaPath, ...referenceFiles]) hashes[path.resolve(p)] = sha(p);
   const text = fs.readFileSync(skillFile, 'utf8');
   if (!text.trimEnd().endsWith(END)) throw Error('Full Skill end marker missing');
   if (!Number.isFinite(clock.getTime())) throw Error('Invalid current clock');
   const reasons = [];
   if (config.phase !== 'searching') reasons.push('Current phase is ' + config.phase + ', not searching');
   const start = new Date(config.window.start_utc), end = new Date(config.window.end_utc);
-  if (!config.window.start_utc || !config.window.end_utc || !Number.isFinite(start.getTime()) || !Number.isFinite(end.getTime()) || end <= start) reasons.push('Search window is not fixed and valid');
+  if (config.window.unbounded === true) {
+    const authorization = config.authorization;
+    if (!config.window.start_utc || !Number.isFinite(start.getTime()) || config.window.end_utc !== null || authorization?.duration_mode !== 'unbounded' || typeof authorization.latest_instruction !== 'string' || !authorization.latest_instruction.trim() || !config.latest_user_rules.includes(authorization.latest_instruction)) reasons.push('Explicit current unbounded authorization required');
+    if (clock < start) reasons.push('Search window has not started');
+  } else if (!config.window.start_utc || !config.window.end_utc || !Number.isFinite(start.getTime()) || !Number.isFinite(end.getTime()) || end <= start) reasons.push('Search window is not fixed and valid');
   else {
     if (clock < start) reasons.push('Search window has not started');
     if (clock >= end) reasons.push('Search deadline reached: audit and close only');
@@ -57,14 +63,14 @@ function snapshot(configPath, clock = new Date()) {
     if (session.window?.start_utc !== config.window.start_utc || session.window?.end_utc !== config.window.end_utc) reasons.push('Config/session window mismatch');
     if (session.instruction_revision !== config.instruction_revision) reasons.push('Config/session instruction revision mismatch');
   }
-  return { config, skill_text: text, hashes, fingerprint: stableSha(hashes), checked_at_utc: clock.toISOString(), can_search: reasons.length === 0, reasons };
+  return { config, skill_text: text, qa_text: qaText, qa_path: qaPath, hashes, fingerprint: stableSha(hashes), checked_at_utc: clock.toISOString(), can_search: reasons.length === 0, reasons };
 }
 function ack(configPath, understandingPath, receiptPath, invocation, clock = new Date()) {
   if (!invocation?.trim()) throw Error('A new invocation identifier is required for each start/resume');
   const snap = snapshot(configPath, clock);
   const understanding = json(file(understandingPath, 'understanding'));
   for (const field of requiredUnderstanding) if (typeof understanding[field] !== 'string' || !understanding[field].trim()) throw Error('Missing understanding: ' + field);
-  if (understanding.full_skill_read !== true || understanding.end_marker !== END || understanding.fingerprint !== snap.fingerprint) throw Error('Read full Skill/current config, then acknowledge the exact inspected fingerprint and end marker');
+  if (understanding.full_skill_read !== true || understanding.qa_read !== true || understanding.end_marker !== END || understanding.fingerprint !== snap.fingerprint) throw Error('Read full Skill/Q&A/current config, then acknowledge the exact inspected fingerprint and end marker');
   const target = path.resolve(receiptPath);
   const outputRoot = path.join(snap.config.project_root, 'outputs');
   if (!within(outputRoot, target) || !/receipt[^/\\]*\.json$/i.test(target)) throw Error('Receipt must be a receipt*.json file below project outputs');
@@ -105,8 +111,9 @@ function main(argv) {
   if (command === 'inspect') {
     const snap = snapshot(args.config);
     console.log(snap.skill_text);
+    console.log('\nPROJECT Q&A\n' + snap.qa_text);
     console.log('\nCURRENT CONFIG\n' + JSON.stringify(snap.config, null, 2));
-    const { config, skill_text, ...result } = snap;
+    const { config, skill_text, qa_text, ...result } = snap;
     console.log('\nINSPECTION\n' + JSON.stringify(result, null, 2));
   } else if (command === 'ack') console.log(JSON.stringify(ack(args.config, args.understanding, args.receipt, args.invocation), null, 2));
   else console.log(JSON.stringify(verify(args.config, args.receipt, args.invocation), null, 2));

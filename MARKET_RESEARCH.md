@@ -4,7 +4,7 @@
 
 <a id="long-run-convergence"></a>
 
-每次开启、恢复、心跳续作或规则校准，先完整读取并理解[Skill](.agents/skills/zaizai-comment-core-search/SKILL.md)与本地当前配置，完成 inspect → 五项本轮理解 → ack → verify 后再浏览。回执检查遗漏和过期，不证明理解。详细步骤只在 Skill 及其按需参考维护。
+每次开启、恢复、心跳续作或规则校准，先读取并理解[Q&A](docs/QA.md)，再完整读取并理解[Skill](.agents/skills/zaizai-comment-core-search/SKILL.md)与本地当前配置，完成 inspect → 五项本轮理解 → ack → verify 后再浏览。回执检查遗漏和过期，不证明理解。详细步骤只在 Skill 及其按需参考维护。
 
 ## 当前有效值
 
@@ -33,7 +33,7 @@
 
 ## 操作与连续性
 
-仅同聊天右侧原生IAB可见类人操作，CUA15000ms；真页面唯一定位，跨恢复核type/session/provider。登录／验证／安全限制跳过不绕；代表态不冒全片，未听不补音轨。
+仅同聊天右侧原生IAB可见类人操作；旧CUA15000ms人为上限已撤销，按动作需要等待并记录实际耗时，详见[Q&A](docs/QA.md)；真页面唯一定位，跨恢复核type/session/provider。登录／验证／安全限制跳过不绕；代表态不冒全片，未听不补音轨。
 
 搜索、入库、制作、整理及阻塞分别记时。普通校准不重置窗口，明确暂停／停止／改时长才调整。到点停止新搜索、展开、点赞、生图，只审计及按授权清理自有页／本续作；weekly不动。当前暂停，须用户明确恢复。
 

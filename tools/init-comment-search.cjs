@@ -8,10 +8,10 @@ function initialize(projectRoot){
   if(fs.existsSync(configPath))throw Error('Existing search-current.json preserved; read and migrate it explicitly.');
   const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
   const defaults=read('config/comment-search-defaults.json');
-  const required=['MARKET_RESEARCH.md','docs/production/TEST_CARD.md','.agents/skills/zaizai-comment-core-search/SKILL.md'];
+  const required=['docs/QA.md','MARKET_RESEARCH.md','docs/production/TEST_CARD.md','.agents/skills/zaizai-comment-core-search/SKILL.md'];
   for(const p of required)if(!fs.statSync(path.join(root,p),{throwIfNoEntry:false})?.isFile())throw Error('Missing repository input: '+p);
   const run=path.join(scan,'session-not-started'),at=new Date().toISOString();
-  const paths={ledger:path.join(scan,'scan-ledger-20261027.json'),continuation:path.join(scan,'continuation-current-20261027.md'),active_session:path.join(run,'session.json'),library:path.join(scan,'comment-core-library.json'),market:path.join(root,'MARKET_RESEARCH.md'),test_card:path.join(root,'docs/production/TEST_CARD.md')};
+  const paths={qa:path.join(root,'docs/QA.md'),ledger:path.join(scan,'scan-ledger-20261027.json'),continuation:path.join(scan,'continuation-current-20261027.md'),active_session:path.join(run,'session.json'),library:path.join(scan,'comment-core-library.json'),market:path.join(root,'MARKET_RESEARCH.md'),test_card:path.join(root,'docs/production/TEST_CARD.md')};
   const files={
     [paths.ledger]:{cycles:[],sources:{},boundary:'Fresh local ledger; no previous observations imported.'},
     [paths.library]:{schema_version:'zaizai-comment-core-library-v1',posts:[],cores:[],boundary:'No observed posts, likes or promoted cores yet.'},
