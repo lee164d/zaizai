@@ -1,6 +1,6 @@
 # 评论爆点搜寻｜当前执行入口
 
-**2026-11-07 · comment-core-v1 · Skill 1.0.1**
+**2026-11-08 · comment-core-v1 · Skill 1.1.2**
 
 <a id="long-run-convergence"></a>
 
