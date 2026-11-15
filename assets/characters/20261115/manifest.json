@@ -1,0 +1,74 @@
+{
+  "schema_version": "zaizai-approved-visual-references-v1",
+  "updated_date_shanghai": "2026-11-16",
+  "asset_approval_group": "2026-11-15",
+  "heroine_age": 22,
+  "life_stage": "刚毕业，可承接校园及初入社会情境",
+  "assets": [
+    {
+      "key": "pair",
+      "path": "assets/characters/20261115/HEROINE_ZAIZAI_PAIR_V1.png",
+      "role": "user-approved corrected pairing reference",
+      "approval": "可以，这张可以入库，然后基于此准确的表达设计各低动态和高动态的测试，不同场景，不同服饰，不同情绪",
+      "bytes": 2070018,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "eb62620122b938a71589d7d4aad1a04a3cfab546bb0d79d3c4fda7655179a8f3",
+      "git_blob_sha1": "00b8bd54e5eb507ea95b79511831d6064e65b4a3"
+    },
+    {
+      "key": "standing",
+      "path": "assets/characters/20261115/HEROINE_STANDING_PROPORTION_V1.png",
+      "role": "user-approved full standing geometry/proportion calibration; face V1 remains identity authority",
+      "approval": "这个比例准确，可以入库",
+      "bytes": 2218378,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "8313a7776413f93db50f92ea19205110d847ff6f1d78eb51937d974565fbe50b",
+      "git_blob_sha1": "78879c96e4b30a220780bfad8f31c00a54682138"
+    },
+    {
+      "key": "face",
+      "path": "assets/characters/20261115/HEROINE_FACE_V1.png",
+      "role": "approved face identity V1 and biography-based expression",
+      "approval": "可以，先按最后固定下人物脸和身形，在在女主定稿V1",
+      "bytes": 2495958,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "e37fe7c99cbea73f7572089fad7eaefab12ffd3ef62acb13d7ab36186c2a7cb2",
+      "git_blob_sha1": "375acc30907a6ee6de1840e6bca3d9df8833a9ff"
+    },
+    {
+      "key": "body",
+      "path": "assets/characters/20261115/HEROINE_BODY_V1.png",
+      "role": "approved body proportions V1 ONLY; its older facial expression is not primary",
+      "approval": "OK，身形固定定稿",
+      "bytes": 2029792,
+      "width": 1024,
+      "height": 1536,
+      "sha256": "b62b41891cec3bb177db24e73e4739ba2837f9a73965ed2acbdfd1d70e4ffd59",
+      "git_blob_sha1": "888b81fd6c9124f19a37f20112473ea54ae1b2e0"
+    },
+    {
+      "key": "daily",
+      "path": "assets/characters/20261115/HEROINE_DAILY_STYLE_01.png",
+      "role": "approved daily hair/makeup/small silver earrings; unseen wrist details not separately approved",
+      "approval": "可以，然后同理升级在在的形象，搜寻1小时，需要与女主配合的感觉",
+      "bytes": 2306661,
+      "width": 1122,
+      "height": 1402,
+      "sha256": "1e114f4fa5fed29fc6df009c5796c26f1fe659269d3a95f88301175009352d96",
+      "git_blob_sha1": "8baf63a4d97f278acfdfaa2668a58993f4c2ea92"
+    }
+  ],
+  "priority": [
+    "standing calibration/body V1 for geometry",
+    "face V1 for facial identity",
+    "daily01 for everyday styling",
+    "corrected pair V1 for coexistence and contact"
+  ],
+  "scope": "approved references, not proof of every new pose or market outcome",
+  "old_errors": "pre-correction five-leg pairing candidates and rejected head-heavy P01 are not production inputs",
+  "legacy_asset_policy": "Existing assets/CHARACTER_MASTER.png and AGENTS.md not overwritten by this asset commit",
+  "body_consistency_protocol": "../../../docs/production/BODY_CONSISTENCY.md"
+}
