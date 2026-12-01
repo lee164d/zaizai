@@ -1,16 +1,9 @@
 # 当前状态
 
-**2026-11-07 · 已按用户明确要求暂停搜寻，转项目整理更新。**
+**2026-12-01 · 搜寻模块 V1 已定版。** 项目从可核参考源走到个人原作与具体观看回报，再核目标平台本人和近期独立供给。 [正式模块](docs/research/SEARCH_MODULE.md) · [定版依据](docs/research/SEARCH_V1_VALIDATION.md)
 
-- 本轮窗口原为04:05:59—12:05:59 UTC。暂停不自动重开或续满8小时；恢复时间与范围须由后续明确指令确定。
-- 正式检查点 **c1601**：12条观察／70判断节点，非12个合格趋势；当前窗口0生图、0完整三帧组、0晋级。
-- 部分断点 **c1602**：长城探头帖前30根及21跟随已入本地库；LIVE动态／声音、部分相关讨论与附件未完，本帖及其评论0实际点赞。没有补做成完成组。
-- 本地库含该部分帖共 **8帖、240根、182跟随记录**；其中2条旧平台AI回答不作事实。已核回溯7原帖／84所选评论；9内核候选、0跨不相关热帖晋级。库帖不全等于原发已核的合格爆文。
-- 完整Skill包现已纳入本仓库；[研究与取舍](docs/research/skill-authoring-20261107/RESEARCH.md)包含官方／规范7源及社区7源。准备约60.07分钟，不计搜寻。
-- 本地证据、未选／失败图和原始评论材料保留；本次同步方法及整理后的理解，不上传媒体、登录令牌或整份浏览日志。
+11 月 30 日晚的偶像入口八小时已结束。两位日本创作参考的证据已补齐，中国和韩国仍有观察缺口。下一轮以当期授权与本地 session 开工，按入口的实开和有效原作重新计数。各市场基线、首次发现与补证差异见定版依据。
 
-下一步：保持暂停，用户明确恢复后先读[完整Skill](.agents/skills/zaizai-comment-core-search/SKILL.md)、实际配置、session、最新库和断点；不照抄本状态的旧计数开工。
+本次定版是仓库方法更新。新一轮的入口、市场、窗口、点赞或关注许可来自当前配置和真实指令。开工先读 [完整 Skill](.agents/skills/zaizai-comment-core-search/SKILL.md)、[Q&A](docs/QA.md)和 [运行说明](docs/SEARCH_SETUP.md)。恢复同一期时读取它本身的记录。
 
-咖啡个人满意只限该项目，最后已知视频导出未成功，工程保留；c1430明确否定不恢复，其他已报告组不重发深修。旧窗口成果不重计；没有新用户／视频／市场通过。
-
-[最近对齐与候选边界](docs/research/COMMENT_CORE_ALIGNMENT.md) · [历史状态](https://github.com/lee164d/zaizai/blob/9b152e24e44325151ca402ff16066c0e57790d4a/STATUS.md)
+[当前视觉参照](docs/characters/APPROVED_REFERENCES_20261115.md) · [试作与视频流程](docs/production/VIDEO_WORKFLOW.md) · [早期评论深读记录](docs/research/COMMENT_CORE_ALIGNMENT.md) · [2026-11-07 历史状态](https://github.com/lee164d/zaizai/blob/d370ecdadab349e40948a21654b0d6c92e5f9019/STATUS.md)

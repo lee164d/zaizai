@@ -39,9 +39,15 @@ function snapshot(configPath, clock = new Date()) {
   for (const key of names) file(config.paths[key], key);
   const qaPath = file(config.paths.qa || path.resolve(skillRoot, '../../..', 'docs/QA.md'), 'qa');
   const qaText = fs.readFileSync(qaPath, 'utf8');
+  const defaultModulePath = path.resolve(skillRoot, '../../..', 'docs/research/SEARCH_MODULE.md');
+  const modulePath = config.paths.search_module || config.search_module_version || fs.existsSync(defaultModulePath)
+    ? file(config.paths.search_module || defaultModulePath, 'search_module')
+    : null;
+  const moduleText = modulePath ? fs.readFileSync(modulePath, 'utf8') : null;
   const referenceFiles = ['comments.md', 'browser.md', 'production.md', 'local-context.md'].map(n => path.join(skillRoot, 'references', n));
   const hashes = {};
   for (const p of [skillFile, __filename, path.join(__dirname, 'check-source.cjs'), configPath, config.paths.market, config.paths.test_card, qaPath, ...referenceFiles]) hashes[path.resolve(p)] = sha(p);
+  if (modulePath) hashes[modulePath] = sha(modulePath);
   const text = fs.readFileSync(skillFile, 'utf8');
   if (!text.trimEnd().endsWith(END)) throw Error('Full Skill end marker missing');
   if (!Number.isFinite(clock.getTime())) throw Error('Invalid current clock');
@@ -63,7 +69,7 @@ function snapshot(configPath, clock = new Date()) {
     if (session.window?.start_utc !== config.window.start_utc || session.window?.end_utc !== config.window.end_utc) reasons.push('Config/session window mismatch');
     if (session.instruction_revision !== config.instruction_revision) reasons.push('Config/session instruction revision mismatch');
   }
-  return { config, skill_text: text, qa_text: qaText, qa_path: qaPath, hashes, fingerprint: stableSha(hashes), checked_at_utc: clock.toISOString(), can_search: reasons.length === 0, reasons };
+  return { config, skill_text: text, qa_text: qaText, qa_path: qaPath, search_module_path: modulePath, search_module_text: moduleText, hashes, fingerprint: stableSha(hashes), checked_at_utc: clock.toISOString(), can_search: reasons.length === 0, reasons };
 }
 function ack(configPath, understandingPath, receiptPath, invocation, clock = new Date()) {
   if (!invocation?.trim()) throw Error('A new invocation identifier is required for each start/resume');
@@ -75,7 +81,7 @@ function ack(configPath, understandingPath, receiptPath, invocation, clock = new
   const outputRoot = path.join(snap.config.project_root, 'outputs');
   if (!within(outputRoot, target) || !/receipt[^/\\]*\.json$/i.test(target)) throw Error('Receipt must be a receipt*.json file below project outputs');
   const protectedFiles = [configPath, understandingPath, skillFile, __filename, ...Object.values(snap.config.paths)].map(p => path.resolve(p));
-  if (protectedFiles.includes(target)) throw Error('Receipt cannot overwrite input files');
+  if (protectedFiles.includes(target) || target === snap.search_module_path) throw Error('Receipt cannot overwrite input files');
   if (snap.can_search && !within(outputRoot, path.resolve(snap.config.paths.active_session))) throw Error('Active session must remain below project outputs');
   const receipt = {
     schema_version: 'zaizai-skill-read-receipt-v1', invocation, read_at_utc: clock.toISOString(),
@@ -111,9 +117,10 @@ function main(argv) {
   if (command === 'inspect') {
     const snap = snapshot(args.config);
     console.log(snap.skill_text);
+    if (snap.search_module_text) console.log('\nSEARCH MODULE\n' + snap.search_module_text);
     console.log('\nPROJECT Q&A\n' + snap.qa_text);
     console.log('\nCURRENT CONFIG\n' + JSON.stringify(snap.config, null, 2));
-    const { config, skill_text, qa_text, ...result } = snap;
+    const { config, skill_text, search_module_text, qa_text, ...result } = snap;
     console.log('\nINSPECTION\n' + JSON.stringify(result, null, 2));
   } else if (command === 'ack') console.log(JSON.stringify(ack(args.config, args.understanding, args.receipt, args.invocation), null, 2));
   else console.log(JSON.stringify(verify(args.config, args.receipt, args.invocation), null, 2));

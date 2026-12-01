@@ -1,7 +1,7 @@
 interface:
-  display_name: "在在 · 评论爆点搜寻"
-  short_description: "国内梗标签链、热帖前30条评论、跨帖内核与在在三帧测试"
-  default_prompt: "使用 $zaizai-comment-core-search，先完整理解当前规则，再逐步类人搜寻、审阅评论、入库并解释每次决策。"
+  display_name: "在在 · 搜寻模块 V1"
+  short_description: "从可追参考源到个人原作、观众具体回报与目标平台创作者参考"
+  default_prompt: "使用 $zaizai-comment-core-search，先理解正式搜寻模块 V1 与本轮配置，再逐步核原作、评论和个人近作，说明每次取舍。"
 
 policy:
   allow_implicit_invocation: true
