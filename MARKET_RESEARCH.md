@@ -10,6 +10,10 @@
 - 常规调查使用近 72 小时原发、分平台实际点赞和页面实际顺序的前十条一级评论。逐帖读图像、声音及相关讨论，必要时按 V1 加深。作者供给用目标站的不同近作复核。本轮配置可按明确授权调整。 [样本与账号口径](docs/research/SEARCH_MODULE.md)
 - 判断入口贡献时记录首次发现、明确问题下的补证、独立制作、评论反馈与技术缺口。来源活跃、作品达标、目标评论支持、作者参考资格和实际创作采纳各有不同的证据。 [对照结果](docs/research/SEARCH_V1_VALIDATION.md)
 
+## V1 女性 KOL 参考库
+
+2026-12-04 已入库中国、日本、韩国各 10 位。头像名录、编号、逐人原帖与本轮选择过程见[女性 KOL 参考库 V1](docs/research/female-kol-v1/README.md)。
+
 开工、恢复或规则校准时，先完整读当前项目、[搜寻模块 V1](docs/research/SEARCH_MODULE.md)、[Skill](.agents/skills/zaizai-comment-core-search/SKILL.md)、[Q&A](docs/QA.md)与本轮配置。按 [运行说明](docs/SEARCH_SETUP.md)核预检、写实际理解及回执，再进入右侧原生前台。每步在对话给出实见、去留和下一步。到当轮截止收尾。
 
 搜寻结果按实际授权交给 [试作结果卡](docs/production/TEST_CARD.md)。正式活动立项和发布继续按 [商业资格](BUSINESS_MODEL.md) 和 [角色契约](AGENTS.md)判断。 [早期评论深读案例与口径](docs/research/COMMENT_CORE_ALIGNMENT.md)
