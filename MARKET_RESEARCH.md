@@ -20,4 +20,6 @@
 
 开工、恢复或规则校准时，先完整读当前项目、[搜寻模块 V1](docs/research/SEARCH_MODULE.md)、[Skill](.agents/skills/zaizai-comment-core-search/SKILL.md)、[Q&A](docs/QA.md)与本轮配置。按 [运行说明](docs/SEARCH_SETUP.md)核预检、写实际理解及回执，再进入右侧原生前台。每步在对话给出实见、去留和下一步。到当轮截止收尾。
 
+每轮搜寻同步保留关键节点物料，最后依据实际搜寻顺序汇总一张时间线图，连同原帖与证据记录交接。 [轮末固定步骤](docs/research/SEARCH_MODULE.md#search-timeline-closeout) · [2026-12-10 复盘案例](docs/research/observer-source-20261210/README.md)
+
 搜寻结果按实际授权交给 [试作结果卡](docs/production/TEST_CARD.md)。正式活动立项和发布继续按 [商业资格](BUSINESS_MODEL.md) 和 [角色契约](AGENTS.md)判断。 [早期评论深读案例与口径](docs/research/COMMENT_CORE_ALIGNMENT.md)

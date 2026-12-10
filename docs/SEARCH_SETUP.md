@@ -33,3 +33,7 @@ node .agents/skills/zaizai-comment-core-search/scripts/preflight.cjs verify --co
 理解JSON填写 `full_skill_read:true`、`qa_read:true`、实际 `fingerprint`、`end_marker`。再用本轮实际内容填写 `root_and_audience`、`effective_gates`、`comment_promotion`、`like_scope`、`window_and_next_step` 和 `browser_qa`。在窗口与下一步里写清入口能交付什么对象、下一动作检验什么。规则或指纹变化时读新文本。预检检查文件、期限和回执的一致性，实际语义与浏览结果由当步核验。
 
 原始截图、完整浏览日志、音视频、本地主控状态、账号授权和在途窗口留在本地。跨环境绑定实际角色参照，按 [已确认视觉材料](characters/APPROVED_REFERENCES_20261115.md) 核对身份与姿态。 [早期 Skill 封装研究](research/skill-authoring-20261107/RESEARCH.md)
+
+## 轮末交付
+
+在本轮输出目录随搜寻保存证据文件，并用节点编号把账本、原帖画面和评论连起来。到截止时按[轮末固定步骤](research/SEARCH_MODULE.md#search-timeline-closeout)用已存材料审计并导出一张时间线图，与本轮报告放在一起。报告保留原帖链接及证据索引。
