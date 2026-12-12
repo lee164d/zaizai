@@ -2,7 +2,7 @@
 
 [每日入口](../../MARKET_RESEARCH.md) · [观察源 30 席](observer-routes.md) · [12/04 原编号与头像](female-kol-v1/README.md)
 
-**2026-12-12 复核。** 保留 01–30 以便比较。今天已打开 30 个主页，下表“卡”指当时页面能定位的示例，不能由预览推出发帖日、时长或过线。当日回看的详情单独写在[案例](2026-12-review/README.md)中。29 按本人主页更正显示名，历史转写保留。
+**2026-12-12 复核。** 保留 01–30 以便比较。今天已打开 30 个主页，下表“卡”指当时页面能定位的示例，不能由预览推出发帖日、时长或过线。当日回看的详情单独写在[案例](2026-12-review/README.md)中。11 位今天的示例卡与旧例为同一链接。29 按本人主页更正显示名，历史转写保留。
 
 - **看关系反应**　12 备馅、腿麻各一件，17 是同一件多次发现。27 看西语家庭的误读，不代表韩国本地反馈。先查新增。
 - **找新人**　06、08、09、10、28 用来走评论、物件和署名。[08 的筷子挑战](https://www.xiaohongshu.com/explore/6b181ea2000000002a00d279)仅 555 赞，却能沿标签找到[另一作者](https://www.xiaohongshu.com/explore/6b17926e000000000401b41f)的 5.4 万赞原作。08 获引路记录。
@@ -10,11 +10,11 @@
 
 ## 近期审计
 
-12/10 至 12/12 凌晨有命中的 8 份记录。按当轮观察时点，**97 帖**（小红书 26、Instagram 52、TikTok 19）→ **85 有时长 → 37 条 ≤30 秒 → 19 条同时满足当轮时间与赞门 → 保守合为 15 组，来自 10 位 → 5 组优先看关系**。最后一步是编辑判断，其中 2 组是跨语种对照。历史抽样强度不同，不能拿这些数给作者排质量名次。
+12/10 至 12/12 凌晨有命中的 8 份记录。按当轮观察时点，**97 帖**（小红书 26、Instagram 52、TikTok 19）→ **85 有时长 → 37 条 ≤30 秒 → 19 条数值初筛（含待核时点） → 保守合为 15 组，来自 10 位 → 5 组优先看关系**。最后一步是编辑判断，其中 2 组是跨语种对照。历史抽样强度不同，不能拿这些数给作者排质量名次。
 
-03、19 原页只显示“两天前”，若要求小时级或精确日期则剩 13 组。26 两站疑似同场暂合并，证实不同场才拆。97 条中有 16 条早先见过。回看有助于补证，不能算成今天的新发现。详情记录、评论证据与完整观看分别核验。
+按各轮开工前 72 小时至执行中、小红书实赞 >1,000、IG／TT >10,000 回算，含复核，今天须重查有效期。03、19 的代表帖只显示“两天前”。15 组中有小时级或确切日期代表帖的为 13 组。26 两站疑似同场暂合并，证实不同场才拆。97 条中有 16 条早先见过。回看有助于补证，不能算成今天的新发现。详情记录、评论证据与完整观看分别核验。
 
-| 编号与主页 | 复查用途 | 帖号数／过线组 | 对应依据 · 当日预览 |
+| 编号与主页 | 复查用途 | 帖号数／初筛组 | 对应依据 · 当日预览 |
 |---|---|---:|---|
 | [01 芭比小郭](https://www.xiaohongshu.com/user/profile/67626c97000000001801435f) | 节点抽查 · 考期前后复查 | 2 / 1 | [递透明量具把猜题焦虑变成规则接龙。5907 赞后补读 1.1 万。](https://www.xiaohongshu.com/explore/6b1bc6ac000000000c00e88f) [卡](https://www.xiaohongshu.com/explore/6b1bc6ac000000000c00e88f) |
 | [02 xxokate](https://www.xiaohongshu.com/user/profile/5a43572a11be106d3007aecd) | 专题保留 · 朋友记住小事 | 2 / 0 | [近两件分别是公益事件和旧于主窗的听歌。记得饮食偏好的证据在 V1。](https://www.xiaohongshu.com/explore/6b17e139000000000a03c72a) [卡](https://www.xiaohongshu.com/explore/6b17e139000000000a03c72a) |
@@ -24,8 +24,8 @@
 | [06 静皇a（网速姐）](https://www.xiaohongshu.com/user/profile/60c56133000000000101e495) | 线索入口 · 从评论查新物件 | 2 / 0 | [6G 网速旧梗的评论提及苹果糖，另路看到店员劳动。](https://www.xiaohongshu.com/explore/6b1aa2be00000000290138c6) [卡](https://www.xiaohongshu.com/explore/6b1aa2be00000000290138c6) |
 | [07 一个橘](https://www.xiaohongshu.com/user/profile/58fad75b50c4b43f81af495d) | 暂缓 · 方言反应 | 3 / 0 | [13 秒、343 赞。另两条分别超时、弱热。](https://www.xiaohongshu.com/explore/6b1938d60000000026010e37) [卡](https://www.xiaohongshu.com/explore/6b1ba2a9000000000d0322df) |
 | [08 Cherixclemy](https://www.xiaohongshu.com/user/profile/6878ae38000000000d03cda4) | 线索入口 · 互动标签外扩 | 6 / 0 | [筷子挑战 27 秒、555 赞，沿情侣搞笑找到 Brooke Monk 12 秒、5.4 万赞。](https://www.xiaohongshu.com/explore/6b181ea2000000002a00d279) [卡](https://www.xiaohongshu.com/explore/6b1bcc590000000028021871) |
-| [09 鑫淼（整活版）](https://www.xiaohongshu.com/user/profile/618dd222000000001000e9c5) | 线索入口 · 道具标签与同题接力 | 4 / 2 | [两件短片数字过线，回报偏应援和关系猜测。此前棒棒糖标签带到两位独立母亲。](https://www.xiaohongshu.com/explore/6b1a6da7000000002903d1e5) [卡](https://www.xiaohongshu.com/explore/6b1bbfc600000000280139e0) |
-| [10 拽姐](https://www.xiaohongshu.com/user/profile/651b92db000000002402f6dc) | 线索入口 · 抓包与他拍 | 2 / 0 | [前轮真实标签带出 lana.b，跨语境再找到田仲埜愛。本轮本人点赞未过。](https://www.xiaohongshu.com/explore/6b1a7aac000000000902e268) [卡](https://www.xiaohongshu.com/explore/6b1a7aac000000000902e268) |
+| [09 鑫淼（整活版）](https://www.xiaohongshu.com/user/profile/618dd222000000001000e9c5) | 线索入口 · 道具标签与同题接力 | 4 / 2 | [两件短片数字过线，回报偏应援和关系猜测。](https://www.xiaohongshu.com/explore/6b1a6da7000000002903d1e5) [棒棒糖标签](https://www.xiaohongshu.com/explore/6b14fe3e0000000028020ea5) → 小小的鱼。另从她的派活视频查到小葵妹妹呀。[卡](https://www.xiaohongshu.com/explore/6b1bbfc600000000280139e0) |
+| [10 拽姐](https://www.xiaohongshu.com/user/profile/651b92db000000002402f6dc) | 线索入口 · 抓包与他拍 | 2 / 0 | [前轮标签](https://www.xiaohongshu.com/explore/6b0bf7e8000000002a01d212) → [lana.b](https://www.xiaohongshu.com/explore/6b1154e2000000000a03ece7)。田仲埜愛为跨语境另搜。本轮本人未过线。 [卡](https://www.xiaohongshu.com/explore/6b1a7aac000000000902e268) |
 | [11 レイ](https://www.instagram.com/blu___ray/) | 专题保留 · 镜头来源 | 2 / 1 | [12.6 秒、约 1.1 万赞，妆效受关注。旧作有母亲掌镜证据。](https://www.instagram.com/reel/Dgrt6I-yppK/) [卡](https://www.instagram.com/blu___ray/reel/DgzppIZSnXy/) |
 | [12 ゆっぴ](https://www.instagram.com/yuppi_91/) | 优先 · 熟人补位、失态 | 7 / 2 | [两个事件独立，备馅 12.4 秒、腿麻 26.47 秒。前者有围裙细节，后者有误读。](https://www.instagram.com/yuppi_91/reel/DgumBxRzmvQ/) [卡](https://www.instagram.com/yuppi_91/reel/DgzqhGLRHlV/) |
 | [13 MIYU](https://www.instagram.com/miyuasmr/) | 暂缓 · 食物变化 | 1 / 0 | [约 59.73 秒、1.6 万赞。](https://www.instagram.com/p/DguNb5bzIS-/) [卡](https://www.instagram.com/miyuasmr/reel/DgzXJiTzu9R/) |

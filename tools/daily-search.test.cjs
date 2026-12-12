@@ -65,6 +65,16 @@ test('run isolation, paused receipt, replay and hard deadline',t=>{
   const a=path.join(dir,'receipt-paused.json'),b=path.join(dir,'receipt-first.json');
   assert.equal(ack(cfg,box,a,'paused',now).can_search,false);
   active.state='searching';put(session,active);
+  const initial = active.window;
+  active.window={start_utc:'2026-12-12T08:00:00+08:00',end_utc:'2026-12-12T02:00:00Z'};
+  put(session,active);
+  assert.equal(snapshot(cfg,now).can_search,true);
+  for(const window of [{...initial,unbounded:true},{...initial,end_utc:null},{...initial,start_utc:'bad'},
+    {...initial,end_utc:'2026-12-12T02:00:00.001Z'}]){
+    put(session,{...active,window});
+    assert.ok(snapshot(cfg,now).reasons.includes('Config/session window mismatch'));
+  }
+  put(session,active);
   assert.throws(()=>verify(cfg,a,'paused',now),/registered/);
   assert.equal(ack(cfg,box,b,'first',now).can_search,true);
   assert.throws(()=>ack(cfg,box,b,'second',now),{code:'EEXIST'});
@@ -72,4 +82,19 @@ test('run isolation, paused receipt, replay and hard deadline',t=>{
   assert.throws(()=>verify(cfg,b,'first',stop),/deadline/);
   ack(cfg,box,path.join(dir,'receipt-second.json'),'second',now);
   assert.throws(()=>verify(cfg,b,'first',now),/registered/);
+});
+
+test('exact shortcodes in old source maps and their cycles',()=>{
+  const ledger={sources:{
+    'ig-AB_cD-ef':{url:'https://www.instagram.com/p/AB_cD-ef/'},
+    'ig_Ab_-1':{},'tt-route-123':{},'ins:xyZ':{},'raw_xYz':{},
+    'credit':{url:'https://www.instagram.com/reel/Ab_-1/'}
+  },cycles:[{source_ids:['ig-AB_cD-ef']},{source_ids:['credit']}]};
+  for(const [id,keys,cycles] of [['AB_cD-ef',1,1],['cD-ef',0,0],['Ab_-1',2,1],
+    ['xyZ',1,0],['xYz',0,0],['123',1,0],['ab_cd-ef',0,0]]){
+    const result=lookup(ledger,{id});
+    assert.equal(result.exact_source_key_hits.length,keys,id);
+    assert.equal(result.exact_recorded_source_id_hits.length,cycles,id);
+  }
+  assert.equal(postId('https://www.xiaohongshu.com/red_video/'+note),note);
 });

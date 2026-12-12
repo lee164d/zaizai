@@ -66,7 +66,13 @@ function snapshot(configPath, clock = new Date()) {
   const session = json(config.paths.active_session);
   if (config.phase === 'searching') {
     if (session.state !== 'searching') reasons.push('Active session is not searching');
-    if (session.window?.start_utc !== config.window.start_utc || session.window?.end_utc !== config.window.end_utc) reasons.push('Config/session window mismatch');
+    const sameInstant = (a,b) => a == null || b == null ? a === b :
+      new Date(a).getTime() === new Date(b).getTime();
+    const sw = session.window;
+    if (!sameInstant(sw?.start_utc, config.window.start_utc) ||
+        !sameInstant(sw?.end_utc, config.window.end_utc) ||
+        (sw?.unbounded !== undefined && sw.unbounded !== (config.window.unbounded === true)))
+      reasons.push('Config/session window mismatch');
     if (session.instruction_revision !== config.instruction_revision) reasons.push('Config/session instruction revision mismatch');
   }
   return { config, skill_text: text, qa_text: qaText, qa_path: qaPath, search_module_path: modulePath, search_module_text: moduleText, hashes, fingerprint: stableSha(hashes), checked_at_utc: clock.toISOString(), can_search: reasons.length === 0, reasons };

@@ -6,8 +6,18 @@ const path = require('node:path');
 function normalize(text) { return String(text).normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ''); }
 function lookup(ledger, { id = null, prefix = null, terms = [] } = {}) {
   const cycles = ledger.cycles || [], sources = Object.entries(ledger.sources || {});
-  const byRecordedId = id ? cycles.filter(c => (c.source_ids || []).some(x => String(x) === id)) : [];
-  const byKey = id ? sources.filter(([key]) => key === id || key.endsWith('_' + id) || key.endsWith('/' + id) || key.endsWith(':' + id)) : [];
+  // Some older cycles point to a ledger key, not to the bare post ID.
+  // An underscore or dash can be part of the Instagram shortcode itself.
+  const byKey = id ? sources.filter(([key,value]) => {
+    if (key === id) return true;
+    const fromUrl = postId(value?.url);
+    if (fromUrl) return fromUrl === id;
+    const legacy = /^(?:tt-route|tt|tiktok|ig|ins|instagram|xhs|xiaohongshu)[_:/-](.+)$/.exec(key);
+    return legacy?.[1] === id;
+  }) : [];
+  const exactKeys = new Set(byKey.map(([key]) => key));
+  const byRecordedId = id ? cycles.filter(c => (c.source_ids || []).some(x =>
+    String(x) === id || exactKeys.has(String(x)))) : [];
   const byAudio = id ? sources.filter(([, value]) => value.audio_id != null && String(value.audio_id) === id) : [];
   const nodeAudio = id ? cycles.flatMap(c => (c.nodes || []).filter(n => n.visible_basis?.audio_id != null && String(n.visible_basis.audio_id) === id).map(n => ({ cycle_id: c.cycle_id, node_id: n.node_id, url: n.visible_basis.url || null, audio_id: n.visible_basis.audio_id, audio_heard: n.visible_basis.audio_heard ?? null }))) : [];
   const words = terms.filter(Boolean).map(String);
@@ -40,7 +50,7 @@ function postId(raw) {
   const host = u.hostname.replace(/^(www|m)\./, '');
   const path = u.pathname;
   if (host === 'xiaohongshu.com')
-    return path.match(/^\/(?:explore|search_result|discovery\/item|user\/profile\/[^/]+)\/([a-f0-9]{24})\/?$/i)?.[1] || null;
+    return path.match(/^\/(?:explore|red_video|search_result|discovery\/item|user\/profile\/[^/]+)\/([a-f0-9]{24})\/?$/i)?.[1] || null;
   if (host === 'tiktok.com')
     return path.match(/^\/@[^/]+\/(?:video|photo)\/(\d+)\/?$/)?.[1] || null;
   if (host === 'instagram.com')
