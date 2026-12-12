@@ -1,7 +1,10 @@
-# 当前状态
+# 当前进度 · 2026-12-12
 
-**2026-12-04 · 女性 KOL 参考库 V1 已入库。** 中国、日本、韩国各 10 位，共 30 位，编号 01–30。本轮新增 28 位，沿用并复核日本既有 2 位。 [头像名录与筛选逻辑](docs/research/female-kol-v1/README.md) · [编号名单与原帖](docs/research/female-kol-v1/KOL_ROSTER.md)
+**下一步建议**　用同一个生活片段对比在在「看见」与「补一步」。先问陌生观众发生了什么，再看他们想不想看这对搭档的下一集。[试作卡](docs/production/TEST_CARD.md)
 
-本轮按 7 天窗口完成作者资格核验。后续若追当期同 BGM 跟拍或筛制作参考，按 [搜寻模块 V1](docs/research/SEARCH_MODULE.md) 对最新原帖重新核验。启动下一轮时以当期授权与配置开工。 [完整 Skill](.agents/skills/zaizai-comment-core-search/SKILL.md) · [Q&A](docs/QA.md) · [运行说明](docs/SEARCH_SETUP.md)
+| 已有证据 | 仍待验证 |
+| --- | --- |
+| [中日韩 30 位女性创作者](docs/research/female-kol-v1/README.md) · [搜寻复盘](docs/research/observer-source-20261210/README.md) | 原作里的满足能否在短片里保留 |
+| [四组关键帧](docs/production/STILL_REPLICATION.md) · [身体校准](docs/production/BODY_CONSISTENCY.md) | 跨帧动作、陌生人读法、连续追看与实际转化 |
 
-[当前视觉参照](docs/characters/APPROVED_REFERENCES_20261115.md) · [试作与视频流程](docs/production/VIDEO_WORKFLOW.md) · [早期评论深读记录](docs/research/COMMENT_CORE_ALIGNMENT.md) · [2026-11-07 历史状态](https://github.com/lee164d/zaizai/blob/d370ecdadab349e40948a21654b0d6c92e5f9019/STATUS.md)
+[研究入口](MARKET_RESEARCH.md) · [制作流程](docs/production/VIDEO_WORKFLOW.md) · [此前进度](https://github.com/lee164d/zaizai/blob/4ffe9e881ad2b3aebc77ec5d328f89bdd8a8163a/STATUS.md)
