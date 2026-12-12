@@ -1,7 +1,7 @@
 {
   "schema_version": "zaizai-search-current-v1",
-  "search_module_version": "1.0.0",
-  "instruction_revision": "20261201-search-module-v1",
+  "search_module_version": "1.1.0",
+  "instruction_revision": "20261212-evidence-and-adaptation",
   "search_mode": "market_reference",
   "root": {
     "name": null,
@@ -14,7 +14,7 @@
       "japan",
       "south_korea"
     ],
-    "creator_direction": "相近生活阶段、本人制作或主导表达的真实女性；身份、处境按公开证据核验。"
+    "creator_direction": "日常候选限女性个人主导的原创短视频，核公开处境与身份。专项按当期授权单列。"
   },
   "gates": {
     "original_age_max_hours": 72,
@@ -41,7 +41,8 @@
       },
       "target_posts_and_comments_required": true
     },
-    "unknown_policy": "边界赞、原发、身份或评论缺字段时留待核，保留原显示与观察时间。"
+    "unknown_policy": "时点、时长、边界赞、原发、身份或评论不足时留待核，保留原显示和观察时间。",
+    "original_duration_max_seconds": 30
   },
   "comment_policy": {
     "root_target": 10,
@@ -57,11 +58,11 @@
     ],
     "follow_relevant_threads": true,
     "store_before_continue": true,
-    "promotion": "多个独立事件的实际评论支持同一具体观看回报时记录为收敛，测试规模按当期授权。"
+    "promotion": "分别核接力、同一回报、可比前窗的上升，根评和子回复分列，具体口径见 MARKET_RESEARCH.md。"
   },
-  "dialogue_policy": "每步在当前对话写实见、去留与下一步；转支或收尾给真实来路及覆盖缺口。",
+  "dialogue_policy": "实见与原帖 → 支持、反例及分母 → 去留 → 下一步。换路保留首次来路，轮末交一张带原画面与评论位置的时间线。",
   "latest_user_rules": [
-    "将正式搜寻模块 V1 作为项目当前研究基线。每轮开工从当期实际指令与授权填写市场、起点、窗口、参数及操作范围。"
+    "每日从空候选开工，入口按本轮任务选。历史查重，不默认续窗或开放账号操作。"
   ],
   "authorization_note": "仓库方法默认值。用户账号操作、明确窗口与实时搜寻由当轮授权及本地状态设定。"
 }
