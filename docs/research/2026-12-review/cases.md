@@ -2,7 +2,7 @@
 
 [回决策图](README.md) · [先看跨行业对照](industry.md) · [作者](../author-routes.md) · [观察源](../observer-routes.md)
 
-本页 20 个作品与行业页 13 个作品组成这轮深浅不一的 33 项对照。**赞为站内快照，倍数为第三方同作者、同发布时长的播放比较**。R 是本次排序里的一级评论，子回复单注。无法分清层级的用可见项。数字说明这批看到了什么，不能推算观众比例。中文为概括，评论里的猜想不写成剧情事实。未实听不判节拍。
+原对照 33 件，行业页 13 件，本页前三节 20 件。末节另核 5 件，合计 38 件。**赞为站内快照，倍数为第三方同作者、同发布时长的播放比较**。R 是本次排序里的一级评论，子回复单注。无法分清层级的用可见项。数字说明这批看到了什么，不能推算观众比例。中文为概括，评论里的猜想不写成剧情事实。未实听不判节拍。
 
 <a id="room"></a>
 
@@ -51,3 +51,18 @@
 | C1 [Chef Gary · 订单旺季](https://www.instagram.com/reel/DgFqg1VJ9KJ/) 11/23，102.1 万赞 | 踩奶配缺人题面。R2/3/6/7 给角色安排试吃、帮工或经理等位置。R8 看帽子，R10 继续加单。[第三方](https://shorti.ai/en/v/instagram_DgFqg1VJ9KJ)列 11/24 | 自然猫动作对照。具体职业由题面提供。合成状态未核，不计入 AI 样本。 |
 
 A3 有 AI 内容说明，P1、P2、P4 依据作品声明与公开资料，P3 依据主页说明。标识来源不等同于技术鉴定。角色有线下延展时仍要核事实。[韩国仓鼠快闪](https://view.asiae.co.kr/article/2026111214472557597)把上班处境延续到文具，活动已结束，未见销售归因。[巴拉圭报道](https://www.lanacion.com.py/lnpop/2026/11/11/viral-el-gato-critico-que-se-enamoro-de-paraguay/)用当地饮食落地旅行猫，属外部报道线索，不计入上述原作数。
+
+
+<a id="series"></a>
+
+## 延伸核验 · 观众想转给谁，又会为谁回来
+
+以下 5 件 Instagram 原作另算。抽看原片，按首十个一级评论位置，含空项，内层另列。两对各来自同一账号。只能比较评论指向，不能据此给不同观众、账号或发布时间排高低。
+
+| 两种用途 | 原帖与反例 | 对在在的取舍 |
+|---|---|---|
+| 发给一个具体的人 | E1 [Evildogi 姐妹篇](https://www.instagram.com/reel/DgahK15tS7s/) 12/2，4.4 万赞，分享图标 19.8 万。R1/2/4/6 明说已发，R4 还写了对方反应。E2 [同日洗衣篇](https://www.instagram.com/reel/DgbEhjDB1PO/) 9,569 赞，分享图标 1.5 万。衣服干了就收，狗却拿起喷壶。R5 说给儿子看了，他也想学。两条都有 AI 标记和明确的转发提示。[第三方发现路径](https://findra.art/magazine/evildogi-five-reels-a-night-a-merch-shop-and-three-tool-partners) | 分享次数、自述发过、当面给人看，分三栏。先遮掉指令，观众还能想起谁？喷壶让人提前猜到选择，在在可借时机，不能借制造麻烦。 |
+| 要续集，还是在评价这一集 | E4 [Kanini 说玩笑的分寸](https://www.instagram.com/reel/Dexe5ekhxGR/) 10/22，页显 1 万赞。R1/4/9 要下一集，展开 R1 的 4 条回复，有人嫌这条挤掉正片。E5 [同号第三集](https://www.instagram.com/reel/DeqOYBZIIH9/) 10/19，75.5 万赞，前十未见明确催更。R3 不好意思承认在看，其下首五条四条认同，一条表情。两帖均标 AI。[墨西哥报道](https://www.cronica.com.mx/tendencias/2026/10/24/quien-es-y-que-hace-la-perrita-kanini-la-nueva-influencer-y-protagonista-de-las-perrinovelas-con-ia/) | 催更可能反对当前这一条。先认清观众在等哪个结果，再看他们能否说出角色的一贯做法。 |
+| 追故事和读懂当下 | E3 [Kusha Kapila × Underneat 第十一集](https://www.instagram.com/reel/DeWI_YqSvKh/) 10/11，1.9 万赞。有观看系列入口。R3 希望别完结，R5/10 入迷，R1/9 谈关系抉择。首三条获作者赞。[14 集计划](https://www.buzzincontent.com/branded-content/kusha-kapila-to-roll-out-likhe-jo-khat-tujhe-as-14-part-instagram-series-12590539)与[公司自报全平台约 2,187 万播放](https://thebrandbeats.in/the-category-has-to-stop-selling-insecurities-underneats-vimarsh-razdan-on-shapewear-marketing/)分列 | 愿意继续看、能复述这次选择、能主动想起上一集，分别验证。无粉丝分组，不判陌生观众能否看懂。 |
+
+**经营上只认测得到的那一步。** [Meta 10/22](https://about.fb.com/br/news/2026/10/numero-de-seguidores-nao-determina-o-alcance/)说明同一人重播会重复计，公开播放可含付费。E1 的[抱枕页](https://evildogofficial.com/products/custom-shape-plush-pillow-flying-evildog)证明商品上架。[骑士猫分集页](https://www.knightcat.ai/series)及[11/4 报道](https://www.baijing.cn/article/id-57243)能查连续剧情和二创，初次走红已在窗外。官网和报道只补系列证据。[墨西哥 TikTok 11/3 披露](https://newsroom.tiktok.com/tiktok-live-record-ventas-1-millon-mega-noviembre?lang=es-419)的 Monserrat Meraz 按场合配衣，10 小时直播约 620 万曝光、18.7 万观众、售出逾 4,100 件。平台给了交易口径，件数仍不能换算独立买家、退款后收入或短片效果。
