@@ -16,12 +16,12 @@ metadata:
 
 ## 选择入口并一直核到作品
 
-依[入口选择](../../../docs/research/SEARCH_MODULE.md#开工与入口选择)从个人、观察号或指定线索开工。两路首发发现分开、事件合并。先用 `scripts/check-source.cjs` 查完整作品 ID，再判同账号和事件。保留上一跳与真实署名、标签、挂载音源或定向检索区别。读[评论细则](references/comments.md)再评，指向具体片段，核竞争解释、实读分母和回复归属。需要看作者时核目标站本人和不同非置顶原创。
+依[入口选择](../../../docs/research/SEARCH_MODULE.md#开工与入口选择)从个人、观察号或指定线索开工。两路首发发现分开、事件合并。先用 `scripts/check-source.cjs --runs <outputs绝对路径> --id <完整作品ID>` 查本轮和历史，有分散账本就追加 `--ledger`，再判同账号和事件。保留上一跳与真实署名、标签、挂载音源或定向检索区别。读[评论细则](references/comments.md)再评，指向具体片段，核竞争解释、实读分母和回复归属。需要看作者时核目标站本人和不同非置顶原创。
 
 ## 对话、标记与交付
 
 在[右侧原生页](references/browser.md)操作。逐节点说出实见、反例、取舍和下一步。转支前把原画面、片内时点、评论位置与来路保存为同一节点。遇阻记录缺口换路。本轮明确授权才标记，保留可核前后状态。按[制作参考](references/production.md)和[结果卡](../../../docs/production/TEST_CARD.md)处理获准的试作。
 
-截止停止新增搜寻、展开与标记。审计证据、覆盖缺口和故障，分开计搜寻、等待、整理与制作时间。只清理确认由本轮开启的工作页，需交接的自有页保留。最后一律按[时间线复盘](../../../docs/research/SEARCH_MODULE.md#search-timeline-closeout)交一图、出处与决定。
+暂停用 `preflight.cjs pause` 取消旧回执效力。截止停止新增搜寻、展开与标记。审计证据、覆盖缺口和故障，分开计搜寻、等待、整理与制作时间。只清理确认由本轮开启的工作页，需交接的自有页保留。最后一律按[时间线复盘](../../../docs/research/SEARCH_MODULE.md#search-timeline-closeout)交一图、出处与决定，交付时用 `preflight.cjs close` 关闭本轮。
 
 <!-- END-OF-SKILL: zaizai-comment-core-search -->

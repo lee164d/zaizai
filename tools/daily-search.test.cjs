@@ -38,7 +38,7 @@ test('named runs reject nested paths',()=>assert.throws(()=>initialize(process.c
 
 // No live session or social media access. All inputs stay inside this test directory.
 test('run isolation, paused receipt, replay and hard deadline',t=>{
-  const {snapshot,ack,verify,END,requiredUnderstanding}=
+  const {snapshot,ack,verify,stopRun,END,requiredUnderstanding}=
     require('../.agents/skills/zaizai-comment-core-search/scripts/preflight.cjs');
   const root=fs.mkdtempSync(path.join(os.tmpdir(),'zaizai-session-'));
   t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
@@ -80,8 +80,22 @@ test('run isolation, paused receipt, replay and hard deadline',t=>{
   assert.throws(()=>ack(cfg,box,b,'second',now),{code:'EEXIST'});
   assert.equal(verify(cfg,b,'first',now).can_search,true);
   assert.throws(()=>verify(cfg,b,'first',stop),/deadline/);
-  ack(cfg,box,path.join(dir,'receipt-second.json'),'second',now);
+  assert.equal(stopRun(cfg,'pause',now).state,'paused');
+  const frozen=read(session);
+  assert.equal(frozen.last_skill_read_receipt,null);
+  assert.deepEqual(frozen.skill_read_receipts,[b]);
+  assert.equal(snapshot(cfg,now).can_search,false);
+  put(session,{...frozen,state:'searching'});
   assert.throws(()=>verify(cfg,b,'first',now),/registered/);
+  const latest=path.join(dir,'receipt-second.json');
+  ack(cfg,box,latest,'second',now);
+  assert.equal(verify(cfg,latest,'second',now).can_search,true);
+  assert.equal(stopRun(cfg,'close',stop).actual_completed,true);
+  assert.equal(read(session).window.end_utc,'2026-12-12T02:00:00Z');
+  put(session,{...read(session),state:'searching'});
+  assert.equal(snapshot(cfg,now).can_search,false);
+  assert.throws(()=>stopRun(cfg,'pause',now),/active or paused/);
+  assert.throws(()=>verify(cfg,b,'first',now),/completed/);
 });
 
 test('exact shortcodes in old source maps and their cycles',()=>{
@@ -97,4 +111,34 @@ test('exact shortcodes in old source maps and their cycles',()=>{
     assert.equal(result.exact_recorded_source_id_hits.length,cycles,id);
   }
   assert.equal(postId('https://www.xiaohongshu.com/red_video/'+note),note);
+});
+
+test('multi-ledger search preserves earlier hits, deduplicates runs and fails on missing inputs',t=>{
+  const {execFileSync,spawnSync}=require('node:child_process');
+  const script=require.resolve('../.agents/skills/zaizai-comment-core-search/scripts/check-source.cjs');
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'zaizai-runs-'));
+  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+  const a=path.join(dir,'a.json'),b=path.join(dir,'b.jsonl');
+  fs.writeFileSync(a,JSON.stringify({sources:{['xhs-'+note]:{}},cycles:[]}));
+  fs.writeFileSync(b,JSON.stringify({text:'preview '+note}));
+  const cfg=(name,ledger)=>{
+    const d=path.join(dir,name);
+    fs.mkdirSync(d);
+    fs.writeFileSync(path.join(d,'search-current.json'),JSON.stringify({paths:{ledger}}));
+  };
+  cfg('r1',a);cfg('r2',b);cfg('r3',b);
+  for (const flags of [['--ledger',a,'--ledger',b],['--runs',dir,'--ledger',b]]) {
+    const ans=JSON.parse(execFileSync(process.execPath,[script,...flags,'--id',note],{encoding:'utf8'}));
+    assert.equal(ans.checked,2);
+    assert.equal(ans.ledgers_with_post_hits,1);
+    assert.equal(ans.hits.find(h=>h.ledger===fs.realpathSync(a)).keys.length,1);
+    assert.equal(ans.hits.find(h=>h.ledger===fs.realpathSync(b)).alias,1);
+  }
+  const bad=(...flags)=>spawnSync(process.execPath,[script,...flags,'--id',note],{encoding:'utf8'});
+  assert.notEqual(bad('--ledger',a,'--id',note).status,0);
+  cfg('r4',path.resolve(dir,'..','other.json'));
+  assert.match(bad('--runs',dir).stderr,/outside selected/);
+  assert.notEqual(bad('--ledger',a,'--ledger',path.join(dir,'missing')).status,0);
+  fs.writeFileSync(a,'{}');
+  assert.throws(()=>readLedger(a),/Unsupported ledger/);
 });

@@ -59,7 +59,12 @@ function postId(raw) {
 }
 function readLedger(file) {
   const data = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '');
-  if (!/\.(ndjson|jsonl)$/i.test(file)) return JSON.parse(data);
+  if (!/\.(ndjson|jsonl)$/i.test(file)) {
+    const value = JSON.parse(data);
+    if (!value || (!Array.isArray(value.cycles) && !(value.sources && typeof value.sources === 'object')))
+      throw Error('Unsupported ledger: ' + file);
+    return value;
+  }
   const cycles = [];
   for (const [index,line] of data.split(/\r?\n/).entries()) {
     if (!line.trim()) continue;
@@ -80,19 +85,67 @@ function readLedger(file) {
   }
   return {cycles};
 }
-function main(argv) {
-  const args = { terms: [] };
-  for (let i = 0; i < argv.length; i += 2) {
-    if (!argv[i + 1]) throw Error('Use --ledger ABS [--id COMPLETE_ID] [--prefix VISIBLE_PREFIX] [--term ALIAS]');
-    if (argv[i] === '--term') args.terms.push(argv[i + 1]);
-    else if (argv[i] === '--id') args.id = argv[i + 1];
-    else if (argv[i] === '--prefix') args.prefix = argv[i + 1];
-    else if (argv[i] === '--ledger') args.ledger = argv[i + 1];
-    else throw Error('Unknown flag: ' + argv[i]);
+// Only the explicitly chosen output root and its immediate run configurations.
+// Shared ledgers are read once. A broken entry stops the query, never a false "new".
+function ledgersFromRuns(folder) {
+  if (!path.isAbsolute(folder)) throw Error('--runs requires an absolute output directory');
+  const root = fs.realpathSync(folder);
+  function local(file) {
+    if (!file || !path.isAbsolute(file)) throw Error('Missing absolute ledger path');
+    const bound = p => {
+      const rel = path.relative(root, p);
+      if (!rel || rel === '..' || rel.startsWith('..' + path.sep) || path.isAbsolute(rel))
+        throw Error('Run input outside selected output directory: ' + p);
+    };
+    bound(file);
+    const canonical = fs.realpathSync(file);
+    bound(canonical);
+    return canonical;
   }
-  if (!args.ledger || !path.isAbsolute(args.ledger) || !(args.id || args.prefix || args.terms.length)) throw Error('An absolute ledger and visible ID/prefix/term are required');
-  const ledger = readLedger(args.ledger);
-  console.log(JSON.stringify(lookup(ledger, args), null, 2));
+  const files = new Set();
+  for (const dir of fs.readdirSync(root,{withFileTypes:true})) {
+    if (!dir.isDirectory() || dir.isSymbolicLink()) continue;
+    const cfg = path.join(root,dir.name,'search-current.json');
+    if (!fs.existsSync(cfg)) continue;
+    const data = JSON.parse(fs.readFileSync(local(cfg),'utf8').replace(/^\uFEFF/,''));
+    files.add(local(data.paths?.ledger));
+  }
+  if (!files.size) throw Error('No run configurations found under selected output directory');
+  return [...files].sort();
 }
-module.exports = { lookup, normalize, readLedger, postId };
+function checkLedgers(files, args) {
+  const checked = [...new Set(files.map(p=>fs.realpathSync(p)))];
+  if (!checked.length) throw Error('No ledgers supplied');
+  if (checked.length === 1) return {ledger:checked[0], ...lookup(readLedger(checked[0]),args)};
+  const hits = [];
+  for (const ledger of checked) {
+    const result = lookup(readLedger(ledger),args);
+    const {exact_recorded_source_id_hits:cycles,exact_source_key_hits:keys,exact_audio_id_hits:audio,
+      mention_or_alias_only_count:alias,mention_or_alias_only_latest:notes}=result;
+    if (cycles.length || keys.length || audio.length || alias)
+      hits.push({ledger,cycles,keys,audio,alias,notes});
+  }
+  return {query:{id:args.id,prefix:args.prefix,terms:args.terms}, checked:checked.length,
+    ledgers_with_post_hits:hits.filter(h=>h.cycles.length || h.keys.length).length, hits,
+    interpretation:'Only configured ledgers checked. An alias, preview or mention is not proof of a viewed post. Reconcile events and authors separately.'};
+}
+function main(argv) {
+  const args = { terms: [] }, files = [];
+  for (let i=0; i<argv.length; i+=2) {
+    const flag = argv[i], value = argv[i+1];
+    if (!value) throw Error('Supply a value for '+flag);
+    if (flag === '--term') args.terms.push(value);
+    else if (flag === '--id' || flag === '--prefix') {
+      const key=flag.slice(2);
+      if (args[key]) throw Error('Specify only one '+flag);
+      args[key]=value;
+    } else if (flag === '--ledger' && path.isAbsolute(value)) files.push(value);
+    else if (flag === '--runs') files.push(...ledgersFromRuns(value));
+    else throw Error('Unknown flag or invalid absolute path: ' + flag);
+  }
+  if (!files.length || !(args.id || args.prefix || args.terms.length))
+    throw Error('Use --ledger ABS or --runs OUTPUTS_ABS with --id COMPLETE_ID, --prefix PREFIX or --term ALIAS');
+  console.log(JSON.stringify(checkLedgers(files,args),null,2));
+}
+module.exports = { lookup, normalize, readLedger, postId, ledgersFromRuns, checkLedgers };
 if (require.main === module) { try { main(process.argv.slice(2)); } catch (error) { console.error(error.message); process.exitCode = 1; } }

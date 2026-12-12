@@ -12,7 +12,7 @@
 
 用本轮唯一名称建立空状态，例如 `node tools/init-comment-search.cjs --run 20261212-xhs-01`。输出在 `outputs/search-20261212-xhs-01/`。继续同一轮用它的配置，核对 session、阶段和截止时间。新一天重新建轮，不顺延授权，不改旧账本。在当前委托明确要做两路时，分路记首次发现，共用本轮查重。
 
-按原帖完整 ID 查当前和可用的历史账本，例 `node .agents/skills/zaizai-comment-core-search/scripts/check-source.cjs --ledger <绝对路径> --id 6b1bc6ac000000000c00e88f`。兼容原 JSON、逐行 NDJSON 和 JSONL。顶层原帖链接和声明的作品 ID 可命中，主页预览、嵌套链接和昵称仅作提示。检查命中记录的去留、账号和事件，未打开、受阻及已审分开。换平台或换剪辑仍需核对是否同一件事。
+查当前和历史用 `node .agents/skills/zaizai-comment-core-search/scripts/check-source.cjs --runs <outputs绝对路径> --id 6b1bc6ac000000000c00e88f`。只读下一级目录中 search-current.json 指向的目录内账本，按实际文件去重。分散目录可追加多个 `--runs`，单份或未配置的另加 `--ledger <账本绝对路径>`。多账本报告各自文件和命中数。缺文件或无法解析先记录查重缺口，按有依据的范围继续。兼容原 JSON、逐行 NDJSON 和 JSONL。顶层原帖链接和声明的作品 ID 可命中，主页预览、嵌套链接和昵称仅作提示。检查命中记录的去留、账号和事件，未打开、受阻及已审分开。换平台或换剪辑仍需核对是否同一件事。
 
 ## 旧格式初始化（兼容）
 
@@ -39,6 +39,8 @@ node .agents/skills/zaizai-comment-core-search/scripts/preflight.cjs verify --co
 理解JSON填写 `full_skill_read:true`、`qa_read:true`、实际 `fingerprint`、`end_marker`。再用本轮实际内容填写 `root_and_audience`、`effective_gates`、`comment_promotion`、`like_scope`、`window_and_next_step` 和 `browser_qa`。在窗口与下一步里写清入口能交付什么对象、下一动作检验什么。规则或指纹变化时读新文本。预检检查文件、期限和回执的一致性，实际语义与浏览结果由当步核验。
 
 原始截图、完整浏览日志、音视频、本地主控状态、账号授权和在途窗口留在本地。跨环境绑定实际角色参照，按 [已确认视觉材料](characters/APPROVED_REFERENCES_20261115.md) 核对身份与姿态。 [早期 Skill 封装研究](research/skill-authoring-20261107/RESEARCH.md)
+
+暂停用 `node .agents/skills/zaizai-comment-core-search/scripts/preflight.cjs pause --config <当前配置绝对路径>`，已交付收尾用同一命令把 `pause` 换成 `close`。两者仅写该轮 session，清空当前回执指针，保留历史、截止和账本，配置阶段仍表示原计划。暂停后恢复要在原授权内同步状态，再 inspect、ack、verify。已关闭的轮次不能恢复为搜寻。
 
 回执名称必须是新文件。暂停时生成的回执只能留档，恢复时以本次登记的最新回执核验。历史账本根级的 `url / link / href / u` 支持按作品链接查重。`source` 有时指向上一跳，仅当链接与本行作品 ID 一致时计入。查到记录须再看当时是预览、拦截或实开。
 
