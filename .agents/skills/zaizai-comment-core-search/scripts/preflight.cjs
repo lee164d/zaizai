@@ -90,7 +90,7 @@ function ack(configPath, understandingPath, receiptPath, invocation, clock = new
     limitation: 'Records the operator acknowledgment and current file fingerprints; does not prove semantic comprehension or browser execution.'
   };
   fs.mkdirSync(path.dirname(target), { recursive: true });
-  fs.writeFileSync(target, JSON.stringify(receipt, null, 2) + '\n');
+  fs.writeFileSync(target, JSON.stringify(receipt, null, 2) + '\n', { flag: 'wx' });
   if (snap.can_search) {
     const activePath = snap.config.paths.active_session;
     const active = json(activePath);
@@ -109,6 +109,9 @@ function verify(configPath, receiptPath, invocation, clock = new Date()) {
   const readAt = new Date(receipt.read_at_utc);
   if (!Number.isFinite(readAt.getTime()) || readAt > clock) throw Error('Invalid receipt time');
   if (!snap.can_search) throw Error(snap.reasons.join('; '));
+  const active = json(snap.config.paths.active_session);
+  if (active.last_skill_read_receipt !== path.resolve(receiptPath))
+    throw Error('Receipt is not the latest acknowledgment registered in this session');
   return { can_search: true, invocation, checked_at_utc: clock.toISOString(), deadline_utc: snap.config.window.end_utc, fingerprint: snap.fingerprint };
 }
 function main(argv) {

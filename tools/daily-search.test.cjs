@@ -24,7 +24,52 @@ test('old cycles, new line records, previews, corrupt lines',t=>{
   assert.equal(r.exact_recorded_source_id_hits.length,1);
   assert.equal(r.mention_or_alias_only_count,1);
   assert.equal(lookup(l,{id:'N1'}).exact_recorded_source_id_hits.length,0);
+  const aliases = path.join(root,'aliases.jsonl');
+  const rows = [{link:url}, {href:url}, {u:url}, {source:url,id:note}, {source:url,id:'different'}];
+  fs.writeFileSync(aliases,rows.map(x=>JSON.stringify(x)).join('\n'));
+  const aliasResult=lookup(readLedger(aliases),{id:note});
+  assert.equal(aliasResult.exact_recorded_source_id_hits.length,4);
+  assert.equal(aliasResult.mention_or_alias_only_count,1);
+  fs.unlinkSync(aliases);
   fs.appendFileSync(p,'{');
   assert.throws(()=>readLedger(p),/line 3/);
 });
 test('named runs reject nested paths',()=>assert.throws(()=>initialize(process.cwd(),'../x'),/run ID/));
+
+// No live session or social media access. All inputs stay inside this test directory.
+test('run isolation, paused receipt, replay and hard deadline',t=>{
+  const {snapshot,ack,verify,END,requiredUnderstanding}=
+    require('../.agents/skills/zaizai-comment-core-search/scripts/preflight.cjs');
+  const root=fs.mkdtempSync(path.join(os.tmpdir(),'zaizai-session-'));
+  t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
+  const put=(p,data)=>fs.writeFileSync(p,JSON.stringify(data));
+  const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+  const inputs=['config/comment-search-defaults.json','MARKET_RESEARCH.md','docs/QA.md',
+    'docs/production/TEST_CARD.md','docs/research/SEARCH_MODULE.md','.agents/skills/zaizai-comment-core-search/SKILL.md'];
+  for(const rel of inputs){
+    const dst=path.join(root,rel);
+    fs.mkdirSync(path.dirname(dst),{recursive:true});
+    fs.copyFileSync(path.join(__dirname,'..',rel),dst);
+  }
+  const cfg=initialize(root,'trial').config_path;
+  const dir=path.dirname(cfg),box=path.join(dir,'understanding.json');
+  assert.throws(()=>initialize(root,'trial'),/Existing run/);
+  const c=read(cfg),session=c.paths.active_session,active=read(session);
+  const now=new Date('2026-12-12T00:00:01Z'),stop=new Date('2026-12-12T02:00:00Z');
+  assert.equal(snapshot(cfg,now).can_search,false);
+  c.phase='searching'; c.latest_user_rules=['Synthetic test fixture'];
+  c.window=active.window={start_utc:'2026-12-12T00:00:00Z',end_utc:stop.toISOString()};
+  put(cfg,c);put(session,active);
+  put(box,{...Object.fromEntries(requiredUnderstanding.map(k=>[k,'test fixture'])),
+    fingerprint:snapshot(cfg,now).fingerprint,full_skill_read:true,qa_read:true,end_marker:END});
+  const a=path.join(dir,'receipt-paused.json'),b=path.join(dir,'receipt-first.json');
+  assert.equal(ack(cfg,box,a,'paused',now).can_search,false);
+  active.state='searching';put(session,active);
+  assert.throws(()=>verify(cfg,a,'paused',now),/registered/);
+  assert.equal(ack(cfg,box,b,'first',now).can_search,true);
+  assert.throws(()=>ack(cfg,box,b,'second',now),{code:'EEXIST'});
+  assert.equal(verify(cfg,b,'first',now).can_search,true);
+  assert.throws(()=>verify(cfg,b,'first',stop),/deadline/);
+  ack(cfg,box,path.join(dir,'receipt-second.json'),'second',now);
+  assert.throws(()=>verify(cfg,b,'first',now),/registered/);
+});

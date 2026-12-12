@@ -8,7 +8,7 @@ function initialize(projectRoot,runName){
   if(runName&&fs.existsSync(scan))throw Error('Existing run preserved. Resume explicitly or choose a fresh run ID.');
   const configPath=path.join(scan,'search-current.json');
   if(fs.existsSync(configPath))throw Error('Existing search-current.json preserved; read and migrate it explicitly.');
-  const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
+  const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8').replace(/^\uFEFF/,''));
   const defaults=read('config/comment-search-defaults.json');
   const required=['docs/QA.md','MARKET_RESEARCH.md','docs/research/SEARCH_MODULE.md','docs/production/TEST_CARD.md','.agents/skills/zaizai-comment-core-search/SKILL.md'];
   for(const p of required)if(!fs.statSync(path.join(root,p),{throwIfNoEntry:false})?.isFile())throw Error('Missing repository input: '+p);

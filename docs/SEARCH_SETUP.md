@@ -40,6 +40,8 @@ node .agents/skills/zaizai-comment-core-search/scripts/preflight.cjs verify --co
 
 原始截图、完整浏览日志、音视频、本地主控状态、账号授权和在途窗口留在本地。跨环境绑定实际角色参照，按 [已确认视觉材料](characters/APPROVED_REFERENCES_20261115.md) 核对身份与姿态。 [早期 Skill 封装研究](research/skill-authoring-20261107/RESEARCH.md)
 
+回执名称必须是新文件。暂停时生成的回执只能留档，恢复时以本次登记的最新回执核验。历史账本根级的 `url / link / href / u` 支持按作品链接查重。`source` 有时指向上一跳，仅当链接与本行作品 ID 一致时计入。查到记录须再看当时是预览、拦截或实开。
+
 ## 轮末交付
 
 在本轮输出目录随搜寻保存证据文件，并用节点编号把账本、原帖画面和评论连起来。到截止时按[轮末固定步骤](research/SEARCH_MODULE.md#search-timeline-closeout)用已存材料审计并导出一张时间线图，与本轮报告放在一起。报告保留原帖链接及证据索引。

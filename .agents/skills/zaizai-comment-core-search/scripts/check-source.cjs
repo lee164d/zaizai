@@ -57,7 +57,11 @@ function readLedger(file) {
     try { row = JSON.parse(line); } catch { throw Error('Invalid ledger JSON on line ' + (index + 1)); }
     if (!row || typeof row !== 'object' || Array.isArray(row)) throw Error('Expected a ledger object on line ' + (index + 1));
     const declared = Array.isArray(row.source_ids) ? row.source_ids : [];
-    const ids = [...declared, row.note_id, row.post_id, row.video_id, postId(row.url)]
+    // Different runs used link, href and u. "source" may point at a parent.
+    const links = [row.url, row.u, row.link, row.href].map(postId).filter(Boolean);
+    const source = postId(row.source);
+    if (source && source === String(row.id)) links.push(source);
+    const ids = [...declared, row.note_id, row.post_id, row.video_id, ...links]
       .filter(x => (typeof x === 'string' && x.length > 0) || Number.isSafeInteger(x)).map(String);
     cycles.push({cycle_id: row.cycle_id || row.id || row.node || 'line-' + (index+1),
       chain_label: row.chain_label || row.author || row.creator || row.name || row.kind || null,
