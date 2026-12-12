@@ -47,3 +47,30 @@ node .agents/skills/zaizai-comment-core-search/scripts/preflight.cjs verify --co
 ## 轮末交付
 
 在本轮输出目录随搜寻保存证据文件，并用节点编号把账本、原帖画面和评论连起来。到截止时按[轮末固定步骤](research/SEARCH_MODULE.md#search-timeline-closeout)用已存材料审计并导出一张时间线图，与本轮报告放在一起。报告保留原帖链接及证据索引。
+
+### 从已选节点直接出图
+
+新版 JSON 账本的 `sources` 里，给要上图的原帖加 `timeline`。已有信息沿用原字段，缺评论写本轮停在哪一步。以下仅示范字段，填写本次实读内容和真实来源。
+
+```json
+{
+  "sources": {
+    "X1": {
+      "observed_at": "2026-12-12T09:48:00+08:00",
+      "via": "01 芭比小郭",
+      "url": "https://www.xiaohongshu.com/explore/6b1bc6ac000000000c00e88f",
+      "observed": "临考求招，递出一把透明尺。",
+      "decision": "留共同截止日，换景先检查会不会只像教技巧。",
+      "timeline": {
+        "frame": "frames/exam.jpg",
+        "at": "00:06",
+        "comment": "十条根评和十条回复中有四个疑问项，同文解释仅来自两人。"
+      }
+    }
+  }
+}
+```
+
+运行 `node tools/export-search-timeline.cjs <ledger.json路径> review.svg`。按查阅时间排成一张本地可点的 SVG，放在账本旁边。节点画面用同目录或下级目录的 PNG / JPEG。只给可直接用路径访问的 HTTPS 原页，图中链接不带查询参数和片段。图里嵌入截图，留作内部复核。重导要换文件名。旧账本原样保存，手工复盘同样适用。
+
+本地检查用 `node --test tools/daily-search.test.cjs`。会话文件须归属本轮配置所在目录或其下级。脚本只校验记录和顺序，未做联网查证。

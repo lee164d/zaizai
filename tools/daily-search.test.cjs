@@ -151,3 +151,28 @@ test('multi-ledger search preserves earlier hits, deduplicates runs and fails on
   fs.writeFileSync(a,'{}');
   assert.throws(()=>readLedger(a),/Unsupported ledger/);
 });
+
+test('offline timeline keeps chronological evidence, admits an explicit rejection, never rewrites an existing handoff',t=>{
+  const {generate}=require('./export-search-timeline.cjs');
+  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'zaizai-frames-'));
+  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+  const file=path.join(dir,'ledger.json');
+  fs.writeFileSync(path.join(dir,'shot.png'),Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=','base64'));
+  const item={observed_at:'2026-12-12T02:39:30Z',url:'https://www.instagram.com/p/ABC/?tracking=exclude',
+    via:'JP01',observed:'a & b <t>',decision:'cut',timeline:{frame:'shot.png',at:'card',comment:'not read'}};
+  const put=sources=>fs.writeFileSync(file,JSON.stringify({sources}));
+  put({later:item,earlier:{...item,observed_at:'2026-12-12T09:05:01+08:00'},skipped:{}});
+  const r=generate(file,'summary.svg'),doc=fs.readFileSync(r.output,'utf8');
+  assert.equal(r.nodes,2);
+  assert.ok(doc.includes('09:05')&&doc.indexOf('earlier')<doc.indexOf('later'));
+  assert.match(doc,/a &amp; b &lt;t&gt;/);
+  assert.doesNotMatch(doc,/tracking|<script/);
+  assert.throws(()=>generate(file,'summary.svg'),{code:'EEXIST'});
+  assert.throws(()=>generate(file,'../test.svg'),/filename/);
+  put({x:{...item,timeline:{...item.timeline,frame:__filename}}});
+  assert.throws(()=>generate(file,'another.svg'),/in this run/);
+  put({x:{...item,timeline:{...item.timeline,comment:''}}});
+  assert.throws(()=>generate(file,'another.svg'),/missing comment/);
+  assert.ok(!fs.existsSync(path.join(dir,'another.svg')));
+  put({});assert.throws(()=>generate(file,'empty.svg'),/Select evidence/);
+});

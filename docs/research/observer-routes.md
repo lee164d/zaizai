@@ -13,10 +13,14 @@
 - **同一企划**　JP01 的[评委](https://www.tiktok.com/@popteen_jp/video/7714926216171588885)、[选手](https://www.tiktok.com/@popteen_jp/video/7714928568928668949)、[结果](https://www.tiktok.com/@popteen_jp/video/7714930414384663814)同场同署名。三条都可找作者，只算一次企划，无独立接力。
 
 <details>
-<summary>12/12 上午再走四个入口，追到谁，停在哪一步</summary>
+<summary>12/12 上午实测八个入口，追到谁，停在哪一步</summary>
 
 - CN01 [观察帖](https://www.xiaohongshu.com/explore/6b19fc42000000001201db08)沿「脆皮捏捏」到[7 秒短片](https://www.xiaohongshu.com/explore/6b1a0fac000000000d005313)，详情 3.7 万赞。评论有人代入自家猫，也有人担心不舒服。标签未把职场压力一起带过来，女性个人主导亦未核实。
+- CN02 [双十二的窗](https://www.xiaohongshu.com/explore/6b1907930000000013007863)沿「百种生活一起享」看首批 15 张可配对卡片。6 张同为淘小宝，[示例一](https://www.xiaohongshu.com/explore/6b15770d000000002a011bac)和[示例二](https://www.xiaohongshu.com/explore/6b1a4972000000000d0393a3)只核预览。全组 12 张有数值，最高 491 赞。余 3 张未知。统一题面先按活动处理，不能证明起势。
+- CN10 [第一次见朋友](https://www.xiaohongshu.com/explore/6b1930ed000000000902e956) 44 秒、815 赞，按解释帖回溯，标签前两例显示 11/25 和 11/27。近期解释旧题，未见足够当窗证据。
 - JP01 [约会企划](https://www.tiktok.com/@popteen_jp/video/7717991627750526216) 814 赞，带到 [@rei_toy625](https://www.tiktok.com/@rei_toy625)，90.43 万粉。[本人近作](https://www.tiktok.com/@rei_toy625/video/7717970580091276550)访问失败。卡面 5.66 万播放不能填赞数，记访问缺口。
+- JP02 [ViVi 近期节目宣传](https://www.tiktok.com/@vivimag_official/video/7717602291271945493)可见 PR 标记、时长 59 秒。预告明确指向同一媒体的正片，未带回个人短视频。
+- JP03 [12/11 合集第二页](https://www.instagram.com/pu__nipuniko/p/Dgzuub1k9TY/)有玫瑰钩织袋。沿[署名](https://www.instagram.com/__yumin24__/)与主页互链到[12/2 同图](https://www.instagram.com/yum_handworks/p/Dgcc4CWJEk5/)，玩偶次序、舞鞋和钩针相同。此处只能证实此前已有，不判最早出处。
 - KR07 [圣诞花束](https://www.instagram.com/p/Dg1EuZJjtn-/)列品牌与 AI 来源，引导转给男友。查时未见评论，读不出实际转发对象。
 - KR08 [大学专业访谈](https://www.instagram.com/p/DgzklCJI5FL/)回到[受访者](https://www.instagram.com/mingzzi_119/)，24.5 万粉。[近期广告](https://www.instagram.com/reel/Dg1Lo65h_vY/)查时 43 分钟 48 赞，[词义短片](https://www.instagram.com/reel/DgzTpugyNNe/) 18 小时 1,611 赞。有人说“累”忽然听起来可爱。另一[受访者](https://www.instagram.com/dramabeliever/)首卡是 12/5 图文。入口带回了可核的作者，暂时没有过线短片。
 

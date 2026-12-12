@@ -10,6 +10,8 @@
 
 **当天实查提醒**　[30 的狗在门边伸掌](https://www.instagram.com/reel/Dg01akTyFTl/)这条有 AI 标示，查时 427 赞。只给这一条标明媒介，不能把它当实拍动物运动依据，也不外推全号。[27 的面包咖啡摊](https://www.instagram.com/p/Dg0xhdWksyM/)虽有 3 万赞，当时打开的是带 AI 标示的轮播，不能代替短视频或实际地点证明。
 
+**复看原帖**　10:37 和 11:07–08 查[24 的早餐](https://www.instagram.com/reel/Dg1A6ppopUU/)与[18 的吃饭睡着](https://www.instagram.com/reel/DgziJVVxz5T/)。分别为 5,572 → 6,416 赞和 5,904 → 5,955 赞。初查时片龄约两小时和十五小时。两条都未过线，不以增量比较作者，不重复计新帖。
+
 ## 近期审计
 
 12/10 至 12/12 凌晨有命中的 8 份记录。按当轮观察时点，**97 帖**（小红书 26、Instagram 52、TikTok 19）→ **85 有时长 → 37 条 ≤30 秒 → 19 条数值初筛（含待核时点） → 保守合为 15 组，来自 10 位 → 5 组优先看关系**。最后一步是编辑判断，其中 2 组是跨语种对照。历史抽样强度不同，不能拿这些数给作者排质量名次。
@@ -47,7 +49,7 @@
 | [27 Chingu Amiga（金秀珍）](https://www.instagram.com/chinguamiga/) | 优先 · 跨语种熟人误读 | 8 / 4 | [五组中四组过数字线。猜词和误用新词有双方反应，均跨发。](https://www.instagram.com/chinguamiga/reel/DgyPNify3b0/) [卡](https://www.instagram.com/chinguamiga/p/Dg0xhdWksyM/) |
 | [28 퍼피썬해피쌤（Sunyoung Kim）](https://www.instagram.com/happy_ssunn/) | 线索入口 · 角色操作与跨作者跳转 | 2 / 1 | [28.53 秒，约 38 分钟 135 赞，至约 21 小时 10.8 万赞。前轮另带出 be__river_。](https://www.instagram.com/happy_ssunn/reel/DgxCAe8yIu_/) [卡](https://www.instagram.com/happy_ssunn/reel/DgxCAe8yIu_/) |
 | [29 김샤브칼](https://www.instagram.com/voix.neutre/) | 暂缓 · 角色喜剧 | 3 / 0 | [怎样当酷女友约 53.7 秒，另一短片为旧舞蹈。本人显示名 김샤브칼。](https://www.instagram.com/voix.neutre/reel/DgpMdIwT2jO/) [卡](https://www.instagram.com/voix.neutre/p/DgrmNsuk-BP/) |
-| [30 찌기대기（찌대맘）](https://www.instagram.com/j___d_love/) | 专题保留 · 真实动物小动作 | 1 / 0 | [拍门 14.92 秒、4542 赞。V1 后脚跺地受到具体回应。](https://www.instagram.com/j___d_love/reel/DgyNU7VyD9f/) [卡](https://www.instagram.com/j___d_love/reel/Dg01akTyFTl/) |
+| [30 찌기대기（찌대맘）](https://www.instagram.com/j___d_love/) | 专题保留 · 动物小动作，逐帖核媒介 | 1 / 0 | [拍门 14.92 秒、4542 赞。V1 后脚跺地受到具体回应。](https://www.instagram.com/j___d_love/reel/DgyNU7VyD9f/) [卡](https://www.instagram.com/j___d_love/reel/Dg01akTyFTl/) |
 
 <details>
 <summary>逐条看 15 组初筛及跨站依据</summary>
