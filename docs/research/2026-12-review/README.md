@@ -10,10 +10,10 @@
 
 | 图 | 原作中最有用的分歧 | 在在怎么改 |
 |---|---|---|
-| 01 | [转帖](https://www.instagram.com/todayz_call/reel/DgzWMEsp9i2/)才 16 小时，[本人原作](https://www.instagram.com/somi_spot/reel/DgkNjc8ylD5/)已 6 天。反过来，[小号入口的 555 赞作品](https://www.xiaohongshu.com/explore/6b181ea2000000002a00d279)能带到[5.4 万赞的另一作者](https://www.xiaohongshu.com/explore/6b17926e000000000401b41f)。 | [两路分别记发现](../../../MARKET_RESEARCH.md)。以原作核新鲜度，以带回的新作调整入口。重复发现同一件事只补证。 |
+| 01 | [转帖](https://www.instagram.com/todayz_call/reel/DgzWMEsp9i2/)才 16 小时，[本人原作](https://www.instagram.com/somi_spot/reel/DgkNjc8ylD5/)已 6 天。反过来，[入口作者的 555 赞作品](https://www.xiaohongshu.com/explore/6b181ea2000000002a00d279)能带到[5.4 万赞的另一作者](https://www.xiaohongshu.com/explore/6b17926e000000000401b41f)。 | [两路分别记发现](../../../MARKET_RESEARCH.md)。以原作核新鲜度，以带回的新作调整入口。重复发现同一件事只补证。 |
 | 02 | [卧室](https://www.tiktok.com/@nataliireynoldss/video/7707418071387950350)与[试衣间](https://www.tiktok.com/@moncluscarol/video/7709201121386024214)同样拎包走人，前者有人想到回家收拾，后者有人担心店员。 | [换景先查后果归谁](../../production/STILL_REPLICATION.md#tag-grade-adaptation)。相似的姿势可以把自嘲变成给别人添麻烦。 |
 | 03 | [朋友换奶](https://www.xiaohongshu.com/explore/6b0d72c8000000002b01832d)下，有人点名记得忌口，也有人在意对方亲口承认是好朋友。[猜蛋糕](https://www.instagram.com/reel/Dfmwy0ky19Y/)前十根有七根落在同赞接龙。 | [保留原序和另一种解释](../SEARCH_MODULE.md#样本与评论)。区分画面可见、作者说明、观众读到。只选有对应证据的一层。 |
-| 04 | [抱机器](https://www.instagram.com/reel/Deb0HaTIFLm/)让观众预想下一次。[纸包回礼](https://www.xiaohongshu.com/explore/6ab213bb0000000038035ae3)留下前情，[做伞](https://www.xiaohongshu.com/explore/6ae80adf0000000027030a89)有人想起上次选书。[腿麻](https://www.instagram.com/reel/Dgr-M44RCI4/)用正在发生的身体反应让人看出变化。 | [一次试一件小事](../../production/TEST_CARD.md)。让动作带出关系，定稿、真实支点和生活动线仍要过关。角色可以通过提前注意到麻烦形成辨识度。 |
+| 04 | [抱机器](https://www.instagram.com/reel/Deb0HaTIFLm/)让观众预想下一次。[纸包回礼](https://www.xiaohongshu.com/explore/6ab213bb0000000038035ae3)留下前情，[做伞](https://www.xiaohongshu.com/explore/6ae80adf0000000027030a89)有人想起上次选书。[腿麻](https://www.instagram.com/reel/Dgr-M44RCI4/)用正在发生的身体反应让人看出变化。 | [一次试一件小事](../../production/TEST_CARD.md)。定稿、支点和生活动线要过关。[三张动作对照](../../production/STILL_REPLICATION.md#daily-actions-20261211)另标单帧丢了哪一步。 |
 | 验收 | [姐妹篇](https://www.instagram.com/reel/DgahK15tS7s/)有人说发过，[番外](https://www.instagram.com/reel/Dexe5ekhxGR/)有人嫌它挤掉正片。[孩子导演广告](https://www.instagram.com/reel/DgcLtA3RPJM/)有人记得喷嚏。三种反馈回答三个问题。 | [反馈分开记](../../../BUSINESS_MODEL.md#7-指标与验证)。发送、等待续集、记住表演都要指明对象。还要另外核参加或购买。 |
 
 <a id="transfer"></a>

@@ -73,4 +73,4 @@ node .agents/skills/zaizai-comment-core-search/scripts/preflight.cjs verify --co
 
 运行 `node tools/export-search-timeline.cjs <ledger.json路径> review.svg`。按查阅时间排成一张本地可点的 SVG，放在账本旁边。节点画面用同目录或下级目录的 PNG / JPEG。只给可直接用路径访问的 HTTPS 原页，图中链接不带查询参数和片段。图里嵌入截图，留作内部复核。重导要换文件名。旧账本原样保存，手工复盘同样适用。
 
-本地检查用 `node --test tools/daily-search.test.cjs`。会话文件须归属本轮配置所在目录或其下级。脚本只校验记录和顺序，未做联网查证。
+本地检查用 `node --test tools/daily-search.test.cjs`。会话文件须归属本轮配置所在目录或其下级。脚本只校验记录和顺序，不联网查证。交付前点测链接、缩看全图，分开看手机可读性和原帧细节。
