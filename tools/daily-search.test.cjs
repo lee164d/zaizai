@@ -1,0 +1,30 @@
+'use strict';
+const {test}=require('node:test');
+const assert=require('node:assert/strict');
+const fs=require('node:fs'),path=require('node:path'),os=require('node:os');
+const {postId,lookup,readLedger}=require('../.agents/skills/zaizai-comment-core-search/scripts/check-source.cjs');
+const {initialize}=require('./init-comment-search.cjs');
+const note='6b1bc6ac000000000c00e88f';
+test('post links, case, long IDs, non-post URLs',()=>{
+  assert.equal(postId('https://www.xiaohongshu.com/search_result/'+note+'?q=1'),note);
+  assert.equal(postId('https://www.xiaohongshu.com/user/profile/'+note),null);
+  assert.equal(postId('https://www.tiktok.com/@name/video/7695155140168338719'),'7695155140168338719');
+  assert.equal(postId('https://instagram.com/user/reel/Ab_-1/?q=1'),'Ab_-1');
+  assert.equal(postId('https://unrelated.example/p/abc'),null);
+});
+test('old cycles, new line records, previews, corrupt lines',t=>{
+  const root=fs.mkdtempSync(path.join(os.tmpdir(),'zaizai-ledger-'));
+  const p=path.join(root,'ledger.ndjson'),old=path.join(root,'ledger.json');
+  t.after(()=>{for(const file of [p,old]) if(fs.existsSync(file)) fs.unlinkSync(file);fs.rmdirSync(root)});
+  fs.writeFileSync(old,JSON.stringify({cycles:[{source_ids:[note]}]}));
+  assert.equal(lookup(readLedger(old),{id:note}).exact_recorded_source_id_hits.length,1);
+  const url='https://www.xiaohongshu.com/explore/'+note;
+  fs.writeFileSync(p,'\uFEFF'+[{id:'N1',note_id:note,url},{id:'N2',cards:[{url}]}].map(x=>JSON.stringify(x)).join('\r\n')+'\n');
+  const l=readLedger(p),r=lookup(l,{id:note});
+  assert.equal(r.exact_recorded_source_id_hits.length,1);
+  assert.equal(r.mention_or_alias_only_count,1);
+  assert.equal(lookup(l,{id:'N1'}).exact_recorded_source_id_hits.length,0);
+  fs.appendFileSync(p,'{');
+  assert.throws(()=>readLedger(p),/line 3/);
+});
+test('named runs reject nested paths',()=>assert.throws(()=>initialize(process.cwd(),'../x'),/run ID/));

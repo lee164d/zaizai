@@ -31,6 +31,41 @@ function lookup(ledger, { id = null, prefix = null, terms = [] } = {}) {
     interpretation: 'Only ledger declarations are checked. No hit means not found in these records, not proof it was never visible. An unopened candidate/preload/alias mention is not an opened original. Source-key-only hits require inspecting its actual record. Same action, reward, audio identity and user-authorized new questions still need content judgment. Exact IDs remain case-sensitive.'
   };
 }
+// Only root-level declarations identify a recorded work. Profile grids and quoted
+// URLs are searchable as mentions. A recorded URL does not certify a successful view.
+function postId(raw) {
+  let u;
+  try { u = new URL(raw); } catch { return null; }
+  if (!['https:', 'http:'].includes(u.protocol)) return null;
+  const host = u.hostname.replace(/^(www|m)\./, '');
+  const path = u.pathname;
+  if (host === 'xiaohongshu.com')
+    return path.match(/^\/(?:explore|search_result|discovery\/item|user\/profile\/[^/]+)\/([a-f0-9]{24})\/?$/i)?.[1] || null;
+  if (host === 'tiktok.com')
+    return path.match(/^\/@[^/]+\/(?:video|photo)\/(\d+)\/?$/)?.[1] || null;
+  if (host === 'instagram.com')
+    return path.match(/^\/(?:[^/]+\/)?(?:p|reels?|tv)\/([\w-]+)\/?$/)?.[1] || null;
+  return null;
+}
+function readLedger(file) {
+  const data = fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, '');
+  if (!/\.(ndjson|jsonl)$/i.test(file)) return JSON.parse(data);
+  const cycles = [];
+  for (const [index,line] of data.split(/\r?\n/).entries()) {
+    if (!line.trim()) continue;
+    let row;
+    try { row = JSON.parse(line); } catch { throw Error('Invalid ledger JSON on line ' + (index + 1)); }
+    if (!row || typeof row !== 'object' || Array.isArray(row)) throw Error('Expected a ledger object on line ' + (index + 1));
+    const declared = Array.isArray(row.source_ids) ? row.source_ids : [];
+    const ids = [...declared, row.note_id, row.post_id, row.video_id, postId(row.url)]
+      .filter(x => (typeof x === 'string' && x.length > 0) || Number.isSafeInteger(x)).map(String);
+    cycles.push({cycle_id: row.cycle_id || row.id || row.node || 'line-' + (index+1),
+      chain_label: row.chain_label || row.author || row.creator || row.name || row.kind || null,
+      source_ids: [...new Set(ids)], artifact_directory: row.artifact_directory,
+      nodes: row.nodes, original: row});
+  }
+  return {cycles};
+}
 function main(argv) {
   const args = { terms: [] };
   for (let i = 0; i < argv.length; i += 2) {
@@ -42,8 +77,8 @@ function main(argv) {
     else throw Error('Unknown flag: ' + argv[i]);
   }
   if (!args.ledger || !path.isAbsolute(args.ledger) || !(args.id || args.prefix || args.terms.length)) throw Error('An absolute ledger and visible ID/prefix/term are required');
-  const ledger = JSON.parse(fs.readFileSync(args.ledger, 'utf8').replace(/^\uFEFF/, ''));
+  const ledger = readLedger(args.ledger);
   console.log(JSON.stringify(lookup(ledger, args), null, 2));
 }
-module.exports = { lookup, normalize };
+module.exports = { lookup, normalize, readLedger, postId };
 if (require.main === module) { try { main(process.argv.slice(2)); } catch (error) { console.error(error.message); process.exitCode = 1; } }

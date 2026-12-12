@@ -8,7 +8,13 @@
 
 现有配置采用原 `zaizai-search-current-v1` 文件结构。迁移时以本轮授权为准，核 `search_mode`、市场、入口、原发与赞门、评论深度、窗口及授权，再让配置与 session 的 `instruction_revision` 对齐。将 `paths.market`、`paths.search_module`、`paths.qa` 和 `paths.test_card` 指到已读的实际文件。历史配置缺 `paths.search_module` 时，预检可发现同一检出下的正式 V1 并绑定指纹。已建立的本地记录仍通过自己的配置指针读取。
 
-## 新检出目录
+## 每日独立开工
+
+用本轮唯一名称建立空状态，例如 `node tools/init-comment-search.cjs --run 20261212-xhs-01`。输出在 `outputs/search-20261212-xhs-01/`。继续同一轮用它的配置，核对 session、阶段和截止时间。新一天重新建轮，不顺延授权，不改旧账本。在当前委托明确要做两路时，分路记首次发现，共用本轮查重。
+
+按原帖完整 ID 查当前和可用的历史账本，例 `node .agents/skills/zaizai-comment-core-search/scripts/check-source.cjs --ledger <绝对路径> --id 6b1bc6ac000000000c00e88f`。兼容原 JSON、逐行 NDJSON 和 JSONL。顶层原帖链接和声明的作品 ID 可命中，主页预览、嵌套链接和昵称仅作提示。检查命中记录的去留、账号和事件，未打开、受阻及已审分开。换平台或换剪辑仍需核对是否同一件事。
+
+## 旧格式初始化（兼容）
 
 安装 Node.js，读 Skill 和正式 V1 后建立空本地状态。
 
