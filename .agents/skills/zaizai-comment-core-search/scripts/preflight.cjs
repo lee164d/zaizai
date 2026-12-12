@@ -28,6 +28,17 @@ function within(base, candidate) {
   const relative = path.relative(base, candidate);
   return relative !== '' && !relative.startsWith('..' + path.sep) && relative !== '..' && !path.isAbsolute(relative);
 }
+// A receipt or a stop request belongs to exactly one run, including legacy nested sessions.
+function runSession(configPath, config) {
+  const target = file(config.paths?.active_session, 'active_session');
+  const base = fs.realpathSync(path.resolve(config.project_root, 'outputs'));
+  const dir = path.dirname(fs.realpathSync(file(configPath, 'config')));
+  if (!within(base, dir) || !within(dir, fs.realpathSync(target)) ||
+      path.basename(target) !== 'session.json' || fs.lstatSync(target).isSymbolicLink()) {
+    throw Error('Use session.json inside the same run directory as its config below project outputs');
+  }
+  return target;
+}
 function snapshot(configPath, clock = new Date()) {
   configPath = file(configPath, 'config');
   const config = json(configPath);
@@ -63,10 +74,17 @@ function snapshot(configPath, clock = new Date()) {
     if (clock < start) reasons.push('Search window has not started');
     if (clock >= end) reasons.push('Search deadline reached: audit and close only');
   }
-  const session = json(config.paths.active_session);
+  const session = json(runSession(configPath, config));
   if (config.phase === 'searching') {
+    if (session.actual_completed === true) reasons.push('Session already completed');
     if (session.state !== 'searching') reasons.push('Active session is not searching');
-    if (session.window?.start_utc !== config.window.start_utc || session.window?.end_utc !== config.window.end_utc) reasons.push('Config/session window mismatch');
+    const sameInstant = (a,b) => a == null || b == null ? a === b :
+      new Date(a).getTime() === new Date(b).getTime();
+    const sw = session.window;
+    if (!sameInstant(sw?.start_utc, config.window.start_utc) ||
+        !sameInstant(sw?.end_utc, config.window.end_utc) ||
+        (sw?.unbounded !== undefined && sw.unbounded !== (config.window.unbounded === true)))
+      reasons.push('Config/session window mismatch');
     if (session.instruction_revision !== config.instruction_revision) reasons.push('Config/session instruction revision mismatch');
   }
   return { config, skill_text: text, qa_text: qaText, qa_path: qaPath, search_module_path: modulePath, search_module_text: moduleText, hashes, fingerprint: stableSha(hashes), checked_at_utc: clock.toISOString(), can_search: reasons.length === 0, reasons };
@@ -82,7 +100,6 @@ function ack(configPath, understandingPath, receiptPath, invocation, clock = new
   if (!within(outputRoot, target) || !/receipt[^/\\]*\.json$/i.test(target)) throw Error('Receipt must be a receipt*.json file below project outputs');
   const protectedFiles = [configPath, understandingPath, skillFile, __filename, ...Object.values(snap.config.paths)].map(p => path.resolve(p));
   if (protectedFiles.includes(target) || target === snap.search_module_path) throw Error('Receipt cannot overwrite input files');
-  if (snap.can_search && !within(outputRoot, path.resolve(snap.config.paths.active_session))) throw Error('Active session must remain below project outputs');
   const receipt = {
     schema_version: 'zaizai-skill-read-receipt-v1', invocation, read_at_utc: clock.toISOString(),
     skill_path: skillFile, config_path: path.resolve(configPath), instruction_revision: snap.config.instruction_revision,
@@ -90,7 +107,7 @@ function ack(configPath, understandingPath, receiptPath, invocation, clock = new
     limitation: 'Records the operator acknowledgment and current file fingerprints; does not prove semantic comprehension or browser execution.'
   };
   fs.mkdirSync(path.dirname(target), { recursive: true });
-  fs.writeFileSync(target, JSON.stringify(receipt, null, 2) + '\n');
+  fs.writeFileSync(target, JSON.stringify(receipt, null, 2) + '\n', { flag: 'wx' });
   if (snap.can_search) {
     const activePath = snap.config.paths.active_session;
     const active = json(activePath);
@@ -109,11 +126,37 @@ function verify(configPath, receiptPath, invocation, clock = new Date()) {
   const readAt = new Date(receipt.read_at_utc);
   if (!Number.isFinite(readAt.getTime()) || readAt > clock) throw Error('Invalid receipt time');
   if (!snap.can_search) throw Error(snap.reasons.join('; '));
+  const active = json(snap.config.paths.active_session);
+  if (active.last_skill_read_receipt !== path.resolve(receiptPath))
+    throw Error('Receipt is not the latest acknowledgment registered in this session');
   return { can_search: true, invocation, checked_at_utc: clock.toISOString(), deadline_utc: snap.config.window.end_utc, fingerprint: snap.fingerprint };
+}
+// Pausing and closing never extend the window or grant an account action.
+function stopRun(configPath, mode, clock = new Date()) {
+  if (mode !== 'pause' && mode !== 'close') throw Error('Expected pause or close');
+  const config = json(file(configPath,'config'));
+  if (config.schema_version!=='zaizai-search-current-v1') throw Error('Unsupported config schema');
+  const target = runSession(configPath, config);
+  const active = json(target);
+  if (active.instruction_revision !== config.instruction_revision) throw Error('Config/session instruction revision mismatch');
+  if (active.actual_completed || !['searching','paused'].includes(active.state))
+    throw Error('Only an active or paused session can be stopped');
+  active.last_skill_read_receipt = null;
+  active.state = mode==='close' ? 'closed' : 'paused';
+  active.actual_completed = mode==='close';
+  active.state_changed_at_utc = clock.toISOString();
+  const tmp = target+'.'+crypto.randomUUID()+'.tmp';
+  fs.writeFileSync(tmp, JSON.stringify(active,null,2)+'\n', {flag:'wx'});
+  fs.renameSync(tmp,target);
+  return {can_search:false,state:active.state,actual_completed:active.actual_completed};
 }
 function main(argv) {
   const command = argv[0], args = flags(argv.slice(1));
-  if (!args.config || !['inspect', 'ack', 'verify'].includes(command)) throw Error('Usage: preflight.cjs inspect --config ABS | ack --config ABS --understanding ABS --receipt ABS --invocation ID | verify --config ABS --receipt ABS --invocation ID');
+  if (args.config && (command === 'pause' || command === 'close')) {
+    console.log(JSON.stringify(stopRun(args.config,command),null,2));
+    return;
+  }
+  if (!args.config || !['inspect', 'ack', 'verify'].includes(command)) throw Error('Usage: preflight.cjs (inspect|pause|close) --config ABS | ack --config ABS --understanding ABS --receipt ABS --invocation ID | verify --config ABS --receipt ABS --invocation ID');
   if (command === 'inspect') {
     const snap = snapshot(args.config);
     console.log(snap.skill_text);
@@ -125,5 +168,5 @@ function main(argv) {
   } else if (command === 'ack') console.log(JSON.stringify(ack(args.config, args.understanding, args.receipt, args.invocation), null, 2));
   else console.log(JSON.stringify(verify(args.config, args.receipt, args.invocation), null, 2));
 }
-module.exports = { snapshot, ack, verify, END, requiredUnderstanding };
+module.exports = { snapshot, ack, verify, stopRun, END, requiredUnderstanding };
 if (require.main === module) { try { main(process.argv.slice(2)); } catch (error) { console.error(error.message); process.exitCode = 1; } }
