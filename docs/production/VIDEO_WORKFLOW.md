@@ -1,9 +1,10 @@
-# 参考到试作的工作流
+# 从参考到试作
 
 <a id="three-frame-prototype"></a>
 
-所有生成场景、关键帧和视频都执行[写实框架验收](STILL_REPLICATION.md#写实框架验收)。出图前确定动作、机位、空间和接触关系，出图后对照用户确认的基准检查反应、光线、身体结构和承重。复刻适配另按[制图规范](STILL_REPLICATION.md)锁定原帖时点、人物关系、表情强度和机位。
+1. [原帖卡](../research/SEARCH_MODULE.md)留下时码、评论和最强反例。先确定这次只验表演，还是验证一条在在故事。依[商业模式 §0](../../BUSINESS_MODEL.md)区分非发布小样和正式活动制作。
+2. [试作卡](TEST_CARD.md)引用原节点，锁[女主与在在定稿](TEST_CARD.md#character-lock)。先对原帧，再看[同一回报换场景后还成立吗](STILL_REPLICATION.md#tag-grade-adaptation)。单帧只验一个变化，三帧分别交代建立、偏离与兑现。
+3. 手机尺寸先读情绪与动作，放大按[全场景写实标准](STILL_REPLICATION.md#写实框架验收)查支点、光与接触。所有角色都要逐帧通过。截帧可用、能连续演完、用户认可、市场有效各自留证。
+4. 获准才进[完整工艺](../../.agents/skills/zaizai-comment-core-search/references/production.md)。上传、积分、生成和发布遵循当轮授权，未实听不判节拍。核好 AI 标识、肖像与素材授权，再按项目阶段决定是否可发。
 
-从[搜寻模块 V1](../research/SEARCH_MODULE.md)接收原帖、画面时点、评论指出的具体回报及待核项，按本轮用户授权填写[结果卡](TEST_CARD.md)。需要快速单帧时，先验证所选的一个可见关系或变化。三帧任务使用[完整工艺参考](../../.agents/skills/zaizai-comment-core-search/references/production.md)，交付实际完成的三张最终帧与 5—9 秒连续稿。完整视频、即梦、剪映和积分操作按该次实际授权。
-
-[旧版技术与预演流程](https://github.com/lee164d/zaizai/blob/9b152e24e44325151ca402ff16066c0e57790d4a/docs/production/VIDEO_WORKFLOW.md)按具体制作问题查阅，本页不另设流程。
+[身体一致性](BODY_CONSISTENCY.md) · [技术预演旧稿](https://github.com/lee164d/zaizai/blob/9b152e24e44325151ca402ff16066c0e57790d4a/docs/production/VIDEO_WORKFLOW.md) · [能力观察](FRONTIER_VIDEO_CAPABILITIES.md)
