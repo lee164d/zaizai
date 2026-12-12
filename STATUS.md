@@ -1,7 +1,10 @@
-# 当前状态
+# 当前状态 · 2026 年 12 月 12 日
 
-**2026-12-04 · 女性 KOL 参考库 V1 已入库。** 中国、日本、韩国各 10 位，共 30 位，编号 01–30。本轮新增 28 位，沿用并复核日本既有 2 位。 [头像名录与筛选逻辑](docs/research/female-kol-v1/README.md) · [编号名单与原帖](docs/research/female-kol-v1/KOL_ROSTER.md)
+**调查阶段。下一轮先空着候选。** 先看新作里观众主动点名的细节和反例，不预设她们想被照顾。若再次看到有人提前替她省了一步，再查读者是认出具体行为，还是只觉得亲近。今日不开活动制作，无发布成效结论。
 
-本轮按 7 天窗口完成作者资格核验。后续若追当期同 BGM 跟拍或筛制作参考，按 [搜寻模块 V1](docs/research/SEARCH_MODULE.md) 对最新原帖重新核验。启动下一轮时以当期授权与配置开工。 [完整 Skill](.agents/skills/zaizai-comment-core-search/SKILL.md) · [Q&A](docs/QA.md) · [运行说明](docs/SEARCH_SETUP.md)
+- [证据与决策图](docs/research/2026-12-review/README.md)　近三个月三站 38 件内容对照。另做入口实测。最重要的修正是先看原有处境与后果归属，再选关键帧。
+- [女性作者](docs/research/author-routes.md)　沿用[原版编号和头像](docs/research/female-kol-v1/README.md)。优先 12、17，27 只作跨语种对照。需要国内例证时，从 06、08、09、10 的新标签与互相点名找人。
+- [观察账号](docs/research/observer-routes.md)　中日韩各十席，先查 CN01、CN02、JP01。韩国看 KR03 有署名的原作，复查是否过期。两路的实查预算和贡献单列，尚不能排名哪条更高效。
+- **缺口**　尚无可比前窗证明本轮玩法加速，未证明海外评论代表国内目标受众。图中拖鞋只是一项动作检验，未试拍。没有首发数据，不建市场成绩表。
 
-[当前视觉参照](docs/characters/APPROVED_REFERENCES_20261115.md) · [试作与视频流程](docs/production/VIDEO_WORKFLOW.md) · [早期评论深读记录](docs/research/COMMENT_CORE_ALIGNMENT.md) · [2026-11-07 历史状态](https://github.com/lee164d/zaizai/blob/d370ecdadab349e40948a21654b0d6c92e5f9019/STATUS.md)
+[今天怎么开工](docs/SEARCH_SETUP.md) · [收尾怎么交](docs/research/SEARCH_MODULE.md#search-timeline-closeout) · [试作前核资格](BUSINESS_MODEL.md) · [定稿原件](docs/characters/APPROVED_REFERENCES_20261115.md)

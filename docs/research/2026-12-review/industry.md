@@ -17,6 +17,8 @@
 | 商业合作、购物、影视、友情 · [南非 9/28](https://newsroom.tiktok.com/unlocking-new-ways-for-south-african-creators-to-earn-through-tiktok-one?lang=en-ZA) · [美国 11/17](https://newsroom.tiktok.com/holidays-happen-on-tiktok-your-guide-to-the-2026-season?lang=en) · [小红书综艺讨论 12/1](https://www.qian-gua.com/blog/detail/3387.html) | 区分平台工具、节日需求、节目和赞助。顺指南走到 T5 | 推广频率不能充当自然扩散 |
 | 娱乐、游戏、教育、个人兴趣 · [澳洲 ReelTalk 12/9](https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/) · [游戏联动](https://pokemongo.com/news/duolingo-2026) | 分清平台自述、推荐流、兑换激励和观众自发表达 | 首页因人而异，单一账号看见几次不代表全网起势 |
 
+例如英国汽车类获奖者 [Louise Willcott](https://www.tiktok.com/@womens.auto.academy)，主页可见女性汽车课程、报名推广与节前出行题面。[最近的返乡作品](https://www.tiktok.com/@womens.auto.academy/video/7716837310200941863)详情访问失败，未计原作。能找到课程，报名率与出行信心是否改变仍未知。
+
 ## 回到原作看观众怎么接
 
 下表为右侧原生页面记录。赞数取查阅时页面显示。日期优先取平台显示，编辑日单列。R 表示当时可见一级评论顺序，含重复、作者和无文本项。小红书折叠层级难分时只标可见项。中文均为意译。抽看镜头和读评支持下列局部判断，不推断完播、声画节拍或用户身份。小红书若要求 App，可凭作者和题名回查。
