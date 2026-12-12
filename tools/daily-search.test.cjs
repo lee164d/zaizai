@@ -62,6 +62,15 @@ test('run isolation, paused receipt, replay and hard deadline',t=>{
   put(cfg,c);put(session,active);
   put(box,{...Object.fromEntries(requiredUnderstanding.map(k=>[k,'test fixture'])),
     fingerprint:snapshot(cfg,now).fingerprint,full_skill_read:true,qa_read:true,end_marker:END});
+  const other=read(initialize(root,'sibling').config_path).paths.active_session;
+  const original=fs.readFileSync(other,'utf8');
+  put(cfg,{...c,paths:{...c.paths,active_session:other}});
+  const wrong=path.join(dir,'receipt-wrong.json');
+  assert.throws(()=>ack(cfg,box,wrong,'wrong',now),/same run/);
+  assert.throws(()=>stopRun(cfg,'close',now),/same run/);
+  assert.equal(fs.existsSync(wrong),false);
+  assert.equal(fs.readFileSync(other,'utf8'),original);
+  put(cfg,c);
   const a=path.join(dir,'receipt-paused.json'),b=path.join(dir,'receipt-first.json');
   assert.equal(ack(cfg,box,a,'paused',now).can_search,false);
   active.state='searching';put(session,active);

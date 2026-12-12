@@ -28,6 +28,17 @@ function within(base, candidate) {
   const relative = path.relative(base, candidate);
   return relative !== '' && !relative.startsWith('..' + path.sep) && relative !== '..' && !path.isAbsolute(relative);
 }
+// A receipt or a stop request belongs to exactly one run, including legacy nested sessions.
+function runSession(configPath, config) {
+  const target = file(config.paths?.active_session, 'active_session');
+  const base = fs.realpathSync(path.resolve(config.project_root, 'outputs'));
+  const dir = path.dirname(fs.realpathSync(file(configPath, 'config')));
+  if (!within(base, dir) || !within(dir, fs.realpathSync(target)) ||
+      path.basename(target) !== 'session.json' || fs.lstatSync(target).isSymbolicLink()) {
+    throw Error('Use session.json inside the same run directory as its config below project outputs');
+  }
+  return target;
+}
 function snapshot(configPath, clock = new Date()) {
   configPath = file(configPath, 'config');
   const config = json(configPath);
@@ -63,7 +74,7 @@ function snapshot(configPath, clock = new Date()) {
     if (clock < start) reasons.push('Search window has not started');
     if (clock >= end) reasons.push('Search deadline reached: audit and close only');
   }
-  const session = json(config.paths.active_session);
+  const session = json(runSession(configPath, config));
   if (config.phase === 'searching') {
     if (session.actual_completed === true) reasons.push('Session already completed');
     if (session.state !== 'searching') reasons.push('Active session is not searching');
@@ -89,7 +100,6 @@ function ack(configPath, understandingPath, receiptPath, invocation, clock = new
   if (!within(outputRoot, target) || !/receipt[^/\\]*\.json$/i.test(target)) throw Error('Receipt must be a receipt*.json file below project outputs');
   const protectedFiles = [configPath, understandingPath, skillFile, __filename, ...Object.values(snap.config.paths)].map(p => path.resolve(p));
   if (protectedFiles.includes(target) || target === snap.search_module_path) throw Error('Receipt cannot overwrite input files');
-  if (snap.can_search && !within(outputRoot, path.resolve(snap.config.paths.active_session))) throw Error('Active session must remain below project outputs');
   const receipt = {
     schema_version: 'zaizai-skill-read-receipt-v1', invocation, read_at_utc: clock.toISOString(),
     skill_path: skillFile, config_path: path.resolve(configPath), instruction_revision: snap.config.instruction_revision,
@@ -126,11 +136,7 @@ function stopRun(configPath, mode, clock = new Date()) {
   if (mode !== 'pause' && mode !== 'close') throw Error('Expected pause or close');
   const config = json(file(configPath,'config'));
   if (config.schema_version!=='zaizai-search-current-v1') throw Error('Unsupported config schema');
-  const target = file(config.paths?.active_session,'active_session');
-  const base = fs.realpathSync(path.resolve(config.project_root,'outputs'));
-  if (!within(base,fs.realpathSync(target)) || path.basename(target)!=='session.json' ||
-      !within(base,fs.realpathSync(configPath)) || fs.lstatSync(target).isSymbolicLink())
-    throw Error('Use a local run config and session.json under project outputs');
+  const target = runSession(configPath, config);
   const active = json(target);
   if (active.instruction_revision !== config.instruction_revision) throw Error('Config/session instruction revision mismatch');
   if (active.actual_completed || !['searching','paused'].includes(active.state))

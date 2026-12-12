@@ -12,6 +12,16 @@
 
 - **同一企划**　JP01 的[评委](https://www.tiktok.com/@popteen_jp/video/7714926216171588885)、[选手](https://www.tiktok.com/@popteen_jp/video/7714928568928668949)、[结果](https://www.tiktok.com/@popteen_jp/video/7714930414384663814)同场同署名。三条都可找作者，只算一次企划，无独立接力。
 
+<details>
+<summary>12/12 上午再走四个入口，追到谁，停在哪一步</summary>
+
+- CN01 [观察帖](https://www.xiaohongshu.com/explore/6b19fc42000000001201db08)沿「脆皮捏捏」到[7 秒短片](https://www.xiaohongshu.com/explore/6b1a0fac000000000d005313)，详情 3.7 万赞。评论有人代入自家猫，也有人担心不舒服。标签未把职场压力一起带过来，女性个人主导亦未核实。
+- JP01 [约会企划](https://www.tiktok.com/@popteen_jp/video/7717991627750526216) 814 赞，带到 [@rei_toy625](https://www.tiktok.com/@rei_toy625)，90.43 万粉。[本人近作](https://www.tiktok.com/@rei_toy625/video/7717970580091276550)访问失败。卡面 5.66 万播放不能填赞数，记访问缺口。
+- KR07 [圣诞花束](https://www.instagram.com/p/Dg1EuZJjtn-/)列品牌与 AI 来源，引导转给男友。查时未见评论，读不出实际转发对象。
+- KR08 [大学专业访谈](https://www.instagram.com/p/DgzklCJI5FL/)回到[受访者](https://www.instagram.com/mingzzi_119/)，24.5 万粉。[近期广告](https://www.instagram.com/reel/Dg1Lo65h_vY/)查时 43 分钟 48 赞，[词义短片](https://www.instagram.com/reel/DgzTpugyNNe/) 18 小时 1,611 赞。有人说“累”忽然听起来可爱。另一[受访者](https://www.instagram.com/dramabeliever/)首卡是 12/5 图文。入口带回了可核的作者，暂时没有过线短片。
+
+</details>
+
 日期标“查”为历史核查日，其余按已知作品日期。导航先后不能证明传播方向。
 
 | 编号与主页 | 怎么用 | 过往落点及边界 | 本次卡片 |
