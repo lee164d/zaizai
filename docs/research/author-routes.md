@@ -16,8 +16,8 @@
 
 | 编号与主页 | 复查用途 | 帖号数／初筛组 | 对应依据 · 当日预览 |
 |---|---|---:|---|
-| [01 芭比小郭](https://www.xiaohongshu.com/user/profile/67626c97000000001801435f) | 节点抽查 · 考期前后复查 | 2 / 1 | [递透明量具把猜题焦虑变成规则接龙。5907 赞后补读 1.1 万。](https://www.xiaohongshu.com/explore/6b1bc6ac000000000c00e88f) [卡](https://www.xiaohongshu.com/explore/6b1bc6ac000000000c00e88f) |
-| [02 xxokate](https://www.xiaohongshu.com/user/profile/5a43572a11be106d3007aecd) | 专题保留 · 朋友记住小事 | 2 / 0 | [近两件分别是公益事件和旧于主窗的听歌。记得饮食偏好的证据在 V1。](https://www.xiaohongshu.com/explore/6b17e139000000000a03c72a) [卡](https://www.xiaohongshu.com/explore/6b17e139000000000a03c72a) |
+| [01 芭比小郭](https://www.xiaohongshu.com/user/profile/67626c97000000001801435f) | 节点抽查 · 考期前后复查 | 2 / 1 | [递透明量具把猜题焦虑变成规则接龙。5,907 赞 → 1.1 万 → 本次 1.2 万。有人没看懂，需评论补规则。](https://www.xiaohongshu.com/explore/6b1bc6ac000000000c00e88f) [卡](https://www.xiaohongshu.com/explore/6b1bc6ac000000000c00e88f) |
+| [02 xxokate](https://www.xiaohongshu.com/user/profile/5a43572a11be106d3007aecd) | 专题保留 · 朋友记住小事 | 2 / 0 | [近作是公益事件](https://www.xiaohongshu.com/explore/6b17e139000000000a03c72a)和旧于主窗的听歌。[11/30 燕麦奶原作](https://www.xiaohongshu.com/explore/6b0d72c8000000002b01832d)另见双重解读。 [卡](https://www.xiaohongshu.com/explore/6b17e139000000000a03c72a) |
 | [03 金一鱼](https://www.xiaohongshu.com/user/profile/652da1db000000002a02af0c) | 暂缓 · 妆造反差 | 1 / 1 | [10 秒、1004 赞，刚过小红书数值线。](https://www.xiaohongshu.com/explore/6b16a47e0000000015026f17) [卡](https://www.xiaohongshu.com/explore/6b16a47e0000000015026f17) |
 | [04 王七叶](https://www.xiaohongshu.com/user/profile/6294260f00000000210210fd) | 专题保留 · 生活错位和复看 | 2 / 0 | [语音和角色错位诱发复看，实长 44 秒。](https://www.xiaohongshu.com/explore/6b17d75500000000160097ef) [卡](https://www.xiaohongshu.com/explore/6b17d75500000000160097ef) |
 | [05 肉脸静怡酱](https://www.xiaohongshu.com/user/profile/5d05d5cf000000001101be42) | 专题保留 · 同伴关系 | 3 / 0 | [100 秒校园片超时。前轮 13.47 秒的走廊片有位置差。](https://www.xiaohongshu.com/explore/6b166e4c000000001201c2ac) [卡](https://www.xiaohongshu.com/explore/6b166e4c000000001201c2ac) |

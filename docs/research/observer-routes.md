@@ -4,11 +4,13 @@
 
 **2026-12-12 首次按账号合表。** 从历史轮次还原中日韩各十个真实入口，今天打开 30 个主页并取得公开卡片。旧记录有 19 席至少查过两轮，含只扫主页和无新增的情况。每行先列上次实质证据，再给今天的主页卡片作导航。点开预览、看过原作、找到新玩法各算不同进度。
 
-- **优先 3**　CN01 找小事，CN02 找突然改意的画面，JP01 追个人署名。只有广告、旧题或同一企划就换。韩国先查 KR03 有署名的条目，另查高产的 GogumaFarm 网站日榜。
+- **优先 3**　CN01 找小事，CN02 找突然改意的画面，JP01 追个人署名。只有广告、旧题或同一企划就换。韩国先查 KR03 有署名的条目，另查 GogumaFarm 网站日榜，按带回的作品核贡献。
 - **轮换 13 · 降频 5 · 待回查 9**　按缺口启用。待回查表示还需要看到从入口到新原帖的实际贡献。主页可达不自动升级。
 - **合并重复**　[快活Lab](https://www.xiaohongshu.com/explore/6b163078000000001201ecf8)、[准点收工创意酱](https://www.xiaohongshu.com/explore/6b163f5b0000000028022783)和[生活薯](https://www.xiaohongshu.com/explore/6b12c79e0000000004019977)都出现“单字句号”。只收一条题面。[生活薯征集](https://www.xiaohongshu.com/explore/6b1a7944000000001203dd3c)与[存档帖](https://www.xiaohongshu.com/explore/6b10eb5e0000000004018f8d)署名回到同一主页，已修正入口。
 
-- **今日沿署名实走**　KR03 的[牙医游戏](https://www.instagram.com/todayz_call/reel/DgzWMEsp9i2/)显示 16 小时前，经署名找到[本人置顶原作](https://www.instagram.com/somi_spot/reel/DgkNjc8ylD5/)，页显 6 天前、3,289 赞。前十根有五条说到下一位病人或妈妈接班。入口交付了本人，原作不进今日候选。
+- **今日沿署名实走**　KR03 的[牙医游戏](https://www.instagram.com/todayz_call/reel/DgzWMEsp9i2/)显示 16 小时前，经署名找到[本人置顶原作](https://www.instagram.com/somi_spot/reel/DgkNjc8ylD5/)，页显 6 天前、3,289 赞。前十根有五条说到下一位病人或妈妈接班。另两条，[宠物转帖](https://www.instagram.com/todayz_call/reel/DgwyeqlpSvT/)止于私密页，[球场转帖](https://www.instagram.com/todayz_call/reel/DgwySgSpZeD/)显示 1 天前，[本人原作](https://www.instagram.com/yxxmxm_/reel/DgoYM2sS_KK/)4 天前、3,379 赞。三次署名里两次到原作，当日过线零条。保留找人的用途。
+
+- **同一企划**　JP01 的[评委](https://www.tiktok.com/@popteen_jp/video/7714926216171588885)、[选手](https://www.tiktok.com/@popteen_jp/video/7714928568928668949)、[结果](https://www.tiktok.com/@popteen_jp/video/7714930414384663814)同场同署名。三条都可找作者，只算一次企划，无独立接力。
 
 日期标“查”为历史核查日，其余按已知作品日期。导航先后不能证明传播方向。
 
