@@ -1,13 +1,20 @@
 # 在在今天做什么
 
-**V1.0 · 2026 年 12 月 12 日**　当前验证商业假说。每轮从空候选开始，先问观众愿意把哪一秒发给谁。
+**V1.1 · 2026 年 12 月 16 日**　每轮空候选开局。市场变化和角色需求分开判断，最后才找[能同时成立的首帧](README.md#two-axes)。
 
-| 阶段 | 只做一个决定 |
+| 阶段 | 留下一个决定 |
 |---|---|
-| [找参考](MARKET_RESEARCH.md) | 从[女性作者](docs/research/author-routes.md)或[观察源](docs/research/observer-routes.md)回到原作。附评论、反例和[时间线](docs/research/SEARCH_MODULE.md#search-timeline-closeout)，允许零入选。 |
-| [选品类](BUSINESS_MODEL.md) | 只有热点、需求、供给、推介与场景都能核实时，才挑选具体品牌。 |
-| [做试样](docs/production/VIDEO_WORKFLOW.md) | 只试一个观众看得见的变化。用[定稿](docs/characters/APPROVED_REFERENCES_20261115.md)核对动作，按本轮授权决定是否制作、发布。 |
+| [市场](MARKET_RESEARCH.md) | 从[女性作者](docs/research/author-routes.md)或[观察源](docs/research/observer-routes.md)回到本人原作。哪种玩法在涨，评论接住了哪一拍？交[一张时间线](docs/research/SEARCH_MODULE.md#search-timeline-closeout)，可零入选。 |
+| [交点](README.md#first-frame) | 给出原帖节点、当季玩法为何产生这个小问题、观众想提醒的一句话、在在的动作和未决结果。写明三问中哪一项没通过。 |
+| [试作](docs/production/TEST_CARD.md) | 获准后只改一个变量。先看静音首帧，再看结尾是否兑现。涉及商品另查[品类准入](BUSINESS_MODEL.md)。 |
+| [发布复盘](BUSINESS_MODEL.md#validation) | 分别更新热点判断、角色判断、商业判断。原帖反馈、内部选图和本号实绩分列。 |
 
-[上一轮复盘与原作](docs/research/2026-12-review/README.md)保留了三站 38 件内容对照。尚缺可比前窗及本账号发布、询款和收益数据。研究过程与收入验证分开记录。
+<a id="evidence"></a>
 
-[商业模式](README.md) · [开工配置](docs/SEARCH_SETUP.md) · [操作答疑](docs/QA.md)
+## 当前依据与下一步
+
+12 月 15 日复核本号 20 篇小红书作品。8 月 15 日吊牌的观看规模突出，草帽的收藏和归因涨粉更多，钥匙的封面点击率更高。吊牌观众以女性为主，年龄主要在 35 岁以上。缺少年轻女性交叉分组的留存和同条件首帧对照。后台明细留在本地。
+
+**下一次优先检验**　同一热点、同一事件与结尾，比较“开场已看见小问题和在在的介入”与“先交代环境再揭示问题”。先用无提示小图看目标观众能否说出想提醒什么，再看发布后的前两秒表现。如果只读出猫可爱，或多次可比测试仍未改善早期留存，重审首帧假设。
+
+[外部 38 件作品复盘](docs/research/2026-12-review/README.md) · [开工配置](docs/SEARCH_SETUP.md) · [操作答疑](docs/QA.md)
