@@ -1,7 +1,7 @@
 {
   "schema_version": "zaizai-search-current-v1",
   "search_module_version": "1.1.0",
-  "instruction_revision": "20261212-evidence-and-adaptation",
+  "instruction_revision": "20261216-two-axes-bgm",
   "search_mode": "market_reference",
   "root": {
     "name": null,
@@ -17,8 +17,8 @@
     "creator_direction": "日常候选限女性个人主导的原创短视频，核公开处境与身份。专项按当期授权单列。"
   },
   "gates": {
-    "original_age_max_hours": 72,
-    "original_window_basis": "从本轮开工前72小时至执行期间原发。",
+    "original_age_max_hours": 168,
+    "original_window_basis": "以核查时点向前滚动7天，另记上个等长窗口。",
     "post_likes_min_exclusive": null,
     "platform_likes_min_exclusive": {
       "xiaohongshu": 1000,
@@ -60,6 +60,7 @@
     "store_before_continue": true,
     "promotion": "分别核接力、同一回报、可比前窗的上升，根评和子回复分列，具体口径见 MARKET_RESEARCH.md。"
   },
+  "production": { "format": "美学切换", "seconds": [7, 15], "music": "优先本地上升 BGM，实听落点后再画分镜" },
   "dialogue_policy": "实见与原帖 → 支持、反例及分母 → 去留 → 下一步。换路保留首次来路，轮末交一张带原画面与评论位置的时间线。",
   "latest_user_rules": [
     "每日从空候选开工，入口按本轮任务选。历史查重，不默认续窗或开放账号操作。"
