@@ -31,7 +31,7 @@
 
 **先有首帧候选，再决定是否带商品。** 无购物意愿的观众也应得到完整的观看回报。
 
-- **内容**　[看市场](docs/research/SEARCH_MODULE.md) → 双轴交汇 → [复刻与原创试作](docs/production/VIDEO_WORKFLOW.md) → 获准发布 → [回看目标观众行为](BUSINESS_MODEL.md#validation)。节拍、变装与特效服务于那一拍的发现和回应。
+- **内容**　[看市场](docs/research/SEARCH_MODULE.md) → 双轴交汇 → [默认制作流程 V1](docs/production/VIDEO_WORKFLOW.md) → 获准发布 → [回看目标观众行为](BUSINESS_MODEL.md#validation)。节拍、变装与特效服务于那一拍的发现和回应。
 - **商业**　同一热点能自然承载服饰、配饰、潮玩或生活用品时，再验同期品类需求、多厂商供给、多位主流 KOL 推介和品类作用。按[品类准入](BUSINESS_MODEL.md)选品类，之后才选品牌和款式。商业证据不足时保留成立的纯内容。
 - **收益**　优先验证品牌原生内容合作。分佣看可归因成交和净收益，素材制作与广告授权看交付成本和复订，联名及自有衍生品看角色认同与持续需求。各项收入分别验证。
 

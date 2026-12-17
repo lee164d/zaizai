@@ -1,12 +1,12 @@
 # 在在今天做什么
 
-**V1.2 · 2026 年 12 月 16 日**　从零查近 7 天中日韩女性 KOL 和上升 BGM，只选能拍成 [7～15 秒美学切换](README.md#two-axes) 的双轴交点。
+**商业模式 V1.2 · 默认制作流程 V1 · 2026 年 12 月 17 日**　从零查近 7 天中日韩女性 KOL 和上升 BGM，只选能拍成 [7～15 秒美学切换](README.md#two-axes) 的双轴交点。
 
 | 阶段 | 留下一个决定 |
 |---|---|
 | [市场](MARKET_RESEARCH.md) | 从[女性作者](docs/research/author-routes.md)或[观察源](docs/research/observer-routes.md)回到本人原作。哪种玩法在涨，评论接住了哪一拍？交[一张时间线](docs/research/SEARCH_MODULE.md#search-timeline-closeout)，可零入选。 |
 | [交点](README.md#first-frame) | 给出原帖节点、当季玩法为何产生这个小问题、观众想提醒的一句话、在在的动作和未决结果。按[选曲与交接](MARKET_RESEARCH.md#handoff)标注实听落点、动作怎样触发变化和淘汰原因。 |
-| [试作](docs/production/TEST_CARD.md) | 获准后只改一个变量。先看静音首帧，再看结尾是否兑现。涉及商品另查[品类准入](BUSINESS_MODEL.md)。 |
+| [制作 V1](docs/production/VIDEO_WORKFLOW.md) | 原曲拆拍、双人预演、写实关键帧、即梦样片、剪映成片、对照迭代。获准后每轮只测一个变量。涉及商品另查[品类准入](BUSINESS_MODEL.md)。 |
 | [发布复盘](BUSINESS_MODEL.md#validation) | 分别更新热点判断、角色判断、商业判断。原帖反馈、内部选图和本号实绩分列。 |
 
 <a id="evidence"></a>
