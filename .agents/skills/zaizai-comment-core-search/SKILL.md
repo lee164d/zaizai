@@ -2,7 +2,7 @@
 name: zaizai-comment-core-search
 description: "执行在在市场搜寻 V1。用于开启、恢复、校准三平台参考研究，核评论、作者和接力，并按时间线交接。"
 metadata:
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # 在在搜寻
@@ -16,7 +16,7 @@ metadata:
 
 ## 选择入口并一直核到作品
 
-依[入口选择](../../../docs/research/SEARCH_MODULE.md#开工与入口选择)从个人、观察号或指定线索开工。两路首发发现分开、事件合并。先用 `scripts/check-source.cjs --runs <outputs绝对路径> --id <完整作品ID>` 查本轮和历史，有分散账本就追加 `--ledger`，再判同账号和事件。保留上一跳与真实署名、标签、挂载音源或定向检索区别。读[评论细则](references/comments.md)再评，指向具体片段，核竞争解释、实读分母和回复归属。需要看作者时核目标站本人和不同非置顶原创。
+依[入口选择](../../../docs/research/SEARCH_MODULE.md#开工与入口选择)默认先查[专业趋势参与者](../../../docs/research/pro-participants.md)的外部用曲，再查目标女性独立改演。女性作者和观察源可独立开工，专项依指定线索。各路发现分记，事件合并。先用 `scripts/check-source.cjs --runs <outputs绝对路径> --id <完整作品ID>` 查本轮和历史，有分散账本就追加 `--ledger`，再判同账号和事件。保留上一跳与真实署名、标签、挂载音源或定向检索区别。读[评论细则](references/comments.md)再评，指向具体片段，核竞争解释、实读分母和回复归属。需要看作者时核目标站本人和不同非置顶原创。
 
 ## 对话、标记与交付
 
