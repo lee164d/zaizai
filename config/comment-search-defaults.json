@@ -1,7 +1,7 @@
 {
   "schema_version": "zaizai-search-current-v1",
-  "search_module_version": "2.0.0",
-  "instruction_revision": "v2-cjk-full",
+  "search_module_version": "2.1.0",
+  "instruction_revision": "v2.1-reference",
   "search_mode": "market_reference",
   "root": {
     "name": "docs/research/pro-pool.md",
@@ -29,6 +29,6 @@
     ]
   },
   "latest_user_rules": [
-    "右侧原片试读通过后按独立可控页面数遍历中日韩入口，禁用索引替代，汇总后按 README 选样。"
+    "右侧原片试读通过后按独立可控页面数遍历中日韩入口，禁用索引替代，逐帖先看相对表现、可复用结构、人猫增益，再验同声，按 README 分三榜，制作可空。"
   ]
 }
