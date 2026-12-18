@@ -1,6 +1,6 @@
 // node tools/rank.cjs RUN
 const fs=require('node:fs'), path=require('node:path')
-function rank(posts){
+function rank(posts, kernels={}){
   const boards={综合:[],专项:[],趋势:[]}, seen=new Set()
   let pending=0, skipped=0
   const ok=x=>typeof x==='string' && x.trim().length>0
@@ -17,7 +17,7 @@ function rank(posts){
     if(grade==='S'||grade==='A'){
       if(marks.length!==5||!marks.every(point)||marks[1]<3||
         r.femaleOriginal!==true||!Number.isInteger(r.verifiedLikes)||r.verifiedLikes<=1000||
-        !ok(r.marketEvidence)||!ok(r.feedback)||!ok(r.action)||
+        !ok(r.marketEvidence)||!ok(r.feedback)||
         (grade==='S'&&(!ok(r.remake)||!/^https:\/\//.test(r.remake)||r.remake===p.url||Math.min(...marks)<3))){pending++;continue}
       board='综合'
       score=marks.reduce((n,v,i)=>n+v*[5,5,4,4,2][i],0)
@@ -37,12 +37,29 @@ function rank(posts){
     }
     boards[k]=top
   }
-  return {...boards,待核:pending,略过:skipped,建议测试:boards.综合.find(x=>x.grade==='S')?.url??null}
+  const pendingKernels=[], selected=[], priorities=new Set()
+  for(const {url,grade} of boards.综合){
+    const {line,checks,reason,priority}=kernels?.[url]??{}
+    if(!ok(line)||!ok(reason)||!Array.isArray(checks)||checks.length!==4||
+       !checks.every(v=>v===null||typeof v==='boolean')||
+       !Number.isSafeInteger(priority)||priority<0||
+       (priority>0&&(grade!=='S'||!checks.every(v=>v===true)||priorities.has(priority)))){
+      pendingKernels.push(url)
+    }else if(priority>0){
+      priorities.add(priority)
+      selected.push({url,line,reason,priority})
+    }
+  }
+  const design=pendingKernels.length?[]:selected.sort((a,b)=>a.priority-b.priority)
+  return {...boards,待核:pending,略过:skipped,内核待评:pendingKernels,表现候选:design,
+    优先设计:design[0]?.url??null,建议测试:null}
 }
 module.exports=rank
 if(require.main===module){
   const dir=process.argv[2]
   const files=fs.readdirSync(dir).filter(f=>/^w\d+\.json$/.test(f))
   if(!files.length)throw Error('没有分组回报')
-  console.log(JSON.stringify(rank(files.flatMap(f=>JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')).flatMap(a=>a.posts||[]))),null,2))
+  const file=path.join(dir,"kernels.json")
+  const kernels=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,"utf8")):{}
+  console.log(JSON.stringify(rank(files.flatMap(f=>JSON.parse(fs.readFileSync(path.join(dir,f),'utf8')).flatMap(a=>a.posts||[])),kernels),null,2))
 }

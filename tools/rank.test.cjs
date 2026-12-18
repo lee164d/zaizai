@@ -13,7 +13,27 @@ test('专项、趋势独立交付，限额且同作不重复',()=>{
   assert.equal(r.综合[0].score,83);assert.equal(r.专项.length,5);assert.equal(r.趋势.length,3)
   assert.equal(new Set([...r.综合,...r.专项,...r.趋势].map(x=>x.url)).size,9);assert.equal(r.建议测试,null)
 })
-test('只推荐最强 S',()=>{
-  const r=rank([sample(1,'S'),sample(2,'S',{marks:[5,5,5,5,5]})])
-  assert.equal(r.建议测试,'https://example.org/2')
+const url=i=>'https://example.org/'+i
+const kernel=priority=>({line:'轻轻一翻，冬天就变得浪漫了',reason:'四问与取舍',checks:[true,true,true,true],priority})
+const posts=[sample(1,'S',{marks:[5,5,5,5,5],action:undefined}),sample(2,'S'),sample(3,'S',{marks:[3,3,3,3,3]})]
+test('市场第一不自动试做，未评完不发布设计次序',()=>{
+  const r=rank(posts,{[url(1)]:kernel(1)})
+  assert.deepEqual(r.内核待评,[url(2),url(3)])
+  assert.equal(r.优先设计,null);assert.equal(r.建议测试,null)
+})
+test('市场第三可优先设计，可多条晋级或全缓',()=>{
+  const r=rank(posts,{[url(1)]:kernel(2),[url(2)]:kernel(0),[url(3)]:kernel(1)})
+  assert.deepEqual(r.综合.map(x=>x.url),[1,2,3].map(url))
+  assert.deepEqual(r.表现候选.map(x=>x.url),[url(3),url(1)])
+  assert.equal(r.优先设计,url(3));assert.equal(r.建议测试,null)
+  const hold=rank(posts.slice(0,1),{[url(1)]:kernel(0)})
+  assert.deepEqual(hold.内核待评,[]);assert.equal(hold.优先设计,null)
+})
+test('A、缺证、反证和重复顺序不得直接晋级',()=>{
+  for(const value of [null,false,'true']){
+    const k={...kernel(1),checks:[true,true,value,true]}
+    assert.deepEqual(rank([posts[0]],{[url(1)]:k}).内核待评,[url(1)])
+  }
+  assert.equal(rank([sample(1,'A')],{[url(1)]:kernel(1)}).优先设计,null)
+  assert.equal(rank(posts.slice(0,2),{[url(1)]:kernel(1),[url(2)]:kernel(1)}).优先设计,null)
 })
