@@ -176,3 +176,16 @@ test('offline timeline keeps chronological evidence, admits an explicit rejectio
   assert.ok(!fs.existsSync(path.join(dir,'another.svg')));
   put({});assert.throws(()=>generate(file,'empty.svg'),/Select evidence/);
 });
+
+test('full pool across worker counts, no duplicates or silent omissions',()=>{
+  const {plan}=require('./init-comment-search.cjs');
+  const pool=fs.readFileSync(path.resolve(__dirname,'../docs/research/pro-pool.md'),'utf8');
+  for(const n of [1,2,3,4,8,71,100]){
+    const rows=plan(pool,n);
+    assert.equal(new Set(rows.map(r=>r.id)).size,71);
+    assert.equal(new Set(rows.map(r=>r.worker)).size,Math.min(n,71));
+    assert.deepEqual(['中国','日本','韩国'].map(m=>rows.filter(r=>r.market===m).length),[8,35,28]);
+  }
+  assert.throws(()=>plan(pool,0));
+  assert.throws(()=>plan(pool.replace(/^\| \[.*$/m,''),4));
+});

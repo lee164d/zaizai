@@ -1,11 +1,11 @@
 {
   "schema_version": "zaizai-search-current-v1",
   "search_module_version": "2.0.0",
-  "instruction_revision": "v2-cjk",
+  "instruction_revision": "v2-cjk-full",
   "search_mode": "market_reference",
   "root": {
     "name": "docs/research/pro-pool.md",
-    "status": "unselected"
+    "status": "full_pool"
   },
   "audience": {
     "target": "国内一二线城市学生及初入职场女性",
@@ -29,6 +29,6 @@
     ]
   },
   "latest_user_rules": [
-    "中日韩专业入口，沿同声找女性原作，按 README 选样。"
+    "每日多 Agent 并行遍历全部中日韩专业入口，汇总后按 README 选样。"
   ]
 }
