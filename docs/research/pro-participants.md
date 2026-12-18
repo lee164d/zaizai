@@ -20,7 +20,7 @@
 
 ## 原有入口与分工
 
-以下为 TikTok 入口，可由本人公开互链查 Instagram。国内另回小红书原作。编舞师、男团和海外账号可引路，正式样本仍按女性个人原作标准。
+本路线仅保留中日韩 TikTok 入口，可由本人公开互链查 Instagram。国内另回小红书原作。编舞师和男团可引路，正式样本仍按女性个人原作标准。
 
 | 看什么 | 先看谁 | 怎样用 |
 |---|---|---|
@@ -28,7 +28,6 @@
 | 韩国跨圈 | [CORTIS](https://www.tiktok.com/@cortis_bighit)、[ENHYPEN](https://www.tiktok.com/@enhypen)、[Yoo Dayeon](https://www.tiktok.com/@dayeon_you_)、[TWS](https://www.tiktok.com/@tws_pledis) | 外部歌曲如何接上招牌动作。核对同团日常播放、跨团互推和粉丝反馈 |
 | 日本女性与双人玩法 | [桜](https://www.tiktok.com/@0808sakura)、[川野明愛](https://www.tiktok.com/@kawano_meia)、[一生友子](https://www.tiktok.com/@yunahinakolove)、[mumei](https://www.tiktok.com/@mumeixxx)、[MINAMI](https://www.tiktok.com/@minami.0819) | 观察动作怎样变成穿搭、好友对答与日常场面。看第二位参与者改变了什么 |
 | 跨团翻跳与本地改法 | [lulu lunapi](https://www.tiktok.com/@lulu_lunapi)、[しのはらののか](https://www.tiktok.com/@nonoka_idol)、[sr.ribbon](https://www.tiktok.com/@sr.ribbon) | [GG EZ](https://note.com/keitarocomp/n/n5c6e6e4b86d2) 与[iLiFE! 粉丝切段](https://note.com/keitarocomp/n/n8ed9446d58a7)。留意另一段歌词产生的新玩法 |
-| 全球补充 | [Niana Guerrero](https://www.tiktok.com/@nianaguerrero)、[Jaeden Rae Gomez](https://www.tiktok.com/@jaedengomezz)、[Adamusic](https://www.tiktok.com/@adamusic_)、[Jennifer Mika](https://www.tiktok.com/@jennifermika_)、[Zoe Baptiste](https://www.tiktok.com/@zoebaptistee) | 看跨国采用、混音落点和换装。[编舞访谈](https://nyotamagazine.com/2026/03/18/jaeden-rae-gomez-is-the-master-of-her-own-universe/)、[混音案例](https://newengen.com/insights/june-tiktok-trends/?trk=article-ssr-frontend-pulse_little-text-block)。当地传播另证 |
 
 ## 保留的正反例
 

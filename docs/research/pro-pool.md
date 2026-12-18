@@ -1,8 +1,8 @@
 # 专业参与者 · TikTok 分市场入口
 
-[回每日首查](pro-participants.md) · 2026-12-18 · 原 20 个入口保留，新增 60 个。中国 8、日本 35、韩国 28，其他 9 个。市场按内容用途分组，不据外貌判国籍。
+[回每日首查](pro-participants.md) · 2026-12-18 · 仅保留中日韩 71 个入口。中国 8、日本 35、韩国 28。市场按内容用途分组，不据外貌判国籍。
 
-**每天只抽一小组。** 优先查近期外部选曲，轮查补独立改法，技法只解决具体制作问题，候核先查本人和活跃度。历史抽样用于打开原帖，未逐条认定符合近七天、千赞或切换要求。进入当天选题须另查近七天女性原作、赞超过 1,000、相对本人基准和评论反馈。海外只沿国内已能识别的玩法回查，例如 [Asoka 海外传播](https://newsroom.tiktok.com/o-ano-no-tiktok-2024?lang=pt-BR)及[中文改拍](https://www.douyin.com/video/7361011671285976339)，国内有改拍还不足以说明目标人群熟悉。
+**每天只抽一小组。** 优先查近期外部选曲，轮查补独立改法，技法只解决具体制作问题，候核先查本人和活跃度。历史抽样用于打开原帖，未逐条认定符合近七天、千赞或切换要求。进入当天选题须另查近七天女性原作、赞超过 1,000、相对本人基准和评论反馈。
 
 ### 怎么判断一个入口值得反复查
 
@@ -102,37 +102,3 @@
 | [hwarim11](https://www.tiktok.com/@hwarim11) | 候核 | 轮流入镜作动作索引，剔除教学和低赞 | [甲](https://www.tiktok.com/@hwarim11/video/7717212125889826069) · [乙](https://www.tiktok.com/@hwarim11/video/7717191806277995797) |
 | [imfinethankyou.\_\_](https://www.tiktok.com/@imfinethankyou.__) | 候核 | 社交反差，查能否靠表情完成 | [甲](https://www.tiktok.com/@imfinethankyou.__/video/7718681838402768134) · [乙](https://www.tiktok.com/@imfinethankyou.__/video/7717240741784751361) |
 | [itzyofficial](https://www.tiktok.com/@itzyofficial) | 候核 | 旧声新切段，先剔除回归宣传 | [甲](https://www.tiktok.com/@itzyofficial/video/7719061694647029013) |
-
-## 菲律宾 · 2
-
-| 入口 | 用途 | 要查的问题 | 历史抽样 |
-|---|---|---|---|
-| [nianaguerrero](https://www.tiktok.com/@nianaguerrero) | 轮查 | 跨国动作改法 | [甲](https://www.tiktok.com/@nianaguerrero/video/7715702348064017682) · [乙](https://www.tiktok.com/@nianaguerrero/video/7715314897281666312) |
-| [lenie\_aycardo](https://www.tiktok.com/@lenie_aycardo) | 技法 | 跟拍造型挑战，拆出单个转折，排除家庭流量 | [甲](https://www.tiktok.com/@lenie_aycardo/video/7718399933484748046) · [乙](https://www.tiktok.com/@lenie_aycardo/video/7718356914115071245) |
-
-## 印尼 · 1
-
-| 入口 | 用途 | 要查的问题 | 历史抽样 |
-|---|---|---|---|
-| [jharnabhagwani](https://www.tiktok.com/@jharnabhagwani) | 技法 | 口型、亮片与落拍，核跨国同题时差 | [甲](https://www.tiktok.com/@jharnabhagwani/video/7718001900875959604) · [乙](https://www.tiktok.com/@jharnabhagwani/video/7717629022309551381) |
-
-## 巴西 · 1
-
-| 入口 | 用途 | 要查的问题 | 历史抽样 |
-|---|---|---|---|
-| [camilapudim](https://www.tiktok.com/@camilapudim) | 技法 | 仅看国内已有改拍的印度卡点变妆等机制 | [甲](https://www.tiktok.com/@camilapudim/video/7718418360706420020) · [乙](https://www.tiktok.com/@camilapudim/video/7718179907867741441) |
-
-## 墨西哥 · 1
-
-| 入口 | 用途 | 要查的问题 | 历史抽样 |
-|---|---|---|---|
-| [dorisjocelyn](https://www.tiktok.com/@dorisjocelyn) | 技法 | 同一已跨入国内的节拍规则如何换文化造型 | [甲](https://www.tiktok.com/@dorisjocelyn/video/7717493118140009748) · [乙](https://www.tiktok.com/@dorisjocelyn/video/7713462802073095445) |
-
-## 全球补充 · 4
-
-| 入口 | 用途 | 要查的问题 | 历史抽样 |
-|---|---|---|---|
-| [jaedengomezz](https://www.tiktok.com/@jaedengomezz) | 技法 | 只在国内已有对应玩法时核舞步 | [甲](https://www.tiktok.com/@jaedengomezz/video/7688765673052310815) · [乙](https://www.tiktok.com/@jaedengomezz/video/7682112167402818847) |
-| [adamusic\_](https://www.tiktok.com/@adamusic_) | 技法 | 只回查混音与剪点 | [甲](https://www.tiktok.com/@adamusic_/video/7717814129163095326) · [乙](https://www.tiktok.com/@adamusic_/video/7717086276142271774) |
-| [jennifermika\_](https://www.tiktok.com/@jennifermika_) | 技法 | 近期以舞步为主，待国内同题再查动作 | [甲](https://www.tiktok.com/@jennifermika_/video/7719681456209022238) · [乙](https://www.tiktok.com/@jennifermika_/video/7718900883668421918) |
-| [zoebaptistee](https://www.tiktok.com/@zoebaptistee) | 技法 | 夜景双人连续同声，核背景及站位 | [甲](https://www.tiktok.com/@zoebaptistee/video/7720015327240768801) · [乙](https://www.tiktok.com/@zoebaptistee/video/7719561908055018785) |
