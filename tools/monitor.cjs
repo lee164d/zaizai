@@ -51,7 +51,7 @@ function board(dir){
  const file=n=>path.join(dir,n),session=read(file('session.json'));
  const log=fs.existsSync(file('agents.ndjson'))?fs.readFileSync(file('agents.ndjson'),'utf8').trim().split(/\r?\n/).filter(Boolean).map(l=>JSON.parse(l)):[];
  const profiles=fs.existsSync(file('profiles.json'))?read(file('profiles.json')):{};
- const model={groups:collect(dir),log,profiles,phase:session.state,at:Date.parse(session.window?.start_utc||session.created_at_utc)};
+ const model={groups:collect(dir),log,profiles,report:fs.existsSync(file("本轮复核.html")),phase:session.state,at:Date.parse(session.window?.start_utc||session.created_at_utc)};
  return fs.readFileSync(path.join(__dirname,'board.html'),'utf8').replace('__BOARD_DATA__',()=>JSON.stringify(model).replaceAll('<','\\u003c'));
 }
 if(require.main===module){
