@@ -189,3 +189,19 @@ test('full pool across worker counts, no duplicates or silent omissions',()=>{
   assert.throws(()=>plan(pool,0));
   assert.throws(()=>plan(pool.replace(/^\| \[.*$/m,''),4));
 });
+
+test('monitor separates allocation, confirmed launch, missing boundary and invalid results',t=>{
+ const {collect,render}=require('./monitor.cjs');
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'zz-monitor-'));
+ t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+ const put=(k,x)=>fs.writeFileSync(path.join(dir,k),JSON.stringify(x));
+ put('coverage.json',[{worker:2,id:'a',market:'中国'}]);
+ assert.match(render(collect(dir)),/子 Agent <b>0/);
+ const state=s=>put('agents.ndjson',{worker:2,name:'/root/demo',at:Date.now(),state:s});
+ state('start_failed');assert.match(render(collect(dir)),/启动失败<\/em>/);
+ const r={id:'a',url:'https://example.org',reason:'test',status:'已核'};
+ put('w2.json',[r]);assert.equal(collect(dir)[0].items[0].status,'待核');
+ state('failed');assert.match(render(collect(dir)),/执行失败<\/em>/);
+ put('w2.json',[r,r]);assert.ok(collect(dir)[0].error);
+ put('w2.json',[{...r,boundary:'fixture'}]);assert.equal(collect(dir)[0].items[0].status,'已核');
+});
