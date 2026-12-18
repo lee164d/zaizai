@@ -9,7 +9,7 @@ description: 在在每日搜寻。中日韩全量遍历，先看作品再验同�
 
 逐帖先按 README 第零项记录 opening（首秒原帧、静音期待、原声增量、判断及缺口），再将 README 三问写入 posts[].review。先记 baseline（同龄同指标相邻中位数、样本量与倍数，主页数字不能当赞）、structure（秒点和可复用的表现手法）、gain（一个主看点及目标观众的观看理由，允许人猫仅在场）。再核同声和评论。补 work（跨平台同作统一原帖链接）、frame（帧路径或秒点）、reason、gap、grade。缺项说明原因，未看原片不评级。D 可只记等级和理由。
 
-- S/A 补 marks（README 顺序五个整数）、femaleOriginal、verifiedLikes（实核数字）、marketEvidence、feedback（原评和推断分开）、action（强化主看点的具体方式，可写光色、机位等）。S 每项至少成立，另附 remake 独立改拍链接并核实同段同玩法。A 市场至少成立。
+- S/A 补 marks（README 顺序五个整数）、femaleOriginal、verifiedLikes（实核数字）、marketEvidence（按 README 分列专业账号前后窗、相近中小或 AI 账号的迁移证据、近期扩散，含反例及缺口）、feedback（目标观众在哪一刻得到什么，原评与推断分开）、action（强化主看点的具体方式，可写光色、机位等）。S 每项至少成立，另附 remake 独立改拍链接并核实同段同玩法。A 市场至少成立。
 - B 补 specialty 和 strength（单项 3～5）。C 补 signal（含日期、信号依据及来源）、independent（近期已核独立改拍作者数，未知留空）。同一趋势合并为一项，保留全部原帖。
 - 执行 node tools/rank.cjs 任务目录。工具只排序人工核实的记录。交付前逐组核链接，未评级或材料不足归待核。无 S 不试做，仍交付其他榜及缺口。
 
