@@ -1,21 +1,8 @@
-# 专业参与者 · TikTok 分市场入口
+# 中日韩 · TikTok 首查
 
-[回每日首查](pro-participants.md) · 2026-12-18 · 仅保留中日韩 71 个入口。中国 8、日本 35、韩国 28。市场按内容用途分组，不据外貌判国籍。
+[回每日流程](../../README.md) · 中国 8、日本 35、韩国 28。按内容市场分组。打开主页看最新非置顶作品，表内链接只供回查历史。
 
-**每天只抽一小组。** 优先查近期外部选曲，轮查补独立改法，技法只解决具体制作问题，候核先查本人和活跃度。历史抽样用于打开原帖，未逐条认定符合近七天、千赞或切换要求。进入当天选题须另查近七天女性原作、赞超过 1,000、相对本人基准和评论反馈。
-
-### 怎么判断一个入口值得反复查
-
-优先 14 个入口都已看过原帖。当天可从 [Mumei](https://www.tiktok.com/@mumeixxx) 找用声、[韩国双人](https://www.tiktok.com/@ohoh0o5o) 查穿搭反馈、[李兜兜](https://www.tiktok.com/@dou57dou) 看同动作换款。原声署名模糊就回到画面和音源页。换题看[古森](https://www.tiktok.com/@f_mog25)，找人猫增量再看 [yuto](https://www.tiktok.com/@tameiki_20)。
-
-- **时机。** 项目历史样本覆盖 98 个账号的 3,923 条非置顶作品。以北京时间从作品编号估日，9 月 1 日至 12 月 5 日取各号首次见到的署名与曲名，排除显性推广及通用原声，向后查七日内其他号首次出现同名曲。Mumei 4/13、MINAMI 7/34、横田未来 3/6、清水優里 3/15、pottys2_p 4/24。分母是可辨识曲目数，样本不均，不能当成预测准确率。
-- **查前后。** Mumei 的四首中三首在之前七日也有人用。例如 [10 月 16 日](https://www.tiktok.com/@pottys2_p/video/7697279221969751302) → [Mumei 23 日](https://www.tiktok.com/@mumeixxx/video/7699816761025154324) → [MINAMI 25 日](https://www.tiktok.com/@minami.0819/video/7700551033033968916) → [横田未来 26 日](https://www.tiktok.com/@mirai_yokodaa/video/7700919325615475988) → [27 日](https://www.tiktok.com/@rinon241/video/7701285025320406293)。同名仅提示查音源版本与动作，不能推断谁带动谁。
-- **同声对照。** [发型选择](https://www.tiktok.com/@amanerina333/video/7706837525805010184) → [眼镜反差](https://www.tiktok.com/@yuuri_0414vaz/video/7711706648607214869) → [双人出游](https://www.tiktok.com/@rinon241/video/7715023085551881493) → [韩国改演](https://www.tiktok.com/@mnnxi__/video/7717614379880942900)。双人出游约为此前十条播放中位的 11.67 倍，同号[当日单人](https://www.tiktok.com/@rinon241/video/7715030788470738177)约 1.44 倍，[另一次双人](https://www.tiktok.com/@rinon241/video/7716886035497880853)约 1.50 倍。搭档出场本身不保证效果。需解释搭档让观众多等了什么，且同机构样本避免重复计票。
-
-- **同曲可以接不同题。** 《Trust Me》从 [10 月 19 日角色造型](https://www.tiktok.com/@opanchuusagii0/video/7698360164780379399)、[26 日猫的侧脸](https://www.tiktok.com/@jbvdrhj/video/7700901975096970516)、[27 日 Mumei](https://www.tiktok.com/@mumeixxx/video/7701299944426114310)到[11 月 3 日再拍](https://www.tiktok.com/@mumeixxx/video/7703897216582208769)，仅记录样本内先后。猫的侧脸被高赞评论点名，同作者[花絮](https://www.tiktok.com/@jbvdrhj/video/7701645669005544756)也有猫，播放却明显较低。
-- **复拍有上限。** 古森もぐ同一首《Trust Me》连续五条，按各自此前十条播放中位数约为 [5.52](https://www.tiktok.com/@f_mog25/video/7704257443739569426) → [5.05](https://www.tiktok.com/@f_mog25/video/7705008886159396104) → [6.32](https://www.tiktok.com/@f_mog25/video/7705390331193380103) → [2.71](https://www.tiktok.com/@f_mog25/video/7705737410142915841) → [0.34](https://www.tiktok.com/@f_mog25/video/7706116947016011060) 倍。把五条都与首期之前的同一基准比，末期约 0.94 倍。角色、日期、受众都在变，不能据此规定复拍次数。
-- **谁在选题，谁在示范。** 韩国 [双人夜景](https://www.tiktok.com/@ohoh0o5o/video/7707237947875020053)约 6.29 倍，另一次[同框](https://www.tiktok.com/@ohoh0o5o/video/7702437502535224583)也有人问穿搭。[李兜兜第一套](https://www.tiktok.com/@dou57dou/video/7716451078459444532)与[第二套](https://www.tiktok.com/@dou57dou/video/7717157529536515348)约 3.20、4.09 倍。先问原来的动作换了搭档后，观众会多期待什么，再看两套单独是否值得学。以上为回看时的累计播放，不能作实时增速。
-- **改法基准。** yuto [10 月 10 日](https://www.tiktok.com/@tameiki_20/video/7694965284473425172)和[11 日](https://www.tiktok.com/@tameiki_20/video/7695365260378787093)同音轨 7673144253849766663，均有人和猫。57.92 万与约 130 万播放分别是此前十条中位数的约 97 和 157 倍，换成前五后五合并中位数仍约 70 和 173 倍。首条有人问第二套穿搭、有人注意到猫。两条无法单独识别猫、机位或 AI 的作用，不能推算新号成功率。
+先查 [Mumei](https://www.tiktok.com/@mumeixxx) 选声、[李兜兜](https://www.tiktok.com/@dou57dou) 动作换装、[yuto](https://www.tiktok.com/@tameiki_20) 的 AI 表现。轮查找独立改法，技法只供制作，候核先验身份。团队只引路。
 
 ## 中国 · 8
 

@@ -1,6 +1,0 @@
-{
-  "passed": true,
-  "checks": "138原题/卡ID/顺位/URL/原始日期完整对应；逐字段依据为原句子串；无点赞/评论/interpretation载荷；24槽及空槽保留；索引及计数自洽；原始文件hash未改",
-  "testedAt": "2026-10-04T20:29:23.519Z",
-  "sourceSha256": "f3041feb1839abfe5a0fef9c5496a78a1040633166ce815b32c0d827edfe6b85"
-}

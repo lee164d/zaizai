@@ -1,69 +1,34 @@
 {
   "schema_version": "zaizai-search-current-v1",
-  "search_module_version": "1.1.0",
-  "instruction_revision": "20261216-two-axes-bgm",
+  "search_module_version": "2.0.0",
+  "instruction_revision": "v2-cjk",
   "search_mode": "market_reference",
   "root": {
-    "name": null,
+    "name": "docs/research/pro-pool.md",
     "status": "unselected"
   },
   "audience": {
-    "domestic_resonance": true,
-    "target": "国内一二线城市年轻女性，重点观察学生至初入职场的生活处境及具体情绪回报。",
+    "target": "国内一二线城市学生及初入职场女性",
     "comparison_markets": [
       "japan",
       "south_korea"
-    ],
-    "creator_direction": "日常候选限女性个人主导的原创短视频，核公开处境与身份。专项按当期授权单列。"
+    ]
   },
   "gates": {
-    "original_age_max_hours": 168,
-    "original_window_basis": "以核查时点向前滚动7天，另记上个等长窗口。",
-    "post_likes_min_exclusive": null,
-    "platform_likes_min_exclusive": {
-      "xiaohongshu": 1000,
-      "instagram": 10000,
-      "tiktok": 10000
-    },
-    "platform_followers_min_exclusive": {
-      "xiaohongshu": 10000,
-      "instagram": 100000,
-      "tiktok": 100000
-    },
-    "followers_scope": "仅正式个人作者准入，按对应本人平台核；发现入口、观察候选和历史对照各按其用途。",
-    "author_supply_age_max_days": 7,
-    "target_platform_account": {
-      "required": true,
-      "primary_by_market": {
-        "china": "xiaohongshu",
-        "japan": "instagram",
-        "south_korea": "instagram"
-      },
-      "target_posts_and_comments_required": true
-    },
-    "unknown_policy": "时点、时长、边界赞、原发、身份或评论不足时留待核，保留原显示和观察时间。",
-    "original_duration_max_seconds": 30
-  },
-  "comment_policy": {
-    "root_target": 10,
-    "root_max": 30,
-    "max_depth_including_root": 5,
-    "ordering": "页面实际当前排序",
-    "modalities": [
-      "text",
-      "voice",
-      "gif",
-      "image",
-      "video"
+    "days": 7,
+    "likes_exclusive_min": 1000,
+    "platform_order": [
+      "TikTok",
+      "Instagram",
+      "小红书"
     ],
-    "follow_relevant_threads": true,
-    "store_before_continue": true,
-    "promotion": "分别核接力、同一回报、可比前窗的上升，根评和子回复分列，具体口径见 MARKET_RESEARCH.md。"
+    "markets": [
+      "中国",
+      "日本",
+      "韩国"
+    ]
   },
-  "production": { "format": "美学切换", "seconds": [7, 15], "music": "优先本地上升 BGM，实听落点后再画分镜" },
-  "dialogue_policy": "实见与原帖 → 支持、反例及分母 → 去留 → 下一步。换路保留首次来路，轮末交一张带原画面与评论位置的时间线。",
   "latest_user_rules": [
-    "每日从空候选开工，入口按本轮任务选。历史查重，不默认续窗或开放账号操作。"
-  ],
-  "authorization_note": "仓库方法默认值。用户账号操作、明确窗口与实时搜寻由当轮授权及本地状态设定。"
+    "中日韩专业入口，沿同声找女性原作，按 README 选样。"
+  ]
 }

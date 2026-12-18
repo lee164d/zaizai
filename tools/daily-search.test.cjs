@@ -44,8 +44,8 @@ test('run isolation, paused receipt, replay and hard deadline',t=>{
   t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
   const put=(p,data)=>fs.writeFileSync(p,JSON.stringify(data));
   const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
-  const inputs=['config/comment-search-defaults.json','MARKET_RESEARCH.md','docs/QA.md',
-    'docs/production/TEST_CARD.md','docs/research/SEARCH_MODULE.md','.agents/skills/zaizai-comment-core-search/SKILL.md'];
+  const inputs=['config/comment-search-defaults.json','docs/research/pro-pool.md','AGENTS.md',
+    'CHARACTER_BIBLE.md','README.md','.agents/skills/zaizai-comment-core-search/SKILL.md'];
   for(const rel of inputs){
     const dst=path.join(root,rel);
     fs.mkdirSync(path.dirname(dst),{recursive:true});

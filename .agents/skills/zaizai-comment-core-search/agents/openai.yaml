@@ -1,7 +1,0 @@
-interface:
-  display_name: "在在 · 搜寻模块 V1"
-  short_description: "从可追参考源到个人原作、观众具体回报与目标平台创作者参考"
-  default_prompt: "使用 $zaizai-comment-core-search，先理解正式搜寻模块 V1 与本轮配置，再逐步核原作、评论和个人近作，说明每次取舍。"
-
-policy:
-  allow_implicit_invocation: true

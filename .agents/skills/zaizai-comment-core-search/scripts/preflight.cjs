@@ -48,16 +48,15 @@ function snapshot(configPath, clock = new Date()) {
   if (!config.root || !config.audience || !config.gates || !config.window || !config.paths) throw Error('Current search inputs are incomplete');
   const names = ['ledger', 'continuation', 'active_session', 'library', 'market', 'test_card'];
   for (const key of names) file(config.paths[key], key);
-  const qaPath = file(config.paths.qa || path.resolve(skillRoot, '../../..', 'docs/QA.md'), 'qa');
+  const qaPath = file(config.paths.qa || path.resolve(skillRoot, '../../..', 'AGENTS.md'), 'qa');
   const qaText = fs.readFileSync(qaPath, 'utf8');
-  const defaultModulePath = path.resolve(skillRoot, '../../..', 'docs/research/SEARCH_MODULE.md');
+  const defaultModulePath = path.resolve(skillRoot, '../../..', 'README.md');
   const modulePath = config.paths.search_module || config.search_module_version || fs.existsSync(defaultModulePath)
     ? file(config.paths.search_module || defaultModulePath, 'search_module')
     : null;
   const moduleText = modulePath ? fs.readFileSync(modulePath, 'utf8') : null;
-  const referenceFiles = ['comments.md', 'browser.md', 'production.md', 'local-context.md'].map(n => path.join(skillRoot, 'references', n));
   const hashes = {};
-  for (const p of [skillFile, __filename, path.join(__dirname, 'check-source.cjs'), configPath, config.paths.market, config.paths.test_card, qaPath, ...referenceFiles]) hashes[path.resolve(p)] = sha(p);
+  for (const p of [skillFile, __filename, path.join(__dirname, 'check-source.cjs'), configPath, config.paths.market, config.paths.test_card, qaPath]) hashes[path.resolve(p)] = sha(p);
   if (modulePath) hashes[modulePath] = sha(modulePath);
   const text = fs.readFileSync(skillFile, 'utf8');
   if (!text.trimEnd().endsWith(END)) throw Error('Full Skill end marker missing');
