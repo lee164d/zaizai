@@ -47,6 +47,13 @@ ${groups.map(({worker,a,items,error,updated})=>{
 <small>快照生成于 ${stamp(Date.now())}。展开时暂停刷新，收起后每 8 秒重读本地快照。</small>
 <script>function tick(){for(const e of document.querySelectorAll('em[data-t]')){const t=+e.dataset.t;if(t)e.textContent=Date.now()>=t&&Date.now()-t<90000?'运行中 · 最近核验':'状态待核'}}tick();setInterval(tick,1000);setInterval(()=>{if(!document.querySelector('details[open]'))location.reload()},8000)</script></html>`;
 }
+function board(dir){
+ const file=n=>path.join(dir,n),session=read(file('session.json'));
+ const log=fs.existsSync(file('agents.ndjson'))?fs.readFileSync(file('agents.ndjson'),'utf8').trim().split(/\r?\n/).filter(Boolean).map(l=>JSON.parse(l)):[];
+ const profiles=fs.existsSync(file('profiles.json'))?read(file('profiles.json')):{};
+ const model={groups:collect(dir),log,profiles,phase:session.state,at:Date.parse(session.window?.start_utc||session.created_at_utc)};
+ return fs.readFileSync(path.join(__dirname,'board.html'),'utf8').replace('__BOARD_DATA__',()=>JSON.stringify(model).replaceAll('<','\\u003c'));
+}
 if(require.main===module){
  const [dir,cmd,...args]=process.argv.slice(2);
  if(cmd==='record'){
@@ -59,8 +66,12 @@ if(require.main===module){
   let html;
   try{html=render(collect(dir))}catch(e){html='<meta charset=utf-8><h1>数据异常，状态未知</h1>'+esc(e.message)}
   const tmp=dest+'.'+process.pid+'.tmp';fs.writeFileSync(tmp,html);fs.renameSync(tmp,dest);
+  const out=path.join(dir,'账号观察台.html');
+  let page;
+  try{page=board(dir)}catch(e){page='<meta charset=utf-8><h1>状态未知</h1>'+esc(e.message)}
+  fs.writeFileSync(tmp,page);fs.renameSync(tmp,out);
  }
  refresh();
  if(cmd==='watch'){const id=setInterval(refresh,5000);setTimeout(()=>clearInterval(id),3600000)}
 }
-module.exports={collect,render};
+module.exports={collect,render,board};
