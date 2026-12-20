@@ -5,6 +5,9 @@ function rank(posts, kernels={}){
   let pending=0, skipped=0
   const ok=x=>typeof x==='string' && x.trim().length>0
   const point=x=>Number.isInteger(x)&&x>=0&&x<=5
+  const key=x=>{
+    try {const u=new URL(x);return u.origin+u.pathname.replace(/\/+$/,'')}catch{return x}
+  }
   for(const p of posts){
     const r=p.review
     if(!r){pending++;continue}
@@ -18,7 +21,7 @@ function rank(posts, kernels={}){
       if(marks.length!==5||!marks.every(point)||marks[1]<3||
         r.femaleOriginal!==true||!Number.isInteger(r.verifiedLikes)||r.verifiedLikes<=1000||
         !ok(r.marketEvidence)||!ok(r.feedback)||
-        (grade==='S'&&(!ok(r.remake)||!/^https:\/\//.test(r.remake)||r.remake===p.url||Math.min(...marks)<3))){pending++;continue}
+        (grade==='S'&&(!ok(r.remake)||!/^https:\/\//.test(r.remake)||[key(id),key(p.url)].includes(key(r.remake))||Math.min(...marks)<3))){pending++;continue}
       board='综合'
       score=marks.reduce((n,v,i)=>n+v*[5,5,4,4,2][i],0)
     }else if(grade==='B'&&ok(r.specialty)&&point(r.strength)&&r.strength>=3){
@@ -30,9 +33,10 @@ function rank(posts, kernels={}){
   }
   for(const k of Object.keys(boards)){
     const top=[]
-    for(const x of boards[k].sort((a,b)=>a.grade.localeCompare(b.grade)||b.score-a.score)){
-      if(seen.has(x.id)||seen.has(x.url))continue
-      seen.add(x.id);seen.add(x.url);top.push(x)
+    // Give verified S entries precedence before limiting the combined board to five.
+    for(const x of boards[k].sort((a,b)=>Number(b.grade==='S')-Number(a.grade==='S')||b.score-a.score)){
+      if(seen.has(key(x.id))||seen.has(key(x.url)))continue
+      seen.add(key(x.id));seen.add(key(x.url));top.push(x)
       if(top.length===(k==='趋势'?3:5))break
     }
     boards[k]=top

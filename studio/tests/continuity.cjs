@@ -1,0 +1,75 @@
+'use strict'
+const {session}=require('./screen.cjs')
+const {recordAgent}=require('../bridge/record.cjs')
+const {start}=require('../server.cjs')
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
+const root=path.resolve(__dirname,'../../outputs/studio-v1-qa')
+fs.mkdirSync(root,{recursive:true})
+const report={start:new Date().toISOString(),mode:'isolated',tests:[]}
+function mark(value){report.tests.push({at:new Date().toISOString(),value});fs.writeFileSync(path.join(root,'continuity.json'),JSON.stringify(report,null,2))}
+session(async({page,outputs,url,app})=>{
+ const trigger=async(wanted,ms=8000)=>page.waitForFunction(t=>document.getElementById('signal').textContent.includes(t),wanted,{timeout:ms})
+ const status=async(n,ms=8000)=>page.waitForFunction(n=>document.querySelector('#running')?.textContent===n,n,{timeout:ms})
+ let newer
+ try{
+  const rid=app.input.create({title:'隔离测试',workers:3})
+  const folder=path.join(outputs,rid)
+  app.refresh()
+  await page.click('.latest [data-act=run]')
+  await status('0')
+  mark('jump to new round')
+  recordAgent(folder,2,'/root/test','running','临时子任务核验')
+  await status('1')
+  if(!process.argv.includes('--fast')){
+  const begin=Date.now()
+  mark('first acknowledgement')
+  await page.click('#rail a[href="#agents"]')
+  await page.waitForFunction(()=>document.querySelectorAll('.agent .pill')[1]?.textContent.includes('运行中'))
+  await page.waitForFunction(()=>document.querySelectorAll('.agent .pill')[1]?.textContent.includes('未知'),null,{timeout:103000})
+  let elapsed=Date.now()-begin
+  assert.ok(elapsed>=85000&&elapsed<100000,'elapsed '+elapsed)
+  mark('stale status hidden after '+elapsed+' ms')
+  await page.click('#rail .navitems a[href="#home"]')
+  await status('0')
+  recordAgent(folder,2,'/root/test','running','再次收到任务平台确认')
+  await status('1')
+  }
+  const port=app.server.address().port,dir=app.store.dir
+  await page.click('button[data-act=note]')
+  await page.fill('[name=text]','中断重连，保留我的编辑草稿')
+  app.stop()
+  await trigger('中断')
+  await status('0')
+  mark('stopped server, disconnected and cleared running status')
+  assert.equal(await page.inputValue('[name=text]'),'中断重连，保留我的编辑草稿')
+  newer=start({port,dir,outputs,interval:650})
+  await newer.ready
+  await trigger('同步',18000)
+  await status('1')
+  await page.click('button[type=submit]')
+  await page.waitForSelector('#panel[open]',{state:'hidden'})
+  await page.waitForFunction(()=>document.getElementById('main').innerText.includes('保留我的编辑草稿'))
+  assert.equal(newer.app.get(rid).notes.length,1)
+  mark('same data after restart with unsaved note retained')
+  recordAgent(folder,2,'/root/test','completed','实际结束')
+  await status('0')
+  const old=fs.readFileSync(path.join(folder,'agents.ndjson'))
+  fs.writeFileSync(path.join(folder,'agents.ndjson'),'')
+  await page.waitForFunction(()=>document.getElementById('issue').innerText.includes('不完整'))
+  assert.equal(newer.app.get(rid).dispatch.length,process.argv.includes('--fast')?2:3)
+  fs.writeFileSync(path.join(folder,'agents.ndjson'),old)
+  await page.waitForFunction(()=>document.getElementById('issue').innerText.includes('未核入口')&&!document.getElementById('issue').innerText.includes('不完整')).catch(async e=>{console.log('banner',await page.innerText('#issue'),newer.app.get(rid).issues,newer.status().issues);throw e})
+  assert.equal(newer.app.get(rid).readError,false)
+  mark('truncation recovered and independent unreported accounts warning retained')
+  await page.click('button[data-act=dates]')
+  await page.click('[data-v="v1-20261219"]')
+  await page.waitForSelector('.latest [data-act=run]')
+  await page.click('.latest [data-act=run]')
+  await status('0')
+  assert.equal((await (await fetch(url+'/api/data?id='+rid)).json()).run.notes.length,1)
+  report.status='passed'
+  mark('round switch persisted')
+  console.log(report)
+ }finally{newer?.stop()}
+}).catch(e=>{report.status='failed';mark(String(e));console.error(e);process.exitCode=1})
+

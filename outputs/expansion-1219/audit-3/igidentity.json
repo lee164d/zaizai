@@ -1,0 +1,415 @@
+[
+  {
+    "ig": "mumeix820",
+    "id": "mumeixxx",
+    "level": "内容交叉",
+    "reason": "双方简介均写滋贺县出身、Cielumei 和著作《むめいです。》，未见具体跨站链接。",
+    "source": "tt/mumeixxx.json",
+    "also": "ig/mumeix820.json"
+  },
+  {
+    "ig": "sakura_0808_",
+    "id": "0808sakura",
+    "level": "内容交叉",
+    "reason": "桜旧报告记录用 VAZ 档案核名，同时列出 TT 作品与 IG 妆前乳帖，未附主页互链原文。",
+    "source": "../../../../japan-kol-trend-chains-20261205/REPORT.md",
+    "also": "https://vaz.co.jp/talent/sakura/"
+  },
+  {
+    "ig": "sawamura_kirari",
+    "id": "sawamura_kirari",
+    "level": "名称待核",
+    "reason": "两站账号同名，未见明确主页指向或具体同片。",
+    "source": "../../../../pro-pool-20261217/标记核验.tsv"
+  },
+  {
+    "ig": "yuuri_0414vaz",
+    "id": "yuuri_0414vaz",
+    "level": "名称待核",
+    "reason": "两站账号同名，未见明确主页指向或具体同片。",
+    "source": "../../../../pro-pool-20261217/标记核验.tsv"
+  },
+  {
+    "ig": "mirai_yokoda",
+    "id": "mirai_yokodaa",
+    "level": "名称待核",
+    "reason": "原表列出 mirai_yokodaa 对应关系，未见明确主页指向或具体同片。",
+    "source": "../../../../pro-pool-20261217/标记核验.tsv"
+  },
+  {
+    "ig": "mnnxi__",
+    "id": "mnnxi__",
+    "level": "单向明示",
+    "reason": "TikTok @mnnxi__ 主页快照可查 instagram.com/mnnxi__ 链接。",
+    "source": "../../../../tao-bear-jpkr-20261213/Mnx0.txt"
+  },
+  {
+    "ig": "kimyoojin.n",
+    "id": "kimyoojin.n0",
+    "level": "单向明示",
+    "reason": "TikTok @kimyoojin.n0 的 meta 简介明确列出 Instagram kimyoojin.n。",
+    "source": "tt/kimyoojin.n0.json"
+  },
+  {
+    "ig": "miacci_0607",
+    "id": "mianano7",
+    "level": "双向",
+    "reason": "TikTok 简介明写 miacci_0607，Instagram 主页同时回链 @mianano7。",
+    "source": "tt/mianano7.json",
+    "also": "ig/miacci_0607.json"
+  },
+  {
+    "ig": "aiba_rinon",
+    "id": "rinon241",
+    "level": "名称待核",
+    "reason": "旧报告将相塲星音的 IG 与 TT 列为同人，未给跨站主页直链。",
+    "source": "../../../../japan-kol-trend-chains-20261205/REPORT.md"
+  },
+  {
+    "ig": "yeonj00_lee",
+    "id": "yeonj00_lee",
+    "level": "单向明示",
+    "reason": "TikTok @yeonj00_lee 的 meta 简介明确列出 Instagram yeonj00_lee。",
+    "source": "tt/yeonj00_lee.json"
+  },
+  {
+    "ig": "illit_official",
+    "id": "illit_official",
+    "level": "名称待核",
+    "reason": "两站账号同名，未见明确主页指向或具体同片。",
+    "source": "../../../../pro-pool-20261217/标记核验.tsv"
+  },
+  {
+    "ig": "douuod57",
+    "id": "dou57dou",
+    "level": "单向明示",
+    "reason": "Instagram 主页 meta 的链接指向 TikTok @dou57dou。",
+    "source": "ig/douuod57.json"
+  },
+  {
+    "ig": "taoagou",
+    "id": "taoagou",
+    "level": "内容交叉",
+    "reason": "同名，两站 2026 年有 32 对同题配对记录，未据此认定账户归属。",
+    "source": "../../../../tao-bear-jpkr-20261213/Tao.md"
+  },
+  {
+    "ig": "seeuxiaorou",
+    "id": "xiaorouseeu230",
+    "level": "单向明示",
+    "reason": "TikTok @xiaorouseeu230 主页快照可查 instagram.com/seeuxiaorou 链接。",
+    "source": "../../../../jpkr-signature-20261213/XRbg0.txt"
+  },
+  {
+    "ig": "mimi.minami.mimi",
+    "id": "minami.0819",
+    "level": "名称待核",
+    "reason": "原表列出 minami.0819 对应关系，未见明确主页指向或具体同片。",
+    "source": "../../../../pro-pool-20261217/标记核验.tsv"
+  },
+  {
+    "ig": "ohoh0o5o",
+    "id": "ohoh0o5o",
+    "level": "名称待核",
+    "reason": "两站账号同名，未见明确主页指向或具体同片。",
+    "source": "../../../../pro-pool-20261217/标记核验.tsv"
+  },
+  {
+    "ig": "pottys2_p",
+    "id": "pottys2_p",
+    "level": "单向明示",
+    "reason": "Instagram 主页 meta 的链接指向 TikTok @pottys2_p。",
+    "source": "ig/pottys2_p.json"
+  },
+  {
+    "ig": "nonoka_211",
+    "id": "nonoka_idol",
+    "level": "名称待核",
+    "reason": "原表列出 nonoka_idol 对应关系，未见明确主页指向或具体同片。",
+    "source": "../../../../pro-pool-20261217/标记核验.tsv"
+  },
+  {
+    "ig": "sycmxl",
+    "id": "sycmxl",
+    "level": "单向明示",
+    "reason": "Instagram 主页 meta 的链接指向 TikTok @sycmxl。",
+    "source": "ig/sycmxl.json"
+  },
+  {
+    "ig": "f_mog25",
+    "id": "f_mog25",
+    "level": "名称待核",
+    "reason": "两站账号同名，未见明确主页指向或具体同片。",
+    "source": "../../../../pro-pool-20261217/标记核验.tsv"
+  },
+  {
+    "ig": "tameiki0806",
+    "id": "tameiki_20",
+    "level": "双向",
+    "reason": "TikTok 简介明写 tameiki0806，Instagram 主页同时回链 @tameiki_20。",
+    "source": "tt/tameiki_20.json",
+    "also": "ig/tameiki0806.json"
+  },
+  {
+    "ig": "vmx_xmv77",
+    "id": "jbvdrhj",
+    "level": "单向明示",
+    "reason": "TikTok @jbvdrhj 的 meta 简介明确列出 Instagram vmx_xmv77。",
+    "source": "tt/jbvdrhj.json"
+  },
+  {
+    "ig": "hinat.a0525",
+    "id": "hi_na106",
+    "level": "名称待核",
+    "reason": "田中陽菜旧报告提到 IG 穿搭与 TT 双杯片，未见相同作品。",
+    "source": "../../../../japan-kol-trend-chains-20261205/REPORT.md"
+  },
+  {
+    "ig": "chan_maru7",
+    "id": "",
+    "level": "仅IG",
+    "reason": "只见 Instagram 原帖或主页，未提供可核的 TikTok 对应号。",
+    "source": "../../../../japan-kol-trend-chains-20261205/REPORT.md"
+  },
+  {
+    "ig": "sakichanman_you",
+    "id": "osaki_tiktok",
+    "level": "内容交叉",
+    "reason": "同批第 20 组记录 IG 宫岛看鹿、TT 首次广岛之旅，两帖地点与时间相合。",
+    "source": "../../../../kol30-distinct-references-20261206/decisions.ndjson"
+  },
+  {
+    "ig": "blu___ray",
+    "id": "",
+    "level": "单向明示",
+    "reason": "Instagram 主页明确列出 www.tiktok.com/@bluray___23，原表 TT 为空，补充为待反查目标。",
+    "source": "ig/blu___ray.json",
+    "observedTT": "bluray___23"
+  },
+  {
+    "ig": "yuppi_91",
+    "id": "opanchuusagii0",
+    "level": "内容交叉",
+    "reason": "旧报告第 12、57 行将 IG DgkY_JwT9zR 与 TT 7715811315490557192 的好友前后景变脸列作同片。",
+    "source": "../../../../japan-kol-trend-chains-20261205/REPORT.md"
+  },
+  {
+    "ig": "noanoa_38",
+    "id": "noanoa_38",
+    "level": "名称待核",
+    "reason": "两侧昵称同名，旧记录为夺手机与发色两条不同作品。",
+    "source": "../../../../kol30-distinct-references-20261206/decisions.ndjson"
+  },
+  {
+    "ig": "adpimk",
+    "id": "adpimk",
+    "level": "单向明示",
+    "reason": "Instagram 主页 meta 的链接指向 TikTok @adpimk。",
+    "source": "ig/adpimk.json"
+  },
+  {
+    "ig": "imsarakrd",
+    "id": "sarakordi0622",
+    "level": "名称待核",
+    "reason": "旧报告记录サラ的 IG 入口，未留两站主页互指依据。",
+    "source": "../../../../japan-kol-trend-chains-20261205/REPORT.md"
+  },
+  {
+    "ig": "rioland.0421",
+    "id": "",
+    "level": "仅IG",
+    "reason": "只见 Instagram 原帖或主页，未提供可核的 TikTok 对应号。",
+    "source": "../../../../japan-kol-trend-chains-20261205/REPORT.md"
+  },
+  {
+    "ig": "os__z_",
+    "id": "os__z_",
+    "level": "单向明示",
+    "reason": "Instagram 主页 meta 的链接指向 TikTok @os__z_。",
+    "source": "ig/os__z_.json"
+  },
+  {
+    "ig": "hywt_h.a",
+    "id": "",
+    "level": "仅IG",
+    "reason": "只见 Instagram 原帖或主页，未提供可核的 TikTok 对应号。",
+    "source": "https://www.instagram.com/hywt_h.a/reel/DgKhNv0P8CQ/"
+  },
+  {
+    "ig": "00_04.15",
+    "id": "00_04.15",
+    "level": "单向明示",
+    "reason": "TikTok @00_04.15 主页快照可查 instagram.com/00_04.15 链接。",
+    "source": "../../../../tao-bear-jpkr-20261213/Mtt0.txt"
+  },
+  {
+    "ig": "okju_gram",
+    "id": "",
+    "level": "仅IG",
+    "reason": "只见 Instagram 原帖或主页，未提供可核的 TikTok 对应号。",
+    "source": "https://www.instagram.com/okju_gram/reel/DdOY7c8s3Yt/"
+  },
+  {
+    "ig": "ponysmakeup",
+    "id": "ponysyndrome",
+    "level": "外链记录",
+    "reason": "PONY 研究档第 3 行记录 @ponysyndrome 明列该 IG，保留为旧记录。",
+    "source": "../../../../tao-bear-jpkr-20261213/PONY.md"
+  },
+  {
+    "ig": "___amy.h",
+    "id": "",
+    "level": "仅IG",
+    "reason": "只见 Instagram 原帖或主页，未提供可核的 TikTok 对应号。",
+    "source": "https://www.instagram.com/___amy.h/reel/DghxDhhBzTu/"
+  },
+  {
+    "ig": "__ralral__",
+    "id": "",
+    "level": "仅IG",
+    "reason": "只见 Instagram 原帖或主页，未提供可核的 TikTok 对应号。",
+    "source": "https://www.instagram.com/__ralral__/reel/CrzdYn3JPjo/"
+  },
+  {
+    "ig": "seoooojinnnn",
+    "id": "",
+    "level": "仅IG",
+    "reason": "只见 Instagram 原帖或主页，未提供可核的 TikTok 对应号。",
+    "source": "https://www.instagram.com/seoooojinnnn/p/Df1oacqGtSt/"
+  },
+  {
+    "ig": "happy_ssunn",
+    "id": "",
+    "level": "仅IG",
+    "reason": "只见 Instagram 原帖或主页，未提供可核的 TikTok 对应号。",
+    "source": "https://www.instagram.com/happy_ssunn/reel/DguzG5cSNX7/"
+  },
+  {
+    "ig": "goyijin_",
+    "id": "",
+    "level": "仅IG",
+    "reason": "只见 Instagram 原帖或主页，未提供可核的 TikTok 对应号。",
+    "source": "https://www.instagram.com/goyijin_/p/DgBy68cH7UQ/"
+  },
+  {
+    "ig": "gato_0901",
+    "id": "gato0901",
+    "level": "名称待核",
+    "reason": "TikTok 主页指向 linktr.ee/gato_0901，中转账号与 IG 同名，但缺中转页到 IG 的链接。",
+    "source": "../../../../jpkr-signature-20261213/Gato0.txt"
+  },
+  {
+    "ig": "yunahinakolove.official",
+    "id": "yunahinakolove",
+    "level": "名称待核",
+    "reason": "组合名称一生友子相符，报告明确 IG 售票内容与 TT 雪坡作品不同，缺互链。",
+    "source": "../../../../japan-kol-trend-chains-20261205/REPORT.md"
+  },
+  {
+    "ig": "nonochiiidechi",
+    "id": "nonochidechi_0226",
+    "level": "外链记录",
+    "reason": "日志第 228 行明记 @nonochidechi_0226 简介指向此 IG，第 732 行再次提到外链。",
+    "source": "../../../../zaizai-emotional-value-model-20261128/xhs-five-kol-20261130T074250Z/decisions.ndjson"
+  },
+  {
+    "ig": "yonezawa_ria",
+    "id": "yonezawa_ria",
+    "level": "外链记录",
+    "reason": "米澤りあ的旧核验记录明确记为 prof.link 回链，本次未见中转页原文。",
+    "source": "../../../../zaizai-emotional-value-model-20261128/kol-country-quota-20261204/decisions.ndjson"
+  },
+  {
+    "ig": "hitoka_sakai_official",
+    "id": "hitoka_sakai_official",
+    "level": "单向明示",
+    "reason": "TikTok @hitoka_sakai_official 主页快照可查 instagram.com/hitoka_sakai_official 链接。",
+    "source": "../../../../zaizai-emotional-value-model-20261128/tt-idol-search-v1-20261201T041436Z/run127-hitoka-tiktok-profile.txt"
+  },
+  {
+    "ig": "wai__nanooo",
+    "id": "wai____01",
+    "level": "单向明示",
+    "reason": "TikTok @wai____01 的 meta 简介明确列出 Instagram wai__nanooo。",
+    "source": "tt/wai____01.json"
+  },
+  {
+    "ig": "____kmt._",
+    "id": "__osi",
+    "level": "单向明示",
+    "reason": "TikTok @__osi 的 meta 简介明确列出 Instagram ____kmt._。",
+    "source": "tt/__osi.json"
+  },
+  {
+    "ig": "ten_nnn_10",
+    "id": "ten_nnn_10",
+    "level": "单向明示",
+    "reason": "TikTok @ten_nnn_10 主页快照可查 instagram.com/ten_nnn_10 链接。",
+    "source": "../../../../tao-bear-jpkr-20261213/A16.txt"
+  },
+  {
+    "ig": "senpu__chan",
+    "id": "senpu__chan",
+    "level": "单向明示",
+    "reason": "TikTok @senpu__chan 主页快照可查 instagram.com/senpu__chan 链接。",
+    "source": "../../../../jpkr-signature-20261213/Seng0.txt"
+  },
+  {
+    "ig": "official_me_i_",
+    "id": "official_me_i_",
+    "level": "名称待核",
+    "reason": "两站同名，TikTok 自称官方，旧清单记录 IG DgzPR0lTq_j，缺明示两站关系的证据。",
+    "source": "../../../../market-20261214/ledger.json"
+  },
+  {
+    "ig": "haebom_m",
+    "id": "haebom_",
+    "level": "单向明示",
+    "reason": "TikTok 해봄 旧主页简介写有 인스타 haebom_m。",
+    "source": "../../../../viral-formula-20261213/gateKhb97.txt"
+  },
+  {
+    "ig": "co.rv1n",
+    "id": "co.rv1n",
+    "level": "单向明示",
+    "reason": "TikTok @co.rv1n 主页快照可查 instagram.com/co.rv1n 链接。",
+    "source": "../../../../viral-formula-20261213/Krv76.txt"
+  },
+  {
+    "ig": "viviemekim",
+    "id": "viviemekim",
+    "level": "单向明示",
+    "reason": "TikTok @viviemekim 的 meta 简介明确列出 Instagram viviemekim。",
+    "source": "tt/viviemekim.json"
+  },
+  {
+    "ig": "binibeen_",
+    "id": "binibeen_",
+    "level": "单向明示",
+    "reason": "TikTok @binibeen_ 主页快照可查 instagram.com/binibeen_ 链接。",
+    "source": "../../../../zaizai-emotional-value-model-20261128/tt-idol-search-v1-20261201T041436Z/run37-binibeen-profile.txt"
+  },
+  {
+    "ig": "yexxn_zz",
+    "id": "yexxn_zz",
+    "level": "外链记录",
+    "reason": "旧日志第 903 行记录 YouTube 关于页同时列出两个账号。",
+    "source": "../../../../zaizai-emotional-value-model-20261128/xhs-five-kol-20261130T074250Z/decisions.ndjson",
+    "also": "https://www.youtube.com/channel/UCFO0wWh1LTsFIwhma1-Zhaw/about"
+  },
+  {
+    "ig": "angel_bearrr",
+    "id": "5a8cf39111be10466d285d6b",
+    "level": "内容交叉",
+    "reason": "小红书与 IG 八色合集的色环、茶色字卡、各色镜头相合，原始 ID 是小红书用户号。",
+    "source": "../../../../tao-signature-20261213/Bear.md",
+    "platform": "小红书"
+  },
+  {
+    "ig": "nemuu.__",
+    "id": "nemuu.__zzz",
+    "level": "单向明示",
+    "reason": "TikTok @nemuu.__zzz 的 meta 简介明确列出 Instagram nemuu.__。",
+    "source": "tt/nemuu.__zzz.json"
+  }
+]

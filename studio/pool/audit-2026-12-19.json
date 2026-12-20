@@ -1,0 +1,3870 @@
+{
+  "version": "V1",
+  "from": "2026-12-18T21:16:00+08:00",
+  "to": "2026-12-19T21:16:00+08:00",
+  "at": "2026-12-19T22:49:30+08:00",
+  "firstReadAt": "2026-12-19T21:18:09+08:00",
+  "source": "outputs/expansion-1219/audit-3/result.json",
+  "sha256": "e9f2a7031f74ee4c74ce81887002b6ed2f251baa61749661f55e890a377f94d2",
+  "gallery": "outputs/expansion-1219/audit-3/index.html",
+  "gallerySha256": "bafe77c909d2918275a49bf6768d35120040834f819e5e2df5c9a1d7972ee1e5",
+  "timeBasis": "作品编号估时，窗口左开右闭，排除置顶。逐号 at 为主页读取时间。",
+  "scope": "仅在选主入口。主页卡片及原片抽帧分列，未确认完整播放或原声。",
+  "accounts": [
+    {
+      "id": "6616734e0000000007004273",
+      "status": "observed",
+      "at": "2026-12-19T21:19:46+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/6616734e0000000007004273.json",
+      "sha256": "978e054604f1b1a96d1de580a686d507caa3690cb6c5a3d85a26ac15e69ff67c",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b228e9f00000000280235a0",
+        "time": "2026-12-16T21:14:07+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "618dd222000000001000e9c5",
+      "status": "observed",
+      "at": "2026-12-19T21:21:19+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/618dd222000000001000e9c5.json",
+      "sha256": "54e68251c15aae6181cfa57db4b67e817a5b5be1817bfc69bb1c602956a6f25d",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b2514d9000000001003f8f5",
+        "time": "2026-12-18T19:11:21+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b26581a0000000029013abb",
+          "title": "有一点点脸红",
+          "time": "2026-12-19T18:10:34+08:00",
+          "display": "1625",
+          "med": 5845,
+          "r": 0.28,
+          "sound": null,
+          "kind": "note",
+          "evidence": "frames",
+          "frames": [
+            "鑫淼 · 12–13 秒"
+          ],
+          "frameSource": "outputs/expansion-1219/audit-3/index.html#gallery"
+        }
+      ]
+    },
+    {
+      "id": "6127abde00000000010072bb",
+      "status": "observed",
+      "at": "2026-12-19T21:22:51+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/6127abde00000000010072bb.json",
+      "sha256": "1f65867c0394afa6ab74ccab83b8dd94ee55a5447089b87ea31d1e0e6672ca74",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b23c0470000000013005f98",
+        "time": "2026-12-17T18:58:15+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "66dd5262000000001d03049d",
+      "status": "observed",
+      "at": "2026-12-19T21:24:24+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/66dd5262000000001d03049d.json",
+      "sha256": "58ede18158a1bc6e1ebd8b83b20d8b02b80b771a440d42ec1ffc3776f9efd885",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b23e2e40000000028012aa7",
+        "time": "2026-12-17T21:25:56+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b25354c000000002903de2b",
+          "title": "爱我很累的话就放弃我好了🧡新编一个拼好摇",
+          "time": "2026-12-18T21:29:48+08:00",
+          "display": "286",
+          "med": 928,
+          "r": 0.31,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "566a466750c4b40b81bb17c3",
+      "status": "observed",
+      "at": "2026-12-19T21:25:58+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/566a466750c4b40b81bb17c3.json",
+      "sha256": "67d9f04aab857912f24c877af0cc1d2859bceece5f900f495e663b2c807e3bed",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b250e9e000000002a004149",
+        "time": "2026-12-18T18:44:46+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b2612be000000002903d1f8",
+          "title": "🔥一口气跳完2026热门舞~",
+          "time": "2026-12-19T13:14:38+08:00",
+          "display": "3247",
+          "med": 2953,
+          "r": 1.1,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "5fc374ef000000000100828c",
+      "status": "observed",
+      "at": "2026-12-19T21:27:30+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5fc374ef000000000100828c.json",
+      "sha256": "2069a4b21ff69dbc3c5383bb2271e727265d876b6954b49733bdb7de6f68e35d",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b251c07000000001b029f63",
+        "time": "2026-12-18T19:41:59+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5bc9d2fa636c170001715db8",
+      "status": "observed",
+      "at": "2026-12-19T21:29:03+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5bc9d2fa636c170001715db8.json",
+      "sha256": "e83fb8d2abec786246d7e01e10208c5f5cebf450c6d62cfe773b8e2f67bb37e0",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b24a6c5000000000202d3ec",
+        "time": "2026-12-18T11:21:41+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b266c000000000028020614",
+          "title": "mini vlogggg*来京都看三日红叶🍁",
+          "time": "2026-12-19T19:35:28+08:00",
+          "display": "880",
+          "med": 12500,
+          "r": 0.07,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "67441db2000000001d02fde3",
+      "status": "observed",
+      "at": "2026-12-19T21:18:13+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/67441db2000000001d02fde3.json",
+      "sha256": "419c75baf91401ac2c02a6d84b2fa20f667b6beb192c3193d0cffe523c872053",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b25007a000000000401bcbc",
+        "time": "2026-12-18T17:44:26+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5e422e7c000000000100a62f",
+      "status": "observed",
+      "at": "2026-12-19T21:30:36+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5e422e7c000000000100a62f.json",
+      "sha256": "05e79c4bfacc6cc74d36e63a0245ae049e4ade4b84f9068fccbfdad346c015d0",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b226a5000000000130047b4",
+        "time": "2026-12-16T18:39:12+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5d0d87780000000011011432",
+      "status": "observed",
+      "at": "2026-12-19T21:32:09+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5d0d87780000000011011432.json",
+      "sha256": "68d2dd245bf15bda57484f1655a9449aa1dea7f7e2aece6ec38a92c730958eea",
+      "cards": 29,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b24cedb00000000130082d9",
+        "time": "2026-12-18T14:12:43+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b2658820000000029013c64",
+          "title": "高光拌饭必吃榜！超详细画法教程+爱用分享",
+          "time": "2026-12-19T18:12:18+08:00",
+          "display": "1118",
+          "med": 4353,
+          "r": 0.26,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "5c0bd8b5000000000602fae7",
+      "status": "observed",
+      "at": "2026-12-19T21:33:41+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5c0bd8b5000000000602fae7.json",
+      "sha256": "48b783d376af500a990e8a154b25c693c778211004f02959235f87601d695eaf",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b251575000000000d03b2a2",
+        "time": "2026-12-18T19:13:57+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5b3748814eacab7ead153993",
+      "status": "observed",
+      "at": "2026-12-19T21:35:16+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5b3748814eacab7ead153993.json",
+      "sha256": "55e6d21351fb8cd716244bd31e2fcd2a28210bbaaddf1b2c40dcd7cd859319dc",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b24dda1000000000602450f",
+        "time": "2026-12-18T15:15:45+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b264da20000000009015568",
+          "title": "好 我们一起用这张脸😈",
+          "time": "2026-12-19T17:25:54+08:00",
+          "display": "1687",
+          "med": 4462,
+          "r": 0.38,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "5d2aec020000000012037401",
+      "status": "observed",
+      "at": "2026-12-19T21:36:52+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5d2aec020000000012037401.json",
+      "sha256": "86e3745a51f9461915d35ef0128ba43d7e2076f7df4920bb977d6720f35a55e3",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b251b5e00000000090183f8",
+        "time": "2026-12-18T19:39:10+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b26575b000000000f031867",
+          "title": "令人感到舒心的氛围感宅舞诶…🩶",
+          "time": "2026-12-19T18:07:23+08:00",
+          "display": "35",
+          "med": 1283.5,
+          "r": 0.03,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "5c981a230000000016015cb1",
+      "status": "observed",
+      "at": "2026-12-19T21:38:25+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5c981a230000000016015cb1.json",
+      "sha256": "036e57350a634adff1314d7494d16cc181bb9c0174574eec9320c35bc5dc9afb",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b1288a4000000000a03cd36",
+        "time": "2026-12-04T17:32:20+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "equal_love_emiri",
+      "status": "observed",
+      "at": "2026-12-19T21:18:51+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/equal_love_emiri.json",
+      "sha256": "595913daaf705d7cb2143d4ba3a419e65740598d1d12f375842b6ccba4e08e50",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@equal_love_emiri/video/7720243209523203349",
+        "time": "2026-12-17T20:06:35+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@equal_love_emiri/video/7720929468025425172",
+          "title": "μ''sさんのスノハレ踊ってみました☃️❄️🎀 #Snowhalation #ラブライブ 15.9K",
+          "time": "2026-12-19T16:29:37+08:00",
+          "display": "15.9K",
+          "med": 61050,
+          "r": 0.26,
+          "sound": "μ''s 的 Snow halation",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "___ky0.o",
+      "status": "observed",
+      "at": "2026-12-19T21:19:32+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/___ky0.o.json",
+      "sha256": "17a1686ff6e75cc49b48425a741072762574447a1a44ecee9ac56a37d4e2de91",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@___ky0.o/video/7719093578546318600",
+        "time": "2026-12-14T17:45:26+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "nemuu.__zzz",
+      "status": "observed",
+      "at": "2026-12-19T21:20:13+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/nemuu.__zzz.json",
+      "sha256": "739a9a3cf2afe24c63edfbdfa9aef26664f4a41be3310dcab895f88c1cd1457a",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@nemuu.__zzz/video/7720212751758707975",
+        "time": "2026-12-17T18:08:24+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@nemuu.__zzz/video/7720954116624649478",
+          "title": "最後に親が来たので咄嗟ににごまかしました꒰ • ̫ - ꒱⊹˚ ちなみに親にはSNSをやっていることを内緒にしております͈ᴗ̀ ̫ᴗ́ ͈ 11.7K",
+          "time": "2026-12-19T18:05:16+08:00",
+          "display": "11.7K",
+          "med": 18550,
+          "r": 0.63,
+          "sound": "DJ Shadzy 的 original sound",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "odoru_22sotsu",
+      "status": "observed",
+      "at": "2026-12-19T22:14:36+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/odoru_22sotsu.json",
+      "sha256": "20f5e2645201d7e7b673133ead239817b41492d9e5aa856415c22f19067de3c6",
+      "cards": 19,
+      "boundary": {
+        "url": "https://www.tiktok.com/@odoru_22sotsu/video/7719838532646243591",
+        "time": "2026-12-16T17:56:14+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "yonezawa_ria",
+      "status": "observed",
+      "at": "2026-12-19T21:21:37+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/yonezawa_ria.json",
+      "sha256": "cec78796f4acac03df3acb26a8e7f991152e6cab48cb58b96c5f602ec035b174",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@yonezawa_ria/video/7720257367178235157",
+        "time": "2026-12-17T21:01:31+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@yonezawa_ria/video/7720982284135910676",
+          "title": "みあと今まで何回プリ撮ったんだろう😌 4414",
+          "time": "2026-12-19T19:54:34+08:00",
+          "display": "4414",
+          "med": 9326.5,
+          "r": 0.47,
+          "sound": "超特急 ユーキ🍅 的 オリジナル楽曲 - 超特急 ユーキ🍅",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@yonezawa_ria/video/7720652617923218694",
+          "title": "ワンダンス見てきた✨バトルとかコンテスト出てた時のことめっちゃ思い出した！！むねあつ！ 5852",
+          "time": "2026-12-18T22:35:18+08:00",
+          "display": "5852",
+          "med": 16150,
+          "r": 0.36,
+          "sound": "&TEAM 的 オリジナル楽曲 - &TEAM",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "konon_",
+      "status": "observed",
+      "at": "2026-12-19T21:59:37+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/konon_.json",
+      "sha256": "654dcb9216b2c64b4adcc6274877412df9be1594aed66a9d290b6ce9398b73c4",
+      "cards": 16,
+      "boundary": {
+        "url": "https://www.tiktok.com/@konon_/video/7720197376941526293",
+        "time": "2026-12-17T17:08:44+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@konon_/video/7720978634818751764",
+          "title": "Hi! i''m Pizza Man🍕 ダンスちょっと違って悔しいぃ #pizzaman 7793",
+          "time": "2026-12-19T19:40:25+08:00",
+          "display": "7793",
+          "med": 40350,
+          "r": 0.19,
+          "sound": "とみみ🐾💭 的 オリジナル楽曲 - とみみ",
+          "kind": "video",
+          "evidence": "frames",
+          "frames": [
+            "约 0.6 秒",
+            "约 3.4 秒",
+            "约 9.1 秒"
+          ],
+          "frameSource": "outputs/expansion-1219/audit-3/index.html#gallery"
+        }
+      ]
+    },
+    {
+      "id": "sakura_hinano56",
+      "status": "observed",
+      "at": "2026-12-19T21:22:59+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/sakura_hinano56.json",
+      "sha256": "68b4a846d9a37805271fe7bb4f087b12c5d33309273fdf559c9c65a732f9efc2",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@sakura_hinano56/video/7720615363389525268",
+        "time": "2026-12-18T20:10:44+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "binibeen_",
+      "status": "observed",
+      "at": "2026-12-19T21:23:41+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/binibeen_.json",
+      "sha256": "eaf11dbef691073e595eca922aaa9c7f61d2443bf2e13339d69d9d8c98fe4fad",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@binibeen_/video/7720215974108089607",
+        "time": "2026-12-17T18:20:54+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "102hyeim",
+      "status": "observed",
+      "at": "2026-12-19T21:24:26+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/102hyeim.json",
+      "sha256": "40889b0d6496a2df01ef9b42f48752243b0fa4f85e53c8be6fdf97b7113423d2",
+      "cards": 47,
+      "boundary": {
+        "url": "https://www.tiktok.com/@102hyeim/video/7720576299219111176",
+        "time": "2026-12-18T17:39:09+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@102hyeim/video/7720955907806465288",
+          "title": "오들오들 추워😬 #추천 #fyp 711",
+          "time": "2026-12-19T18:12:13+08:00",
+          "display": "711",
+          "med": 5519,
+          "r": 0.13,
+          "sound": "Prod.Jay48 的 Your Body JerseyClub Prod Jay48",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "sa2m2nam3",
+      "status": "observed",
+      "at": "2026-12-19T21:25:07+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/sa2m2nam3.json",
+      "sha256": "7ea8af009b4444d1c4425517a034bffd26fa69f526fae1fd504ddcc9fc0d5068",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@sa2m2nam3/video/7720196134567791893",
+        "time": "2026-12-17T17:03:55+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@sa2m2nam3/video/7720922555137150214",
+          "title": "#CHUU 님과 like a flower ⋆˚✿˖° w. @chuuzme_ #꾸꾸꾸 #Bloom #SAYMYNAME #HITOMI 2592",
+          "time": "2026-12-19T16:02:48+08:00",
+          "display": "2592",
+          "med": 3561.5,
+          "r": 0.73,
+          "sound": "SAY MY NAME 的 오리지널 사운드 - SAY MY NAME",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "ourbirthday_official",
+      "status": "observed",
+      "at": "2026-12-19T21:25:48+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/ourbirthday_official.json",
+      "sha256": "4a1ecb8c87a2e9cc6b722e30702aff2cd6c895df7fcf4519132c261c7a454090",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@ourbirthday_official/video/7719718915244428545",
+        "time": "2026-12-16T10:12:03+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@ourbirthday_official/video/7720666764006427956",
+          "title": "🫂🫂 #KUKCHOROK #SHINHYEWON #OURBIRTHDAY #아워벌스데이 #OBD 6338",
+          "time": "2026-12-18T23:30:12+08:00",
+          "display": "6338",
+          "med": 10795.5,
+          "r": 0.59,
+          "sound": "OURBIRTHDAY 的 오리지널 사운드 - OURBIRTHDAY",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "stayc_official",
+      "status": "observed",
+      "at": "2026-12-19T21:26:29+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/stayc_official.json",
+      "sha256": "38b81daa01af59475396d336f51ac90ee63264f8348de55bfeef92531a6005f2",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@stayc_official/video/7720133735110184198",
+        "time": "2026-12-17T13:01:46+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "wooah_hm",
+      "status": "observed",
+      "at": "2026-12-19T21:27:10+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/wooah_hm.json",
+      "sha256": "48625dd90f3bca637a7c908a4415ce07a171d3d39eb497c2628d60851c36d79f",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@wooah_hm/video/7720202885925014805",
+        "time": "2026-12-17T17:30:07+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "classy_tiktok_",
+      "status": "observed",
+      "at": "2026-12-19T22:18:37+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/classy_tiktok_.json",
+      "sha256": "737f1f2b286bc2269eaa53cc5628d4b14b0680b49c74fc38aa5603b5cbf2494a",
+      "cards": 16,
+      "boundary": {
+        "url": "https://www.tiktok.com/@classy_tiktok_/video/7719452890930154770",
+        "time": "2026-12-15T16:59:45+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "gato0901",
+      "status": "observed",
+      "at": "2026-12-19T21:28:32+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/gato0901.json",
+      "sha256": "e28f3f5b42224d5423287cd418804d1da045d773a024c62e4a8de7a2f18912b9",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@gato0901/video/7719500874740927745",
+        "time": "2026-12-15T20:05:57+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "yexxn_zz",
+      "status": "observed",
+      "at": "2026-12-19T21:29:13+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/yexxn_zz.json",
+      "sha256": "a52b45d40d32b08ccc7158e8da3bc7501f92ec8e309fc5f202260b7a5dd7109f",
+      "cards": 43,
+      "boundary": {
+        "url": "https://www.tiktok.com/@yexxn_zz/video/7719839689682832660",
+        "time": "2026-12-16T18:00:43+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@yexxn_zz/video/7720916056126033172",
+          "title": "와썹 9162",
+          "time": "2026-12-19T15:37:34+08:00",
+          "display": "9162",
+          "med": 16100,
+          "r": 0.57,
+          "sound": "Niana Guerrero 的 original sound - Niana Guerrero",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "aahy_un",
+      "status": "observed",
+      "at": "2026-12-19T21:29:55+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/aahy_un.json",
+      "sha256": "efd0c3e1035de20077acb8837c6bd70c3e6babd3e0d386a825c59e4b5a4410b5",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@aahy_un/video/7720582749072936200",
+        "time": "2026-12-18T18:04:10+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@aahy_un/video/7720954578753146120",
+          "title": "소개합니다 #fyp #shoppingmall 1245",
+          "time": "2026-12-19T18:07:04+08:00",
+          "display": "1245",
+          "med": 5751.5,
+          "r": 0.22,
+          "sound": "Edmund Rosenfeld 的 Mozart Alla Turca Meme Version",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "xiaohu20020912",
+      "status": "observed",
+      "at": "2026-12-19T21:30:38+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/xiaohu20020912.json",
+      "sha256": "3ee22f3230fc307e892ad5e99d2e0bcdcff2147db3e58669c4c122bd16e28e01",
+      "cards": 47,
+      "boundary": {
+        "url": "https://www.tiktok.com/@xiaohu20020912/video/7720579152406957330",
+        "time": "2026-12-18T17:50:13+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@xiaohu20020912/video/7720989888430001415",
+          "title": "别打电话了我正在旅行… #小胡 #glowup #travel #thailand #fyp 545",
+          "time": "2026-12-19T20:24:05+08:00",
+          "display": "545",
+          "med": 6699,
+          "r": 0.08,
+          "sound": "戏精少女-小胡 的 原声 - 戏精少女-小胡",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "dou57dou",
+      "status": "observed",
+      "at": "2026-12-19T21:31:20+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/dou57dou.json",
+      "sha256": "fd6a4f25293e96e4e023f7244b5613bf37b4ab2923a1c36860073ff577ea0011",
+      "cards": 44,
+      "boundary": {
+        "url": "https://www.tiktok.com/@dou57dou/video/7720483687812599061",
+        "time": "2026-12-18T11:39:46+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "xiaoxiao.dance",
+      "status": "observed",
+      "at": "2026-12-19T21:32:01+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/xiaoxiao.dance.json",
+      "sha256": "96a124910ecee255a3322459b0d9002fb4f06d8f9ef17a1bed0059e424c443cd",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@xiaoxiao.dance/video/7720140653694291214",
+        "time": "2026-12-17T13:28:37+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "itss_xiaoyu",
+      "status": "observed",
+      "at": "2026-12-19T21:32:43+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/itss_xiaoyu.json",
+      "sha256": "7430807d61c9842f7f1038f67596b995995495db380ff81a6c5da065d4c5742d",
+      "cards": 47,
+      "boundary": {
+        "url": "https://www.tiktok.com/@itss_xiaoyu/video/7718102354922573076",
+        "time": "2026-12-12T01:38:59+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@itss_xiaoyu/video/7720893067796008193",
+          "title": "10后小学生来啦 #照片里的青春 #氛围感 #卡点 #骗你生女儿 #10后 81",
+          "time": "2026-12-19T14:08:22+08:00",
+          "display": "81",
+          "med": 634,
+          "r": 0.13,
+          "sound": "小予姐姐 的 sonido original",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "lexieliuuuuu",
+      "status": "observed",
+      "at": "2026-12-19T22:15:56+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/lexieliuuuuu.json",
+      "sha256": "80709acadd581de4a23a2ccfb0760906734214e43d9dac36d3265fc07502fdc7",
+      "cards": 16,
+      "boundary": {
+        "url": "https://www.tiktok.com/@lexieliuuuuu/photo/7716389186139458846",
+        "time": "2026-12-07T10:51:00+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "taoagou",
+      "status": "observed",
+      "at": "2026-12-19T21:34:05+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/taoagou.json",
+      "sha256": "536fd40222adf9548dd7b79bfed63c3848430688087da9d262f5fd1a4a591305",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@taoagou/video/7718124565771210036",
+        "time": "2026-12-12T03:05:10+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "cyber0318",
+      "status": "observed",
+      "at": "2026-12-19T22:17:16+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/cyber0318.json",
+      "sha256": "0d597a2ddbf023a4a9cf9bf6630855d98f41f2df3fe3f986083a401c6d3024a4",
+      "cards": 17,
+      "boundary": {
+        "url": "https://www.tiktok.com/@cyber0318/video/7720255361717931284",
+        "time": "2026-12-17T20:53:45+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "xiaorouseeu230",
+      "status": "observed",
+      "at": "2026-12-19T21:35:33+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/xiaorouseeu230.json",
+      "sha256": "742cb2d8ea2377cd221167e7a7a3b4d52c4bd1a7462f7aeaad53f0613f57758f",
+      "cards": 49,
+      "boundary": {
+        "url": "https://www.tiktok.com/@xiaorouseeu230/video/7720212186966134036",
+        "time": "2026-12-17T18:06:12+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@xiaorouseeu230/video/7720925580446682374",
+          "title": "气势不够?等老娘化完妆再来 #小柔SeeU #xiaorouseeu #コスプレ #コスプレイヤー #cosplay 444",
+          "time": "2026-12-19T16:14:32+08:00",
+          "display": "444",
+          "med": 4691,
+          "r": 0.09,
+          "sound": "小柔SeeU 的 原声 - 小柔SeeU",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "sawamura_kirari",
+      "status": "observed",
+      "at": "2026-12-19T21:36:14+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/sawamura_kirari.json",
+      "sha256": "e590006465031301f0f8f8658d0384f13e32c1630813ceb45b99fd7bffb93855",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@sawamura_kirari/video/7719518529917127988",
+        "time": "2026-12-15T21:14:28+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@sawamura_kirari/video/7721001070167657736",
+          "title": "こう見えても、この口ピ挟んでるだけだから取れやすいんだよリューク。簡単にはずせておすすめだよ。 2075",
+          "time": "2026-12-19T21:07:28+08:00",
+          "display": "2075",
+          "med": 22050,
+          "r": 0.09,
+          "sound": "user943834684940 的 アップロード楽曲",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@sawamura_kirari/video/7720632887460252980",
+          "title": "45秒で何ができる？ 12.5K",
+          "time": "2026-12-18T21:18:44+08:00",
+          "display": "12.5K",
+          "med": 22050,
+          "r": 0.57,
+          "sound": "伊集院 麗華 的 オリジナル楽曲 - 伊集院 麗華",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "mirai_yokodaa",
+      "status": "observed",
+      "at": "2026-12-19T21:36:56+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/mirai_yokodaa.json",
+      "sha256": "5bbc78b7b5bb739c016c9e71d246304cbe50429a3d2a27980cc3138869715bc4",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@mirai_yokodaa/video/7720217979555679508",
+        "time": "2026-12-17T18:28:41+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "yuuri_0414vaz",
+      "status": "observed",
+      "at": "2026-12-19T21:37:37+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/yuuri_0414vaz.json",
+      "sha256": "c00c22a7d9d14ea823901cff85fb15cabc22d1489a96b4cd6acefe538daec281",
+      "cards": 49,
+      "boundary": {
+        "url": "https://www.tiktok.com/@yuuri_0414vaz/video/7720613002260663572",
+        "time": "2026-12-18T20:01:34+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@yuuri_0414vaz/photo/7720983747054652692",
+          "title": "少しだけ時間をください。これを見て少しでも気になってくださった方がいたらフォローからの応援よろしくお願いいたします。‼️🙏 #めるぷち #放課後アオハル学園 1226",
+          "time": "2026-12-19T20:00:15+08:00",
+          "display": "1226",
+          "med": 2626,
+          "r": 0.47,
+          "sound": "i 的 オリジナル楽曲 - i",
+          "kind": "photo",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@yuuri_0414vaz/video/7720968344081288468",
+          "title": "@望愛から#リミックスかっこよく踊ってみた✨️‼️ほんとに隣誰？？？？ #めるぷち #放課後アオハル学園 #踊ってみた #ダンス 1038",
+          "time": "2026-12-19T19:00:29+08:00",
+          "display": "1038",
+          "med": 2930.5,
+          "r": 0.35,
+          "sound": "Kay 的 original sound - Kay",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "rinon241",
+      "status": "observed",
+      "at": "2026-12-19T21:38:21+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/rinon241.json",
+      "sha256": "c19d1de5c87d2e9013eec0678a0df3ed4c60110d37d750c88deaed7df114b93c",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@rinon241/photo/7720581467818003732",
+        "time": "2026-12-18T17:59:12+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@rinon241/video/7720960351705107732",
+          "title": "私のストーリー見れない問題あったけど、アプデしたら直りました🥹🩵良かった!! #08 #fyp 5392",
+          "time": "2026-12-19T18:29:28+08:00",
+          "display": "5392",
+          "med": 19550,
+          "r": 0.28,
+          "sound": "陽葵 的 オリジナル楽曲 - 陽葵",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "pottys2_p",
+      "status": "observed",
+      "at": "2026-12-19T22:33:13+08:00",
+      "source": "outputs/expansion-1219/audit-3/fill/pottys2_p.json",
+      "sha256": "f9482af3f61abfbfc420e503bb9634bea4f4f8df9906b7d5b1db5e01e952b677",
+      "cards": 19,
+      "boundary": {
+        "url": "https://www.tiktok.com/@pottys2_p/video/7720601075811716358",
+        "time": "2026-12-18T19:15:17+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "f_mog25",
+      "status": "observed",
+      "at": "2026-12-19T21:39:42+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/f_mog25.json",
+      "sha256": "9508cce4b21c0685366cbad57df3f1ffc17defd1a1c8ee79c68171da265cfcc5",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@f_mog25/video/7720581460180176146",
+        "time": "2026-12-18T17:59:10+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "0808sakura",
+      "status": "observed",
+      "at": "2026-12-19T21:40:23+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/0808sakura.json",
+      "sha256": "1ac9fa1dab77a9117af721c41af34429a7fe20b41cf2fe3dd83f7865df629b33",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@0808sakura/video/7720595362850835730",
+        "time": "2026-12-18T18:53:07+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@0808sakura/video/7720971872845810962",
+          "title": "1番好きな季節冬🤍みんなは？@JYT #JYT #ThisChristmas #boyband #PR 3721",
+          "time": "2026-12-19T19:14:10+08:00",
+          "display": "3721",
+          "med": 38250,
+          "r": 0.1,
+          "sound": "Maddie 💗 的 original sound",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@0808sakura/video/7720967581368519954",
+          "title": "今年もメドレーの時期がきた💞 2026年もたくさん色んなダンス踊ったな🥹 39.1K",
+          "time": "2026-12-19T18:57:31+08:00",
+          "display": "39.1K",
+          "med": 36050,
+          "r": 1.08,
+          "sound": "ALONE(こたつ) 的 オリジナル楽曲 - ALONE(こたつ)",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "mumeixxx",
+      "status": "observed",
+      "at": "2026-12-19T21:18:09+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/mumeixxx.json",
+      "sha256": "99ed83834ed6a576e144f481ae555d9298955daf3b1f02df73318208fe5b8949",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@mumeixxx/video/7720597188274900244",
+        "time": "2026-12-18T19:00:12+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@mumeixxx/video/7720969485959580949",
+          "title": "ニコ生世代に生まれても見たかったとも思う^p^ 1839",
+          "time": "2026-12-19T19:04:55+08:00",
+          "display": "1839",
+          "med": 27900,
+          "r": 0.07,
+          "sound": "mayu ☘️ 的 Luka Luka Night Fever",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "minami.0819",
+      "status": "observed",
+      "at": "2026-12-19T21:41:04+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/minami.0819.json",
+      "sha256": "4ab8f1494f6ed37119d53700df91ea4b5dfb85bb0a1e9e97c9be365aa234e051",
+      "cards": 49,
+      "boundary": {
+        "url": "https://www.tiktok.com/@minami.0819/video/7720595563128835380",
+        "time": "2026-12-18T18:53:54+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@minami.0819/video/7720957630029614388",
+          "title": "ブレブレ🫨😵‍💫 12.1K",
+          "time": "2026-12-19T18:18:54+08:00",
+          "display": "12.1K",
+          "med": 32650,
+          "r": 0.37,
+          "sound": "shiori_566 的 オリジナル楽曲 - shiori_566",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "sakii_0405_",
+      "status": "observed",
+      "at": "2026-12-19T21:41:45+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/sakii_0405_.json",
+      "sha256": "62bb2871ff26b5d97174d5c918984a4d47e307cb024f02cfbdb85422701fbeb0",
+      "cards": 41,
+      "boundary": {
+        "url": "https://www.tiktok.com/@sakii_0405_/video/7720627554297695540",
+        "time": "2026-12-18T20:58:02+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@sakii_0405_/video/7720993267856297237",
+          "title": "おぱおぱダンスって名前が本当いい 1357",
+          "time": "2026-12-19T20:37:12+08:00",
+          "display": "1357",
+          "med": 12800,
+          "r": 0.11,
+          "sound": "エヌエッディ 的 オリジナル楽曲 - エヌエッディ",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "amanerina333",
+      "status": "observed",
+      "at": "2026-12-19T21:42:26+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/amanerina333.json",
+      "sha256": "018025ea8ef8b1a5f3b89ead66e7ca8a65b55527b1c5f6061da0cdad1dec48c8",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@amanerina333/video/7720473474858372372",
+        "time": "2026-12-18T11:00:08+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@amanerina333/video/7720819980643716353",
+          "title": "#TTゲームセンター #あつ森 #ちいかわ 139",
+          "time": "2026-12-19T09:24:45+08:00",
+          "display": "139",
+          "med": 818,
+          "r": 0.17,
+          "sound": "りなてぃ(天音利梛)＜＞ 的 オリジナル楽曲 - りなてぃ(天音利梛)＜＞",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@amanerina333/video/7720796410584632597",
+          "title": "#TTゲームセンター #あつ森 #ちいかわ 101",
+          "time": "2026-12-19T07:53:17+08:00",
+          "display": "101",
+          "med": 875,
+          "r": 0.12,
+          "sound": "りなてぃ(天音利梛)＜＞ 的 オリジナル楽曲 - りなてぃ(天音利梛)＜＞",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@amanerina333/video/7720785837692128532",
+          "title": "みんなのおすすめイケメンはだれ？#TTゲームセンター #あつ森 708",
+          "time": "2026-12-19T07:12:16+08:00",
+          "display": "708",
+          "med": 875,
+          "r": 0.81,
+          "sound": "りなてぃ(天音利梛)＜＞ 的 オリジナル楽曲 - りなてぃ(天音利梛)＜＞",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@amanerina333/video/7720775411860245781",
+          "title": "大人気ななみの最新作ｗｗｗ #TTゲームセンター #あつ森 #ちいかわ 302",
+          "time": "2026-12-19T06:31:48+08:00",
+          "display": "302",
+          "med": 1414,
+          "r": 0.21,
+          "sound": "りなてぃ(天音利梛)＜＞ 的 オリジナル楽曲 - りなてぃ(天音利梛)＜＞",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@amanerina333/video/7720767324835433749",
+          "title": "#TTゲームセンター #あつ森 #ちいかわ 275",
+          "time": "2026-12-19T06:00:25+08:00",
+          "display": "275",
+          "med": 1414,
+          "r": 0.19,
+          "sound": "りなてぃ(天音利梛)＜＞ 的 オリジナル楽曲 - りなてぃ(天音利梛)＜＞",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "yumejo_ru",
+      "status": "observed",
+      "at": "2026-12-19T21:43:09+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/yumejo_ru.json",
+      "sha256": "617e5ec51f9852e2aec810335c9fc6ed00e570e320e2890e96923668916b087c",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@yumejo_ru/video/7720624063487479061",
+        "time": "2026-12-18T20:44:30+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@yumejo_ru/video/7720970908965555476",
+          "title": "大好きなオルメル概念コーデでディズニー行ってきた‼️🐢【@やきぽむ】@ゆめﾁｬﾝ様🐰 @おジョーです。 #ディズニー #disney #オルメル 1623",
+          "time": "2026-12-19T19:10:26+08:00",
+          "display": "1623",
+          "med": 9621.5,
+          "r": 0.17,
+          "sound": "蝶 的 オリジナル楽曲 - 蝶",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "opanchuusagii0",
+      "status": "observed",
+      "at": "2026-12-19T22:00:58+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/opanchuusagii0.json",
+      "sha256": "5ec06fee38568e8075ac9b79ad8eaa9b2e6a263842dd4f1048dfce50595d707e",
+      "cards": 16,
+      "boundary": {
+        "url": "https://www.tiktok.com/@opanchuusagii0/video/7720620049299524882",
+        "time": "2026-12-18T20:28:55+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@opanchuusagii0/video/7720967830702689544",
+          "title": "お団子苦手な方必見‼️不器用さんでも5分で垢抜け確定する韓国風ゆるふわお団子が可愛すぎるのー🥹❤️ どんなアウターにも合うし、1日崩れないから真似してみてね♡",
+          "time": "2026-12-19T18:58:29+08:00",
+          "display": "10.1K",
+          "med": 41800,
+          "r": 0.24,
+          "sound": "Kohrogi 的 William Tell Overture Orchestra(1228967)",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "aika_sano_",
+      "status": "observed",
+      "at": "2026-12-19T22:19:56+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/aika_sano_.json",
+      "sha256": "9300235d6ff7ba31f8da08089fe8572b9a445451b87696021f64fab398679ca0",
+      "cards": 18,
+      "boundary": {
+        "url": "https://www.tiktok.com/@aika_sano_/video/7719889698751139073",
+        "time": "2026-12-16T21:14:47+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "sycmxl",
+      "status": "observed",
+      "at": "2026-12-19T21:45:13+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/sycmxl.json",
+      "sha256": "3e82c89aa84bc5b8797cabea13a6b3944901dd4dec6b48cff2bc8f1d5abfe6f4",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@sycmxl/video/7720626458665717000",
+        "time": "2026-12-18T20:53:47+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "kinoconoco2",
+      "status": "observed",
+      "at": "2026-12-19T21:45:54+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/kinoconoco2.json",
+      "sha256": "2fafff0b636e8c5765d2841b710226719356a29ac7d6e5dd9230617eccf4a0f9",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@kinoconoco2/video/7712403277110889749",
+        "time": "2026-11-26T17:03:39+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "__osi",
+      "status": "observed",
+      "at": "2026-12-19T21:46:37+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/__osi.json",
+      "sha256": "b1c2cfd5de8ba5141475611bb990639a28913601ca0eb8f14868aabd9e31cffa",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@__osi/video/7720595116645289268",
+        "time": "2026-12-18T18:52:10+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@__osi/video/7720908873758002438",
+          "title": "この前高校生の頃の友達に会って今更セットログ始めた笑笑 さすがに時代遅れすぎ🫠 アウター@Antimid #fyp #ootd #pr 346",
+          "time": "2026-12-19T15:09:42+08:00",
+          "display": "346",
+          "med": 510.5,
+          "r": 0.68,
+          "sound": "エヌエッディ 的 オリジナル楽曲 - エヌエッディ",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "jbvdrhj",
+      "status": "observed",
+      "at": "2026-12-19T21:47:18+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/jbvdrhj.json",
+      "sha256": "9450737a10783dae95c092a89dd9669b2bdb3ce724c3ece85ed3cd293eac8df7",
+      "cards": 37,
+      "boundary": {
+        "url": "https://www.tiktok.com/@jbvdrhj/video/7719454642261806388",
+        "time": "2026-12-15T17:06:33+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "niziu_official",
+      "status": "observed",
+      "at": "2026-12-19T22:13:14+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/niziu_official.json",
+      "sha256": "03536154faef5cd38f598685c2ae4a185d2a803bd5b0c70143cda29b5648735c",
+      "cards": 18,
+      "boundary": {
+        "url": "https://www.tiktok.com/@niziu_official/video/7720582510287015189",
+        "time": "2026-12-18T18:03:15+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "official_me_i_",
+      "status": "observed",
+      "at": "2026-12-19T21:48:42+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/official_me_i_.json",
+      "sha256": "bcea0cc753f16207c7d2fdaefc525ccae640fcbd7b1438b646a49d94d6d81725",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@official_me_i_/video/7720605010031054100",
+        "time": "2026-12-18T19:30:33+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@official_me_i_/video/7720953076030524693",
+          "title": "‎📱: ⊹˚₊ ''IRIS'' PV Behind the Scene #SUZU ⤑ ME:I Official YouTubeにてPV公開中!! ME:I 5TH SINGLE ꧁ 𝑹𝒐𝒄𝒌 & 𝑹𝒐𝒍𝒍 𝑷𝒓𝒆𝒕𝒕𝒚 ꧂ Now On Sale #ME_I_IRIS #ME_I #ミーアイ #미아이 2732",
+          "time": "2026-12-19T18:01:14+08:00",
+          "display": "2732",
+          "med": 9205,
+          "r": 0.3,
+          "sound": "ME:I 的 IRIS",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@official_me_i_/video/7720921924683042069",
+          "title": "‎📱: ⊹˚₊ ''IRIS'' PV Behind the Scene #TSUZUMI ⤑ ME:I Official YouTubeにてPV公開中!! ME:I 5TH SINGLE ꧁ 𝑹𝒐𝒄𝒌 & 𝑹𝒐𝒍𝒍 𝑷𝒓𝒆𝒕𝒕𝒚 ꧂ Now On Sale #ME_I_IRIS #ME_I #ミーアイ #미아이 5203",
+          "time": "2026-12-19T16:00:21+08:00",
+          "display": "5203",
+          "med": 9609.5,
+          "r": 0.54,
+          "sound": "ME:I 的 IRIS",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@official_me_i_/video/7720868271762771201",
+          "title": "📱: ⊹˚₊ #ME_I_outfit 🪽 #ME_I_IRIS #ME_I_Rock_Roll_Pretty #ME_I #ミーアイ 미아이 4376",
+          "time": "2026-12-19T12:32:09+08:00",
+          "display": "4376",
+          "med": 10446,
+          "r": 0.42,
+          "sound": "ME:I 的 IRIS",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "fruits_zipper",
+      "status": "observed",
+      "at": "2026-12-19T22:02:18+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/fruits_zipper.json",
+      "sha256": "7ca2cd9945f9ecd680aa1f9c3f4258a7c8a98d3b7fcf9043f151ba5500ebbb41",
+      "cards": 16,
+      "boundary": {
+        "url": "https://www.tiktok.com/@fruits_zipper/video/7720592034460929288",
+        "time": "2026-12-18T18:40:12+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@fruits_zipper/video/7720974793922743558",
+          "title": "【NEW締め爆誕？】じょいでみんなもじょじょじょいエンジョイ締めしちゃお？🫶 #真中まな #早瀬ノエル #松本かれん #鎮西寿々歌 #FRIITSZIPPER @真中まなふぃーちゃん @Noel Hayase (FRUITS ZIPPER) @松本かれん（ FRUITS ZIPPER ） @おすず 2806",
+          "time": "2026-12-19T19:25:30+08:00",
+          "display": "2806",
+          "med": 11200,
+          "r": 0.25,
+          "sound": "FRUITS ZIPPER 的 じょい！×３ - 調子乗っちゃって ver.",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@fruits_zipper/video/7720923380827983111",
+          "title": "【2027年】#お正月ZIPPER ライブ2Days開催決定㊗️🎍新年一発目から調子に乗っちゃお🎊 2027年1月16日(土)・17日(日) 📍LaLa arena TOKYO-BAY #FRUITSZIPPER #ふるっぱー #フルーツジッパー 4255",
+          "time": "2026-12-19T16:06:00+08:00",
+          "display": "4255",
+          "med": 11850,
+          "r": 0.36,
+          "sound": "FRUITS ZIPPER 的 じょい！×３ - 調子乗っちゃって ver.",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "tokisen_official",
+      "status": "observed",
+      "at": "2026-12-19T22:03:39+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/tokisen_official.json",
+      "sha256": "e8803033c27468d1240efb0b63c0c008ab9a11646d4ab85cb8956a43ce850e69",
+      "cards": 17,
+      "boundary": {
+        "url": "https://www.tiktok.com/@tokisen_official/video/7720567861227441429",
+        "time": "2026-12-18T17:06:24+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@tokisen_official/video/7720979087392509204",
+          "title": "［🎀］ 12/19(土) 📍大手町プレイス ホール＆カンファレンス 特典会ありがとうございました🫶 #私たち超ときめき宣伝部 #超とき宣 #ときめけみらい",
+          "time": "2026-12-19T19:42:10+08:00",
+          "display": "1524",
+          "med": 3082,
+          "r": 0.49,
+          "sound": "超ときめき♡宣伝部 的 私たち、超ときめき♡宣伝部",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "mianano7",
+      "status": "observed",
+      "at": "2026-12-19T21:50:45+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/mianano7.json",
+      "sha256": "fdd37034a5b0899747e5a330868dd83254c90f98f7ab35a3a613c3c312329bfd",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@mianano7/video/7720228796850310406",
+        "time": "2026-12-17T19:10:39+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@mianano7/video/7720978897268903188",
+          "title": "@Girls²(公式) さんのMagic Xmas振り付けさせていただきました🎄❤️めっちゃ楽しいから踊ってみてね🎅🏻#choreo 949",
+          "time": "2026-12-19T19:41:26+08:00",
+          "display": "949",
+          "med": 5511.5,
+          "r": 0.17,
+          "sound": "mia ♪♪ 的 オリジナル楽曲 - mia ♪♪",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "taiga_no_furitsuke",
+      "status": "observed",
+      "at": "2026-12-19T21:51:26+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/taiga_no_furitsuke.json",
+      "sha256": "3e076c982e24508aa6201763ba6ea9308437aaabcb71bde2af0f4aef92225c05",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@taiga_no_furitsuke/video/7720585912769350932",
+        "time": "2026-12-18T18:16:27+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@taiga_no_furitsuke/video/7720975319326346548",
+          "title": "SUN KISS with @TUIDE☀️ SEOHEEさん🐣ELENAさん👽ありがとうございました！#TUIDE #SUNKISS #タイガの振り付け 435",
+          "time": "2026-12-19T19:27:33+08:00",
+          "display": "435",
+          "med": 1080.5,
+          "r": 0.4,
+          "sound": "TUIDE 的 SUN KISS",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "localcampione",
+      "status": "observed",
+      "at": "2026-12-19T21:52:14+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/localcampione.json",
+      "sha256": "8d1326a96806734afef41b1f6e39ae9f05137a09627297eb35faed36421303a5",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@localcampione/video/7720597475849178420",
+        "time": "2026-12-18T19:01:19+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@localcampione/video/7720968413006351668",
+          "title": "なっつかしい曲👶🏼 #さよならの前に #AAA #localcampione #ローカルカンピオーネ 1616",
+          "time": "2026-12-19T19:00:45+08:00",
+          "display": "1616",
+          "med": 4728,
+          "r": 0.34,
+          "sound": "ローカルカンピオーネ🗾👑 的 オリジナル楽曲 - ローカルカンピオーネ🗾👑",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "kawano_meia",
+      "status": "observed",
+      "at": "2026-12-19T21:52:58+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/kawano_meia.json",
+      "sha256": "3ed2fbef9d22ae81c9da96b819fb22e0a9894d52248c839b09a0915be63b8f9e",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@kawano_meia/video/7720254002083941640",
+        "time": "2026-12-17T20:48:28+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@kawano_meia/video/7720993031784107272",
+          "title": "お知らせ⋆͛📢⋆ フジテレビ「全力！脱力タイムズ」に仕掛け人として出演させていただきました！ リアタイで見てたんだけどすごく面白かったから見て欲しい♩⋆͛* 放送を見逃した方は、TVer・FODの見逃し配信にて、12/25(金)23:00まで無料でご覧いただけます！ #脱力タイムズ #Märmi @ゆゆ（一ノ瀬結々） 2347",
+          "time": "2026-12-19T20:36:17+08:00",
+          "display": "2347",
+          "med": 12150,
+          "r": 0.19,
+          "sound": "manami 的 オリジナル楽曲 - 愛美",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "yunahinakolove",
+      "status": "observed",
+      "at": "2026-12-19T21:53:39+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/yunahinakolove.json",
+      "sha256": "0fab2e396981d0ec38f76fbd23b8e1526e4f559585c9d1d81d35d0c19b013fe0",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@yunahinakolove/video/7719843103779196167",
+        "time": "2026-12-16T18:13:58+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@yunahinakolove/video/7720943792563571976",
+          "title": "可愛い振りと可愛い曲🩷🩷🎶 @Pasmal（たかだ と たかはし） #Pasmal #HelloChocolate #ハロチョコ #双子ダンス #collab 28.6K",
+          "time": "2026-12-19T17:25:12+08:00",
+          "display": "28.6K",
+          "med": 95300,
+          "r": 0.3,
+          "sound": "Pasmal 的 Hello chocolate (Sped Up ver)",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "lulu_lunapi",
+      "status": "observed",
+      "at": "2026-12-19T22:05:02+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/lulu_lunapi.json",
+      "sha256": "84bf1fa9b8112bff1885b7229fb2aa7c87ab4f6f6717b0374c23aaf280ff279c",
+      "cards": 19,
+      "boundary": {
+        "url": "https://www.tiktok.com/@lulu_lunapi/video/7720253226033007879",
+        "time": "2026-12-17T20:45:27+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@lulu_lunapi/video/7721003027183799559",
+          "title": "今年ももう終わります、会いたい人に会いに行こう#05 #fyp 156",
+          "time": "2026-12-19T21:15:04+08:00",
+          "display": "156",
+          "med": 1317.5,
+          "r": 0.12,
+          "sound": "venom 的 Catch Feels x Camden Bop",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@lulu_lunapi/video/7720637087216569607",
+          "title": "@mnijungkook dc@ChillLIT #jungkook #loveisblind #dance #05 1676",
+          "time": "2026-12-18T21:35:02+08:00",
+          "display": "1676",
+          "med": 1213,
+          "r": 1.38,
+          "sound": "CODE KUNST & Jung Kook 的 Love is Blind (Feat. Jung Kook of BTS)",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "nonoka_idol",
+      "status": "observed",
+      "at": "2026-12-19T22:27:54+08:00",
+      "source": "outputs/expansion-1219/audit-3/fill/nonoka_idol.json",
+      "sha256": "a4ca5cc044a37579eb2f1de4dd134f35ade6b2ea345e8a8ed35703769179481c",
+      "cards": 19,
+      "boundary": {
+        "url": "https://www.tiktok.com/@nonoka_idol/video/7720598210963705109",
+        "time": "2026-12-18T19:04:10+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@nonoka_idol/video/7720967771437174017",
+          "title": "一緒に踊ってくれた🥹👍 イルミの前で友達とザゴス踊る夢叶った💭 @小川みさき @ことね 327",
+          "time": "2026-12-19T18:58:15+08:00",
+          "display": "327",
+          "med": 5318.5,
+          "r": 0.06,
+          "sound": "=LOVE 的 The 5th",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "sr.ribbon",
+      "status": "observed",
+      "at": "2026-12-19T21:56:58+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/sr.ribbon.json",
+      "sha256": "c610418637d0f40edb9dda2a14a095d44edb891fda282c8a8c8e54a1c5822fbe",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@sr.ribbon/video/7720602146034502930",
+        "time": "2026-12-18T19:19:27+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@sr.ribbon/video/7720949573576822023",
+          "title": "GRL様のプリーツコート[kz803]にて、ピザタイムですわ。一人二役は大変ですわ。🍕💧‬ 871",
+          "time": "2026-12-19T17:47:38+08:00",
+          "display": "871",
+          "med": 2528,
+          "r": 0.34,
+          "sound": "とみみ🐾💭 的 オリジナル楽曲 - とみみ",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "tameiki_20",
+      "status": "observed",
+      "at": "2026-12-19T22:09:06+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/tameiki_20.json",
+      "sha256": "3d712bfbb3b2b880d0c436771235c37e5fac4dda697ed6ce85fd2b25ebe3cc2a",
+      "cards": 15,
+      "boundary": {
+        "url": "https://www.tiktok.com/@tameiki_20/video/7719834976262311189",
+        "time": "2026-12-16T17:42:26+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@tameiki_20/video/7720894625958956294",
+          "title": "恥を捨てたら身体が軽くなった @Peer Pressure 今夜21:00~🔥 #ootd #ootdfashion #outfitcheck #streetfashion #ストリートファッション 101",
+          "time": "2026-12-19T14:14:25+08:00",
+          "display": "101",
+          "med": 97.5,
+          "r": 1.04,
+          "sound": "RAPSTAR 2026 的 オリジナル楽曲 - RAPSTAR 2026",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "ten_nnn_10",
+      "status": "observed",
+      "at": "2026-12-19T22:06:22+08:00",
+      "source": "outputs/expansion-1219/audit-3/checked/ten_nnn_10.json",
+      "sha256": "8164242840c1c62e1a259425ef5c8e3f15c0d2e0c8656b6fcae940e5f37b8f92",
+      "cards": 17,
+      "boundary": {
+        "url": "https://www.tiktok.com/@ten_nnn_10/photo/7715837595216792853",
+        "time": "2026-12-05T23:10:33+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "_ka_ya_kun",
+      "status": "observed",
+      "at": "2026-12-19T22:29:09+08:00",
+      "source": "outputs/expansion-1219/audit-3/fill/_ka_ya_kun.json",
+      "sha256": "b8e3ce1425222514c2420975c378f9b241517dddfec2263bdc478c32f406eb35",
+      "cards": 19,
+      "boundary": {
+        "url": "https://www.tiktok.com/@_ka_ya_kun/video/7720613617040641286",
+        "time": "2026-12-18T20:03:57+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@_ka_ya_kun/video/7720983905100221697",
+          "title": "僕が愛用する冬アウター🎅🎄 #冬アウター #冬コーデ 34",
+          "time": "2026-12-19T20:00:52+08:00",
+          "display": "34",
+          "med": 146.5,
+          "r": 0.23,
+          "sound": "かや 的 オリジナル楽曲 - かや",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "bizinhatsuyoi_",
+      "status": "observed",
+      "at": "2026-12-19T21:59:52+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/bizinhatsuyoi_.json",
+      "sha256": "bb25aa0bb7802b8c6e2d67fefd8f11a9c36b45bf3e892193c06e31171c4b613f",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@bizinhatsuyoi_/video/7716514307910929682",
+        "time": "2026-12-07T18:56:33+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "wai____01",
+      "status": "observed",
+      "at": "2026-12-19T22:34:13+08:00",
+      "source": "outputs/expansion-1219/audit-3/fill/wai____01.json",
+      "sha256": "21976d45b5fbeacba990834f8638a936b04db554d7ec3ba04edc4faab65fe173",
+      "cards": 14,
+      "boundary": {
+        "url": "https://www.tiktok.com/@wai____01/video/7720595067865435410",
+        "time": "2026-12-18T18:51:59+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "kimyoojin.n0",
+      "status": "observed",
+      "at": "2026-12-19T22:01:15+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/kimyoojin.n0.json",
+      "sha256": "e130eebdfc651c4dfe603caf55d0fd623baf99fb757d017c02a63946d31269f1",
+      "cards": 41,
+      "boundary": {
+        "url": "https://www.tiktok.com/@kimyoojin.n0/video/7720560476597325077",
+        "time": "2026-12-18T16:37:45+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@kimyoojin.n0/video/7720923916151131413",
+          "title": "174/51 20.7K",
+          "time": "2026-12-19T16:08:05+08:00",
+          "display": "20.7K",
+          "med": 18300,
+          "r": 1.13,
+          "sound": "Mew1x 的 оригинальный звук",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@kimyoojin.n0/video/7720910182842141958",
+          "title": "12.2K",
+          "time": "2026-12-19T15:14:47+08:00",
+          "display": "12.2K",
+          "med": 18400,
+          "r": 0.66,
+          "sound": "Ben Morfitt (SquidPhysics) 的 GTA San Andreas Theme (Remake)",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@kimyoojin.n0/video/7720908484048325908",
+          "title": "1877",
+          "time": "2026-12-19T15:08:11+08:00",
+          "display": "1877",
+          "med": 31050,
+          "r": 0.06,
+          "sound": "Alex 的 sonido original - Alex",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "ohoh0o5o",
+      "status": "observed",
+      "at": "2026-12-19T22:01:57+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/ohoh0o5o.json",
+      "sha256": "0afdb687e2d961964a0c6c78b7f4045930f6d1ce3ec10edbb2c762e6caf0a567",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@ohoh0o5o/video/7720594983790628114",
+        "time": "2026-12-18T18:51:39+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "illit_official",
+      "status": "observed",
+      "at": "2026-12-19T22:30:10+08:00",
+      "source": "outputs/expansion-1219/audit-3/fill/illit_official.json",
+      "sha256": "fe3df28295088a185445e92112a39b8af4371e9a7aaf4828a80bf4a65d990ec4",
+      "cards": 16,
+      "boundary": {
+        "url": "https://www.tiktok.com/@illit_official/video/7720134819643936006",
+        "time": "2026-12-17T13:05:59+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@illit_official/video/7720965535852285204",
+          "title": "Special gift is coming on December 25th🎄🎅 138.5K",
+          "time": "2026-12-19T18:49:35+08:00",
+          "display": "138.5K",
+          "med": 422000,
+          "r": 0.33,
+          "sound": "ILLIT 的 Pop (Holiday Ver.)",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@illit_official/video/7720908106489810196",
+          "title": "This time .. #You_re_Under_Arrest 294.5K",
+          "time": "2026-12-19T15:06:44+08:00",
+          "display": "294.5K",
+          "med": 422000,
+          "r": 0.7,
+          "sound": "ILLIT 的 You’re Under Arrest",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "mnnxi__",
+      "status": "observed",
+      "at": "2026-12-19T22:35:14+08:00",
+      "source": "outputs/expansion-1219/audit-3/fill/mnnxi__.json",
+      "sha256": "499480ea7cef78d1199b816cd7d51416c1c83237a25d55fd3fd4e5bf45374465",
+      "cards": 19,
+      "boundary": {
+        "url": "https://www.tiktok.com/@mnnxi__/video/7719472921747459348",
+        "time": "2026-12-15T18:17:29+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "co.rv1n",
+      "status": "observed",
+      "at": "2026-12-19T22:04:03+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/co.rv1n.json",
+      "sha256": "ca8faa757248037273d18f7028e8929e66ab83826e73e9a96c7840bc9a2814af",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@co.rv1n/video/7720619551720787206",
+        "time": "2026-12-18T20:26:59+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@co.rv1n/video/7720984583419874566",
+          "title": "초6 잼민 여동생이랑 ㅋ #자매 81",
+          "time": "2026-12-19T20:03:30+08:00",
+          "display": "81",
+          "med": 643,
+          "r": 0.13,
+          "sound": "류채린 的 오리지널 사운드 - 류채린",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "viviemekim",
+      "status": "observed",
+      "at": "2026-12-19T22:04:44+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/viviemekim.json",
+      "sha256": "e25c5861c4d5d7892f2dbb7ab49d6edf382d27bd31dde77419aa75a8eff0ac55",
+      "cards": 49,
+      "boundary": {
+        "url": "https://www.tiktok.com/@viviemekim/video/7720288594820140289",
+        "time": "2026-12-17T23:02:42+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "dancing_____duck",
+      "status": "observed",
+      "at": "2026-12-19T22:05:25+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/dancing_____duck.json",
+      "sha256": "c73aa653d114f80b7fcd124badec7d5449cb14aea1545e31a318b4566150ae84",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@dancing_____duck/video/7720603470620904725",
+        "time": "2026-12-18T19:24:35+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@dancing_____duck/video/7720969122133347604",
+          "title": "Kiss My Soul 💋 0.5xSlowed Mirrored Dance Tutorial #challenge #dancetrend #kissmysoul #kissmysoulchallenge #kissmysoulmirror",
+          "time": "2026-12-19T19:03:30+08:00",
+          "display": "124",
+          "med": 576,
+          "r": 0.22,
+          "sound": "Viik潘唯奇 的 Kiss my soul（坠入爱河片段一）",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "harinday2",
+      "status": "observed",
+      "at": "2026-12-19T22:36:17+08:00",
+      "source": "outputs/expansion-1219/audit-3/fill/harinday2.json",
+      "sha256": "1110f9dd13b547bafa3cbe0785d2dd3c273c8e036c3b0cdf8232012e5995b60b",
+      "cards": 18,
+      "boundary": {
+        "url": "https://www.tiktok.com/@harinday2/video/7718268968925940993",
+        "time": "2026-12-12T12:25:31+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "iroiro_o",
+      "status": "observed",
+      "at": "2026-12-19T22:06:47+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/iroiro_o.json",
+      "sha256": "214b4efb7eaa2d02b06a171daef15a9fc75b6bb60b3eb86db394f624c10ffb5e",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@iroiro_o/video/7719178479689862408",
+        "time": "2026-12-14T23:14:53+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "haebom_",
+      "status": "observed",
+      "at": "2026-12-19T22:07:29+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/haebom_.json",
+      "sha256": "f275fb4116eb9e68ad30cdc5b0b8376945bd594d40c1baa8d2713fe3b4492e0e",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@haebom_/video/7712816990888496404",
+        "time": "2026-11-27T19:49:04+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "l.no.you",
+      "status": "observed",
+      "at": "2026-12-19T22:08:12+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/l.no.you.json",
+      "sha256": "a3a9f67e2f1b8da098074a2686c1937f27f88642a56bddd539b1c52f98320273",
+      "cards": 46,
+      "boundary": {
+        "url": "https://www.tiktok.com/@l.no.you/video/7720566049430588692",
+        "time": "2026-12-18T16:59:22+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@l.no.you/video/7720922205558721812",
+          "title": "오늘의 세자매 컨셉 귀여미#예은이지렁 #세자매 1182",
+          "time": "2026-12-19T16:01:26+08:00",
+          "display": "1182",
+          "med": 1809,
+          "r": 0.65,
+          "sound": "아 나 예은이지렁 的 오리지널 사운드 - 아 나 예은이지렁",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@l.no.you/video/7720882080288099605",
+          "title": "하 엄마한테 엄청 혼남 #예은이지렁 #세자매 2532",
+          "time": "2026-12-19T13:25:44+08:00",
+          "display": "2532",
+          "med": 1809,
+          "r": 1.4,
+          "sound": "아 나 예은이지렁 的 오리지널 사운드 - 아 나 예은이지렁",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@l.no.you/video/7720850903934209300",
+          "title": "에이블리 1등 옌누아 잠옷 입고 파파라치#예은이지렁 #세자매 301",
+          "time": "2026-12-19T11:24:45+08:00",
+          "display": "301",
+          "med": 1809,
+          "r": 0.17,
+          "sound": "춤추는곰돌 的 오리지널 사운드 - 춤추는곰돌",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "official_i_dle",
+      "status": "observed",
+      "at": "2026-12-19T22:31:10+08:00",
+      "source": "outputs/expansion-1219/audit-3/fill/official_i_dle.json",
+      "sha256": "92e59177eed48ce08385df8b06994377a12f238481abffba5b18add7a87787a3",
+      "cards": 16,
+      "boundary": {
+        "url": "https://www.tiktok.com/@official_i_dle/video/7720523418000526612",
+        "time": "2026-12-18T14:13:56+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@official_i_dle/video/7720913161058061569",
+          "title": "가요대축제 Dance Break 👵 #아이들 #idle #소연 #SOYEON #퇴사할게여 44.3K",
+          "time": "2026-12-19T15:26:20+08:00",
+          "display": "44.3K",
+          "med": 126850,
+          "r": 0.35,
+          "sound": "i-dle (아이들) 的 오리지널 사운드 - i-dle (아이들)",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@official_i_dle/video/7720636334146194709",
+          "title": "나는 낭만적인 할머니가 되어서 🫶 #아이들 #idle #소연 #SOYEON #퇴사할게여 281.6K",
+          "time": "2026-12-18T21:32:07+08:00",
+          "display": "281.6K",
+          "med": 126850,
+          "r": 2.22,
+          "sound": "SOYEON 的 I’m gonna TOESA (feat. Kian84)",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "babymonster_yg_tiktok",
+      "status": "observed",
+      "at": "2026-12-19T22:09:44+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/babymonster_yg_tiktok.json",
+      "sha256": "5b9661266a3441b988300fc968c47c54e44a4935cf1047a8a5d897fc9e575412",
+      "cards": 46,
+      "boundary": {
+        "url": "https://www.tiktok.com/@babymonster_yg_tiktok/video/7720148989990980870",
+        "time": "2026-12-17T14:00:58+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "nmixx_official",
+      "status": "observed",
+      "at": "2026-12-19T22:32:12+08:00",
+      "source": "outputs/expansion-1219/audit-3/fill/nmixx_official.json",
+      "sha256": "198901ccfc14062732c15ed8f72c0cba01a604a3138d927c4926a1cd784276d8",
+      "cards": 16,
+      "boundary": {
+        "url": "https://www.tiktok.com/@nmixx_official/video/7720256229901159687",
+        "time": "2026-12-17T20:57:07+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@nmixx_official/video/7720645409315605767",
+          "title": "우따따 Serenade 🎼 #NMIXX #HAEWON #JIWOO #KYUJIN #NMIXX_HeavySerenade 153.5K",
+          "time": "2026-12-18T22:07:20+08:00",
+          "display": "153.5K",
+          "med": 114550,
+          "r": 1.34,
+          "sound": "NMIXX 的 Heavy Serenade",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@nmixx_official/video/7720642876727659794",
+          "title": "병아리 Serenade 🎼 #NMIXX #LILY #SULLYOON #BAE #NMIXX_HeavySerenade 109.6K",
+          "time": "2026-12-18T21:57:30+08:00",
+          "display": "109.6K",
+          "med": 114550,
+          "r": 0.96,
+          "sound": "NMIXX 的 Heavy Serenade",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "meovv_official",
+      "status": "observed",
+      "at": "2026-12-19T22:11:10+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/meovv_official.json",
+      "sha256": "c86143c6cfd851c743ae09e695e4950f5982c7c6addf1977d15f7cd61146b24b",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@meovv_official/video/7720291959432105223",
+        "time": "2026-12-17T23:15:46+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@meovv_official/video/7720857266873814292",
+          "title": "💗 #MEOVV#미야오#ELLA#엘라 #THEBLACKLABEL#더블랙레이블",
+          "time": "2026-12-19T11:49:27+08:00",
+          "display": "12.3K",
+          "med": 97350,
+          "r": 0.13,
+          "sound": "MEOVV 的 오리지널 사운드 - MEOVV",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@meovv_official/video/7720856844217945364",
+          "title": "먀소굿 #MEOVV#미야오 #THEBLACKLABEL#더블랙레이블",
+          "time": "2026-12-19T11:47:48+08:00",
+          "display": "347.8K",
+          "med": 90500,
+          "r": 3.84,
+          "sound": "MEOVV 的 오리지널 사운드 - MEOVV",
+          "kind": "video",
+          "evidence": "frames",
+          "frames": [
+            "群舞 · 约 3.5 秒"
+          ],
+          "frameSource": "outputs/expansion-1219/audit-3/index.html#gallery"
+        }
+      ]
+    },
+    {
+      "id": "cortis_bighit",
+      "status": "observed",
+      "at": "2026-12-19T22:37:19+08:00",
+      "source": "outputs/expansion-1219/audit-3/fill/cortis_bighit.json",
+      "sha256": "a5288b979a967f0b9d52ebf1e13bb95fa1914626fadb8c879ff138bc1d0d068a",
+      "cards": 16,
+      "boundary": {
+        "url": "https://www.tiktok.com/@cortis_bighit/video/7720565906660773126",
+        "time": "2026-12-18T16:58:49+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "enhypen",
+      "status": "observed",
+      "at": "2026-12-19T22:12:35+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/enhypen.json",
+      "sha256": "57f3e2bc4dee83dda8f2b3ee2fc78604b3ce2694191960739cfc434dac98322e",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@enhypen/video/7720239838842129670",
+        "time": "2026-12-17T19:53:30+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "dayeon_you_",
+      "status": "observed",
+      "at": "2026-12-19T22:13:19+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/dayeon_you_.json",
+      "sha256": "0ba5fb3230b818420a7d38264f1ba5108dc90d1ef850b592802086729a8fe9fa",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@dayeon_you_/video/7719468424245628178",
+        "time": "2026-12-15T18:00:01+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "tws_pledis",
+      "status": "observed",
+      "at": "2026-12-19T22:14:00+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/tws_pledis.json",
+      "sha256": "e0d717b2a4f598f10472b2ab8142a5eb87ebb8a9a4a7a7a68df3553139c07f37",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@tws_pledis/video/7720244310788082965",
+        "time": "2026-12-17T20:10:52+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@tws_pledis/video/7720955423888510228",
+          "title": "나를 돌아봐★ #DOHOON #TWS #투어스 #TVXQ! #UKNOW @tvxq_official 30.4K",
+          "time": "2026-12-19T18:10:20+08:00",
+          "display": "30.4K",
+          "med": 135950,
+          "r": 0.22,
+          "sound": "DEUX 的 나를 돌아봐",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@tws_pledis/video/7720871387342261524",
+          "title": "#유재석 선배님 이름을 불러줘📢 #TWS #투어스 #내이름을불러줘 21.7K",
+          "time": "2026-12-19T12:44:14+08:00",
+          "display": "21.7K",
+          "med": 135950,
+          "r": 0.16,
+          "sound": "TWS 的 Call My Name",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@tws_pledis/video/7720865830703041813",
+          "title": "La La✨ #HANJIN #JIHOON #TWS #투어스 #247WithUs 55K",
+          "time": "2026-12-19T12:22:40+08:00",
+          "display": "55K",
+          "med": 183450,
+          "r": 0.3,
+          "sound": "Emma Stone & Callie Hernandez & Sonoya Mizuno & Jessica Rothe 的 Someone In The Crowd",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "yeonj00_lee",
+      "status": "observed",
+      "at": "2026-12-19T22:14:42+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/yeonj00_lee.json",
+      "sha256": "38a15c16435a10188e96f0d5a7312fa071b419b63b04f54668f163e1c6b87091",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@yeonj00_lee/video/7719277079254011158",
+        "time": "2026-12-15T05:37:30+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "hatrue_",
+      "status": "observed",
+      "at": "2026-12-19T22:15:26+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/hatrue_.json",
+      "sha256": "6273f970a5dc6a481db6f04e2745b8b68dec0fbad7e1e5a8147a2c81cb1bc9e5",
+      "cards": 47,
+      "boundary": {
+        "url": "https://www.tiktok.com/@hatrue_/video/7720555844600991028",
+        "time": "2026-12-18T16:19:46+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@hatrue_/video/7720956585714912564",
+          "title": "오눌 따시네 #50대 #일상 27",
+          "time": "2026-12-19T18:14:51+08:00",
+          "display": "27",
+          "med": 24.5,
+          "r": 1.1,
+          "sound": "hatrue 的 오리지널 사운드 - hatrue",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@hatrue_/video/7720759750450892033",
+          "title": "말보다 안이쁘시면 죄송 #50대 #일상 29",
+          "time": "2026-12-19T05:31:02+08:00",
+          "display": "29",
+          "med": 26.5,
+          "r": 1.09,
+          "sound": "hatrue 的 오리지널 사운드 - hatrue",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "idoooel",
+      "status": "observed",
+      "at": "2026-12-19T22:16:09+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/idoooel.json",
+      "sha256": "f8a842b9439eb0dbc1b8ae79b5fb6a5bd0a6c0077d861721d4104c7c5e7a2801",
+      "cards": 46,
+      "boundary": {
+        "url": "https://www.tiktok.com/@idoooel/video/7720195535218478357",
+        "time": "2026-12-17T17:01:35+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@idoooel/video/7720879663362411794",
+          "title": "가요대축제 찢어버린 키오프 #kissoflife #키스오브라이프 #키오프 #whoisshe #가요대축제 39",
+          "time": "2026-12-19T13:16:21+08:00",
+          "display": "39",
+          "med": 67.5,
+          "r": 0.58,
+          "sound": "대글이 的 오리지널 사운드 - 대글이",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "hvevin__",
+      "status": "observed",
+      "at": "2026-12-19T22:16:51+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/hvevin__.json",
+      "sha256": "731dded4c174a71e810a8cbb26cd8882b9162d48b8794c2aff6c9606757e20ea",
+      "cards": 43,
+      "boundary": {
+        "url": "https://www.tiktok.com/@hvevin__/video/7719824254203874566",
+        "time": "2026-12-16T17:00:50+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@hvevin__/video/7720937223281036545",
+          "title": "씹프피 남친 VS 씹티제 남친 #CapCut 735",
+          "time": "2026-12-19T16:59:43+08:00",
+          "display": "735",
+          "med": 9338,
+          "r": 0.08,
+          "sound": "해빈인데요? 的 오리지널 사운드 - 해빈인데요?",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "ruye.zip",
+      "status": "observed",
+      "at": "2026-12-19T22:17:32+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/ruye.zip.json",
+      "sha256": "aa3f414bab43a71f52f95c01b5ac29af1e5721acd890a38a729edb8eb585b75c",
+      "cards": 22,
+      "boundary": {
+        "url": "https://www.tiktok.com/@ruye.zip/video/7717023817289190664",
+        "time": "2026-12-09T03:53:42+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "tintz.official",
+      "status": "observed",
+      "at": "2026-12-19T22:18:14+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/tintz.official.json",
+      "sha256": "912228145e7544cf24b542e6eb33b60a83211f82f9b6fa1c917de9885babd540",
+      "cards": 47,
+      "boundary": {
+        "url": "https://www.tiktok.com/@tintz.official/video/7719526134165081352",
+        "time": "2026-12-15T21:43:58+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@tintz.official/video/7720986509179882770",
+          "title": "우리가 크리스마스에 필요한 건.. #fyp #christmas #tintz 457",
+          "time": "2026-12-19T20:10:58+08:00",
+          "display": "457",
+          "med": 2955,
+          "r": 0.15,
+          "sound": "틴즈 Tintz 的 오리지널 사운드 - 틴즈 Tintz",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "hwarim11",
+      "status": "observed",
+      "at": "2026-12-19T22:18:55+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/hwarim11.json",
+      "sha256": "10495f5d7def3fb3ac385b002ebee0437da8aaa8a2a046908625d7f4c93bc44a",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@hwarim11/video/7720490016014650644",
+        "time": "2026-12-18T12:04:19+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "imfinethankyou.__",
+      "status": "observed",
+      "at": "2026-12-19T22:19:37+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/imfinethankyou.__.json",
+      "sha256": "9d4b5e2e7cfce6cfd2ffbb57a1175b07495374c253667ef35638cd7b2f04b368",
+      "cards": 44,
+      "boundary": {
+        "url": "https://www.tiktok.com/@imfinethankyou.__/video/7719848115624283398",
+        "time": "2026-12-16T18:33:25+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@imfinethankyou.__/video/7720966986552970504",
+          "title": "둘 중 한명과 크리스마스를 보내야합니다. #최산 #경민 #투어스 #에이티즈 #연애의조건 195",
+          "time": "2026-12-19T18:55:13+08:00",
+          "display": "195",
+          "med": 174.5,
+          "r": 1.12,
+          "sound": "비니즈 BNZ 的 오리지널 사운드 - 비니즈 BNZ",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "itzyofficial",
+      "status": "observed",
+      "at": "2026-12-19T22:20:20+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/itzyofficial.json",
+      "sha256": "7c7a6980b5b24b3ddc7563ae5191d2697d371fb58537a6f14ee2f6c8b3fb7824",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@itzyofficial/video/7720568810658467124",
+        "time": "2026-12-18T17:10:05+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "652da1db000000002a02af0c",
+      "status": "observed",
+      "at": "2026-12-19T21:39:59+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/652da1db000000002a02af0c.json",
+      "sha256": "c58b1405d296394070c83784778616230e180b44f332f11b511fff0ed8310d7a",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b252d7e0000000009019195",
+        "time": "2026-12-18T20:56:30+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b267f04000000001100d896",
+          "title": "有一点点脸红 你在偷看我！tiramisu编舞 转场 变装 手势舞 甜妹",
+          "time": "2026-12-19T20:56:36+08:00",
+          "display": "1128",
+          "med": 4001.5,
+          "r": 0.28,
+          "sound": null,
+          "kind": "note",
+          "evidence": "frames",
+          "frames": [
+            "金一鱼 · 循环开头",
+            "金一鱼 · 10 秒"
+          ],
+          "frameSource": "outputs/expansion-1219/audit-3/index.html#gallery"
+        }
+      ]
+    },
+    {
+      "id": "60320f970000000001009621",
+      "status": "observed",
+      "at": "2026-12-19T21:41:33+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/60320f970000000001009621.json",
+      "sha256": "7d0c575eaf5e41e0eca0b64f46e451b8175ed11c2c46e29c7aa87644a7a99386",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b2147c8000000001003e161",
+        "time": "2026-12-15T21:59:36+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "6849575b000000001b01944a",
+      "status": "observed",
+      "at": "2026-12-19T21:43:08+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/6849575b000000001b01944a.json",
+      "sha256": "d425d5d6e8c6efe224585b4dd8002da3eb3879a089f4ff84130f86def7f0abd7",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b1d0ab1000000001203aeb3",
+        "time": "2026-12-12T16:49:53+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b26738f000000000901f4e1",
+          "title": "新年将至，一起倒计时～",
+          "time": "2026-12-19T20:07:43+08:00",
+          "display": "235",
+          "med": 3566,
+          "r": 0.07,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "651b92db000000002402f6dc",
+      "status": "observed",
+      "at": "2026-12-19T21:44:42+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/651b92db000000002402f6dc.json",
+      "sha256": "b3c9928be5ef2278efcf88926fab89796aac7e82bbc3cc7ca80a2682b3039dcd",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b23c2ad00000000260133c0",
+        "time": "2026-12-17T19:08:29+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b267073000000000901e81c",
+          "title": "就算让我做玉皇大帝我也不会开心的",
+          "time": "2026-12-19T19:54:27+08:00",
+          "display": "556",
+          "med": 1315.5,
+          "r": 0.42,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "66f26206000000001d0215da",
+      "status": "observed",
+      "at": "2026-12-19T21:46:15+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/66f26206000000001d0215da.json",
+      "sha256": "fbb65f6c7d786c4187a06458c01bdfe2c8599c007286b3e50efa0a655e8f6b34",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b23db3b000000001b02992d",
+        "time": "2026-12-17T20:53:15+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b266091000000001203daa9",
+          "title": "平静地接受自己的笨拙舞出本色MoveLikeYou 舞台发光体 文艺复兴 tar",
+          "time": "2026-12-19T18:46:41+08:00",
+          "display": "97",
+          "med": 1516,
+          "r": 0.06,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "5fd478ea0000000001002ded",
+      "status": "observed",
+      "at": "2026-12-19T21:47:48+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5fd478ea0000000001002ded.json",
+      "sha256": "6a7b79d0c95d94b03dc7228282daa5909610a6da4b4ffe7f32a0ab2d059a492a",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b229033000000001201cf70",
+        "time": "2026-12-16T21:20:51+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b26816600000000090172a8",
+          "title": "Love is Blind🤍已沦陷",
+          "time": "2026-12-19T21:06:46+08:00",
+          "display": "27",
+          "med": 606,
+          "r": 0.04,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "5bbcd1633c2ad90001ab0ed3",
+      "status": "observed",
+      "at": "2026-12-19T21:49:22+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5bbcd1633c2ad90001ab0ed3.json",
+      "sha256": "fdd68770c87859a6ef653fb89e861dd431a7a77bfcd52d1a93f1ff044edd276c",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b236cd50000000009017b8e",
+        "time": "2026-12-17T13:02:13+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5ca58d5d000000001701ef21",
+      "status": "observed",
+      "at": "2026-12-19T21:50:54+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5ca58d5d000000001701ef21.json",
+      "sha256": "d2ba56e2f641bf95e0bbd2a7434df5a5ada2213e3cd52afab83656c56e6b5268",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b24e855000000000f02bb94",
+        "time": "2026-12-18T16:01:25+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b266554000000000a03e1cb",
+          "title": "2026热门舞蹈随机舞蹈挑战 补充篇",
+          "time": "2026-12-19T19:07:00+08:00",
+          "display": "9255",
+          "med": 49000,
+          "r": 0.19,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "61ec472c000000002102506c",
+      "status": "observed",
+      "at": "2026-12-19T21:52:28+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/61ec472c000000002102506c.json",
+      "sha256": "622bc9c72d75bc28f301da43ca19cf4f22180e4ce70a63b1c577f1beec304333",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b25255400000000060277c7",
+        "time": "2026-12-18T20:21:40+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5aec02c011be1007e97930f0",
+      "status": "observed",
+      "at": "2026-12-19T21:55:32+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5aec02c011be1007e97930f0.json",
+      "sha256": "ab49ee75081dea0973d38e1315afddcfb1d1de2824732505e048e8d0e293ed0d",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b23c20e000000000d03bc9c",
+        "time": "2026-12-17T19:05:50+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "548159e5d6e4a9258217cd4a",
+      "status": "observed",
+      "at": "2026-12-19T21:57:08+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/548159e5d6e4a9258217cd4a.json",
+      "sha256": "d4e92e7dd722fffd80bf782ac2aa9cb1fac3a7b218f5f2ca11ed3b0ba3740341",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b20f099000000001100e0eb",
+        "time": "2026-12-15T15:47:37+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5f2168690000000001004fe1",
+      "status": "observed",
+      "at": "2026-12-19T21:58:43+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5f2168690000000001004fe1.json",
+      "sha256": "d87bd9aeea4ec4ed099521bf0b9fcf7882b5eed1ba2217f00c2026cbc3268eaa",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b2255d8000000001203e295",
+        "time": "2026-12-16T17:11:52+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5b5071576b58b71a35378716",
+      "status": "observed",
+      "at": "2026-12-19T22:00:17+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5b5071576b58b71a35378716.json",
+      "sha256": "7554e817628d8b614ac1343f4ec8c2cbfe65b25a79b2c4ece5ec6a3000f5c01d",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b23b167000000001100f211",
+        "time": "2026-12-17T17:54:47+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b261a2b000000000d03037a",
+          "title": "今天是一期低成本预制圣诞朋友圈出片攻略",
+          "time": "2026-12-19T13:46:19+08:00",
+          "display": "197",
+          "med": 2029,
+          "r": 0.1,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "5a8cf39111be10466d285d6b",
+      "status": "observed",
+      "at": "2026-12-19T22:01:52+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5a8cf39111be10466d285d6b.json",
+      "sha256": "3d335f711ee4eebabdebd9f5c3c813b0792fd6afa429be08992e419189fcb5a7",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b1a5d51000000002a007c7a",
+        "time": "2026-12-10T16:05:37+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5afebdaee8ac2b2cbbdb6a81",
+      "status": "observed",
+      "at": "2026-12-19T22:03:26+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5afebdaee8ac2b2cbbdb6a81.json",
+      "sha256": "a0c2c10cc79d9f5454267e51acb50d81ce3ee312b1de42e5960eb803f62428d2",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b24f387000000002a013db9",
+        "time": "2026-12-18T16:49:11+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "62943baa0000000021023a96",
+      "status": "observed",
+      "at": "2026-12-19T22:05:01+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/62943baa0000000021023a96.json",
+      "sha256": "20d5090ee72b4f88907b9e1c0fbacd9bbe64d8d569302665d5caf868e0aadef0",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b24f804000000000b03bb89",
+        "time": "2026-12-18T17:08:20+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b264b6e000000002903de97",
+          "title": "谁要看啊我拍了",
+          "time": "2026-12-19T17:16:30+08:00",
+          "display": "1122",
+          "med": 3541.5,
+          "r": 0.32,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "632867c8000000002303f410",
+      "status": "observed",
+      "at": "2026-12-19T22:06:34+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/632867c8000000002303f410.json",
+      "sha256": "dba95822fd7af3648e7cda878af7deeb505bb1a5ac8bb20836dac8c23c1d6aec",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b2146370000000006027fca",
+        "time": "2026-12-15T21:52:55+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5e36dcc70000000001005d4e",
+      "status": "observed",
+      "at": "2026-12-19T22:08:09+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5e36dcc70000000001005d4e.json",
+      "sha256": "d681d0d839742251ce908690babbcf48c4f225c906f5f7be3b72f2f7b67b31c5",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b2128db000000001402344d",
+        "time": "2026-12-15T19:47:39+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "6037c58d000000000100a4ae",
+      "status": "observed",
+      "at": "2026-12-19T22:09:47+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/6037c58d000000000100a4ae.json",
+      "sha256": "6ee639e3df4021977f6ede094e0f2046cd4dc8c77f39f57b57be0108187f1d9a",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b22b6890000000013007974",
+        "time": "2026-12-17T00:04:25+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "616fc86f000000001f03fac9",
+      "status": "observed",
+      "at": "2026-12-19T22:11:22+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/616fc86f000000001f03fac9.json",
+      "sha256": "8267ed214f85572708439bdf2778084bd93b10c7d11e88ea1f531cb1bb68d77d",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b251706000000000a03fd54",
+        "time": "2026-12-18T19:20:38+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b2664bc000000001203f677",
+          "title": "银色紫藤",
+          "time": "2026-12-19T19:04:28+08:00",
+          "display": "393",
+          "med": 2336,
+          "r": 0.17,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "6566a55a000000003c02362c",
+      "status": "observed",
+      "at": "2026-12-19T22:12:53+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/6566a55a000000003c02362c.json",
+      "sha256": "de643f2e13ed4bc3e87b9e6c65c70417f2ca195c7f6f125fb9fae994f2834cf6",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b23eefe000000000a03cbce",
+        "time": "2026-12-17T22:17:34+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b264157000000001b02a3c9",
+          "title": "虫奉行",
+          "time": "2026-12-19T16:33:27+08:00",
+          "display": "344",
+          "med": 1827,
+          "r": 0.19,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "61fcd55f0000000021024b6c",
+      "status": "observed",
+      "at": "2026-12-19T22:14:32+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/61fcd55f0000000021024b6c.json",
+      "sha256": "10dda1802fc622a52342b391defb6b1cedc1f451efa43f4e0da850e22b3350a9",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b23e9c9000000002a0110c3",
+        "time": "2026-12-17T21:55:21+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "621066cd0000000010008963",
+      "status": "observed",
+      "at": "2026-12-19T22:16:11+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/621066cd0000000010008963.json",
+      "sha256": "ee310007dfc75dc21f9be61fbbaa9ac967aa4213acdebee7ff96172c13cfad62",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b227bf6000000002a011d45",
+        "time": "2026-12-16T19:54:30+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5ac44e1511be1049eaea6e55",
+      "status": "observed",
+      "at": "2026-12-19T22:17:45+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5ac44e1511be1049eaea6e55.json",
+      "sha256": "47d023985dc1ee29957fcca79b1dc286149ad2c3c9b4c730cff7085932aa0f16",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b23d178000000000e000ae7",
+        "time": "2026-12-17T20:11:36+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5db0fbff000000000100917e",
+      "status": "observed",
+      "at": "2026-12-19T22:19:19+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5db0fbff000000000100917e.json",
+      "sha256": "0140b1e1b217cbdd090fcab67b8cf26974aa775728640643537dd5080cb87edb",
+      "cards": 29,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b226a7d0000000012038e06",
+        "time": "2026-12-16T18:39:57+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "679887d9000000000a03d5e9",
+      "status": "observed",
+      "at": "2026-12-19T22:20:58+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/679887d9000000000a03d5e9.json",
+      "sha256": "63582b7cde2c86bd925db50d752cdac0a1074daf4af96a3b3fd5523461013b3f",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b251052000000001100cf00",
+        "time": "2026-12-18T18:52:02+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "6ae2f6f60000000005006400",
+      "status": "observed",
+      "at": "2026-12-19T22:22:34+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/6ae2f6f60000000005006400.json",
+      "sha256": "5c9f9d638a53b2b60c921658919589d9c1ec67c9233cc98199d158e72146cc59",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b2523ee0000000009016ab7",
+        "time": "2026-12-18T20:15:42+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b265179000000000901e44d",
+          "title": "闺蜜你就宠我吧",
+          "time": "2026-12-19T17:42:17+08:00",
+          "display": "2",
+          "med": 125,
+          "r": 0.02,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "57c91f8482ec396865737b93",
+      "status": "observed",
+      "at": "2026-12-19T22:24:07+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/57c91f8482ec396865737b93.json",
+      "sha256": "9a05867b35dbcb0f62fdd5392198c12815a3ac67c2a66d2156bc249b0208ab40",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b239951000000000f02afbb",
+        "time": "2026-12-17T16:12:01+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b26632d000000001203ebcd",
+          "title": "同学 我好像在哪里见过你",
+          "time": "2026-12-19T18:57:49+08:00",
+          "display": "167",
+          "med": 1246,
+          "r": 0.13,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "67ec15b7000000000e013b00",
+      "status": "observed",
+      "at": "2026-12-19T22:25:40+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/67ec15b7000000000e013b00.json",
+      "sha256": "38ef4e0c49bf2e5922a293824e0e5b94c1dd069330b02938c9d4fb9bb25481ea",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b2509b4000000000a03e264",
+        "time": "2026-12-18T18:23:48+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b265603000000001b02ba63",
+          "title": "我就知道芭比最爱我💗",
+          "time": "2026-12-19T18:01:39+08:00",
+          "display": "1.2万",
+          "med": 2109,
+          "r": 5.69,
+          "sound": null,
+          "kind": "note",
+          "evidence": "frames",
+          "frames": [
+            "约 5–6 秒",
+            "约 9 秒",
+            "约 16–17 秒"
+          ],
+          "frameSource": "outputs/expansion-1219/audit-3/index.html#gallery"
+        }
+      ]
+    },
+    {
+      "id": "5938292a33594a138cd9dd63",
+      "status": "observed",
+      "at": "2026-12-19T22:27:15+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5938292a33594a138cd9dd63.json",
+      "sha256": "d09c0b1098526b2c65078f8413ce03469307b8820af1481eac1218b44633ea52",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b224685000000001203fec8",
+        "time": "2026-12-16T16:06:29+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5d30275a0000000011023552",
+      "status": "observed",
+      "at": "2026-12-19T22:29:00+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5d30275a0000000011023552.json",
+      "sha256": "e0f06d155066c572c36fb20bafc574253539a756b12712dd85dd67c091eac952",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b1aa9c0000000001201cfa2",
+        "time": "2026-12-10T21:31:44+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b2532870000000015026334",
+          "title": "跟闺蜜双子就这样穿…",
+          "time": "2026-12-18T21:17:59+08:00",
+          "display": "904",
+          "med": 1632.5,
+          "r": 0.55,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "6294260f00000000210210fd",
+      "status": "observed",
+      "at": "2026-12-19T22:30:34+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/6294260f00000000210210fd.json",
+      "sha256": "76c4586cfad61bac7d2fd01ea4182f8d75ea250e979b858f21779907ed7d20db",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b10e869000000000f03217c",
+        "time": "2026-12-03T11:56:25+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "55ed3f7ff5a2633ec4ec95b5",
+      "status": "observed",
+      "at": "2026-12-19T22:32:10+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/55ed3f7ff5a2633ec4ec95b5.json",
+      "sha256": "c3f6a8b0f1d4740d3d1dc6aa111a56f6caa4177234d87ce6061a16a85c8d8b8c",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b210d2000000000040196a2",
+        "time": "2026-12-15T17:49:20+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "6190e1c90000000010009891",
+      "status": "observed",
+      "at": "2026-12-19T22:33:43+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/6190e1c90000000010009891.json",
+      "sha256": "33cdab08a89fd02144b99e5ce51dffca916ce057683ac0c9cc900dde210b276a",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b250b170000000013009bdd",
+        "time": "2026-12-18T18:29:43+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b26490c000000002503b6e4",
+          "title": "Mejalo快到我身边来～",
+          "time": "2026-12-19T17:06:20+08:00",
+          "display": "373",
+          "med": 449,
+          "r": 0.83,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b25f1a0000000001003f542",
+          "title": "诛仙台我来了…原创摇➕1",
+          "time": "2026-12-19T10:53:20+08:00",
+          "display": "310",
+          "med": 462.5,
+          "r": 0.67,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "5b1ba6fc11be104fec134cb3",
+      "status": "observed",
+      "at": "2026-12-19T22:35:18+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5b1ba6fc11be104fec134cb3.json",
+      "sha256": "c474a2c20c44e576f93242c8b05b6667b910af626958a7ca5ba587ae05e34f37",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b23c79e000000000401b2eb",
+        "time": "2026-12-17T19:29:34+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b263e530000000025038d44",
+          "title": "一张神图500w赞？！把我爆改铠甲利刃大女主🦾",
+          "time": "2026-12-19T16:20:35+08:00",
+          "display": "4.1万",
+          "med": 31000,
+          "r": 1.32,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "64ab8280000000001f0061f1",
+      "status": "observed",
+      "at": "2026-12-19T22:36:52+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/64ab8280000000001f0061f1.json",
+      "sha256": "e26862b810475b9612dd3bf1842899b8df600b35a556d4f7f16427c35c4f03ad",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b1b12e800000000290121b1",
+        "time": "2026-12-11T05:00:24+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "5dac61c60000000001003ff7",
+      "status": "observed",
+      "at": "2026-12-19T22:38:25+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/5dac61c60000000001003ff7.json",
+      "sha256": "57d35062b7b33b1c84c76047c9c1a88e9a9f2212b2153da73c182080db53776c",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b2526b0000000002a005875",
+        "time": "2026-12-18T20:27:28+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "6042e055000000000101e4de",
+      "status": "observed",
+      "at": "2026-12-19T22:40:01+08:00",
+      "source": "outputs/expansion-1219/audit-3/xh/6042e055000000000101e4de.json",
+      "sha256": "cf91ebb7aefae16cef824ab3d800ac54480b2aa43378cdd74b035ac6090719e4",
+      "cards": 30,
+      "boundary": {
+        "url": "https://www.xiaohongshu.com/explore/6b24b674000000002a0051f0",
+        "time": "2026-12-18T12:28:36+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.xiaohongshu.com/explore/6b25fde30000000028023edd",
+          "title": "和bgm完全适配的一套",
+          "time": "2026-12-19T11:45:39+08:00",
+          "display": "579",
+          "med": 899.5,
+          "r": 0.64,
+          "sound": null,
+          "kind": "note",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "equal_love_kiara",
+      "status": "observed",
+      "at": "2026-12-19T22:21:05+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/equal_love_kiara.json",
+      "sha256": "c04c922c37d52f91b31c3b6bdf89e534ac6f84a6be03ad96ba00eb4c8beea002",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@equal_love_kiara/video/7719851805932375304",
+        "time": "2026-12-16T18:47:44+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "miochidayo416",
+      "status": "observed",
+      "at": "2026-12-19T22:21:47+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/miochidayo416.json",
+      "sha256": "51e4f1baa5388dcb69cc358c3e175f43f14be4aeb6c872be17bf3b6f3ffdfc65",
+      "cards": 37,
+      "boundary": {
+        "url": "https://www.tiktok.com/@miochidayo416/video/7720603629555551506",
+        "time": "2026-12-18T19:25:12+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "rorudoll",
+      "status": "observed",
+      "at": "2026-12-19T22:22:30+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/rorudoll.json",
+      "sha256": "aa1d3caae4a43e54e1d913671363422874e45a1e99aaa9c0d387203dce8ab87d",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@rorudoll/video/7720631723221847314",
+        "time": "2026-12-18T21:14:13+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@rorudoll/video/7720841579325443335",
+          "title": "負の感情を吹き飛ばす‼️バキバキレッドヘア❤️‍🔥美容師さん🫶🏻@𝖙𝖊𝖓 #ヘアカラー#赤ヘアカラー #名古屋#失恋#垢抜け 18.6K",
+          "time": "2026-12-19T10:48:34+08:00",
+          "display": "18.6K",
+          "med": 11192,
+          "r": 1.66,
+          "sound": "ろるどーる👑🪄︎︎🌹Rorudoll 的 オリジナル楽曲 - ろるどーる👑🪄︎︎🌹Rorudoll",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "sarara_minase",
+      "status": "observed",
+      "at": "2026-12-19T22:23:14+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/sarara_minase.json",
+      "sha256": "2babee776a7bb0750b6fa7987970b420c1f31211499bdc2d43235a3240f7e06d",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@sarara_minase/video/7720213660945108276",
+        "time": "2026-12-17T18:11:55+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@sarara_minase/video/7720639205893737749",
+          "title": "ホビにちわの北海道行く空港コーデ✈️🩵 5651",
+          "time": "2026-12-18T21:43:15+08:00",
+          "display": "5651",
+          "med": 9224,
+          "r": 0.61,
+          "sound": "みなせさらら 的 オリジナル楽曲 - みなせさらら",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "senpu__chan",
+      "status": "observed",
+      "at": "2026-12-19T22:23:58+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/senpu__chan.json",
+      "sha256": "533b5875249350ad24b05bb70b837fbd5aeb30ec07b3dac9698639159043d106",
+      "cards": 47,
+      "boundary": {
+        "url": "https://www.tiktok.com/@senpu__chan/video/7719480617502510343",
+        "time": "2026-12-15T18:47:20+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@senpu__chan/video/7720938853124607240",
+          "title": "こたつくんのTikTokメドレー解禁日だ‼️ 金木くんが前してた投稿イメージしてTikTokメドレー撮ったよ‼️@ALONE(こたつ) @金木。(かねき) @私の名前はナオチ🍪 157",
+          "time": "2026-12-19T17:06:02+08:00",
+          "display": "157",
+          "med": 3286,
+          "r": 0.05,
+          "sound": "せんぷう【超新世代】 的 オリジナル楽曲 - せんぷう【超新世代】",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "yome.__.ck",
+      "status": "observed",
+      "at": "2026-12-19T22:24:39+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/yome.__.ck.json",
+      "sha256": "b1fb8943b97eac76151f44e86f759cf8fb4f54df6d7fb46f57a24e8d78650fee",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@yome.__.ck/video/7720628017265003777",
+        "time": "2026-12-18T20:59:50+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@yome.__.ck/video/7720999972434464020",
+          "title": "ミニさんと言うかウニさん(2歳) 22.4K",
+          "time": "2026-12-19T21:03:13+08:00",
+          "display": "22.4K",
+          "med": 111050,
+          "r": 0.2,
+          "sound": "yome.__.ck 的 オリジナル楽曲 - yome.__.ck",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "yukina_vaz",
+      "status": "observed",
+      "at": "2026-12-19T22:25:20+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/yukina_vaz.json",
+      "sha256": "f032fc547a1a7d1b223a1dc6b505bc4a88cb94c312869cd1580206902541ccde",
+      "cards": 49,
+      "boundary": {
+        "url": "https://www.tiktok.com/@yukina_vaz/video/7720230091594222868",
+        "time": "2026-12-17T19:15:41+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@yukina_vaz/video/7720968407461449012",
+          "title": "なんかTikTokにしたとも機能ついた？ ゆなゆなイベが結構豪華になってきてうれし👶🏻🎀🤍 ゆなゆなとみんなの願い叶えれるように頑張ってるよ！ たのしみにしててーーーー！！ @秋元 優奈 （ゆうな） #今日好き #ゆなゆな 4074",
+          "time": "2026-12-19T19:00:43+08:00",
+          "display": "4074",
+          "med": 3508.5,
+          "r": 1.16,
+          "sound": "Waterflame 的 Jumper",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "lovejasmine_08_tt",
+      "status": "observed",
+      "at": "2026-12-19T22:26:02+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/lovejasmine_08_tt.json",
+      "sha256": "6f68160250aadb398b80e131153e75fdb696d21b7d96f53a1a7d6f86b0f62c1c",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@lovejasmine_08_tt/video/7720559230008233224",
+        "time": "2026-12-18T16:32:54+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@lovejasmine_08_tt/video/7720965573122837778",
+          "title": "キルアからイルミになるまでの過程^ ^#キルア#イルミ#ゾルディック家 #ハンターハンター #hunterxhunter 5199",
+          "time": "2026-12-19T18:49:44+08:00",
+          "display": "5199",
+          "med": 11331,
+          "r": 0.46,
+          "sound": "Airi【YouTube始めたよ】 的 オリジナル楽曲 - Airi【YouTube始めたよ】",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "sakurazaka46.officialtk",
+      "status": "observed",
+      "at": "2026-12-19T22:26:43+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/sakurazaka46.officialtk.json",
+      "sha256": "00adb4b0c6c58bb6f9bb44d08474291fc779db18a9ea007e5cb4da3e5d35600c",
+      "cards": 49,
+      "boundary": {
+        "url": "https://www.tiktok.com/@sakurazaka46.officialtk/video/7720583001733598472",
+        "time": "2026-12-18T18:05:09+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@sakurazaka46.officialtk/video/7720956851206032658",
+          "title": "愛MUST BE 櫻坂けん玉部 Ver. #櫻坂46_愛MUSTBE #櫻坂46 #Sakurazaka46 #sakurazaka46_TikTok",
+          "time": "2026-12-19T18:15:53+08:00",
+          "display": "7408",
+          "med": null,
+          "r": null,
+          "sound": "Sakurazaka46 的 Ai MUST BE",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@sakurazaka46.officialtk/video/7720922433162611975",
+          "title": "自称バレエダンサー 小田倉麗奈、中川智尋、佐藤愛桜 クリスマス Ver. #櫻坂46_自称バレエダンサー #櫻坂46 #Sakurazaka46 #sakurazaka46_TikTok",
+          "time": "2026-12-19T16:02:19+08:00",
+          "display": "6144",
+          "med": null,
+          "r": null,
+          "sound": "Sakurazaka46 的 Jisho Ballet dancer",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "junnadayoo15",
+      "status": "observed",
+      "at": "2026-12-19T22:27:25+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/junnadayoo15.json",
+      "sha256": "a2f709494497e75e69b11093958178c6d315e7d8b118fc3f7748953d29ca9ee0",
+      "cards": 37,
+      "boundary": {
+        "url": "https://www.tiktok.com/@junnadayoo15/video/7719473857396083976",
+        "time": "2026-12-15T18:21:06+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "fukumarusa",
+      "status": "observed",
+      "at": "2026-12-19T22:28:06+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/fukumarusa.json",
+      "sha256": "8beeb175e3d1dfab2d5c7fa01a5b6ff5ad4dfea33d97ab02d73239b0f915a41f",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@fukumarusa/video/7720586112837635349",
+        "time": "2026-12-18T18:17:14+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@fukumarusa/video/7720949583270251796",
+          "title": "ねこになりたい#ilife 5960",
+          "time": "2026-12-19T17:47:41+08:00",
+          "display": "5960",
+          "med": 24850,
+          "r": 0.24,
+          "sound": "iLiFE!【あいらいふ】 的 オリジナル楽曲 - iLiFE!【あいらいふ】",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "nonochidechi_0226",
+      "status": "observed",
+      "at": "2026-12-19T22:28:58+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/nonochidechi_0226.json",
+      "sha256": "4c3df3f3de843d87380576f02b01e9b8598c1c41b26b450a38174bbd1908b024",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@nonochidechi_0226/video/7720629199928708404",
+        "time": "2026-12-18T21:04:26+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@nonochidechi_0226/video/7720931286151384338",
+          "title": "トナカイ🦌 クリスマスまであと5日✨️✨️ 今年はサンタコスよりトナカイコスのが流行りそうだよね〜🦌🎄🎁🎅🌟 ののちイエベさんだからトナカイ盛れる〜🦌 ショートケーキよりモンブラン派🌰 #クリスマス #変身 #トナカイ #Xmas 2415",
+          "time": "2026-12-19T16:36:40+08:00",
+          "display": "2415",
+          "med": 23300,
+          "r": 0.1,
+          "sound": "Müge Şivil ⭑ 的 orijinal ses",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "mm_rina_1223",
+      "status": "observed",
+      "at": "2026-12-19T22:29:41+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/mm_rina_1223.json",
+      "sha256": "6ff2865c463643e0c69e74dc00a49158dc3ae7bc62ab1a0102a412774ed4a505",
+      "cards": 41,
+      "boundary": {
+        "url": "https://www.tiktok.com/@mm_rina_1223/video/7720566605654019348",
+        "time": "2026-12-18T17:01:32+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@mm_rina_1223/video/7720939688080477460",
+          "title": "無限大LOVE!!! 3029",
+          "time": "2026-12-19T17:09:17+08:00",
+          "display": "3029",
+          "med": 16350,
+          "r": 0.19,
+          "sound": "BUDDiiS 的 無限大LOVE!!! - 大丈夫 ver.",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "ssshinako",
+      "status": "observed",
+      "at": "2026-12-19T22:30:23+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/ssshinako.json",
+      "sha256": "eb15ed4de53b5076aedc98f0b94b7447c3b8b473fc45bd497b8a4969fb5ea6a9",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@ssshinako/video/7720136959196450069",
+        "time": "2026-12-17T13:14:17+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@ssshinako/video/7720988902269603093",
+          "title": "しなこまた新商品発売🩵🩷💜🍭☺️😍🍭💜🩵🩷💕💕💕 #しなこ #キャンディポーチ 881",
+          "time": "2026-12-19T20:20:15+08:00",
+          "display": "881",
+          "med": 5417,
+          "r": 0.16,
+          "sound": "しなこ 的 もっちりドパミン♡(ドパドパver.)",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@ssshinako/video/7720959243083402516",
+          "title": "ベビタピメンバー最新ver.💜🔥 #ベビタピ #ベビタピトーキョー 5326",
+          "time": "2026-12-19T18:25:10+08:00",
+          "display": "5326",
+          "med": 6520,
+          "r": 0.82,
+          "sound": "しなこ 的 ブラックしなこ(サビver.)",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "_tenka10",
+      "status": "observed",
+      "at": "2026-12-19T22:31:05+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/_tenka10.json",
+      "sha256": "59ae0ec6774f26af0e8a52bfe972ee746304f4ee943affd992af646e5c8ffe84",
+      "cards": 27,
+      "boundary": {
+        "url": "https://www.tiktok.com/@_tenka10/video/7719529066205875474",
+        "time": "2026-12-15T21:55:21+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "kona.__.s2",
+      "status": "observed",
+      "at": "2026-12-19T22:31:48+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/kona.__.s2.json",
+      "sha256": "aa6f68aec621778a5fde8cc9cde6336f037d78bc34ffe4cd1974883103102421",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@kona.__.s2/video/7720586079627234568",
+        "time": "2026-12-18T18:17:06+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@kona.__.s2/video/7720994711883779380",
+          "title": "この音源どハマり中(๑ᴖ◡ᴖ๑)♪#高3 #08 1924",
+          "time": "2026-12-19T20:42:48+08:00",
+          "display": "1924",
+          "med": 6065,
+          "r": 0.32,
+          "sound": "陳凱蒂 的 original sound - 陳凱蒂",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@kona.__.s2/video/7720959273634696466",
+          "title": "私のダンスで蚊なんてふっとばしちゃうぞ！#高3 #08 853",
+          "time": "2026-12-19T18:25:17+08:00",
+          "display": "853",
+          "med": 6182.5,
+          "r": 0.14,
+          "sound": "BESTie 的 연애의 조건 (Love Options)",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@kona.__.s2/video/7720649496287350034",
+          "title": "いよ！！！！！#高3 #08 5096",
+          "time": "2026-12-18T22:23:11+08:00",
+          "display": "5096",
+          "med": 6182.5,
+          "r": 0.82,
+          "sound": ". 的 오리지널 사운드 - .",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "hitoka_sakai_official",
+      "status": "observed",
+      "at": "2026-12-19T22:32:29+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/hitoka_sakai_official.json",
+      "sha256": "66a7fe56fd295e7dad670f2da80c8329b7fcf76efade09f43e7057139f4a0833",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@hitoka_sakai_official/video/7720575404196646165",
+        "time": "2026-12-18T17:35:40+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@hitoka_sakai_official/video/7720975321628970260",
+          "title": "2114",
+          "time": "2026-12-19T19:27:33+08:00",
+          "display": "2114",
+          "med": 6297,
+          "r": 0.34,
+          "sound": "Salon Pattiss:Re & Hitoka Sakai 的 Naimononedari (2A)",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "rei_toy625",
+      "status": "observed",
+      "at": "2026-12-19T22:33:12+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/rei_toy625.json",
+      "sha256": "aba4aec050f92ebd548412157d9c180484c8b7f0e0c81d8ab22ce4357e182c89",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@rei_toy625/video/7720573804354784513",
+        "time": "2026-12-18T17:29:28+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@rei_toy625/video/7720958648284876038",
+          "title": "かわいい 4790",
+          "time": "2026-12-19T18:22:51+08:00",
+          "display": "4790",
+          "med": 12700,
+          "r": 0.38,
+          "sound": "mia ♪♪ 的 オリジナル楽曲 - mia ♪♪",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "eunlaxy",
+      "status": "observed",
+      "at": "2026-12-19T22:33:54+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/eunlaxy.json",
+      "sha256": "8f6f8f1fbfb90dd82aa65fc6bb6c50a47560cea939f94efef06321de061d1ade",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@eunlaxy/video/7720581740099685650",
+        "time": "2026-12-18T18:00:15+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "kkonya_tv",
+      "status": "observed",
+      "at": "2026-12-19T22:34:36+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/kkonya_tv.json",
+      "sha256": "9c5b66fdb2d2614c41612b401dce95e66cd87c34038b497f09433bce63ab6189",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@kkonya_tv/video/7720108467826036020",
+        "time": "2026-12-17T11:23:43+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "sunn416",
+      "status": "observed",
+      "at": "2026-12-19T22:35:19+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/sunn416.json",
+      "sha256": "f7438fdaa3de111864fb0194de7a20d3b254d7625fdfb0d5afd8ade81f76cf41",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@sunn416/video/7719834250211560712",
+        "time": "2026-12-16T17:39:37+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@sunn416/video/7720874665803123976",
+          "title": "카리나 사랑해 (욕하지 말아주세요) 2489",
+          "time": "2026-12-19T12:56:58+08:00",
+          "display": "2489",
+          "med": 2551,
+          "r": 0.98,
+          "sound": "미선짱 sun 的 오리지널 사운드 - 미선짱 sun",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "2xhy.u",
+      "status": "observed",
+      "at": "2026-12-19T22:36:03+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/2xhy.u.json",
+      "sha256": "82405584441b1388d945ae4ae58e42c4b7ee16c1a548758703ec9817dc85a580",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@2xhy.u/video/7720584029896002836",
+        "time": "2026-12-18T18:09:09+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@2xhy.u/video/7720972867252292885",
+          "title": "레전드 속눈썹 찾음😍😍🤟 (정보: 인스타 공지방!!) #추천 #makeup #韓国 #속눈썹 270",
+          "time": "2026-12-19T19:18:02+08:00",
+          "display": "270",
+          "med": 3797,
+          "r": 0.07,
+          "sound": "하이 的 오리지널 사운드 - 하이",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "purpleleeworld",
+      "status": "observed",
+      "at": "2026-12-19T22:36:49+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/purpleleeworld.json",
+      "sha256": "47cdee43caf5c3e24c5e4246310b822d98deb5d95e1683c541cf11652a9eb977",
+      "cards": 44,
+      "boundary": {
+        "url": "https://www.tiktok.com/@purpleleeworld/video/7717526589151415604",
+        "time": "2026-12-10T12:24:43+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "sonaworld_official",
+      "status": "observed",
+      "at": "2026-12-19T22:37:33+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/sonaworld_official.json",
+      "sha256": "04a87d8668e810f1d4525163577f8d999343b131665ed795c70edeaab5b6442e",
+      "cards": 49,
+      "boundary": {
+        "url": "https://www.tiktok.com/@sonaworld_official/video/7712152480976620821",
+        "time": "2026-11-26T00:50:26+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "gomanan054",
+      "status": "observed",
+      "at": "2026-12-19T22:38:15+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/gomanan054.json",
+      "sha256": "046e3a5ebf79a4a7b9b308868a4330bb64907ff62f5af69b503d9864a1f9f899",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@gomanan054/video/7720595160358325525",
+        "time": "2026-12-18T18:52:20+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "hea_dli_",
+      "status": "observed",
+      "at": "2026-12-19T22:38:57+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/hea_dli_.json",
+      "sha256": "6674274be799141a8d39fa0d9c84ee4f5013f71edeac9285538c12b8142697e3",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@hea_dli_/video/7720212079793179956",
+        "time": "2026-12-17T18:05:47+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "x_kimda",
+      "status": "observed",
+      "at": "2026-12-19T22:39:43+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/x_kimda.json",
+      "sha256": "8f8b24165b85cfc2e09b97c57edd87a63ee190fa1d754d923ef238d84b95f8c0",
+      "cards": 50,
+      "boundary": {
+        "url": "https://www.tiktok.com/@x_kimda/video/7715413679927282950",
+        "time": "2026-12-04T19:45:33+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "_smokinghotvirgin",
+      "status": "observed",
+      "at": "2026-12-19T22:40:25+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/_smokinghotvirgin.json",
+      "sha256": "9af5fd29c9a92eff0a3f6ff511c914db262ebad878a8cf679b2f3c123b0bf6f1",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@_smokinghotvirgin/video/7717644273407020306",
+        "time": "2026-12-10T20:01:23+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "ive.official",
+      "status": "observed",
+      "at": "2026-12-19T22:41:09+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/ive.official.json",
+      "sha256": "39cc477e5c2a96aba76e9aa2caa8cb7dd999b505f10ce0040b9d2b6e388ef128",
+      "cards": 49,
+      "boundary": {
+        "url": "https://www.tiktok.com/@ive.official/video/7719794038127283508",
+        "time": "2026-12-16T15:03:34+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@ive.official/video/7720964868995566868",
+          "title": "떠의 하루하루 #IVE #아이브 #LEESEO #이서 56.7K",
+          "time": "2026-12-19T18:47:00+08:00",
+          "display": "56.7K",
+          "med": 152150,
+          "r": 0.37,
+          "sound": "미미미누 的 오리지널 사운드 - 미미미누",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "kissoflife_official",
+      "status": "observed",
+      "at": "2026-12-19T22:41:56+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/kissoflife_official.json",
+      "sha256": "3fc5f163d0859c6095007c569330160bafcc334777a2adec30ca022b4df56a80",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@kissoflife_official/video/7720629046786133269",
+        "time": "2026-12-18T21:03:50+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@kissoflife_official/video/7720889179881721106",
+          "title": "괜찮아요? 많이 놀랬죠🤖 with #ROBOTIS #KISSOFLIFE #JULIE #NATTY #Greedy_Challenge 12.3K",
+          "time": "2026-12-19T13:53:17+08:00",
+          "display": "12.3K",
+          "med": 29150,
+          "r": 0.42,
+          "sound": "KISS OF LIFE 的 Greedy",
+          "kind": "video",
+          "evidence": "listing"
+        },
+        {
+          "url": "https://www.tiktok.com/@kissoflife_official/video/7720884768841157896",
+          "title": "멈출 수가 없어❤️‍🔥 #KISSOFLIFE #Greedy #Greedy_Challenge 10.4K",
+          "time": "2026-12-19T13:36:10+08:00",
+          "display": "10.4K",
+          "med": 43400,
+          "r": 0.24,
+          "sound": "KISS OF LIFE 的 Greedy",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "sia_jiwoo",
+      "status": "observed",
+      "at": "2026-12-19T22:42:40+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/sia_jiwoo.json",
+      "sha256": "1e81cc8159eb2a93168c6160a810f7760149e05bb15d3b0bd4272805bf35da00",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@sia_jiwoo/video/7719937756083932436",
+        "time": "2026-12-17T00:21:16+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@sia_jiwoo/video/7720698759163694357",
+          "title": "🎄 672",
+          "time": "2026-12-19T01:34:21+08:00",
+          "display": "672",
+          "med": 1880,
+          "r": 0.36,
+          "sound": "Mariah Carey 的 All I Want For Christmas Is You",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "im_jiyun_",
+      "status": "observed",
+      "at": "2026-12-19T22:43:28+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/im_jiyun_.json",
+      "sha256": "ee36c95731f7d7c4402f91250c79df867e0eb87c5b30ddecf16d9c3de1b17d38",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@im_jiyun_/video/7717562139229064455",
+        "time": "2026-12-10T14:42:40+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@im_jiyun_/video/7720921935814675730",
+          "title": "나는 크리스마스까지 기다렸다 올릴 인내심이 없어 186",
+          "time": "2026-12-19T16:00:23+08:00",
+          "display": "186",
+          "med": 1334,
+          "r": 0.14,
+          "sound": "💚소울케이브 Soulcave Creator💚 的 오리지널 사운드 - soulcave.creator",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "hyezzi0801",
+      "status": "observed",
+      "at": "2026-12-19T22:44:11+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/hyezzi0801.json",
+      "sha256": "d7344dadf8c91267c24b52926a7823c4df2f28bc991c8c183b639224b992aeb4",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@hyezzi0801/video/7720188597910965524",
+        "time": "2026-12-17T16:34:40+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@hyezzi0801/video/7720955610308676885",
+          "title": "앞으로 어떻게 가릴지 기대되는군.. 703",
+          "time": "2026-12-19T18:11:04+08:00",
+          "display": "703",
+          "med": 1194,
+          "r": 0.59,
+          "sound": "혜찌 的 오리지널 사운드 - 혜찌",
+          "kind": "video",
+          "evidence": "listing"
+        }
+      ]
+    },
+    {
+      "id": "ssohirin",
+      "status": "observed",
+      "at": "2026-12-19T22:44:55+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/ssohirin.json",
+      "sha256": "eaa3b6b10902727adde8e0decb84c4ab018e800a91d997cd8251633ab415bbcb",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@ssohirin/video/7719458050465189141",
+        "time": "2026-12-15T17:19:46+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "nida_hyunha",
+      "status": "observed",
+      "at": "2026-12-19T22:45:37+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/nida_hyunha.json",
+      "sha256": "89c3a32a453a19b2cfc2898acdcd84e10f43b6d2eba4bce05d9cbb78f057bf48",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@nida_hyunha/video/7718787403472850194",
+        "time": "2026-12-13T21:57:19+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "hammhe",
+      "status": "observed",
+      "at": "2026-12-19T22:46:19+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/hammhe.json",
+      "sha256": "54b3ceff30e38b397ada27cffb284bb577607ceea2a9d53ca7b1255ee367c7e5",
+      "cards": 46,
+      "boundary": {
+        "url": "https://www.tiktok.com/@hammhe/video/7720623698591370503",
+        "time": "2026-12-18T20:43:05+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "aespa_official",
+      "status": "observed",
+      "at": "2026-12-19T22:47:06+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/aespa_official.json",
+      "sha256": "461ef0976f438738096d349a3712b1665cddaf1152802f7323c9dd03aba690c4",
+      "cards": 48,
+      "boundary": {
+        "url": "https://www.tiktok.com/@aespa_official/video/7719808105772518662",
+        "time": "2026-12-16T15:58:10+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "youngposseup",
+      "status": "observed",
+      "at": "2026-12-19T22:47:54+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/youngposseup.json",
+      "sha256": "7a9e640458aa1c11ef57c07bc3d366b311e6aa8fdbe8a0ca3db6ce294c50b8fc",
+      "cards": 51,
+      "boundary": {
+        "url": "https://www.tiktok.com/@youngposseup/video/7720468217277271304",
+        "time": "2026-12-18T10:39:44+08:00"
+      },
+      "posts": []
+    },
+    {
+      "id": "we_fiftyfifty",
+      "status": "observed",
+      "at": "2026-12-19T22:48:41+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/we_fiftyfifty.json",
+      "sha256": "b17d0ec39919b500694f7e9277e912879c90d93978de91100dfd4a85d0dd230a",
+      "cards": 49,
+      "boundary": {
+        "url": "https://www.tiktok.com/@we_fiftyfifty/video/7720566738982620434",
+        "time": "2026-12-18T17:02:03+08:00"
+      },
+      "posts": [
+        {
+          "url": "https://www.tiktok.com/@we_fiftyfifty/video/7720925599811898644",
+          "title": "A Christmas present for the fans- feel free to edit me out🎄🎁 ( Sorry BuZz and TenZ ) #FIFTYFIFTY #피프티피프티 #ATHENA #아테나 #T1VALORANT 16.9K",
+          "time": "2026-12-19T16:14:37+08:00",
+          "display": "16.9K",
+          "med": 4787.5,
+          "r": 3.53,
+          "sound": "xyra 的 original sound - xyz",
+          "kind": "video",
+          "evidence": "frames",
+          "frames": [
+            "电竞联动 · 约 3 秒"
+          ],
+          "frameSource": "outputs/expansion-1219/audit-3/index.html#gallery"
+        },
+        {
+          "url": "https://www.tiktok.com/@we_fiftyfifty/video/7720636603135298837",
+          "title": "What do u want for Xmas❄️ #FIFTYFIFTY #피프티피프티 #ATHENA #아테나 22.8K",
+          "time": "2026-12-18T21:33:09+08:00",
+          "display": "22.8K",
+          "med": 4785.5,
+          "r": 4.76,
+          "sound": "nostalgicholidaze 的 Jingle Bell Rock Mean Girls",
+          "kind": "video",
+          "evidence": "frames",
+          "frames": [
+            "白裙 · 3–4 秒"
+          ],
+          "frameSource": "outputs/expansion-1219/audit-3/index.html#gallery"
+        }
+      ]
+    },
+    {
+      "id": "gy.opl7",
+      "status": "observed",
+      "at": "2026-12-19T22:49:30+08:00",
+      "source": "outputs/expansion-1219/audit-3/tt/gy.opl7.json",
+      "sha256": "06ee2ecaf49a84e8246bc21e09e630982c747a9a7233643e6189f320a20d4b40",
+      "cards": 46,
+      "boundary": {
+        "url": "https://www.tiktok.com/@gy.opl7/video/7720559495918734612",
+        "time": "2026-12-18T16:33:56+08:00"
+      },
+      "posts": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+studio/pool/*.json -text
+outputs/expansion-1219/** -text
+docs/research/pro-pool.md -text
+studio/public/fonts/*.ttf binary

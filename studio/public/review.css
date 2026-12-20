@@ -1,0 +1,34 @@
+.changes{border-radius:18px;background:var(--sub);padding:14px;font-size:13px}
+.changes>div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.changes>div>span{min-width:0;overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.7}
+.changes b{display:block;font-weight:600;margin:10px 0 5px;border-top:1px solid var(--line);padding-top:8px}
+.changes div>span:first-child{color:var(--dim)}
+.changes div>span+span{color:var(--leaf)}
+.rings.blocked,.rings.partial{background:repeating-conic-gradient(var(--ring-color) 0 12deg,var(--paper) 12deg 20deg)}
+.banner.latest{background:var(--soft);color:var(--strong)}
+.frameref{display:flex;align-items:end;gap:10px;flex-wrap:wrap}.frameref>*{flex:1 1 135px}.frameref>*:first-child{flex:2 1 190px}.frameref select{min-height:45px}
+.beatbox{min-width:0;background:var(--sub);padding:16px;border-radius:22px;display:flex;flex-direction:column;gap:12px}
+.beatbox h3{display:flex;align-items:center;gap:6px}
+.beatbox h3 .mi{color:var(--primary)}
+.beatbox small{color:var(--secondary);font-size:12px;line-height:1.7}
+.beatbox audio,.beatbox video{width:100%;border-radius:16px;max-height:26vh;display:block}
+.beatbox audio{height:42px}
+.beatbox output{color:var(--strong);font-variant-numeric:tabular-nums;font-weight:700}
+#position{min-width:0;flex:1;accent-color:var(--primary);padding:0}
+#score{border-radius:16px;position:relative;cursor:crosshair;overflow:hidden;background:var(--paper)}
+#score svg{display:block;width:100%;height:auto}
+#score i{position:absolute;top:15%;height:70%;width:2px;background:#242633;pointer-events:none}
+#score i:before{content:"";position:absolute;width:8px;height:8px;top:0;left:-3px;background:#242633;border-radius:50%}
+#score p{margin:13px;font-size:13px;color:var(--secondary)}
+#beatKeys{max-height:124px;overflow:auto}
+#beatInfo{margin:0;font-size:13px;color:var(--leaf)}
+#beatKeys:empty,#beatInfo:empty,#beatPlayer:empty{display:none}
+.scoreFields{display:grid;gap:9px;grid-template-columns:auto auto 1fr}
+.scoreFields label{min-width:0;display:flex;flex-direction:column;gap:6px;font-size:12px;color:var(--dim)}
+.scoreFields input,.scoreFields select{color:var(--ink);min-width:0;width:100%;font-size:13px;background:var(--card);height:42px}
+@media(max-width:520px){
+ .beatbox{padding:12px}
+ .scoreFields{grid-template-columns:1fr 1fr}
+ .scoreFields label:last-child{grid-column:1/-1}
+}
+
