@@ -97,11 +97,11 @@ export function blind(url){
 const gradeLabels=[['','未评级'],['S','S · 综合，可比较内核'],['A','A · 综合，待补证'],['B','B · 专项参考'],['C','C · 趋势参考'],['D','D · 略过']]
 export function assess(url){
  const p=post(url),o=p.opening||{},r=p.review||p.draftReview||{}
- const rankMarks=['音画结构 25%','市场验证 25%','女性生活美学 20%','主看点潜力 20%','制作可行性 10%']
- return form('作品复核',`<div><h3>${E(p.title||meta(p.author).name)}</h3>${out(p.url)}<p class="dim">未核完可先存为未评级。缺少证据就留空，评分 0 代表已有反证。</p></div>`+
+ const rankMarks=['音画结构 25%','市场验证 25%','原作视觉表现 20%','观众反馈 20%','独立扩散 10%']
+ return form('作品复核',`<div><h3>${E(p.title||meta(p.author).name)}</h3>${out(p.url)}<p class="dim">只评原作及市场证据。未核完可先存为未评级。缺少证据就留空，评分 0 代表已有反证。</p></div>`+
  openingFields(o)+field('grade','参考分榜','choice',r.grade,'','',gradeLabels.slice(1))+
  field('reason','入选或略过理由','long',r.reason)+
- `<div class="fields" data-grades="SABC_">${field('work','统一原作链接','url',r.work||p.url,'跨平台同作使用同一个原帖。')+field('frame','关键帧或秒点','text',r.frame)+field('baseline','与本人平时相比','long',r.baseline,'写明指标、样本、前后窗口、会员或系列影响。')+field('structure','可以复用的动作、视角或音画结构','long',r.structure)+field('gain','值得放大的唯一看点','long',r.gain)+field('rgap','限制与待验项','text',r.gap)}</div>`+
+ `<div class="fields" data-grades="SABC_">${field('work','统一原作链接','url',r.work||p.url,'跨平台同作使用同一个原帖。')+field('frame','关键帧或秒点','text',r.frame)+field('baseline','与本人平时相比','long',r.baseline,'写明指标、样本、前后窗口、会员或系列影响。')+field('structure','原帖动作、镜头与音画关系','long',r.structure)+field('gain','观众回应的瞬间与原评','long',r.gain)+field('rgap','限制与待验项','text',r.gap)}</div>`+
  `<div class="fields" data-grades="SA">${group('综合榜证据',
  field('femaleOriginal','已核为女性个人原作','bool',r.femaleOriginal)+field('verifiedLikes','已核点赞数','number',r.verifiedLikes,'需大于 1,000，播放量与模糊缩写不可替代。','step="1" min="0"')+
  field('marketEvidence','市场验证','long',r.marketEvidence,'分列专业者、中小创作者、扩散时间与反例。')+

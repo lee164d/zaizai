@@ -128,7 +128,7 @@ function model(db,input){
         if(i===2&&stats.posts){state=auto.opening.pending===0?'passed':'review';hint=stats.openings+'/'+stats.posts+' 首秒已判'+(stats.skippedOpening?' · '+stats.skippedOpening+' 略过':'')}
         if(i===3&&stats.openings)state='review'
         if(i===4&&(auto.rank.s+auto.rank.a+auto.rank.b+auto.rank.c)>0)state='review'
-        if(i===5&&rankings.综合.length){state='review';hint='综合榜 '+rankings.综合.length+' 条 · '+rankings.内核待评.length+' 条待比较'}
+        if(i===5&&rankings.综合.length&&prior>0){state='review';hint='综合榜 '+rankings.综合.length+' 条 · '+rankings.内核待评.length+' 条待比较'}
         if(i>=6&&prevStop)state='skip'
       }
       if(held&&i>=5)stop=true
@@ -146,6 +146,9 @@ function model(db,input){
   let {kind,ref,data,base}=body
   if(!Number.isSafeInteger(base)||base<0)fail('请携带原记录版本号。')
   const current=get(id), agent='本机记录'
+  if(!current.readError&&(kind==='kernel'||kind==='stage'&&stages.findIndex(s=>s.id===data.id)>=5)){
+    if(!current.flows[current.branches[0]||''].slice(0,5).every(x=>x.state==='passed'))fail('请先完成搜寻前五步并确认三榜，待核期间不进入适配。')
+  }
   if(current.readError&&kind!=='note')fail('轮次资料暂不可用，请先检查目录。',409)
   if(body.revision!=null&&body.revision!==current.revision&&['stage','kernel','post'].includes(kind)){
     if(!Number.isSafeInteger(body.revision)||body.revision<0||body.revision>current.revision)fail('记录版本无效，请重新读取。',409)

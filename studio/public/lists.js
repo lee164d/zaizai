@@ -66,10 +66,10 @@ export function works(){
  (data.length?`<div class="card listcard">${data.map(p=>postRow(p)).join('')}</div>`:S.posts.length?emptyFilters():empty('movie','暂无窗口作品','等分组回报明确的发布时间。置顶和窗外作品分开保留。',btn('看任务实况','nav','hub','btn soft','agents')))
 }
 export function rankings(){
- const r=S.run,x=r.rankings
- return heading('候选与适配',btn('去审作品','nav','movie','btn surface','works'))+
- counters([['综合',x.综合.length+' / 5'],['专项',x.专项.length+' / 5'],['趋势',x.趋势.length+' / 3'],['待评内核',x.内核待评.length],['可设计',x.表现候选.length]])+
- `<div class="notice">${icon('lightbulb')}<span>${x.表现候选.length?'四问与全榜比较已完成。市场名次保留，设计按顺位选择。':x.内核待评.length?'请逐条评完综合榜。只有四问全部成立的 S 能获得设计顺序。':'市场有证据、五项齐全才进入综合榜。没有 S 时，保留参考与待核项。'}</span></div>
+ const r=S.run,x=r.rankings,ready=r.flows[r.branches[0]||''].slice(0,5).every(f=>f.state==='passed')
+ return heading(ready?'候选与适配':'市场三榜',btn('去审作品','nav','movie','btn surface','works'))+
+ counters([['综合',x.综合.length+' / 5'],['专项',x.专项.length+' / 5'],['趋势',x.趋势.length+' / 3'],...(ready?[['待评内核',x.内核待评.length],['可设计',x.表现候选.length]]:[['待核',x.待核],['略过',x.略过]])])+
+ `<div class="notice">${icon('lightbulb')}<span>${!ready?'只评原作与市场。前五步通过后开放适配。':x.表现候选.length?'四问与全榜比较已完成。市场名次保留，设计按顺位选择。':x.内核待评.length?'请逐条评完综合榜。只有四问全部成立的 S 能获得设计顺序。':'市场有证据、五项齐全才进入综合榜。没有 S 时，保留参考与待核项。'}</span></div>
  <div class="boardcols">${['综合','专项','趋势'].map((k,i)=>`<article class="card rankcol ${tones[i]}"><div class="line"><h2>${k}榜</h2>${pill(['S / A','B','C'][i],'neutral')}</div><p class="dim">${['音画与市场表现等五项加权','按单项强度排序','按核实的独立参与者数量排序'][i]}</p>
  ${x[k].length?x[k].map((j,n)=>{
     const p=post(j.url),y=r.kernels[j.url]
@@ -77,11 +77,11 @@ export function rankings(){
       <div class="line"><span>${n+1}　${grade(j.grade)}</span><b>${j.score} ${i===2?'位':'分'}</b></div>
       <button class="ranktitle" data-act="post" data-v="${E(j.url)}">${E(p?.title||meta(p?.author).name||'原帖')}</button>
       <p>${E(j.reason)}</p><small>${E(j.gap)}</small>
-      ${y?`<div class="note">${E(y.line)}<br><b>${y.priority?'设计顺位 '+y.priority:'暂缓'}</b></div>`:''}
-      <div class="actions">${out(j.url)}${i?'':btn(y?'复核内核':'比较内核','kernel','lightbulb','btn soft',j.url)}</div></div>`
+      ${ready&&y?`<div class="note">${E(y.line)}<br><b>${y.priority?'设计顺位 '+y.priority:'暂缓'}</b></div>`:''}
+      <div class="actions">${out(j.url)}${i||!ready?'':btn(y?'复核内核':'比较内核','kernel','lightbulb','btn soft',j.url)}</div></div>`
  }).join(''):empty(['workspace_premium','auto_awesome','trending_up'][i],'暂无'+k+'候选',['首秒、多层证据与五项评审完成后显示。','可单独留下镜头、服装或一个动作。','需要注明近期扩散的时点和依据。'][i])}</article>`).join('')}</div>
- <article class="card lower"><div class="line"><h2>适配内核</h2>${btn('记录取舍','step','edit_note','btn soft','kernel')}</div>
- ${branchChooser()}<p class="dim">${x.待核} 条待核　·　${x.略过} 条略过　·　${x.窗外} 条窗外　·　${x.时间待核} 条时间待核　·　${x.置顶} 条置顶</p></article>`
+ <article class="card lower"><div class="line"><h2>${ready?'适配内核':'搜寻核验'}</h2>${!ready?'':btn('记录取舍','step','edit_note','btn soft','kernel')}</div>
+ ${ready?branchChooser():''}<p class="dim">${x.待核} 条待核　·　${x.略过} 条略过　·　${x.窗外} 条窗外　·　${x.时间待核} 条时间待核　·　${x.置顶} 条置顶</p></article>`
 }
 export function agents(){
  const r=S.run,t=r.stats

@@ -94,7 +94,18 @@ test('新轮次、外部分组回报、真实候选编辑、内核顺位和分�
   assert.equal((await cli('rank', id)).rankings.综合[0].grade, 'S')
   const kernel = await cli('view', id, 'kernel', url)
   kernel.data = { line: '翻掌落光', reason: '可识别，回报明确，日常自然，焦点集中', checks: [true, true, true, true], priority: 1 }
-  await pipe(id, kernel)
+  await assert.rejects(pipe(id,kernel),/搜寻前五步/)
+  for(const worker of [1,2]){
+    const group=read(path.join(directory,'coverage.json')).slice(1).filter(a=>a.worker===worker)
+    recordReports(directory,worker,group.map(({id,url})=>({id,url,status:'已核',at:to,reason:'边界样本',boundary:'测试边界',posts:[]})))
+  }
+  await cli('refresh')
+  for(const [step,values] of Object.entries({day:{trial:'已读'},scan:{},opening:{},verify:{professional:'前五样本',transfer:'独立复现',spread:'已核同声',feedback:'实测评论'},rank:{}})){
+    let p=await cli('view',id,'stage',step)
+    Object.assign(p.data,{state:'passed',values})
+    await pipe(id,p)
+  }
+  await pipe(id,{...await cli('view',id,'kernel',url),data:kernel.data})
   assert.equal((await cli('rank', id)).rankings.优先设计, url)
   await assert.rejects(cli('view', id, 'stage', 'design'), /branch/)
   const stage = await cli('view', id, 'stage', 'design', '--branch', url)

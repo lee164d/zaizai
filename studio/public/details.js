@@ -27,7 +27,7 @@ export function work(url){
  (images.length?section('可核原帧',`<div class="framegrid">${images.map(x=>preview(x)).join('')}</div><p>${E(images[0].note)}</p>`):`<div class="note">仅凭主页卡片无法确定首秒、配乐或动作。需打开原帖或导入实测资料。</div>`)+
  section('第零项 · 首秒',grid([['判断',E(o.judgement||'待核')],['静音期待',E(o.visual||'未记录')],['原声增量',E(o.sound||'未记录')]]))+
  (['f0','f05','f1'].some(k=>o[k])?grid([['首帧',resolveText(o.f0)],['约半秒',resolveText(o.f05)],['首秒末',resolveText(o.f1)]]):'')+
- (r?section('复核记录',grid([['常态对比',resolveText(r.baseline)],['可复用结构',resolveText(r.structure)],['主看点',resolveText(r.gain)],['市场证据',resolveText(r.marketEvidence)],['观众回报',resolveText(r.feedback)],['依据',resolveText(r.reason)],['缺口',resolveText(r.gap)]])+jsonCard(r)):'')+
+ (r?section('复核记录',grid([['常态对比',resolveText(r.baseline)],['原作结构',resolveText(r.structure)],['观众回应',resolveText(r.gain)],['市场证据',resolveText(r.marketEvidence)],['观众回报',resolveText(r.feedback)],['依据',resolveText(r.reason)],['缺口',resolveText(r.gap)]])+jsonCard(r)):'')+
  raw(S.run.accounts.find(x=>x.id===p.author).source,'查看分组记录'),
  btn('静音初筛','blind','visibility_off','btn soft',url)+btn('记录复核','assess','edit_note','btn primary',url))
 }
