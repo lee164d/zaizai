@@ -28,9 +28,10 @@ export function create(){
  field('workers','计划分组数（含主任务）','number',1,'按可独立浏览的页面分组。分工表不会启动 Agent。','min="1" max="180" step="1" required')+
  `<div class="note">创建后先试读一个真实主页，再由主任务登记实际派发。未经登记的运行状态保持未知。</div>`,'创建轮次','new','',{},'')
 }
-export function note(){
- return form('添加记录',selectStage(currentStep().id)+field('label','类型','choice','观察','','',['观察','决策','缺口','返工','审核','复盘'])+
- field('text','实际发生了什么','long','','写下事实、取舍与未确认部分。','required')+field('url','证据链接','url','','选填，支持 HTTP 或 HTTPS。'),'保存记录','note','',{branch:S.branch},'')
+export function note(mode){
+ const budget=mode==='budget'
+ return form(budget?'搜寻工时':'添加记录',selectStage(currentStep().id)+field('label','类型','choice','观察','','',['观察','决策','缺口','返工','审核','复盘'])+
+ field('text',budget?'分步估时、调整理由或实际耗时':'实际发生了什么','long',budget?'工时｜':'',budget?'保留前缀。写初估、初筛后剩余或实耗，区分等待与并行。':'写下事实、取舍与未确认部分。',budget?'required minlength="5"':'required')+field('url','证据链接','url','','选填，支持 HTTP 或 HTTPS。'),'保存记录','note','',{branch:S.branch},'')
 }
 export function upload(stage=''){
  return form('添加本机素材',selectStage(step(stage)?.id||currentStep().id)+

@@ -102,14 +102,30 @@ function changes(){
  ${groups.length>4?'<details><summary>展开其余 '+(groups.length-4)+' 组</summary>'+groups.slice(4).map(item).join('')+'</details>':''}
  <p>点开查原帖。账号数不等于独立团队数。仅对照此前完整窗口，无记录不判新增。</p></section>`
 }
+function estimate(){
+ const r=S.run
+ const history=(r.notes||[]).filter(n=>/^工时[｜|]/.test(n.text||'')).sort((a,b)=>b.seq-a.seq)
+ const latest=history[0]
+ const budget=[['试读','3–5','平台可读性'],['遍历','15–45','180 个入口'],['初筛','10–15','异常与采用'],['重叠','10–15','跨日查重'],['音画','20–35','首秒与实听'],['归因','15–30','独立改拍'],['三榜','5–10','原帧和缺口']]
+ return `<article class="card" style="margin-bottom:14px">
+ <div class="line" style="flex-wrap:wrap"><h2>搜寻预算 · 分钟</h2>${pill('并行参考 75–120','neutral')}${btn('记录工时','note','schedule','btn soft','budget')}</div>
+ <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px;margin:12px 0">${budget.map(([name,n,why])=>`<div style="padding:10px;border-radius:14px;background:var(--soft);color:var(--strong)"><b>${name}　${n}</b><br><small>${why}</small></div>`).join('')}</div>
+ ${latest?`<button type="button" class="event" data-act="event" data-v="${latest.seq}">${icon('schedule')}<span style="white-space:normal;overflow-wrap:anywhere">${E(latest.text)}</span>${when(latest.at,'min')}</button>`:'<small>本轮未报工时。开工逐步估时，初筛后更新剩余时间，交付记实耗。预算不计入进度。</small>'}
+ </article>`
+}
+function direction(){
+ return `<article class="card" style="margin-bottom:14px"><div class="line"><h2>制作只看趣、音、画</h2></div>
+ <p>保留原曲与玩法。一个瞬间，一主两辅。</p>
+ <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:8px">${[['趣','一种新玩法','观众想重看的动作'],['音','一轨自制音效','轻点重拍，避开人声'],['画','一种调色','从服装、环境和光线开始']].map(([k,t,d])=>`<div style="background:var(--soft);color:var(--strong);padding:12px;border-radius:16px"><b>${k}　${t}</b><br><small>${d}</small></div>`).join('')}</div></article>`
+}
 export function home(){
  return heading('每日总览',btn('查看记录','nav','history','btn surface','log'))+
- `${changes()}<div class="homeTop">${hero()}${market()}</div>${metrics()}
+ `${estimate()}${changes()}<div class="homeTop">${hero()}${market()}</div>${metrics()}
  <div class="homeBottom">${chain()}${recent()}</div>`
 }
 export function workflow(){
  const r=S.run
  return heading('制作流程',btn('查看候选','nav','workspace_premium','btn surface','ranking'))+
- `<div class="notice">${icon('info')}<span>${r.archived.includes(S.branch)?'当前是已归档的方案，保留每次评审记录。':r.branches.length?'市场排名与设计顺序分开记录。选择方案查看各自的样片、关键帧及验收。':'制作前先完成综合榜比较。只有四问均成立的 S 进入设计，未晋级时可以记录暂缓原因。'}</span></div>`+chain(true)
+ estimate()+direction()+`<div class="notice">${icon('info')}<span>${r.archived.includes(S.branch)?'当前是已归档的方案，保留每次评审记录。':r.branches.length?'市场排名与设计顺序分开记录。选择方案查看各自的样片、关键帧及验收。':'制作前先完成综合榜比较。只有四问均成立的 S 进入设计，未晋级时可以记录暂缓原因。'}</span></div>`+chain(true)
 }
 
