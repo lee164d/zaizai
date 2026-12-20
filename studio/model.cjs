@@ -25,6 +25,8 @@ function stageRef(id,branch,run){
 }
 function model(db,input){
  const all=input.pool.accounts
+ const {market,priorWindows}=require('./market.cjs')
+ let cacheKey='',prior=[]
  function get(id,clock=Date.now()){
   const run=db.run(id)
   if(!run)fail('轮次不存在',404)
@@ -139,7 +141,10 @@ function model(db,input){
       return {id:step.id,state,hint,seq:row?.seq||0,old,ref,basis}
     })
   }
-  return {...run,revision:rows.at(-1)?.seq||0,accounts,agents,dispatch,stats,rankings,kernels:fullKernels,issues,auto,values,timeline,notes,attachments,versions,flows,branches,archived,source:audit?'studio/pool/audit-2026-12-19.json':'outputs/'+run.id,readError:!!issue}
+  const historyKey=run.id+'|'+db.runs().filter(x=>x.stop<=run.start).map(x=>x.id+':'+x.revision).join(',')
+  if(cacheKey!==historyKey){prior=priorWindows(db,run,new Set(all.map(a=>a.id)));cacheKey=historyKey}
+  const signals=market(accounts.flatMap(a=>a.posts.map(p=>({...p,author:a.id}))),prior)
+  return {...run,market:signals,revision:rows.at(-1)?.seq||0,accounts,agents,dispatch,stats,rankings,kernels:fullKernels,issues,auto,values,timeline,notes,attachments,versions,flows,branches,archived,source:audit?'studio/pool/audit-2026-12-19.json':'outputs/'+run.id,readError:!!issue}
  }
  function save(id,body){
   if(!record(body)||!record(body.data))fail('需要提交记录内容。')

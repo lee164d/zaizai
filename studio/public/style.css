@@ -201,3 +201,18 @@ button.country:hover,.event:hover,.step:hover,.item:hover,.rowbtn:hover{backgrou
 .loading{text-align:center;padding:20vh 0;color:var(--dim)}
 .loading img{width:60px;margin-bottom:15px}
 
+
+.signals11{padding:18px 24px;background:var(--card);border-radius:var(--radius);margin:var(--gap) 0;color:var(--ink)}
+.signals11 header,.signals11 summary{display:flex;align-items:center;gap:12px}
+.signals11 header{padding-bottom:12px;flex-wrap:wrap}
+.signals11 header b{font-size:19px}
+.signals11 summary{cursor:pointer;border-top:1px solid var(--line);padding:11px 0;font-size:14px}
+.signals11 summary:before{content:'›';font-size:18px;color:var(--primary)}
+.signals11 details[open]>summary:before{transform:rotate(90deg)}
+.signals11 summary span{overflow-wrap:anywhere}
+.signals11 strong,.signals11 header small{margin-left:auto;white-space:nowrap}
+.signals11 p,.signals11 small{font-size:12px;color:var(--secondary)}
+.signals11 small{white-space:nowrap}
+.signals11 details div{padding:0 16px 12px;font-size:13px}
+.signals11 details details{margin-left:14px}
+.signals11 p{margin:8px 0 0}

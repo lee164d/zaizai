@@ -100,10 +100,10 @@ export function assess(url){
  const rankMarks=['音画结构 25%','市场验证 25%','原作视觉表现 20%','观众反馈 20%','独立扩散 10%']
  return form('作品复核',`<div><h3>${E(p.title||meta(p.author).name)}</h3>${out(p.url)}<p class="dim">只评原作及市场证据。未核完可先存为未评级。缺少证据就留空，评分 0 代表已有反证。</p></div>`+
  openingFields(o)+field('grade','参考分榜','choice',r.grade,'','',gradeLabels.slice(1))+
- field('reason','入选或略过理由','long',r.reason)+
+ field('topics','市场标签','text',r.topics,'同一细节用同一名称，多个用分号隔开。可只存线索，不评级。')+field('reason','入选或略过理由','long',r.reason)+
  `<div class="fields" data-grades="SABC_">${field('work','统一原作链接','url',r.work||p.url,'跨平台同作使用同一个原帖。')+field('frame','关键帧或秒点','text',r.frame)+field('baseline','与本人平时相比','long',r.baseline,'注明采样时间、帖龄、基线和样本数。分列同龄实测、异龄快照、试算与缺口。')+field('structure','原帖动作、镜头与音画关系','long',r.structure)+field('gain','观众回应的瞬间与原评','long',r.gain)+field('rgap','限制与待验项','text',r.gap)}</div>`+
  `<div class="fields" data-grades="SA">${group('综合榜证据',
- field('femaleOriginal','已核为女性个人原作','bool',r.femaleOriginal)+field('verifiedLikes','已核点赞数','number',r.verifiedLikes,'需大于 1,000，播放量与模糊缩写不可替代。','step="1" min="0"')+
+ field('femaleOriginal','已核为女性个人原作','bool',r.femaleOriginal)+field('verifiedLikes','已核点赞数','number',r.verifiedLikes,'选填，仅供对照。','step="1" min="0"')+
  field('marketEvidence','市场验证','long',r.marketEvidence,'分列专业者、中小创作者、扩散时间与反例。')+
  field('feedback','目标女性回报','long',r.feedback,'分开记录评论原话和自己的推断。')+
  field('remake','独立改拍原帖','url',r.remake,'S 级须核实同段同玩法，不能用同一原作。'))}
@@ -133,7 +133,7 @@ export function collect(formData){
    const opening={...formData.opening,...Object.fromEntries(['f0','f05','f1','visual','sound','gap','judgement'].map(k=>[k,g(k)]))}
    if(document.querySelector('#blindfile'))opening.clip=document.querySelector('#blindfile').value
    let review={...formData.review}
-   if(!formData.blind)review={...review,...Object.fromEntries(['work','frame','baseline','structure','gain','reason','marketEvidence','feedback','remake','specialty','signal','grade'].map(k=>[k,g(k)])),gap:g('rgap'),strength:n('strength'),independent:n('independent'),verifiedLikes:n('verifiedLikes'),femaleOriginal:b('femaleOriginal'),marks:[0,1,2,3,4].map(i=>n('m'+i))}
+   if(!formData.blind)review={...review,...Object.fromEntries(['topics','work','frame','baseline','structure','gain','reason','marketEvidence','feedback','remake','specialty','signal','grade'].map(k=>[k,g(k)])),gap:g('rgap'),strength:n('strength'),independent:n('independent'),verifiedLikes:n('verifiedLikes'),femaleOriginal:b('femaleOriginal'),marks:[0,1,2,3,4].map(i=>n('m'+i))}
    if(opening.judgement==='待核'&&formData.blind&&review.grade!=='D')review.grade=''
    data={opening,review}
  }

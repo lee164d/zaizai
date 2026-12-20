@@ -161,7 +161,7 @@ test('首秒与五种评级各自验证，低分、临界赞、遗漏和跨榜�
   reject(() => rate('S', 'S', {}, { judgement: '待核' }))
   reject(() => rate('S', 'S', {}, { ...opening, sound: ' ' }))
   for (const patch of [
-    { verifiedLikes: 1000 }, { femaleOriginal: false }, { marks: [5, 2, 5, 5, 5] },
+    { femaleOriginal: false }, { marks: [5, 2, 5, 5, 5] },
     { marks: [null, 4, 4, 4, 4] }, { marks: [3, 3, 3, 3, 2] }, { marks: [6, 5, 5, 5, 5] },
     { marketEvidence: '' }, { feedback: '' }, { remake: url('S') }, { remake: '' }, { frame: '' },
     { remake: url('S') + '/?source=share' }, { work: url('origin'), remake: url('origin') }
@@ -172,7 +172,7 @@ test('首秒与五种评级各自验证，低分、临界赞、遗漏和跨榜�
   reject(() => rate('C', 'C', { signal: '' }))
   reject(() => rate('C', 'C', { independent: null }))
   reject(() => rate('D', 'D', { reason: ' ' }))
-  rate('S', 'S')
+  rate('S', 'S', {verifiedLikes: 0})
   rate('A', 'A', { marks: [5, 5, 5, 5, 5] })
   rate('B', 'B', {}, { ...opening, judgement: '偏弱' })
   rate('C', 'C')

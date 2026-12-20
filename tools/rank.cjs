@@ -19,7 +19,7 @@ function rank(posts, kernels={}){
     if(!Array.isArray(marks)){pending++;continue}
     if(grade==='S'||grade==='A'){
       if(marks.length!==5||!marks.every(point)||marks[1]<3||
-        r.femaleOriginal!==true||!Number.isInteger(r.verifiedLikes)||r.verifiedLikes<=1000||
+        r.femaleOriginal!==true||
         !ok(r.marketEvidence)||!ok(r.feedback)||
         (grade==='S'&&(!ok(r.remake)||!/^https:\/\//.test(r.remake)||[key(id),key(p.url)].includes(key(r.remake))||Math.min(...marks)<3))){pending++;continue}
       board='综合'

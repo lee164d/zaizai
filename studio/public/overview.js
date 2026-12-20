@@ -1,4 +1,4 @@
-import {state as S,nav,icon,btn,tool,chip,num,E,pill,agentName,effective,running,when,dateStr,windowText,flow,step,currentStep,stageIcons,phaseGroups,phaseNames,tones,icoState,preview,empty,realNow} from './base.js'
+import {out,meta,state as S,nav,icon,btn,tool,chip,num,E,pill,agentName,effective,running,when,dateStr,windowText,flow,step,currentStep,stageIcons,phaseGroups,phaseNames,tones,icoState,preview,empty,realNow} from './base.js'
 export function rail(){
   return `<a class="mark" href="#home" title="在在 Studio · 总览"><img src="/mark.svg" alt="在在"></a><div class="navitems">${nav.map(([k,n,i])=>`<a href="#${k}" ${k===S.page?'aria-current="page"':''}><span>${icon(i)}</span>${n}</a>`).join('')}</div>
   <div class="navEnd">${tool('help','使用说明','help')}</div>`
@@ -92,9 +92,19 @@ function metrics(){
  ]
  return `<section class="statsbar">${items.map(([s,n,u,p,i,h],j)=>`<button class="stat" title="${h}" data-act="nav" data-v="${p}"><span class="tileicon ${tones[j]}">${icon(i)}</span><span><span>${s}</span><strong ${j===3?'id="running"':''}>${n}</strong><small>${u}</small></span>${icon('chevron_right')}</button>`).join('')}</section>`
 }
+function changes(){
+ const groups=S.run.market||[],t=S.run.stats
+ const sources=a=>a.map(p=>out(p.url,meta(p.author).name||p.author)).join(' · ')
+ const item=g=>`<details><summary><span>${E(g.label)}</span><strong>${g.authors} 号</strong><small>${g.sound?'仅同署名':g.added===null?'历史不足':'历史外 '+g.added+' 号'}</small></summary>
+ <div>${sources(g.works)}<p>此前 ${g.periods.map(p=>p.days+' 天 '+(p.windows?p.authors+' 号（覆盖 '+p.windows+' 天）':'缺记录')).join('　')}</p>${g.past.length?'旧帖　'+sources(g.past):''}</div></details>`
+ return `<section class="signals11"><header><b>今日市场变化</b>${pill('V1.1','lav')}<small>${t.posts} 条参与比对 · ${groups.length} 组线索</small></header>
+ ${groups.length?groups.slice(0,4).map(item).join(''):'<p>暂无标注或跨账号同署名。在作品复核里标出可对照的细节。</p>'}
+ ${groups.length>4?'<details><summary>展开其余 '+(groups.length-4)+' 组</summary>'+groups.slice(4).map(item).join('')+'</details>':''}
+ <p>点开查原帖。账号数不等于独立团队数。仅对照此前完整窗口，无记录不判新增。</p></section>`
+}
 export function home(){
  return heading('每日总览',btn('查看记录','nav','history','btn surface','log'))+
- `<div class="homeTop">${hero()}${market()}</div>${metrics()}
+ `${changes()}<div class="homeTop">${hero()}${market()}</div>${metrics()}
  <div class="homeBottom">${chain()}${recent()}</div>`
 }
 export function workflow(){

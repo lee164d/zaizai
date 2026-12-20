@@ -52,8 +52,8 @@ export function postRow(p,quick=false){
 }
 export function works(){
  const r=S.run,t=r.stats
- const data=S.posts.filter(p=>p.eligible&&filtered(meta(p.author))&&matches(p.url,p.title,p.sound,meta(p.author).name,p.author,p.review?.gain,p.opening?.visual)&&(!S.filter||({
-  pending:!p.hasOpening&&p.review?.grade!=='D',frames:p.hasFrame,marked:p.review?.grade,high:(p.r??0)>=2,passed:p.opening?.judgement==='成立'
+ const data=S.posts.filter(p=>p.eligible&&filtered(meta(p.author))&&matches(p.url,p.title,p.sound,p.review?.topics||p.topics,meta(p.author).name,p.author,p.review?.gain,p.opening?.visual)&&(!S.filter||({
+  pending:!p.hasOpening&&p.review?.grade!=='D',frames:p.hasFrame,marked:p.review?.grade,signal:!!(p.review?.topics||p.topics),passed:p.opening?.judgement==='成立'
  })[S.filter]))
  if(S.order==='ratio')data.sort((a,b)=>(b.r??-1)-(a.r??-1))
  else if(!S.order)data.sort((a,b)=>Date.parse(b.time)-Date.parse(a.time))
@@ -61,7 +61,7 @@ export function works(){
  return heading('窗口作品',first?btn('静音初筛','blind','visibility_off','btn primary',first.url):'')+
  counters([['24 小时新帖',t.posts],['按已有链接去重',t.independent],['关联原帧',t.frames],['首秒已判断',t.openings],['评级待核',r.rankings.待核]])+
  terms('查找原帖、音乐或账号',allOptions()+select([['','发布时间'],['ratio','相对本人倍数'],['account','名单顺序']],'order',S.order,'排序'))+
- facets([['','全部'],['pending','待初筛'],['frames','有抽帧'],['passed','首秒成立'],['high','达到两倍'],['marked','已评级']])+
+ facets([['','全部'],['pending','待初筛'],['frames','有抽帧'],['passed','首秒成立'],['signal','有市场标签'],['marked','已评级']])+
  `<div class="summaryline"><span>${data.length} 条作品</span><span>${r.kind==='audit'?'发布时刻按作品 ID 估算，展示实读时的累计赞数。':'读数来自回报，未核指标不自动当作点赞。'} 倍数只用于发现异常。</span></div>`+
  (data.length?`<div class="card listcard">${data.map(p=>postRow(p)).join('')}</div>`:S.posts.length?emptyFilters():empty('movie','暂无窗口作品','等分组回报明确的发布时间。置顶和窗外作品分开保留。',btn('看任务实况','nav','hub','btn soft','agents')))
 }
