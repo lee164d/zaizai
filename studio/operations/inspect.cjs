@@ -18,7 +18,7 @@ const dbName = home + '/studio.sqlite'
 const reviewNotes = 'outputs/expansion-1219/audit-3/README.md'
 const frozen = ['studio/pool/v1.json', 'studio/pool/audit-2026-12-19.json', 'studio/pool/hashes.json']
 const daily = /^search-v1-[A-Za-z0-9-]{1,65}$/
-const groupFile = /^(?:(?:coverage|search-current|kernels|session|ledger|comment-core-library|w\d+(?:\.receipt)?)\.json|agents\.ndjson|continuation\.md)$/
+const groupFile = /^(?:(?:coverage|cross|cross-queue|search-current|kernels|session|ledger|comment-core-library|w\d+(?:\.receipt)?)\.json|agents\.ndjson|continuation\.md)$/
 const must = (condition, message) => { if (!condition) throw Error(message) }
 
 function location({ root = project, outputs = path.join(root, 'outputs'), dir = path.join(outputs, 'studio-v1-local') } = {}) {

@@ -48,20 +48,23 @@ function model(db,input){
   })
   const pictures=new Set(byKind('asset').filter(x=>x.data.mime?.startsWith('image/')).map(x=>'asset:'+x.ref))
   const sourceAccounts=byKind('account')
+  const manifest=data('run','platforms'),links=data('run','cross')||[]
+  const flags=data('run','conflicts')||{}
+  const cross=manifest?{flags,list:manifest,records:links,checked:links.filter(r=>r.status==='checked').length}:null
   const unique=new Set()
   const accounts=all.map(meta=>{
     const row=data('account',meta.id)
     const x=row||{status:'pending',posts:[]}
     return {...x,id:meta.id,name:meta.name,country:meta.country,platform:meta.platform,url:meta.url,worker:plan.get(meta.id)||null,
-      posts:(x.posts||[]).map(raw=>{
+      posts:require('./cross.cjs').merge(x.posts||[],links.filter(r=>r.key.startsWith(meta.seat+'/')).flatMap(r=>r.posts),flags[meta.seat]).map(raw=>{
        const local=data('post',raw.url)
        const p={...raw,...(local||{}),url:raw.url,manual:!!local}
        const current=!!(p.inWindow===true&&web(p.url)&&!p.pin&&!p.pinned)
        p.hasOpening=!!(['成立','偏弱'].includes(p.opening?.judgement)&&valid(p.opening?.visual)&&valid(p.opening?.sound))
        p.hasFrame=!!(run.kind==='audit'&&raw.frames?.length)||['f0','f05','f1'].some(k=>pictures.has(p.opening?.[k]))
-       p.duplicate=current&&unique.has(canonical(p.url))
+       p.duplicate=current&&(!!p.crossDuplicate||unique.has(canonical(p.url)))
        if(current)unique.add(canonical(p.url))
-       p.eligible=current&&!p.duplicate
+       p.eligible=current&&!p.identityHold&&!p.duplicate&&!p.needsComparison
        if(p.review?.grade&&p.review.grade!=='D'&&(!['成立','偏弱'].includes(p.opening?.judgement)||!valid(p.opening?.visual)||!valid(p.opening?.sound))){
          p.draftReview=p.review
          delete p.review
@@ -71,7 +74,7 @@ function model(db,input){
   })
   const kernels=Object.fromEntries(byKind('kernel').map(x=>[x.ref,x.data]))
   const fullKernels={...data('run','kernels'),...kernels}
-  const rankingAccounts=accounts.map(x=>({posts:x.posts.filter(y=>!y.duplicate&&web(y.url))}))
+  const rankingAccounts=accounts.map(x=>({posts:x.posts.filter(y=>!y.identityHold&&!y.duplicate&&!y.needsComparison&&web(y.url))}))
   const rankings=rankRun({from:run.start,to:run.stop,accounts:rankingAccounts,kernels:fullKernels})
   const withCounts=a=>{const posts=a.flatMap(x=>x.posts.filter(p=>p.eligible))
     return {total:a.length,reported:a.filter(x=>x.status!=='pending').length,read:a.filter(x=>['observed','checked'].includes(x.status)&&!!x.at).length,
@@ -81,6 +84,11 @@ function model(db,input){
       openings:posts.filter(p=>p.hasOpening).length,
       weak:posts.filter(p=>p.opening?.judgement==='偏弱'&&valid(p.opening?.visual)&&valid(p.opening?.sound)).length}}
   const stats=withCounts(accounts)
+  if(cross){
+    cross.pending=accounts.flatMap(a=>a.posts).filter(p=>p.needsComparison).length
+    cross.duplicates=accounts.flatMap(a=>a.posts).filter(p=>p.crossDuplicate).length
+    cross.ready=!issue&&cross.checked===manifest.length&&!cross.pending
+  }
   stats.markets=countries.map(country=>({country,...withCounts(accounts.filter(a=>a.country===country))}))
   // A replacement must not erase the original attempt. Count distinct confirmed identities.
   const dispatch=byKind('agent').map(row=>({...row.data,seq:row.seq}))
@@ -104,7 +112,7 @@ function model(db,input){
   const attachments=byKind('asset').map(x=>({...x.data,seq:x.seq,at:x.at}))
   const notes=byKind('note').map(x=>({...x.data,seq:x.seq,at:x.at,actor:x.actor,ref:x.ref}))
   const postUpdates=byKind('post').map(r=>r.seq)
-  const listVersion=Math.max(0,...sourceAccounts.map(r=>r.seq))
+  const listVersion=Math.max(0,map.get('run:cross')?.seq||0,...sourceAccounts.map(r=>r.seq))
   const postVersion=Math.max(listVersion,...postUpdates)
   const decisionVersion=Math.max(postVersion,...byKind('kernel').map(r=>r.seq),map.get('run:kernels')?.seq||0)
   const branches=rankings.表现候选.map(x=>x.url)
@@ -124,8 +132,8 @@ function model(db,input){
       if(!row){
         if(i===0){state=audit||stats.read?'review':'idle';hint=audit?'窗口已固定，缺少单列试读记录':'核对试读与授权范围'}
         if(i===1){
-          state=(audit?stats.crossed:stats.checked)===180?'passed':stats.blocked||stats.partial?'blocked':agents.some(a=>a.status==='running')?'active':stats.reported?'review':'idle'
-          hint=stats.crossed+'/180 读到边界 · '+stats.posts+' 条新帖'
+          state=(audit?stats.crossed:stats.checked)===180&&(!cross||cross.ready)?'passed':stats.blocked||stats.partial?'blocked':agents.some(a=>a.status==='running')?'active':stats.reported?'review':'idle'
+          hint=stats.crossed+'/180 主入口 · '+(cross?cross.checked+'/'+manifest.length+' 关联入口 · '+cross.pending+' 待判重 · ':'')+stats.posts+' 条新帖'
         }
         if(i===2&&stats.posts){state=auto.opening.pending===0?'passed':'review';hint=stats.openings+'/'+stats.posts+' 首秒已判'+(stats.skippedOpening?' · '+stats.skippedOpening+' 略过':'')}
         if(i===3&&stats.openings)state='review'
@@ -144,7 +152,7 @@ function model(db,input){
   const historyKey=run.id+'|'+db.runs().filter(x=>x.stop<=run.start).map(x=>x.id+':'+x.revision).join(',')
   if(cacheKey!==historyKey){prior=priorWindows(db,run,new Set(all.map(a=>a.id)));cacheKey=historyKey}
   const signals=market(accounts.flatMap(a=>a.posts.map(p=>({...p,author:a.id}))),prior)
-  return {...run,market:signals,revision:rows.at(-1)?.seq||0,accounts,agents,dispatch,stats,rankings,kernels:fullKernels,issues,auto,values,timeline,notes,attachments,versions,flows,branches,archived,source:audit?'studio/pool/audit-2026-12-19.json':'outputs/'+run.id,readError:!!issue}
+  return {...run,cross,market:signals,revision:rows.at(-1)?.seq||0,accounts,agents,dispatch,stats,rankings,kernels:fullKernels,issues,auto,values,timeline,notes,attachments,versions,flows,branches,archived,source:audit?'studio/pool/audit-2026-12-19.json':'outputs/'+run.id,readError:!!issue}
  }
  function save(id,body){
   if(!record(body)||!record(body.data))fail('需要提交记录内容。')
@@ -159,7 +167,7 @@ function model(db,input){
     if(!Number.isSafeInteger(body.revision)||body.revision<0||body.revision>current.revision)fail('记录版本无效，请重新读取。',409)
     const owner=kind==='post'&&current.accounts.find(a=>a.posts.some(p=>p.url===ref&&p.eligible))?.id
     const more=current.timeline.some(t=>t.seq>body.revision&&(kind==='post'?
-      t.kind==='account'&&t.ref===owner:['stage','post','account','kernel'].includes(t.kind)||t.kind==='run'&&t.ref==='kernels'))
+      t.kind==='account'&&t.ref===owner:['stage','post','account','kernel'].includes(t.kind)||t.kind==='run'&&['kernels','cross'].includes(t.ref)))
     if(more)fail('前置资料已更新，请重新打开并核对。',409)
   }
   let title, payload
@@ -175,6 +183,7 @@ function model(db,input){
    if(state==='passed'){
     const errors=validate(step,v)
     if(errors.length)fail(errors.join('。'))
+    if(step==='scan'&&current.cross&&!current.cross.ready)fail('关联平台未扫完或作品待判重。')
     if(step==='scan'&&(current.kind==='audit'?current.stats.crossed:current.stats.checked)!==180)fail('未读完全部 180 个边界，请保留缺口。')
     if(step==='opening'&&v.pending>0)fail('还有未判断的首秒。请保留待核，或补充作品判断。')
     if(step==='kernel'){

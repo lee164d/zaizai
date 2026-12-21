@@ -95,6 +95,7 @@ test('新轮次、外部分组回报、真实候选编辑、内核顺位和分�
   const kernel = await cli('view', id, 'kernel', url)
   kernel.data = { line: '翻掌落光', reason: '可识别，回报明确，日常自然，焦点集中', checks: [true, true, true, true], priority: 1 }
   await assert.rejects(pipe(id,kernel),/搜寻前五步/)
+  require('./cross-fixture.cjs')(directory)
   for(const worker of [1,2]){
     const group=read(path.join(directory,'coverage.json')).slice(1).filter(a=>a.worker===worker)
     recordReports(directory,worker,group.map(({id,url})=>({id,url,status:'已核',at:to,reason:'边界样本',boundary:'测试边界',posts:[]})))

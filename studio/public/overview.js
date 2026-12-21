@@ -26,7 +26,7 @@ export function heading(title,side=''){
 function hero(){
  const {stats:t,rankings:r}=S.run
  const n=t.posts-t.openings-t.skippedOpening
- const next=currentStep(), index=flow().indexOf(next), ready=t.crossed===180
+ const next=currentStep(), index=flow().indexOf(next), ready=t.crossed===180&&(!S.run.cross||S.run.cross.ready)
  let score=ready?t.posts:t.crossed,label=ready?'条新帖':'个已读到边界',cap=ready?'窗口作品':'主页进度'
  let action=ready?'查看新帖':'查看账号',target=ready?'works':'accounts'
  const hint=ready?`<b>${t.updates}</b> 个账号更新<span class="gapdot">·</span><b>${n}</b> 条待审首秒`:`<b>${t.total}</b> 个账号<span class="gapdot">·</span>已发现 <b>${t.posts}</b> 条新帖`
@@ -120,7 +120,7 @@ function direction(){
 }
 export function home(){
  return heading('每日总览',btn('查看记录','nav','history','btn surface','log'))+
- `${estimate()}${changes()}<div class="homeTop">${hero()}${market()}</div>${metrics()}
+ `<article class="card" style="margin-bottom:14px"><div class="line"><h2>三平台核验</h2><a class="btn surface" href="/cross.html?run=${encodeURIComponent(S.run.id)}">查看 540 个位置 ↗</a></div><p>${S.run.cross?S.run.stats.checked+'/180 主入口 · '+S.run.cross.checked+'/'+S.run.cross.list.length+' 关联入口 · '+S.run.cross.duplicates+' 同作合并 · '+S.run.cross.pending+' 待判重':'历史轮次仅记录主入口，未核的关联平台不计为零更新。'}</p></article>${estimate()}${changes()}<div class="homeTop">${hero()}${market()}</div>${metrics()}
  <div class="homeBottom">${chain()}${recent()}</div>`
 }
 export function workflow(){

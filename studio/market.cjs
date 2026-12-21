@@ -47,8 +47,19 @@ function priorWindows(db,run,ids){
     const snapshot=db.snapshot(r.id)
     const accounts=snapshot.filter(x=>x.kind==='account').map(x=>x.data)
     if(accounts.length!==ids.size||accounts.some(x=>!ids.has(x.id)||x.status!=='checked'||!x.boundary))continue
+    const latest=ref=>snapshot.find(x=>x.kind==='run'&&x.ref===ref)?.data
+    const extra=latest('platforms'),received=latest('cross')||[],flags=latest('conflicts')||{}
+    if(extra){
+      if(received.length!==extra.length||received.some(x=>x.status!=='checked')||latest('failure')?.error)continue
+      const list=require('./pool/index.cjs').loadPool().accounts
+      for(const a of accounts){
+        const seat=list.find(x=>x.id===a.id)?.seat
+        a.posts=require('./cross.cjs').merge(a.posts,received.filter(y=>y.key.startsWith(seat+'/')).flatMap(y=>y.posts),flags[seat])
+      }
+      if(accounts.some(a=>a.posts.some(p=>p.needsComparison)))continue
+    }
     const reviews=new Map(snapshot.filter(x=>x.kind==='post').map(x=>[x.ref,x.data.review]))
-    out.push({age:Math.ceil((end-Date.parse(r.start))/day),rows:accounts.flatMap(a=>a.posts.map(p=>({...p,author:a.id,eligible:p.inWindow===true&&!p.pin&&!p.pinned,review:reviews.get(p.url)||p.review})))})
+    out.push({age:Math.ceil((end-Date.parse(r.start))/day),rows:accounts.flatMap(a=>a.posts.map(p=>({...p,author:a.id,eligible:!p.identityHold&&!p.crossDuplicate&&p.inWindow===true&&!p.pin&&!p.pinned,review:reviews.get(p.url)||p.review})))})
     before=Date.parse(r.start)
   }
   return out

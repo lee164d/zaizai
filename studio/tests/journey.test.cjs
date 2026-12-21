@@ -85,6 +85,7 @@ function session(t, workers = 1) {
   const app = model(db, input)
   const id = input.create({ workers, to, title: '仅测试' })
   const folder = path.join(outputs, id)
+  require('./cross-fixture.cjs')(folder)
   const get = clock => app.get(id, clock)
   const refresh = () => input.sweep(true)
   function report(rows) {
@@ -367,6 +368,7 @@ test('本机接口贯通 15 步，保留附件、历史、导出与重开结果'
     write('stage', step, { id: step, values, branch, state: 'passed' }, status)
   const key = 'local-test', branch = url(key)
   await stage('day', { trial: '试读临时页面', scope: '仅测试' })
+  require('./cross-fixture.cjs')(path.join(outputs,id))
   recordReports(path.join(outputs, id), 1, reports(setup.pool, [post(key)]))
   await send('refresh', {}, 200)
   assert.equal((await read()).stats.checked, 180)
@@ -414,4 +416,32 @@ test('本机接口贯通 15 步，保留附件、历史、导出与重开结果'
   const reopened = model(db, createInput(db, outputs)).get(id)
   assert.equal(reopened.revision, run.revision)
   assert.deepEqual(reopened.flows[branch], run.flows[branch])
+})
+
+test('关联未报和待判重均拦截，合并后原始平台数据仍可查', t=>{
+ const s=session(t),file=path.join(s.folder,'cross.json')
+ const items=JSON.parse(fs.readFileSync(file,'utf8'))
+ fs.writeFileSync(file,'[]')
+ const slot=s.get().cross.list.find(x=>x.platform==='ig'&&!x.primaryFlag)
+ const batch=reports(s.input.pool)
+ const owner=batch.find(x=>x.id===slot.id)
+ owner.posts=[post('same')]
+ s.report(batch)
+ assert.equal(s.get().cross.ready,false)
+ reject(()=>s.stage('scan',{}))
+ const p={url:'https://www.instagram.com/reel/clip/',time:to,timeBasis:'测试',display:'55'}
+ items.find(x=>x.key===slot.key).posts=[p]
+ fs.writeFileSync(file,JSON.stringify(items))
+ s.refresh()
+ assert.equal(s.get().cross.pending,1)
+ reject(()=>s.stage('scan',{}))
+ p.sameAs=url('same');p.comparison='相同画面与剪辑'
+ fs.writeFileSync(file,JSON.stringify(items))
+ s.refresh()
+ const v=s.get()
+ assert.equal(v.cross.ready,true)
+ assert.equal(v.cross.duplicates,1)
+ assert.equal(v.stats.posts,1)
+ assert.equal(v.accounts.find(x=>x.id===slot.id).posts.at(-1).display,'55')
+ s.stage('scan',{})
 })
