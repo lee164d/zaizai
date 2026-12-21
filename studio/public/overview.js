@@ -115,7 +115,7 @@ function estimate(){
 }
 function direction(){
  return `<article class="card" style="margin-bottom:14px"><div class="line"><h2>制作只看趣、音、画</h2></div>
- <p>保留原曲与玩法。一个瞬间，一主两辅。</p>
+ <p>首帧先给情绪。常规实拍难给什么？明知是 AI 还想看什么？保留原曲与玩法，一主两辅。</p>
  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:8px">${[['趣','一种新玩法','观众想重看的动作'],['音','一轨自制音效','轻点重拍，避开人声'],['画','一种调色','从服装、环境和光线开始']].map(([k,t,d])=>`<div style="background:var(--soft);color:var(--strong);padding:12px;border-radius:16px"><b>${k}　${t}</b><br><small>${d}</small></div>`).join('')}</div></article>`
 }
 export function home(){
