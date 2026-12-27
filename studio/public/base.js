@@ -1,3 +1,4 @@
+import {resolve as redLink} from './red-links.js'
 export const $=(sel,r=document)=>r.querySelector(sel)
 export const $$=(sel,r=document)=>[...r.querySelectorAll(sel)]
 export const E=s=>String(s??'').replace(/[<>"'&]/g,c=>'&#'+c.charCodeAt(0)+';')
@@ -7,7 +8,16 @@ export const num=n=>Number(n||0).toLocaleString('en-US')
 export const icon=(key,cl='')=>`<span class="mi ${cl}" aria-hidden="true">${E(key)}</span>`
 export const btn=(text,act,ic='',cl='btn',val='',attrs='')=>`<button type="button" class="${cl}" data-act="${act}" data-v="${E(val)}" ${attrs}>${ic?icon(ic):''}${text?`<span>${E(text)}</span>`:''}</button>`
 export const tool=(ic,txt,act,val='',cl='iconbtn')=>btn('',act,ic,cl,val,`aria-label="${E(txt)}" title="${E(txt)}"`)
-export const out=(u,name='查看原帖',cl='inline',ic='arrow_outward')=>url(u)?`<a class="${cl}" href="${url(u)}" aria-label="${E(name||'打开来源')}" target="_blank" rel="noopener noreferrer">${E(name)}${ic?icon(ic):''}</a>`:''
+const externalLink=(u,name='查看原帖',cl='inline',ic='arrow_outward')=>url(u)?`<a class="${cl}" href="${url(u)}" aria-label="${E(name||'打开来源')}" target="_blank" rel="noopener noreferrer">${E(name)}${ic?icon(ic):''}</a>`:''
+export const out=(u,name='查看原帖',cl='inline',ic='arrow_outward')=>{
+ if(!String(u).includes('xiaohongshu.com'))return externalLink(u,name,cl,ic)
+ const p=state.posts?.find(x=>x.url===u)
+ const a=redLink(u,p?.sourceHome||(p&&meta(p.author).url),p?.openUrl)
+ if(!a)return externalLink(u,name,cl,ic)
+ if(!a.href)return '<span>笔记入口待核</span>'
+ if(!a.direct)return externalLink(a.account,(name&&name!=='查看原帖'&&name!=='回原帖核对'?name+' · ':'')+'作者主页','inline','person')
+ return externalLink(a.href,name,cl,ic)+(a.account&&name? ' '+externalLink(a.account,'作者主页','inline','person'):'')
+}
 export const raw=(p,label='原始记录')=>p?`<a class="inline" href="/api/raw?path=${enc(p)}" target="_blank" rel="noopener">${E(label)}${icon('open_in_new')}</a>`:''
 export const pill=(s,t='',i='')=>`<span class="pill ${t}">${i?icon(i):''}${E(s)}</span>`
 export const chip=(s,action,value,on=false,extra='')=>`<button type="button" class="chip ${on?'selected':''}" data-act="${action}" data-v="${E(value)}" aria-pressed="${on}">${on?icon('check'):''}${E(s)}${extra}</button>`

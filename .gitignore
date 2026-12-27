@@ -2,3 +2,5 @@
 outputs/
 *.pyc
 __pycache__/
+
+/studio/public/red-links.txt

@@ -4,7 +4,7 @@ const {instant}=require('./bridge/manifest.cjs')
 const clean=s=>String(s||'').split(/[?#]/)[0].replace(/\/+$/,'')
 function check(ok,msg){if(!ok)throw Error('跨平台 · '+msg)}
 function postUrl(x,link){
- const u=clean(link)
+ const u=clean(require('./red-note.cjs')({url:link},x.url).url||link)
  const ok={ig:/^https:\/\/(?:www\.)?instagram\.com\/(?:[\w.]+\/)?(?:p|reel|tv)\/[\w-]+$/,tt:/^https:\/\/(?:www\.)?tiktok\.com\/@[\w.-]+\/(?:video|photo)\/\d+$/,xh:/^https:\/\/(?:www\.)?xiaohongshu\.com\/(?:explore|discovery\/item)\/\w+$/}
  check(ok[x.platform]?.test(u),'原帖链接或平台不符 '+u)
  if(x.platform==='tt')check(u.toLowerCase().startsWith(clean(x.url).toLowerCase()+'/'),'作者不符')
@@ -55,7 +55,7 @@ function validate(list,records,run){
      const url=postUrl(x,p.url),t=time(p.time)
      check(!works.has(url)&&t>from&&t<=to&&!p.pin&&!p.pinned&&p.timeBasis?.trim(),'时间缺失、越界、置顶或重复 '+url)
      works.add(url)
-     return {url,time:p.time,timeBasis:p.timeBasis,platform:x.platform,inWindow:true,
+     return {...require('./red-note.cjs')(p,x.url),url,time:p.time,timeBasis:p.timeBasis,platform:x.platform,inWindow:true,
        title:String(p.title||''),display:String(p.display??''),sound:String(p.sound||''),at:r.at,
        sameAs:clean(p.sameAs),comparison:String(p.comparison||'').trim()}
    })

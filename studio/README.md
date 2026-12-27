@@ -65,3 +65,5 @@ node studio/cli.cjs export <轮次ID> json --out 全轮记录.json
 ## 界面依据
 
 参考 Google 的 [Material 3 Expressive 设计研究](https://design.google/library/expressive-material-design-google-research)和[组件规范](https://m3.material.io/components/)，针对中文桌面与移动网页实现导航栏、筛选、进度、侧栏、提示、明暗主题与减少动态效果。使用本地 [Material Symbols](https://developers.google.com/fonts/docs/material_symbols) 和[许可文件](public/fonts/LICENSE.txt)。
+
+**小红书回链**　采集作者主页可见卡片的完整 href 存 openUrl，另存 sourceHome 和标题。url 仅作判重键。交付前在右侧浏览器独立重开，核对作者、标题及编号，直接引用记录，禁止手抄编号或发布裸 explore 链接。失效回主页重取，仍失败仅给主页和标题并标待核。临时链接仅留本地。

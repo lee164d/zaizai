@@ -96,14 +96,15 @@ function reportGroup(name, reports, group, run) {
     if (Array.isArray(r.posts)) {
       for (const p of r.posts) {
         if (!object(p)) { issues.push(where + '存在无效作品记录。'); continue; }
-        const url = text(p.url);
+        let card;try{card=require('../red-note.cjs')(p,account.url)}catch(e){issues.push(where+e.message);continue}
+        const url = card.url || text(p.url);
         const link = URL.parse(url);
         const valid = link?.protocol === 'https:' && !link.username && !link.password;
         if (!valid) { issues.push(where + '缺少有效的原帖链接。'); continue; }
         if (seen.has(url)) { issues.push(where + '同一入口的原帖链接重复。'); continue; }
         seen.add(url);
         posts.push({
-          ...p, url, title: text(p.title), display: p.display ?? '',
+          ...p, ...card, url, title: text(p.title), display: p.display ?? '',
           ...publication(p, from, to)
         });
       }

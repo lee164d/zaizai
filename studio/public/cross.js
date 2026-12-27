@@ -1,7 +1,12 @@
+import {resolve as redLink} from './red-links.js'
 const $=id=>document.getElementById(id)
 const P={tt:'TikTok',ig:'Instagram',xh:'小红书'},T={verified:'已核关联',primary:'主入口',pending:'身份待核',blocked:'受阻',not_found:'未找到',checked:'已核边界',partial:'截断',observed:'仅读主页'}
 const E=s=>String(s??'').replace(/[&"'<>]/g,c=>'&#'+c.charCodeAt(0)+';')
-const link=(u,t)=>/^https:\/\//i.test(u)?'<a target="_blank" rel="noopener noreferrer" href="'+E(u)+'">'+E(t)+' ↗</a>':E(t)
+const anchor=(u,t)=>/^https:\/\//i.test(u)?'<a target="_blank" rel="noopener noreferrer" href="'+E(u)+'">'+E(t)+' ↗</a>':E(t)
+const link=(u,t,home,original)=>{
+ const a=redLink(u,home,original)
+ return !a?anchor(u,t):!a.href?E(t)+' · 入口待核':a.direct?anchor(a.href,t):anchor(a.href,t+' · 作者主页')
+}
 let items=[],rev='',lock=false
 const id=new URL(location.href).searchParams.get('run')
 async function get(p){const r=await fetch(p,{cache:'no-store'});if(!r.ok)throw Error(r.status);return r.json()}
@@ -46,7 +51,7 @@ function paint(){
  const q=$('query').value.toLowerCase().trim(),p=$('platform').value,k=$('filter').value,m=$('country').value
  const result=items.filter(a=>(!m||m===a.country)&&[a.seat,a.name,...a.slots.map(s=>s.url)].join(' ').toLowerCase().includes(q)&&a.slots.some(s=>(!p||p===s.platform)&&(!k||s.status===k||k==='todo'&&s.state==='待扫描'||k==='blocked'&&s.obs?.status==='blocked'||k==='dup'&&s.posts.some(y=>y.crossDuplicate||y.needsComparison)||k==='flag'&&s.flag)))
  $('msg').textContent=result.length+' / 180 席　·　未找到仅指本次可查范围。已核关联按来源认定。'
- $('rows').innerHTML=result.map(a=>'<article><small>'+a.country+'　'+String(a.seat).padStart(3,'0')+'</small><details id="s'+a.seat+'" '+(open.has('s'+a.seat)?'open':'')+'><summary>'+E(a.name)+' ⌄</summary>'+a.slots.map(s=>'<p><strong>'+P[s.platform]+'</strong> '+E(s.reason)+' '+E(s.readAt?'主页读取 '+s.readAt:s.checkedOn?'核查日 '+s.checkedOn:'')+' '+(s.evidence||[]).map((u,i)=>link(u,'依据'+(i+1))).join(' ')+'<br>'+E(s.obs?.reason||'')+' '+E(s.obs?.at||'')+' '+(s.obs?.boundary?.url?link(s.obs.boundary.url,'边界'):'')+s.posts.map(v=>'<br>'+link(v.url,v.title||'原帖')+' '+E(v.display)+' '+E(v.time)+' '+(v.needsComparison?'待判重':v.crossDuplicate?link(v.sameAs,'并入原作'):'')+' '+E(v.comparison)).join('')+'</p>').join('')+'</details>'+a.slots.map(s=>'<div class="slot">'+link(s.url,P[s.platform])+'<span class="tag '+(s.flag||s.obs?.status==='blocked'||s.status==='blocked'?'bad':s.status==='verified'||s.obs?.status==='checked'?'ok':s.status==='pending'?'wait':'')+'">'+(s.flag?'归属冲突':T[s.status])+(s.state?' · '+s.state:'')+'</span></div>').join('')+'</article>').join('')
+ $('rows').innerHTML=result.map(a=>'<article><small>'+a.country+'　'+String(a.seat).padStart(3,'0')+'</small><details id="s'+a.seat+'" '+(open.has('s'+a.seat)?'open':'')+'><summary>'+E(a.name)+' ⌄</summary>'+a.slots.map(s=>'<p><strong>'+P[s.platform]+'</strong> '+E(s.reason)+' '+E(s.readAt?'主页读取 '+s.readAt:s.checkedOn?'核查日 '+s.checkedOn:'')+' '+(s.evidence||[]).map((u,i)=>link(u,'依据'+(i+1))).join(' ')+'<br>'+E(s.obs?.reason||'')+' '+E(s.obs?.at||'')+' '+(s.obs?.boundary?.url?link(s.obs.boundary.url,'边界',s.url):'')+s.posts.map(v=>'<br>'+link(v.url,v.title||'原帖',s.url,v.openUrl)+' '+E(v.display)+' '+E(v.time)+' '+(v.needsComparison?'待判重':v.crossDuplicate?link(v.sameAs,'并入原作'):'')+' '+E(v.comparison)).join('')+'</p>').join('')+'</details>'+a.slots.map(s=>'<div class="slot">'+link(s.url,P[s.platform])+'<span class="tag '+(s.flag||s.obs?.status==='blocked'||s.status==='blocked'?'bad':s.status==='verified'||s.obs?.status==='checked'?'ok':s.status==='pending'?'wait':'')+'">'+(s.flag?'归属冲突':T[s.status])+(s.state?' · '+s.state:'')+'</span></div>').join('')+'</article>').join('')
 }
 for(const n of ['country','platform','filter','query'])$(n).oninput=paint
 $('refresh').onclick=()=>{rev='';load()}
