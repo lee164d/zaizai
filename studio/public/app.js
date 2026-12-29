@@ -278,11 +278,33 @@ async function onChange(el){
  }
  if(el.id==='localclip'&&el.files.length){if($('#blindfile'))$('#blindfile').value='';return setClip(null,el.files[0])}
  if(el.id==='blindfile')return setClip(el.value)
+ const addShot=(target,ref)=>{
+   const lines=target.value.trimEnd()
+   target.value=(lines?lines+'\n?':'0')+' | '+ref
+   target.dispatchEvent(new Event('input',{bubbles:true}))
+ }
+ if(el.hasAttribute('data-shot')&&el.value){
+   addShot($('#editor').elements.namedItem('shots'),el.value)
+   el.value=''
+   $('#editStatus').textContent='已追加，请核对图片顺序并填写 ? 处的秒数'
+   return
+ }
  if(el.dataset.attach){const target=$('#editor').elements.namedItem(el.dataset.attach);target.value=el.value;target.dispatchEvent(new Event('input',{bubbles:true}))}
  if(el.dataset.inline&&el.files.length){
    const target=$('#editor').elements.namedItem(el.dataset.inline)
    busyUploads++;el.disabled=true
    try{
+     if(el.dataset.inline==='shots'){
+       const files=Array.from(el.files)
+       for(const [i,file] of files.entries()){
+         const a=await uploading(file,'frames',S.branch,p=>$('#editStatus').textContent='导入成图 '+(i+1)+' / '+files.length)
+         addShot(target,'asset:'+a.id)
+       }
+       el.value=''
+       await load(S.run.id)
+       $('#editStatus').textContent='已按选择顺序追加，请核对图片顺序并填写 ? 处的秒数'
+       return
+     }
      const a=await uploading(el.files[0],el.dataset.step,S.branch,p=>$('#editStatus').textContent='导入中 '+Math.round(p*100)+'%')
      target.value='asset:'+a.id;if(!S.run.attachments.some(t=>t.id===a.id))await load(S.run.id);target.dispatchEvent(new Event('input',{bubbles:true}));$('#editStatus').textContent='素材已入库'
    }finally{busyUploads--;el.disabled=false}

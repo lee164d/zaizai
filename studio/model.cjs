@@ -9,6 +9,10 @@ const web=x=>{try{return valid(x)&&['https:','http:'].includes(new URL(x).protoc
 const record=x=>!!x&&typeof x==='object'&&!Array.isArray(x)
 const simple=x=>typeof x==='string'||typeof x==='boolean'||Number.isFinite(x)||x===null
 const canonical=x=>{try{const u=new URL(x);return u.origin+u.pathname.replace(/\/+$/,'')}catch{return x}}
+const packageContext=(values,attachments,branch)=>{
+ const beat=values.find(v=>v.id==='beat'&&v.branch===branch)?.values
+ return {attachments,branch,duration:beat?.duration,cut:beat?.cut}
+}
 const phase=(id,branch)=>id+(branch?'|'+branch:'')
 const statusText={idle:'待开始',active:'在处理',review:'待核验',blocked:'受阻',passed:'已完成',hold:'已暂缓',skip:'不适用'}
 const derivedFields={day:['cutoff'],scan:['cn','jp','kr','posts'],opening:['reviewed','weak','pending'],rank:['s','a','b','c','pending']}
@@ -120,7 +124,7 @@ function model(db,input){
   const archived=recordBranches.filter(x=>!branches.includes(x))
   const flows={}
   for(const branch of [...(branches.length?branches:['']),...archived]){
-    let stop=false,prior=0
+    let stop=false,prior=0,reviewPackage=false
     flows[branch]=stages.map((step,i)=>{
       const ref=phase(step.id,i>=6?branch:'')
       const row=map.get('stage:'+ref), manual=row?.data||{}
@@ -129,6 +133,10 @@ function model(db,input){
       const basis=Math.max(prior,i===0?0:i===1?listVersion:i<=4?postVersion:decisionVersion)
       let old=!!(row&&manual.state==='passed'&&basis>row.seq)
       if(i>=6&&archived.includes(branch)&&row)old=true
+      if(step.id==='frames'&&manual.state==='passed'){
+        reviewPackage=validate('frames',manual.values,packageContext(values,attachments,branch)).length>0
+      }
+      if(reviewPackage&&manual.state==='passed')old=true
       if(!row){
         if(i===0){state=audit||stats.read?'review':'idle';hint=audit?'窗口已固定，缺少单列试读记录':'核对试读与授权范围'}
         if(i===1){
@@ -142,7 +150,7 @@ function model(db,input){
         if(i>=6&&prevStop)state='skip'
       }
       if(held&&i>=5)stop=true
-      if(old){state='review';hint='依据有新版，请复核本步'}
+      if(old){state='review';hint=reviewPackage?'请先复核纯白模与多张写实成图，历史记录保留':'依据有新版，请复核本步'}
       if(issue&&i===1)state='blocked'
       if(row)prior=Math.max(prior,row.seq)
       if(state==='active'&&clock-Date.parse(row?.at)>90000){state='review';hint='进度记录已超过 90 秒，待核实'}
@@ -181,7 +189,7 @@ function model(db,input){
    if(['blocked','hold'].includes(state)&&!valid(note))fail('请写清受阻或暂缓原因。')
    if(!valid(note)&&!Object.keys(values).some(k=>String(values[k]??'').trim()&&!derivedFields[step]?.includes(k))&&!['passed'].includes(state))fail('请写下实际进展。')
    if(state==='passed'){
-    const errors=validate(step,v)
+    const errors=validate(step,v,step==='frames'?packageContext(current.values,current.attachments,branch):undefined)
     if(errors.length)fail(errors.join('。'))
     if(step==='scan'&&current.cross&&!current.cross.ready)fail('关联平台未扫完或作品待判重。')
     if(step==='scan'&&(current.kind==='audit'?current.stats.crossed:current.stats.checked)!==180)fail('未读完全部 180 个边界，请保留缺口。')

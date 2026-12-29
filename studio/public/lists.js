@@ -108,7 +108,7 @@ export function library(){
  `<div class="summaryline"><span>${files.length+images.length} 份素材</span><span>本机归档 · 不上传到外部服务</span></div>`+
  (files.length?`<div class="filegrid">${files.map(f=>`<button class="filecard" data-act="asset" data-v="${f.id}"><div>${f.mime.startsWith('image/')?`<img src="${fileURL(f.id)}" alt="" loading="lazy">`:icon(assetIcon(f))}</div><b class="oneline">${E(f.name)}</b><small>${E(step(f.stage)?.label)} · ${filesizes(f.size)}</small></button>`).join('')}</div>`:'')+
  (images.length?`<div class="gallery">${[...Map.groupBy(images,x=>x.url)].map(([url,arr])=>`<article class="card shots"><div class="line"><h3>${E(arr[0].title)}</h3>${out(url)}</div><div class="framegrid">${arr.map(i=>preview(i)).join('')}</div><p class="dim">${E(arr[0].note)}</p>${btn('查看作品','post','arrow_forward','inline arrowend',url)}</article>`).join('')}</div>`:'')+
- (!images.length&&!files.length?empty('folder_open','没有匹配的素材','按流程步骤导入原声、关键帧、样片或剪辑版本。'):'' )
+ (!images.length&&!files.length?empty('folder_open','没有匹配的素材','按流程步骤导入原声、纯白模运镜视频、多张写实成图、回片或剪辑版本。'):'' )
 }
 export function history(){
  const r=S.run

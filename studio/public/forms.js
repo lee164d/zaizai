@@ -67,6 +67,12 @@ export function stageForm(id){
  if(archived)return info('归档 · '+s.label,display+grid(s.fields.map(f=>[f.label,resolveText(v[f.key])])))
  let fields=s.fields.map(f=>{
    if(f.type==='file')return attachmentField(f,v[f.key],id)
+   if(id==='frames'&&f.key==='shots'){
+     const pics=r.attachments.filter(x=>(!x.branch||x.branch===branch)&&x.mime.startsWith('image/'))
+     return field(f.key,f.label,'long',v.shots,f.hint,'placeholder="0 | 首帧.png&#10;3.5 | 揭晓.png&#10;6.98 | 尾帧.png"')+
+       `<div class="filetools">${pics.length?`<select data-shot aria-label="追加本轮写实成图">${options(pics.map(x=>['asset:'+x.id,x.name]),'','追加已入库成图')}</select>`:''}
+       <label class="btn soft">${icon('attach_file')}批量导入成图<input type="file" data-inline="shots" data-step="frames" multiple accept=".png,.jpg,.jpeg,.webp,.avif" hidden></label></div>`
+   }
    let attr=derived.includes(f.key)?'readonly aria-readonly="true"':f.type==='number'?`min="${f.min||0}" ${f.max!=null?'max="'+f.max+'"':''} step="${f.step||'any'}"`:''
    if(id==='kernel'&&f.key==='url'&&r.branches.length)return field('url','选择已晋级候选','choice',v.url,'','',r.branches.map(u=>[u,r.kernels[u].line]))
    return (id==='beat'&&f.key==='beats'?beatView():'')+field(f.key,f.label,f.type,v[f.key],f.hint,attr,f.options)

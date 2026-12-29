@@ -97,10 +97,38 @@ test('返工不需伪造回片，通过时核小样三问、写实首秒和动�
   fail('demo', { ...demo, focus: false }, /主看点/)
   fail('demo', { ...demo, still: 'true' }, /静音截帧/)
   fail('demo', { ...demo, file: ['a', 'b'] }, /单个文件/)
-  const frames = { decision: '通过', opening: '成立', file: '对照.png', continuity: '落爪与尾根连续' }
+  const frames = { decision: '通过', opening: '成立', proxy: '白模.mp4', shots: '0 | 首帧.png\n4.4 | 切前.png\n4.6 | 切后.png\n9.95 | 尾帧.png', matched: true, prompt: '视频仅管动作与机位，成图按时码决定全部外观', file: '对照.png', continuity: '落爪与尾根连续' }
   pass('frames', frames)
   fail('frames', { ...frames, opening: '待核' }, /首秒成立/)
-  pass('generate', { decision: '通过', file: '回片.mp4', continuity: '切前切后支撑一致' })
+  const old = { decision: '通过', file: '拼图.png', opening: '成立', continuity: '已核实' }
+  fail('frames', old, /纯白模/)
+  fail('frames', { ...frames, proxy: '草图.jpg' }, /纯白模/)
+  fail('frames', { ...frames, shots: '0 | 对照.png' }, /至少需要两张/)
+  fail('frames', { ...frames, shots: '0 | 同图.png\n2 | 同图.png' }, /重复/)
+  fail('frames', { ...frames, shots: '0 | a.png\n3 | b.jpg\n2 | 末.jpg' }, /递增/)
+  fail('frames', { ...frames, shots: '0 | a.png\n? | b.png' }, /每行/)
+  fail('frames', { ...frames, shots: '0 | a.png\n2 | b.mp4' }, /图片引用/)
+  fail('frames', { ...frames, matched: false }, /已逐项/)
+  fail('frames', { ...frames, prompt: '待核' }, /提示词/)
+  const refs = { ...frames, proxy: 'asset:v', shots: '0 | asset:a\n6.98 | asset:b' }
+  const ctx = { duration: 7, cut: 3.17, branch: '甲', attachments: [
+    { id: 'v', mime: 'video/mp4', sha: 'video' },
+    { id: 'a', mime: 'image/png', sha: 'a', branch: '甲' },
+    { id: 'b', mime: 'image/png', sha: 'b', branch: '甲' }
+  ] }
+  assert.deepEqual(validate('frames', refs, ctx), [])
+  const check = (changes, pattern) => assert.match(validate('frames', { ...refs, ...changes }, ctx).join(), pattern)
+  check({ proxy: 'asset:a' }, /纯白模/)
+  check({ shots: '0 | asset:a\n5 | asset:缺' }, /图片引用/)
+  check({ shots: '0 | a.png\n7.1 | b.png' }, /时长/)
+  check({ shots: '0 | a.png\n3 | b.png' }, /切换后/)
+  ctx.attachments[2].branch = '乙'
+  check({}, /图片引用/)
+  ctx.attachments[2].branch = '甲'
+  ctx.attachments[2].sha = 'a'
+  check({}, /重复/)
+  fail('generate', { decision: '通过', file: '回片.mp4', continuity: '正常' }, /授权/)
+  pass('generate', { decision: '通过', file: '回片.mp4', continuity: '切前切后支撑一致', prompt: '按第11步', usage: '模拟授权，无实际消耗' })
   const edit = { decision: '通过', duration: 10, cut: 4.5, matched: true, file: '成片.mp4' }
   pass('edit', edit)
   fail('edit', { ...edit, cut: 10 }, /切换点/)

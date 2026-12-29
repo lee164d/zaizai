@@ -16,7 +16,7 @@ const ex={
  beat:{version:'样例原声 0 至 10 秒',mode:'乐句八拍',duration:10,cut:4.5,beats:'0.2s | 拟定 | 2/5 | 抬手\n4.5s | 拟定 | 5/5 | 翻掌',arc:'期待落光'},
  look:{states:'灰色到白色',decision:'内容优先'},
  demo:{method:'仅为本地测试',file:'草稿.mp4',comparison:'对照测试',anticipation:true,still:true,focus:true,decision:'通过'},
- frames:{file:'关键帧.jpg',continuity:'手臂衔接',opening:'成立',decision:'通过'},
+ frames:{proxy: '白模.mp4', shots: '0 | 首帧.png\n4.4 | 切前.png\n4.6 | 切后.png\n9.95 | 尾帧.png', matched: true, prompt: '视频仅管动作与机位，成图按时码决定全部外观', file:'关键帧.jpg',continuity:'手臂衔接',opening:'成立',decision:'通过'},
  generate:{prompt:'测试',usage:'模拟，本轮不产生外部消耗',file:'样片.mp4',continuity:'连续动作',decision:'通过'},
  edit:{duration:10,cut:4.5,timeline:'抬手亮起',file:'测试成片.mp4',matched:true,decision:'通过'},
  publish:{copy:'仅测试',approved:true,rights:true,ai:true,disclosure:true,url:'https://example.invalid/not-published',time:'2026-12-12T18:30:00+08:00',decision:'已发布'},

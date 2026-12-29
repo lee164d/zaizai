@@ -65,8 +65,8 @@ const verdict = '通过'
 const tail = {
   design, beat, look,
   demo: { decision: verdict, file: '小样.mp4', anticipation: true, still: true, focus: true },
-  frames: { decision: verdict, file: '对照图.png', opening: '成立', continuity: '视线和手部支撑连续' },
-  generate: { decision: verdict, file: '回片.mp4', continuity: '动作轨迹连续', usage: '模拟记录，无外部消耗' },
+  frames: { decision: verdict, proxy: '白模.mp4', shots: '0 | 首帧.png\n4.4 | 切前.png\n4.6 | 切后.png\n9.95 | 尾帧.png', matched: true, prompt: '视频仅管动作与机位，成图按时码决定全部外观', file: '对照图.png', opening: '成立', continuity: '视线和手部支撑连续' },
+  generate: { decision: verdict, prompt: '沿用交付包', file: '回片.mp4', continuity: '动作轨迹连续', usage: '模拟记录，无外部消耗' },
   edit: { decision: verdict, file: '成片.mp4', duration: 10, cut: 4.5, matched: true },
   publish: { decision: '已发布', url: url('fictional'), time: to, approved: true, rights: true, ai: true, disclosure: true },
   review: { decision: '已对照', hours: 12, cohort: '本号同片长，发布 12 小时后', completion: 42.5, saveRate: 0 }
@@ -391,6 +391,12 @@ test('本机接口贯通 15 步，保留附件、历史、导出与重开结果'
     publish: { ...tail.publish, approved: false }, review: { decision: '待验' }
   }
   for (const [step, values] of Object.entries(tail)) {
+    if (step === 'frames') {
+      await stage(step, { decision: verdict, opening: '成立', file: '拼图.png', continuity: '已核' }, branch, 422)
+      await stage(step, { ...values, proxy: 'asset:' + file.id }, branch, 422)
+      await stage(step, { ...values, shots: '0 | a.png\n2 | b.png' }, branch, 422)
+      await stage(step, { ...values, shots: '0 | a.png\n11 | b.png' }, branch, 422)
+    }
     await stage(step, negative[step], branch, 422)
     await stage(step, values, branch)
   }

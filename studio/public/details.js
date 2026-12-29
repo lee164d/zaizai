@@ -97,7 +97,7 @@ export function exp(){
 export function health(){
  const h=S.health,t=S.run.stats
  return info('连接与数据',grid([['本机服务',S.connected?'已连接':'未连接，显示最后数据'],['启动时间',when(h.started,'full')],['最近同步检查',when(h.lastSweep,'full')],['轮次版本','#'+S.run.revision],['实际回报',t.reported+' / 180'],['任务登记',t.groups?t.groups+' 个分组，'+t.workers+' 个子任务已确认':'未登记'],['数据目录',E(S.run.source)]])+
- section('可见范围','<p>服务每 3 秒检查分组回报和任务记录，变动即时推送。超过 90 秒没有核验的运行状态转为未知。浏览器断开时保留最后读数，重连后重新拉取。</p><p>即梦、剪映和发布平台通过实际导入的素材与审核记录更新。未接到证据的步骤保持待核。</p>')+
+ section('可见范围','<p>服务每 3 秒检查分组回报和任务记录，变动即时推送。超过 90 秒没有核验的运行状态转为未知。浏览器断开时保留最后读数，重连后重新拉取。</p><p>即梦交付包需一条纯白模运镜视频与多张完成态写实关键帧。交付不触发生成。即梦回片、剪映和发布状态按实际素材与审核记录更新。未接到证据的步骤保持待核。</p>')+
  (h.lastError||h.issues?.length?`<div class="note">${E([h.lastError,...h.issues].join('\n'))}</div>`:''),btn('重新同步','refresh','refresh','btn primary'),'')
 }
 export function pool(){
