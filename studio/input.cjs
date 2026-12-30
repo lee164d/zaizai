@@ -6,6 +6,8 @@ const {initRun,readRun}=require('./bridge/index.cjs')
 const {hash,fail,dayOf,now}=require('./store.cjs')
 const {instant}=require('./bridge/manifest.cjs')
 const cross=require('./cross.cjs')
+const {isDeepStrictEqual:equal}=require('node:util')
+const {withCardLinks}=require('./red-note.cjs')
 const baseline='v1-20261219'
 const names={observed:'已读主页',checked:'已核边界',blocked:'受阻',partial:'截断',pending:'未回报'}
 const labels={unknown:'未知',running:'运行中',completed:'已完成',paused:'暂停',failed:'执行失败',interrupted:'中断',closed:'已关闭',start_failed:'启动失败'}
@@ -47,7 +49,7 @@ function createInput(db,outputs){
           const next=reports.find(y=>y.key===x.key)
           if(!next||Date.parse(next.at)<Date.parse(x.at)||x.status==='checked'&&next.status!=='checked')fail('跨平台回报不能回退 '+x.key)
         }
-        if(reports.length)db.write(id,'run','cross',reports,'跨平台已回报 '+reports.length+' / '+manifest.length,'跨平台')
+        if(reports.length&&!equal(prior.map(x=>withCardLinks(x)),reports))db.write(id,'run','cross',reports,'跨平台已回报 '+reports.length+' / '+manifest.length,'跨平台')
       }
       const plan=b.accounts.map(x=>[x.id,x.worker])
       const last=db.latest(id,'run','plan')
@@ -60,6 +62,8 @@ function createInput(db,outputs){
           if(previous&&previous.data.status!=='pending')fail('w'+x.worker+'.json 缺少已回报的入口 '+x.id+'，保留上次读数。')
           if(!previous&&!x.posts.length)continue
         }
+        // A derived card link alone is not a fresh account observation.
+        if(x.posts.some(p=>p.sourceHome)&&equal(withCardLinks(db.latest(id,'account',x.id)?.data),x))continue
         const title=byId.get(x.id).name+' · '+names[x.status]+' · '+x.posts.length+' 条记录'
         db.write(id,'account',x.id,x,title,'分组 '+x.worker,{at:x.at})
       }

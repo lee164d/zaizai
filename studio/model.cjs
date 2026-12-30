@@ -1,6 +1,7 @@
 'use strict'
 const {stages,validate}=require('./flow/index.cjs')
 const {rankRun}=require('./bridge/index.cjs')
+const {withCardLinks}=require('./red-note.cjs')
 const {fail,now,hash}=require('./store.cjs')
 const {randomUUID}=require('node:crypto')
 const countries=['中国','日本','韩国']
@@ -52,12 +53,12 @@ function model(db,input){
   })
   const pictures=new Set(byKind('asset').filter(x=>x.data.mime?.startsWith('image/')).map(x=>'asset:'+x.ref))
   const sourceAccounts=byKind('account')
-  const manifest=data('run','platforms'),links=data('run','cross')||[]
+  const manifest=data('run','platforms'),links=(data('run','cross')||[]).map(x=>withCardLinks(x,true))
   const flags=data('run','conflicts')||{}
   const cross=manifest?{flags,list:manifest,records:links,checked:links.filter(r=>r.status==='checked').length}:null
   const unique=new Set()
   const accounts=all.map(meta=>{
-    const row=data('account',meta.id)
+    const row=withCardLinks(data('account',meta.id),true)
     const x=row||{status:'pending',posts:[]}
     return {...x,id:meta.id,name:meta.name,country:meta.country,platform:meta.platform,url:meta.url,worker:plan.get(meta.id)||null,
       posts:require('./cross.cjs').merge(x.posts||[],links.filter(r=>r.key.startsWith(meta.seat+'/')).flatMap(r=>r.posts),flags[meta.seat]).map(raw=>{

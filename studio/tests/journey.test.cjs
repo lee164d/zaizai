@@ -484,3 +484,28 @@ test('关联未报和待判重均拦截，合并后原始平台数据仍可查',
  assert.equal(v.accounts.find(x=>x.id===slot.id).posts.at(-1).display,'55')
  s.stage('scan',{})
 })
+
+test('老小红书记录补回链不产生新进度，实际计数变化仍有新版本', t => {
+  const s = session(t)
+  const batch = reports(s.input.pool)
+  const a = batch.find(x => x.url.startsWith('https://www.xiaohongshu.com/user/profile/'))
+  const original = a.url + '/' + 'b'.repeat(24) + '?xsec_token=test'
+  a.posts = [post('sample', { url: original, display: '12' })]
+  s.report(batch)
+  const row = s.db.latest(s.id, 'account', a.id).data
+  const raw = { ...row, posts: row.posts.map(({ sourceHome, openUrl, ...p }) => ({ ...p, url: openUrl })) }
+  assert.equal(raw.posts[0].url, original)
+  s.db.write(s.id, 'account', a.id, raw, '旧记录', '测试')
+  const seq = s.db.revision()
+  s.refresh()
+  assert.equal(s.db.revision(), seq)
+  assert.deepEqual(s.db.latest(s.id, 'account', a.id).data, raw)
+  const view = s.get().accounts.find(x => x.id === a.id).posts[0]
+  assert.equal(view.openUrl, original)
+  assert.equal(view.url, original)
+  assert.equal(view.sourceHome, a.url)
+  a.posts[0].display = '13'
+  s.report(a)
+  assert.ok(s.db.revision() > seq)
+  assert.equal(s.db.latest(s.id, 'account', a.id).data.posts[0].display, '13')
+})

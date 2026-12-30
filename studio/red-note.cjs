@@ -12,3 +12,18 @@ module.exports=function note(p,home){
  if(!match(v))throw Error('小红书链接与原帖编号或作者不符')
  return {url:x.origin+'/explore/'+id,sourceHome:base,openUrl:v.searchParams.get('xsec_token')?v.href:null}
 }
+// Old reports only stored url. Derive card links from that same record, never
+// from a newer observation. Keep original keys when reading attached reviews.
+module.exports.withCardLinks = function withCardLinks(report, keepKey = false) {
+  if (!Array.isArray(report?.posts) || !report.url?.startsWith('https://www.xiaohongshu.com/')) return report
+  let changed = false
+  const posts = report.posts.map(post => {
+    if (!post || 'sourceHome' in post || 'openUrl' in post) return post
+    let links
+    try { links = module.exports(post, report.url) } catch { return post }
+    if (!links.url) return post
+    changed = true
+    return { ...post, ...links, url: keepKey ? post.url : links.url }
+  })
+  return changed ? { ...report, posts } : report
+}

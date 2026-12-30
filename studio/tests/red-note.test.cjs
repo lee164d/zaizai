@@ -14,3 +14,15 @@ test('制作台仅输出匹配的完整卡片，否则退回作者主页',async(
  a.equal(resolve(url).href,undefined)
  a.equal(resolve('https://www.instagram.com/p/example'),null)
 })
+
+test('仅从同一旧回报推导卡片字段，保留原始评审键，不覆盖已保存来源',()=>{
+ const raw={url:home,posts:[{url:openUrl,display:'10'}]}
+ const view=note.withCardLinks(raw,true)
+ a.equal(view.posts[0].url,openUrl)
+ a.equal(view.posts[0].sourceHome,home)
+ a.equal(note.withCardLinks(raw).posts[0].url,url)
+ a.equal(note.withCardLinks(view),view)
+ a.deepEqual(raw,{url:home,posts:[{url:openUrl,display:'10'}]})
+ const wrong={...raw,url:home.slice(0,-1)+'e'}
+ a.equal(note.withCardLinks(wrong),wrong)
+})

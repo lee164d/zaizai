@@ -8,6 +8,7 @@ const { createHash } = require('node:crypto')
 const { isDeepStrictEqual: equal } = require('node:util')
 const { loadPool, loadAudit } = require('../pool/index.cjs')
 const { readRun } = require('../bridge/index.cjs')
+const { withCardLinks } = require('../red-note.cjs')
 const { baseline } = require('../input.cjs')
 const { hash, dayOf } = require('../store.cjs')
 const sourceHashes = require('./sources.json')
@@ -182,7 +183,7 @@ function inspectRun(base, run, registry, add, warnings) {
   for (const a of live.accounts) {
     const row = get('account', a.id)
     if (!row && a.status === 'pending' && !a.posts.length) continue
-    must(row && equal(localRecord(a), localRecord(row)), hint + a.id)
+    must(row && equal(localRecord(a), localRecord(withCardLinks(row))), hint + a.id)
   }
   const storedLog = get('run', 'log-state')
   must((storedLog?.n || 0) === (live.log.at(-1)?.line || 0), hint + '分组登记')
