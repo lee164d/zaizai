@@ -114,9 +114,9 @@ function estimate(){
  </article>`
 }
 function direction(){
- return `<article class="card" style="margin-bottom:14px"><div class="line"><h2>制作只看趣、音、画</h2></div>
- <p>工期再紧也不跳步，按实际验收数交付。首帧先给情绪。常规实拍难给什么？明知是 AI 还想看什么？保留原曲与玩法，一主两辅。</p>
- <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:8px">${[['趣','一种新玩法','观众想重看的动作'],['音','一轨自制音效','轻点重拍，避开人声'],['画','一种调色','从服装、环境和光线开始']].map(([k,t,d])=>`<div style="background:var(--soft);color:var(--strong);padding:12px;border-radius:16px"><b>${k}　${t}</b><br><small>${d}</small></div>`).join('')}</div></article>`
+ return `<article class="card" style="margin-bottom:14px"><div class="line"><h2>七秒，只传达一种感受</h2></div>
+ <p>交完三榜再适配。千赞仅供优先查看，新歌当天可选。核实两位独立跟拍，再决定七秒里非看到不可的反应。</p>
+ <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:8px">${[['07','选曲定段','全球近十年含今天 · 实听七秒'],['08','运镜短测','先画图 · 同条件比较固定和设计机位'],['09–10','分镜与小样','趣音画只为一个感受 · 完整七秒 CODE']].map(([k,t,d])=>`<div style="background:var(--soft);color:var(--strong);padding:12px;border-radius:16px"><b>${k}　${t}</b><br><small>${d}</small></div>`).join('')}</div></article>`
 }
 export function home(){
  return heading('每日总览',btn('查看记录','nav','history','btn surface','log'))+

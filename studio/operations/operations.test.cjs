@@ -66,7 +66,11 @@ test('在线备份覆盖多日、所有事件版本、去重附件、组别回�
   assert.equal(report.assets, 2)
   assert.equal(report.media, 1)
   assert.equal(report.references, 446)
-  assert.equal(report.dailyFiles, 16)
+  // Both dates include the verified cross-platform queue and its separate observations.
+  assert.equal(report.dailyFiles, 16 + 2 * 2)
+  for (const name of ['cross-queue.json', 'cross.json']) {
+    assert.deepEqual(fs.readFileSync(path.join(copy, 'outputs', id, name)), fs.readFileSync(path.join(run, name)))
+  }
   assert.equal(report.warnings.length, 1)
   assert.match(report.warnings[0], /仍有未核入口/)
   assert.equal(db.revision(), revision)

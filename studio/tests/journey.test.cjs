@@ -57,17 +57,14 @@ function review(key, grade = 'S', extra = {}) {
 }
 const rated = (key, grade = 'S') => post(key, { opening, review: review(key, grade) })
 const verified = { professional: '前五对照', transfer: '普通与低表现样本', spread: '同段独立改拍', feedback: '原评与推断分列' }
-const design = { point: '翻掌落光', opening: '成立', sketch: '指尖先入画，掌心翻开时揭晓' }
-const beat = { version: '示例原声 0 至 10 秒', mode: '乐句八拍', duration: 10, cut: 4.5, beats: '重音翻掌', arc: '指尖、翻掌、停留' }
-const look = { decision: '内容优先', states: '浅灰针织到暖白针织' }
+const { beat, design, look, demo } = require('./seven-fixture.cjs')
 const promote = key => ({ decision: '晋级设计', url: url(key), line: kernel(1).line })
 const verdict = '通过'
 const tail = {
-  design, beat, look,
-  demo: { decision: verdict, file: '小样.mp4', anticipation: true, still: true, focus: true },
-  frames: { decision: verdict, proxy: '白模.mp4', shots: '0 | 首帧.png\n4.4 | 切前.png\n4.6 | 切后.png\n9.95 | 尾帧.png', matched: true, prompt: '视频仅管动作与机位，成图按时码决定全部外观', file: '对照图.png', opening: '成立', continuity: '视线和手部支撑连续' },
+  beat, design, look, demo,
+  frames: { decision: verdict, proxy: '白模.mp4', shots: '0 | 首帧.png\n4.4 | 切前.png\n4.6 | 切后.png\n6.98 | 尾帧.png', matched: true, prompt: '视频仅管动作与机位，成图按时码决定全部外观', file: '对照图.png', opening: '成立', continuity: '视线和手部支撑连续' },
   generate: { decision: verdict, prompt: '沿用交付包', file: '回片.mp4', continuity: '动作轨迹连续', usage: '模拟记录，无外部消耗' },
-  edit: { decision: verdict, file: '成片.mp4', duration: 10, cut: 4.5, matched: true },
+  edit: { decision: verdict, file: '成片.mp4', duration: 7, cut: 4.5, matched: true },
   publish: { decision: '已发布', url: url('fictional'), time: to, approved: true, rights: true, ai: true, disclosure: true },
   review: { decision: '已对照', hours: 12, cohort: '本号同片长，发布 12 小时后', completion: 42.5, saveRate: 0 }
 }
@@ -248,8 +245,41 @@ test('未读完、待核入口和未确认分层证据均不能直接晋级', t 
   s.stage('rank', {})
   s.save('kernel', url('S'), kernel(1))
   s.stage('kernel', promote('S'))
+  reject(() => s.stage('design', design, url('S')))
+  reject(() => s.stage('beat', { ...beat, heard: false }, url('S')))
+  s.stage('beat', { ...beat, postB: '' }, url('S'), 'review')
+  reject(() => s.stage('design', design, url('S')))
+  s.stage('beat', beat, url('S'))
   reject(() => s.stage('design', { ...design, opening: '偏弱' }, url('S')))
+  reject(() => s.stage('design', { ...design, trial: '' }, url('S')))
   reject(() => s.stage('demo', tail.demo, url('S')))
+})
+
+test('旧流程保留当时的原值与记录，新制作必须先复核选段及运镜', t => {
+  const s = session(t), branch = url('legacy')
+  s.firstFive([rated('legacy')])
+  s.save('kernel', branch, kernel(1))
+  s.stage('kernel', promote('legacy'))
+  const old = {
+    design: { point: '旧看点', sketch: '旧版草图', opening: '成立', scene: '旧版趣音画' },
+    beat: { mode: '乐句八拍', version: '旧段', duration: 10, cut: 5, beats: '第 1 拍', arc: '旧记录' },
+    look: { states: '白到灰', decision: '内容优先' }
+  }
+  for (const [id, values] of Object.entries(old)) {
+    s.db.write(s.id, 'stage', id + '|' + branch, { id, branch, values, state: 'passed' }, '测试旧版', '测试')
+  }
+  const revision = s.db.revision()
+  const run = s.get()
+  assert.ok(run.flows[branch].slice(0, 6).every(item => item.state === 'passed'))
+  for (const [id, values] of Object.entries(old)) {
+    assert.equal(s.flow(id, branch).state, 'review')
+    assert.deepEqual(run.values.find(r => r.branch === branch && r.id === id).values, values)
+  }
+  assert.equal(s.db.revision(), revision)
+  reject(() => s.stage('demo', demo, branch))
+  s.stage('beat', beat, branch)
+  assert.equal(s.flow('design', branch).state, 'review')
+  reject(() => s.stage('look', look, branch))
 })
 
 test('全榜比较、并行设计、返工复核及撤销晋级均有版本可追', t => {
@@ -267,20 +297,22 @@ test('全榜比较、并行设计、返工复核及撤销晋级均有版本可�
   assert.equal(s.flow('rank', one).state, 'passed')
   s.stage('kernel', promote('second'))
   for (const branch of [one, two]) {
-    s.stage('design', design, branch)
     s.stage('beat', beat, branch)
+    s.stage('design', design, branch)
     s.stage('look', look, branch)
   }
-  const before = s.flow('beat', one).seq
-  s.stage('design', { ...design, point: '仅改光线' }, one)
-  assert.equal(s.flow('beat', one).state, 'review')
+  const secondFlow = s.get().flows[two]
+  const before = s.flow('design', one).seq
+  s.stage('beat', { ...beat, start: 2, end: 9 }, one)
+  assert.equal(s.flow('design', one).state, 'review')
   assert.equal(s.flow('look', one).old, true)
   assert.equal(s.flow('look', two).state, 'passed')
+  assert.deepEqual(s.get().flows[two], secondFlow)
   reject(() => s.stage('demo', tail.demo, one))
-  const after = s.stage('beat', beat, one)
+  const after = s.stage('design', design, one)
   assert.ok(after > before)
   assert.equal(s.db.event(s.id, after).parent, before)
-  assert.equal(s.flow('beat', one).state, 'passed')
+  assert.equal(s.flow('design', one).state, 'passed')
   assert.equal(s.flow('look', one).old, true)
   s.stage('look', look, one)
   s.stage('demo', tail.demo, one)
@@ -397,6 +429,7 @@ test('本机接口贯通 15 步，保留附件、历史、导出与重开结果'
       await stage(step, { ...values, shots: '0 | a.png\n2 | b.png' }, branch, 422)
       await stage(step, { ...values, shots: '0 | a.png\n11 | b.png' }, branch, 422)
     }
+    if (step === 'edit') await stage(step, { ...values, cut: 2.25 }, branch, 422)
     await stage(step, negative[step], branch, 422)
     await stage(step, values, branch)
   }

@@ -1,10 +1,10 @@
 {
   "schema_version": "zaizai-search-current-v1",
   "search_module_version": "2.1.0",
-  "instruction_revision": "v2.6-reference",
+  "instruction_revision": "pro-v1-180-24h-7s",
   "search_mode": "market_reference",
   "root": {
-    "name": "docs/research/pro-pool.md",
+    "name": "studio/pool/v1.json",
     "status": "full_pool"
   },
   "audience": {
@@ -15,8 +15,8 @@
     ]
   },
   "gates": {
-    "days": 7,
-    "likes_exclusive_min": 1000,
+    "days": 1,
+    "hours": 24,
     "platform_order": [
       "TikTok",
       "Instagram",
@@ -29,7 +29,7 @@
     ]
   },
   "latest_user_rules": [
-    "右侧原片试读通过后按独立可控页面数遍历中日韩入口，禁用索引替代，逐帖先看相对表现、可复用结构、主看点潜力，再验同声。按 README 分层核专业账号相对表现和中小账号迁移边界，另核近期扩散、观众回报。按 README 分三榜，制作可空。",
-    "分榜后按 README 逐条比较综合榜的一句话适配内核与四问，独立排设计顺序，可多条或零条晋级。晋级后再选场景和表现，逐帧逐 8 拍拆解，每次适配比较常规拍法与 AI 或代码方案的可感知增益和总成本，只强化一个主看点。先拟情绪弧再用当季品类证据反选。当前制作仅一次变装，原作不限。商业与内容优先分开判断，无 S 不试做。"
+    "每日只扫中日韩专业库 180 个主入口及三平台已核关联的近 24 小时非置顶新作。女性个人原作优先，历史只读去重与对照。千赞可优先查，不设赞数或倍数门槛。先核原帖、首秒、实听、相对表现、独立扩散、评论和反例，交三榜再谈适配。",
+    "综合榜四问全过的 S 按分支执行 README「七秒创作」。当前热点对照全球当下至近十年的 BGM，核传播数据与至少两位独立 KOL 的跟拍爆帖，新歌当天可选。只锁一种感受、实听七秒和一个必要反应。先画运镜图，固定机位与设计机位同声同动作短测，再做分镜、趣音画及完整七秒 CODE。缺证留待核，不改市场排名。"
   ]
 }

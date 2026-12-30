@@ -86,17 +86,14 @@ function create(dir, options) {
   // 作品发布时间范围不授权浏览。preflight 单独读取执行时限 window。
   const common = {
     pool_version: 'V1', post_window, window: { start_utc: null, end_utc: null },
-    instruction_revision: 'pro-v1-180-24h', search_module_version: defaults.search_module_version,
+    instruction_revision: defaults.instruction_revision, search_module_version: defaults.search_module_version,
     created_at_utc: new Date().toISOString()
   };
-  const rules = [
-    '仅查专业库 V1 的 180 个入口，每日一次，作品发布时间在 post_window 起点之后、终点及以前，排除置顶。记录发布时间、读取时间和可见计数的原始口径。',
-    '主任务先验证真实页面可读，按实际能独立操作的页面分工。按 README 第零项先静音看首秒，再听原声。逐帖核相对表现、可复用瞬间、主看点和观众回报，分榜后比较综合榜内核。'
-  ];
+  const rules = defaults.latest_user_rules;
   const config = {
     ...defaults, ...common, phase: 'paused_not_started', project_root: project, paths,
     root: { name: poolFile, status: 'full_pool' },
-    gates: { ...defaults.gates, days: 1, hours: 24, markets, platform_order: ['TikTok', '小红书'] },
+    gates: defaults.gates,
     latest_user_rules: rules, skill_path: path.join(project, '.agents/skills/zaizai-comment-core-search/SKILL.md'),
     external_action_authorization: {
       follow_suitable_accounts: false, like_suitable_stored_posts: false,

@@ -67,6 +67,13 @@ test('空目录可分组，恰好 180 个入口。执行授权、平台状态和
   assert.equal(fs.readdirSync(dir).length, 6);
   const config = read('search-current.json');
   assert.equal(config.gates.hours, 24);
+  assert.equal(config.gates.days, 1);
+  assert.equal(Object.hasOwn(config.gates, 'likes_exclusive_min'), false);
+  assert.deepEqual(config.gates.platform_order, ['TikTok', 'Instagram', '小红书']);
+  assert.equal(config.root.name, 'studio/pool/v1.json');
+  const handoff = fs.readFileSync(file('continuation.md'), 'utf8');
+  for (const rule of config.latest_user_rules) assert.ok(handoff.includes(rule));
+  assert.match(handoff, /先画运镜图/);
   assert.deepEqual(config.window, { start_utc: null, end_utc: null });
   assert.equal(read('session.json').state, 'paused_not_started');
   assert.deepEqual(read('ledger.json').sources, {});

@@ -4,7 +4,8 @@ const test = require('node:test')
 const assert = require('node:assert/strict')
 const { stages, validate } = require('./index.cjs')
 
-const expected = 'day scan opening verify rank kernel design beat look demo frames generate edit publish review'.split(' ')
+const { beat, design, look, demo } = require('../tests/seven-fixture.cjs')
+const expected = 'day scan opening verify rank kernel beat design look demo frames generate edit publish review'.split(' ')
 const pass = (id, data) => assert.deepEqual(validate(id, data), [], id)
 const fail = (id, data, error) => assert.match(validate(id, data).join('，'), error)
 
@@ -65,26 +66,48 @@ test('晋级保留单个原帖和一句内核，先独立核首秒', () => {
   pass('design', { point, opening: '偏弱' })
   pass('design', { point, opening: '待核' })
   fail('design', { point, opening: '成立' }, /草图/)
-  pass('design', { point, opening: '成立', sketch: '视线随手向上，等掌心翻转。' })
+  pass('design', design)
+  pass('design', { ...design, camera: '设计机位' })
+  for (const key of ['file', 'path', 'trial', 'comparison', 'camera']) {
+    fail('design', { ...design, [key]: '待核' }, /补充/)
+  }
 })
 
-test('原声可待核，八拍和念白均保留小数切点与情绪弧', () => {
+test('当日新歌和历史版本同标，千赞不作门槛，实听与两份独立跟拍缺一不可', () => {
   pass('beat', { mode: '待核' })
-  const beat = { mode: '乐句八拍', version: '示例原声片段', duration: '7', cut: '3.25', beats: '第 4 拍翻掌', arc: '静候、翻转、停留' }
   pass('beat', beat)
-  pass('beat', { ...beat, mode: '念白重音', duration: 15 })
+  pass('beat', { ...beat, mode: '念白重音', cut: '3.25', version: '五年前版本，现有新用法' })
+  pass('beat', { ...beat, mode: '声音事件', start: '0', end: '7' })
+  for (const key of ['fit', 'reaction', 'feeling', 'feedback', 'source', 'reach', 'evidenceA', 'evidenceB', 'postB', 'creatorB']) {
+    fail('beat', { ...beat, [key]: '' }, /补充/)
+  }
+  for (const key of ['heard', 'verified']) fail('beat', { ...beat, [key]: false }, /确认/)
   fail('beat', { ...beat, mode: '未选' }, /选项/)
   fail('beat', { ...beat, arc: '' }, /情绪弧/)
-  for (const duration of [6.99, 15.01]) fail('beat', { ...beat, duration }, /7～15/)
+  fail('beat', { ...beat, beats: '8.1s | 实听' }, /片内/)
+  fail('beat', { ...beat, beats: '第 1 拍' }, /片内/)
+  fail('beat', { ...beat, beats: '0s | 拟定 | 预设' }, /实听/)
+  assert.match(validate('design', { ...design, trial: 'asset:1' },
+    { attachments: [{ id: '1', branch: '另一个候选' }], branch: '当前候选' }).join(), /当前候选/)
+  fail('beat', { ...beat, end: 18.16 }, /相隔 7 秒/)
+  for (const duration of [6.99, 7.01, 15]) fail('beat', { ...beat, duration }, /7 秒/)
   for (const cut of [0, 7, 9]) fail('beat', { ...beat, cut }, /切换点/)
+  fail('beat', { ...beat, creatorB: ' @样例甲 ' }, /独立创作者/)
+  fail('beat', { ...beat, postB: beat.postA + '/?share=1' }, /重复/)
+  fail('beat', { ...beat, postB: 'https://www.tiktok.com/@other' }, /跟拍原帖/)
+  fail('beat', { ...beat, postA: 'https://www.tiktok.com/@a/video/1', postB: 'https://m.tiktok.com/@A/video/2' }, /独立创作者/)
+  fail('beat', { ...beat, postA: 'https://instagram.com/reel/Aa/', postB: 'https://www.instagram.com/account/p/Aa?x=1' }, /重复/)
+  const note = '6b1bc6ac000000000c00e88f'
+  fail('beat', { ...beat, postA: 'https://www.xiaohongshu.com/explore/' + note, postB: 'https://www.xiaohongshu.com/search_result/' + note }, /重复/)
 })
 
 test('内容优先可缺选品证据，商业优先需需求、供给与独立采用', () => {
   const states = '同色系围巾松紧变化'
   pass('look', { decision: '暂缓' })
-  pass('look', { decision: '内容优先', states })
+  fail('look', { decision: '内容优先', states }, /分镜/)
+  pass('look', { ...look, states })
   fail('look', { decision: '商业优先', states, demand: '待核' }, /需求变化/)
-  pass('look', { decision: '商业优先', states, demand: '示例需求对照', supply: '示例多厂上新', adoption: '示例采用证据' })
+  pass('look', { ...look, decision: '商业优先', states, demand: '示例需求对照', supply: '示例多厂上新', adoption: '示例采用证据' })
 })
 
 test('返工不需伪造回片，通过时核小样三问、写实首秒和动作衔接', () => {
@@ -92,12 +115,13 @@ test('返工不需伪造回片，通过时核小样三问、写实首秒和动�
     pass(id, { decision: '返工', opening: '偏弱' })
     pass(id, { decision: '待核', opening: '待核' })
   }
-  const demo = { decision: '通过', file: '样片.mp4', anticipation: true, still: true, focus: true }
   pass('demo', demo)
+  fail('demo', { ...demo, duration: 3 }, /7 秒/)
+  fail('demo', { ...demo, mix: false }, /一轨/)
   fail('demo', { ...demo, focus: false }, /主看点/)
   fail('demo', { ...demo, still: 'true' }, /静音截帧/)
   fail('demo', { ...demo, file: ['a', 'b'] }, /单个文件/)
-  const frames = { decision: '通过', opening: '成立', proxy: '白模.mp4', shots: '0 | 首帧.png\n4.4 | 切前.png\n4.6 | 切后.png\n9.95 | 尾帧.png', matched: true, prompt: '视频仅管动作与机位，成图按时码决定全部外观', file: '对照.png', continuity: '落爪与尾根连续' }
+  const frames = { decision: '通过', opening: '成立', proxy: '白模.mp4', shots: '0 | 首帧.png\n4.4 | 切前.png\n4.6 | 切后.png\n6.98 | 尾帧.png', matched: true, prompt: '视频仅管动作与机位，成图按时码决定全部外观', file: '对照.png', continuity: '落爪与尾根连续' }
   pass('frames', frames)
   fail('frames', { ...frames, opening: '待核' }, /首秒成立/)
   const old = { decision: '通过', file: '拼图.png', opening: '成立', continuity: '已核实' }
@@ -129,8 +153,10 @@ test('返工不需伪造回片，通过时核小样三问、写实首秒和动�
   check({}, /重复/)
   fail('generate', { decision: '通过', file: '回片.mp4', continuity: '正常' }, /授权/)
   pass('generate', { decision: '通过', file: '回片.mp4', continuity: '切前切后支撑一致', prompt: '按第11步', usage: '模拟授权，无实际消耗' })
-  const edit = { decision: '通过', duration: 10, cut: 4.5, matched: true, file: '成片.mp4' }
+  const edit = { decision: '通过', duration: 7, cut: 4.5, matched: true, file: '成片.mp4' }
   pass('edit', edit)
+  fail('edit', { ...edit, duration: 10 }, /7 秒/)
+  assert.match(validate('edit', edit, { cut: 2 }).join(), /与第七步不同/)
   fail('edit', { ...edit, cut: 10 }, /切换点/)
   pass('edit', { ...edit, decision: '返工', duration: 16, matched: false })
 })
@@ -151,4 +177,30 @@ test('发布需实际回执和分项确认，未知留空，等时复盘允许�
   fail('review', { ...review, hours: 0 }, /观察时长/)
   fail('review', { ...review, completion: 100.1 }, /完播率/)
   fail('review', { ...review, saveRate: -1 }, /收藏率/)
+})
+
+test('制作台只带入当前候选通过的感受与选段，旧草稿保留在原步骤', async () => {
+  const { state } = await import('../public/base.js')
+  const { stageForm } = await import('../public/forms.js')
+  const branch = 'https://example.invalid/post'
+  const flow = stages.map(s => ({ id: s.id, state: 'passed', ref: s.id + '|' + branch }))
+  state.setup = { stages, derivedFields: {}, statusText: {} }
+  state.branch = branch
+  state.run = {
+    flows: { [branch]: flow }, archived: [], attachments: [], auto: {}, timeline: [], versions: {},
+    kernels: { [branch]: { line: '样例' } }, values: [
+      { id: 'beat', branch: 'https://example.invalid/other', values: { ...beat, feeling: '另一候选' } },
+      { id: 'beat', branch, values: beat, ref: 'beat|' + branch }
+    ]
+  }
+  const entry = stageForm('beat').body
+  for (const field of stages.find(s => s.id === 'beat').fields) assert.ok(entry.includes('name="' + field.key + '"'))
+  const camera = stageForm('design').body
+  assert.ok(camera.includes(beat.reaction) && camera.includes(beat.feeling))
+  assert.ok(!camera.includes('另一候选') && !camera.includes('name="scene"'))
+  assert.ok(camera.indexOf('name="file"') < camera.indexOf('name="trial"'))
+  state.run.values.push({ id: 'design', branch, ref: 'design|' + branch, values: { scene: '旧版内容' } })
+  assert.ok(stageForm('design').body.includes('旧版内容'))
+  flow.find(s => s.id === 'beat').state = 'review'
+  assert.ok(!stageForm('look').body.includes(beat.reaction))
 })

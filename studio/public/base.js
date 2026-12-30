@@ -37,7 +37,7 @@ export const state={
 export const nav=[
  ['home','总览','space_dashboard','每日总览'],['flow','流程','conversion_path','制作流程'],['accounts','账号','group','专业参考库'],['works','作品','movie','窗口作品'],['ranking','候选','workspace_premium','候选与适配'],['agents','任务','hub','任务实况'],['library','素材','folder_open','素材与原帧'],['log','记录','history','全程记录']
 ]
-export const stageIcons=['calendar_today','travel_explore','visibility','fact_check','format_list_numbered','lightbulb','center_focus_strong','graphic_eq','checkroom','animation','photo_library','movie_edit','content_cut','send','monitoring']
+export const stageIcons=['calendar_today','travel_explore','visibility','fact_check','format_list_numbered','lightbulb','graphic_eq','center_focus_strong','checkroom','animation','photo_library','movie_edit','content_cut','send','monitoring']
 export const phaseGroups=['搜寻','适配','制作','发布']
 export const phaseNames=['市场搜寻','内核与设计','样片与剪辑','发布与复盘']
 export const tones=['violet','peach','teal','blue']

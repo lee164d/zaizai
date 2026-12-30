@@ -124,7 +124,7 @@ function model(db,input){
   const archived=recordBranches.filter(x=>!branches.includes(x))
   const flows={}
   for(const branch of [...(branches.length?branches:['']),...archived]){
-    let stop=false,prior=0,reviewPackage=false
+    let stop=false,prior=0,reviewHint=''
     flows[branch]=stages.map((step,i)=>{
       const ref=phase(step.id,i>=6?branch:'')
       const row=map.get('stage:'+ref), manual=row?.data||{}
@@ -133,10 +133,13 @@ function model(db,input){
       const basis=Math.max(prior,i===0?0:i===1?listVersion:i<=4?postVersion:decisionVersion)
       let old=!!(row&&manual.state==='passed'&&basis>row.seq)
       if(i>=6&&archived.includes(branch)&&row)old=true
-      if(step.id==='frames'&&manual.state==='passed'){
-        reviewPackage=validate('frames',manual.values,packageContext(values,attachments,branch)).length>0
+      // Validate old approvals against today's requirements without rewriting the original event.
+      if(i>=6&&manual.state==='passed'){
+        if(!reviewHint&&validate(step.id,manual.values,packageContext(values,attachments,branch)).length){
+          reviewHint='请按现行流程复核「'+step.label+'」，原记录保留'
+        }
+        if(reviewHint)old=true
       }
-      if(reviewPackage&&manual.state==='passed')old=true
       if(!row){
         if(i===0){state=audit||stats.read?'review':'idle';hint=audit?'窗口已固定，缺少单列试读记录':'核对试读与授权范围'}
         if(i===1){
@@ -150,7 +153,7 @@ function model(db,input){
         if(i>=6&&prevStop)state='skip'
       }
       if(held&&i>=5)stop=true
-      if(old){state='review';hint=reviewPackage?'请先复核纯白模与多张写实成图，历史记录保留':'依据有新版，请复核本步'}
+      if(old){state='review';hint=reviewHint||'依据有新版，请复核本步'}
       if(issue&&i===1)state='blocked'
       if(row)prior=Math.max(prior,row.seq)
       if(state==='active'&&clock-Date.parse(row?.at)>90000){state='review';hint='进度记录已超过 90 秒，待核实'}
@@ -189,7 +192,7 @@ function model(db,input){
    if(['blocked','hold'].includes(state)&&!valid(note))fail('请写清受阻或暂缓原因。')
    if(!valid(note)&&!Object.keys(values).some(k=>String(values[k]??'').trim()&&!derivedFields[step]?.includes(k))&&!['passed'].includes(state))fail('请写下实际进展。')
    if(state==='passed'){
-    const errors=validate(step,v,step==='frames'?packageContext(current.values,current.attachments,branch):undefined)
+    const errors=validate(step,v,packageContext(current.values,current.attachments,branch))
     if(errors.length)fail(errors.join('。'))
     if(step==='scan'&&current.cross&&!current.cross.ready)fail('关联平台未扫完或作品待判重。')
     if(step==='scan'&&(current.kind==='audit'?current.stats.crossed:current.stats.checked)!==180)fail('未读完全部 180 个边界，请保留缺口。')
@@ -203,7 +206,7 @@ function model(db,input){
       if(!current.branches.includes(branch))fail('只有通过全榜比较的 S 可进入制作。可保存草稿或暂缓。')
       const needed=current.flows[branch].slice(0,n).find(x=>x.state!=='passed')
       if(needed)fail('请先核实「'+stages.find(s=>s.id===needed.id).label+'」。')
-      const conditions={design:v.opening==='成立',beat:v.mode!=='待核',look:['商业优先','内容优先'].includes(v.decision),demo:v.decision==='通过',frames:v.decision==='通过',generate:v.decision==='通过',edit:v.decision==='通过',publish:v.decision==='已发布',review:v.decision==='已对照'}
+      const conditions={beat:v.mode!=='待核',design:v.opening==='成立',look:['商业优先','内容优先'].includes(v.decision),demo:v.decision==='通过',frames:v.decision==='通过',generate:v.decision==='通过',edit:v.decision==='通过',publish:v.decision==='已发布',review:v.decision==='已对照'}
       if(!conditions[step])fail('本步仍有待核、暂缓或返工，请先保存为待核验。')
     }
    }

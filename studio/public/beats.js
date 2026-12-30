@@ -44,7 +44,7 @@ function draw(m,full=false){
 export function beatView(){
  return `<section class="beatbox" id="beatbox"><div class="line"><h3>${icon('graphic_eq')} 逐拍对照</h3>
  ${btn('导出图','score-export','download','inline')}</div>
- <small>紫线是创作预设，绿色波形来自所选文件。标记时刻使用片段内时间。</small>
+ <small>使用已截好的七秒文件。片内 0 秒对应上方原音源起点。紫线是创作预设，绿色波形只表示相对振幅。</small>
  <div id="beatPlayer"></div><div id="score"></div>
  <div class="line"><input type="range" id="position" min="0" max="1" step="0.001" value="0" aria-label="片段游标"><output id="cursor">0.000s</output></div>
  <div class="actions">${btn('读取波形','score-audio','graphic_eq','chip')}${btn('设为切换点','score-cut','check','chip')}${btn('标记这一拍','score-add','add','chip')}</div>
@@ -92,7 +92,7 @@ export function mountBeats(){
      el('beatPlayer').innerHTML=asset?`<${tag} controls playsinline preload="metadata" src="${E(fileURL(asset.id))}"></${tag}>`:''
      const p=player()
      if(p){
-      p.onloadedmetadata=()=>{if(p===player()){redraw();info('所选素材长 '+fmt(p.duration)+'。请按实际截取版本填写时长。')}}
+      p.onloadedmetadata=()=>{if(p===player()){redraw();info('所选素材长 '+fmt(p.duration)+(Math.abs(p.duration-7)>.05?'。请先对齐七秒片段，工具不会自动跳过原曲前奏。':'。请实听后再标记。'))}}
       p.ontimeupdate=()=>cursor(p.currentTime,false)
       p.onerror=()=>info('当前浏览器无法播放此附件。可以手写拍位。')
      }

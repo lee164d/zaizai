@@ -44,7 +44,7 @@ test('run isolation, paused receipt, replay and hard deadline',t=>{
   t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
   const put=(p,data)=>fs.writeFileSync(p,JSON.stringify(data));
   const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
-  const inputs=['config/comment-search-defaults.json','docs/research/pro-pool.md','AGENTS.md',
+  const inputs=['config/comment-search-defaults.json','studio/pool/v1.json','AGENTS.md',
     'CHARACTER_BIBLE.md','README.md','.agents/skills/zaizai-comment-core-search/SKILL.md'];
   for(const rel of inputs){
     const dst=path.join(root,rel);
@@ -57,6 +57,10 @@ test('run isolation, paused receipt, replay and hard deadline',t=>{
   const c=read(cfg),session=c.paths.active_session,active=read(session);
   const now=new Date('2026-12-12T00:00:01Z'),stop=new Date('2026-12-12T02:00:00Z');
   assert.equal(snapshot(cfg,now).can_search,false);
+  assert.equal(read(c.paths.coverage).length,180);
+  assert.equal(c.gates.hours,24);
+  assert.equal(Object.hasOwn(c.gates,'likes_exclusive_min'),false);
+  assert.equal(c.root.name,'studio/pool/v1.json');
   c.phase='searching'; c.latest_user_rules=['Synthetic test fixture'];
   c.window=active.window={start_utc:'2026-12-12T00:00:00Z',end_utc:stop.toISOString()};
   put(cfg,c);put(session,active);
@@ -179,15 +183,16 @@ test('offline timeline keeps chronological evidence, admits an explicit rejectio
 
 test('full pool across worker counts, no duplicates or silent omissions',()=>{
   const {plan}=require('./init-comment-search.cjs');
-  const pool=fs.readFileSync(path.resolve(__dirname,'../docs/research/pro-pool.md'),'utf8');
-  for(const n of [1,2,3,4,8,71,100]){
+  const pool=fs.readFileSync(path.resolve(__dirname,'../studio/pool/v1.json'),'utf8');
+  for(const n of [1,2,3,4,8,100,180]){
     const rows=plan(pool,n);
-    assert.equal(new Set(rows.map(r=>r.id)).size,71);
-    assert.equal(new Set(rows.map(r=>r.worker)).size,Math.min(n,71));
-    assert.deepEqual(['中国','日本','韩国'].map(m=>rows.filter(r=>r.market===m).length),[8,35,28]);
+    assert.equal(new Set(rows.map(r=>r.id)).size,180);
+    assert.equal(new Set(rows.map(r=>r.worker)).size,n);
+    assert.deepEqual(['中国','日本','韩国'].map(m=>rows.filter(r=>r.market===m).length),[60,60,60]);
   }
   assert.throws(()=>plan(pool,0));
-  assert.throws(()=>plan(pool.replace(/^\| \[.*$/m,''),4));
+  assert.throws(()=>plan(pool,181));
+  assert.throws(()=>plan(JSON.stringify({accounts:JSON.parse(pool).accounts.slice(1)}),4));
 });
 
 test('monitor separates allocation, confirmed launch, missing boundary and invalid results',t=>{

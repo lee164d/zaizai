@@ -44,6 +44,33 @@ function attachmentField(f,v,stage){
  <div class="filetools">${files.length?`<select data-attach="${f.key}" aria-label="选择本轮素材">${options(files.map(x=>['asset:'+x.id,x.name]),v,'选择已入库文件')}</select>`:''}
  <label class="btn soft">${icon('attach_file')}导入文件<input type="file" data-inline="${f.key}" data-step="${stage}" hidden></label></div></div>`
 }
+// Keep the same field identifiers in the editor, CLI and records.
+function brief(id,branch){
+ if(!branch||!['design','look','demo','frames','generate','edit'].includes(id))return ''
+ const record=S.run.values.find(v=>v.id==='beat'&&v.branch===branch)?.values
+ const passed=flow().find(s=>s.id==='beat')?.state==='passed'
+ if(!passed||!record)return '<div class="note">请先核实第七步的选曲、感受和七秒片段。本步可以保留草稿。</div>'
+ const {version,start,end,feeling,reaction,postA,postB,source,cut}=record
+ return group('本条只传达这一种感受',grid([
+   ['观众感受',E(feeling)],['必要反应',E(reaction)],['选定版本',E(version)],
+   ['源片区间',E(start)+'–'+E(end)+' 秒 · 片内 '+E(cut)+' 秒切换']
+ ])+'<div class="actions">'+out(source,'传播数据')+out(postA,'跟拍 A')+out(postB,'跟拍 B')+'</div>')
+}
+function stageFields(s,v,render){
+ const parts={
+   beat:{fit:'热点与选曲',postA:'两位独立创作者',feeling:'一种观众感受',start:'实听七秒与必要反应'},
+   design:{point:'首帧和第一秒',file:'先画运镜图',trial:'再做同条件短测'},
+   look:{story:'按选定机位细化分镜',states:'选品与取舍'}
+ }[s.id]
+ const groups=[]
+ for(const f of s.fields){
+   if(f.legacy&&!v[f.key])continue
+   const label=parts?.[f.key]
+   if(!groups.length||label)groups.push({label,html:''})
+   groups.at(-1).html+=render(f)
+ }
+ return groups.map(({label,html})=>label?group(label,html):html).join('')
+}
 export function stageForm(id){
  const s=step(id),i=S.setup.stages.indexOf(s),r=S.run,a=flow()[i],branch=i>=6?S.branch:''
  const x=r.values.find(z=>z.ref===a.ref)||{}
@@ -61,11 +88,12 @@ export function stageForm(id){
  ${id==='scan'?`<div class="note">${r.stats.crossed} 个入口已读到边界。${r.kind==='audit'?'此处仅表示主页采集范围。':'其中 '+r.stats.checked+' 个已提交核查依据。'} ${btn('逐号核查','nav','arrow_forward','inline','accounts')}</div>`:''}
  ${branch?`<div class="note">${E(r.kernels[branch]?.line||branch)} ${out(branch,'候选原帖')}</div>`:''}
  ${i>=6&&!branch?`<div class="note">尚无晋级方案。可以记录待核或暂缓，不能通过制作验收。</div>`:''}
- ${a.old?'<div class="note">前置依据已有更新。请对照已保存值重新核实。</div>':''}
+ ${a.old?'<div class="note">'+E(a.hint||'前置依据已有更新，请对照已保存值重新核实。')+'</div>':''}
+  ${brief(id,branch)}
  ${files.map(f=>rowbtn('asset',f.id,assetIcon(f),f.name,filesizes(f.size))).join('')}
  ${priors.length?`<details class="json"><summary>${priors.length} 次步骤记录 · 查看前版</summary>${priors.map(e=>rowbtn('event',e.seq,'history',e.title,dateStr(e.at,'full'))).join('')}</details>`:''}</div>`
  if(archived)return info('归档 · '+s.label,display+grid(s.fields.map(f=>[f.label,resolveText(v[f.key])])))
- let fields=s.fields.map(f=>{
+ let fields=stageFields(s,v,f=>{
    if(f.type==='file')return attachmentField(f,v[f.key],id)
    if(id==='frames'&&f.key==='shots'){
      const pics=r.attachments.filter(x=>(!x.branch||x.branch===branch)&&x.mime.startsWith('image/'))
@@ -75,8 +103,9 @@ export function stageForm(id){
    }
    let attr=derived.includes(f.key)?'readonly aria-readonly="true"':f.type==='number'?`min="${f.min||0}" ${f.max!=null?'max="'+f.max+'"':''} step="${f.step||'any'}"`:''
    if(id==='kernel'&&f.key==='url'&&r.branches.length)return field('url','选择已晋级候选','choice',v.url,'','',r.branches.map(u=>[u,r.kernels[u].line]))
-   return (id==='beat'&&f.key==='beats'?beatView():'')+field(f.key,f.label,f.type,v[f.key],f.hint,attr,f.options)
- }).join('')
+   const link=f.type==='url'&&v[f.key]?out(v[f.key],'回查来源'):''
+   return (id==='beat'&&f.key==='beats'?beatView():'')+field(f.key,f.label,f.type,v[f.key],f.hint,attr,f.options)+link
+ })
  if(['beat','edit'].includes(id))fields+=`<div class="miniBeat" id="miniBeat"></div>`
  return form(s.label,display+fields+
  field('note','判断、阻碍或下一步','long',x.note,'受阻和暂缓时请写原因。')+
@@ -120,8 +149,8 @@ export function assess(url){
 }
 export function kernel(url){
  const k=S.run.kernels[url]||{},p=post(url),grade=p.review.grade
- return form('适配内核',`<div><h3>${E(p.title||meta(p.author).name)}</h3>${out(url)}${pill(grade+' 级','lav')}<p class="dim">综合榜全部完成比较后，设计优先级才会生效。</p></div>`+
- field('line','一句适配内核','long',k.line,'熟悉的信号、将发生的变化、观众即时得到什么。','required')+
+ return form('适配内核',`<div><h3>${E(p.title||meta(p.author).name)}</h3>${out(url)}${pill(grade+' 级','lav')}<p class="dim">综合榜全评后，晋级的 S 逐条核曲。此处只提感受假设，暂不定分镜。</p></div>`+
+ field('line','一句适配内核','long',k.line,'熟悉的信号、将发生的变化，以及一个待核的观众感受。','required')+
  ['玩法仍可辨认吗？','目标女性能直接感到好处吗？','女主和在在的日常能承载吗？','能集中到唯一的看点吗？'].map((l,i)=>field('q'+i,l,'choice',k.checks?.[i]==null?'?':k.checks[i]?'yes':'no','','required',[['yes','成立'],['no','不成立'],['?','待核']])).join('')+
  field('reason','四问依据与横向取舍','long',k.reason,'写明为什么晋级或暂缓。','required')+field('priority','设计顺序','number',k.priority||0,grade==='S'?'0 暂缓，1–5 为不重复顺位。':'A 级保留为 0。',grade==='S'?'min="0" max="5" step="1" required':'readonly'),'保存比较','kernel',url)
 }
